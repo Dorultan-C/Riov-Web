@@ -1,6 +1,6 @@
 # Termes i condicions de Riov
 
-**Darrera actualització: 18 d'octubre de 2026** · Versió 2.1
+**Darrera actualització: 1 de desembre de 2026** · Versió 2.2
 
 ## 1. Qui som
 
@@ -17,7 +17,7 @@ En crear un compte o utilitzar els Serveis, acceptes aquests Termes.
 
 Les teves dades personals es tracten d'acord amb la nostra **Política de privadesa**, que és un document independent. Acceptar aquests Termes **no** implica donar el teu consentiment a cap tractament de dades. Sempre que necessitem el teu consentiment (per exemple, per a les dades de salut, l'escàner amb IA o les notificacions), te'l demanarem per separat, i podràs negar-te a donar-lo o retirar-lo.
 
-**Usuaris a Itàlia.** Si el teu compte està registrat a Itàlia, també has d'aprovar per separat, als efectes dels articles 1341 i 1342 del Codi civil italià, les clàusules següents: secció 10 (prohibició de crear bases de dades competidores), seccions 12.2 a 12.4 (limitacions de responsabilitat), secció 13 (suspensió i resolució) i secció 15 (canvis en aquests Termes). Això no afecta els drets que et reconeix el Codi del consum italià.
+**Aprovació específica de determinades clàusules.** Quan et registres, també et demanem que aprovis per separat les clàusules següents: secció 10 (ús acceptable, inclosa la prohibició de crear bases de dades competidores), seccions 12.2 a 12.4 (limitacions de responsabilitat), secció 13 (suspensió i resolució) i secció 15 (canvis en aquests Termes). Per als usuaris a Itàlia, aquesta aprovació es dona als efectes dels articles 1341 i 1342 del Codi civil italià. Això no afecta els drets que tinguis d'acord amb la normativa imperativa de protecció dels consumidors, inclòs el Codi del consum italià.
 
 ## 3. Requisits per utilitzar els Serveis
 

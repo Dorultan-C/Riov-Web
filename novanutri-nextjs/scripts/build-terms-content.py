@@ -5,13 +5,13 @@ import markdown, re, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / 'content' / 'terms' / 'src'
 META = {
-  'en': {'htmlLang':'en','title':'Terms and Conditions','termsTitle':'Riov Terms and Conditions','lastUpdated':'Last updated: 18 October 2026','version':'Version 2.1','languageName':'English','path':''},
-  'es': {'htmlLang':'es','title':'Términos y Condiciones','termsTitle':'Términos y Condiciones de Riov','lastUpdated':'Última actualización: 18 de octubre de 2026','version':'Versión 2.1','languageName':'Español','path':'es'},
-  'ca': {'htmlLang':'ca','title':'Termes i condicions','termsTitle':'Termes i condicions de Riov','lastUpdated':"Darrera actualització: 18 d'octubre de 2026",'version':'Versió 2.1','languageName':'Català','path':'ca'},
-  'fr': {'htmlLang':'fr','title':"Conditions générales d'utilisation",'termsTitle':"Conditions générales d'utilisation de Riov",'lastUpdated':'Dernière mise à jour : 18 octobre 2026','version':'Version 2.1','languageName':'Français','path':'fr'},
-  'it': {'htmlLang':'it','title':'Termini e condizioni','termsTitle':'Termini e condizioni di Riov','lastUpdated':'Ultimo aggiornamento: 18 ottobre 2026','version':'Versione 2.1','languageName':'Italiano','path':'it'},
-  'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 18 octombrie 2026','version':'Versiunea 2.1','languageName':'Română','path':'ro'},
-  'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 18. oktober 2026','version':'Version 2.1','languageName':'Dansk','path':'da'},
+  'en': {'htmlLang':'en','title':'Terms and Conditions','termsTitle':'Riov Terms and Conditions','lastUpdated':'Last updated: 1 December 2026','version':'Version 2.2','languageName':'English','path':''},
+  'es': {'htmlLang':'es','title':'Términos y Condiciones','termsTitle':'Términos y Condiciones de Riov','lastUpdated':'Última actualización: 1 de diciembre de 2026','version':'Versión 2.2','languageName':'Español','path':'es'},
+  'ca': {'htmlLang':'ca','title':'Termes i condicions','termsTitle':'Termes i condicions de Riov','lastUpdated':"Darrera actualització: 1 de desembre de 2026",'version':'Versió 2.2','languageName':'Català','path':'ca'},
+  'fr': {'htmlLang':'fr','title':"Conditions générales d'utilisation",'termsTitle':"Conditions générales d'utilisation de Riov",'lastUpdated':'Dernière mise à jour : 1er décembre 2026','version':'Version 2.2','languageName':'Français','path':'fr'},
+  'it': {'htmlLang':'it','title':'Termini e condizioni','termsTitle':'Termini e condizioni di Riov','lastUpdated':'Ultimo aggiornamento: 1 dicembre 2026','version':'Versione 2.2','languageName':'Italiano','path':'it'},
+  'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 1 decembrie 2026','version':'Versiunea 2.2','languageName':'Română','path':'ro'},
+  'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 1. december 2026','version':'Version 2.2','languageName':'Dansk','path':'da'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog'

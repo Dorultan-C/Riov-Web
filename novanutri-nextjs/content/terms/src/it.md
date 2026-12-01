@@ -1,6 +1,6 @@
 # Termini e condizioni di Riov
 
-**Ultimo aggiornamento: 18 ottobre 2026** · Versione 2.1
+**Ultimo aggiornamento: 1 dicembre 2026** · Versione 2.2
 
 ## 1. Chi siamo
 
@@ -17,7 +17,7 @@ Creando un account o utilizzando i Servizi, accetti i presenti Termini.
 
 I tuoi dati personali sono trattati secondo la nostra **Informativa sulla privacy**, che è un documento separato. Accettare i presenti Termini **non** equivale a prestare il consenso ad alcun trattamento di dati. Ogni volta che abbiamo bisogno del tuo consenso (ad esempio per i dati sanitari, lo scanner IA o le notifiche), te lo chiediamo separatamente, e puoi negarlo o revocarlo.
 
-**Utenti in Italia.** Se il tuo account è registrato in Italia, devi inoltre approvare specificamente e separatamente, ai sensi degli artt. 1341 e 1342 del Codice civile, le seguenti clausole: sezione 10 (divieto di creare banche dati concorrenti), sezioni 12.2–12.4 (limitazioni di responsabilità), sezione 13 (sospensione e cessazione) e sezione 15 (modifiche ai presenti Termini). Restano salvi i diritti che ti sono riconosciuti dal Codice del Consumo.
+**Approvazione specifica di alcune clausole.** Al momento della registrazione, ti chiediamo inoltre di approvare specificamente e separatamente le seguenti clausole: sezione 10 (uso consentito, incluso il divieto di creare banche dati concorrenti), sezioni 12.2–12.4 (limitazioni di responsabilità), sezione 13 (sospensione e cessazione) e sezione 15 (modifiche ai presenti Termini). Per gli utenti in Italia, tale approvazione è resa ai sensi degli artt. 1341 e 1342 del Codice civile. Restano salvi i diritti che ti sono riconosciuti dalle norme inderogabili a tutela dei consumatori, incluso il Codice del Consumo.
 
 ## 3. Requisiti
 

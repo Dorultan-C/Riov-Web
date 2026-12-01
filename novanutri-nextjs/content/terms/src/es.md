@@ -1,6 +1,6 @@
 # Términos y Condiciones de Riov
 
-**Última actualización: 18 de octubre de 2026** · Versión 2.1
+**Última actualización: 1 de diciembre de 2026** · Versión 2.2
 
 ## 1. Quiénes somos
 
@@ -17,7 +17,7 @@ Al crear una cuenta o utilizar los Servicios, aceptas estos Términos.
 
 Tus datos personales se tratan conforme a nuestra **Política de privacidad**, que es un documento independiente. Aceptar estos Términos **no** supone dar tu consentimiento a ningún tratamiento de datos. Siempre que necesitemos tu consentimiento (por ejemplo, para los datos de salud, el escáner con IA o las notificaciones), te lo pediremos por separado, y podrás negarte a darlo o retirarlo.
 
-**Usuarios en Italia.** Si tu cuenta está registrada en Italia, también debes aprobar por separado, a efectos de los artículos 1341 y 1342 del Código Civil italiano, las siguientes cláusulas: sección 10 (prohibición de crear bases de datos competidoras), secciones 12.2 a 12.4 (limitaciones de responsabilidad), sección 13 (suspensión y resolución) y sección 15 (cambios en estos Términos). Esto no afecta a los derechos que te reconoce el Código del Consumo italiano.
+**Aprobación específica de determinadas cláusulas.** Al registrarte, también te pedimos que apruebes por separado las siguientes cláusulas: sección 10 (uso aceptable, incluida la prohibición de crear bases de datos competidoras), secciones 12.2 a 12.4 (limitaciones de responsabilidad), sección 13 (suspensión y resolución) y sección 15 (cambios en estos Términos). Para los usuarios en Italia, esta aprobación se otorga a efectos de los artículos 1341 y 1342 del Código Civil italiano. Esto no afecta a los derechos que te reconozca la normativa imperativa de protección de los consumidores, incluido el Código del Consumo italiano.
 
 ## 3. Requisitos para usar los Servicios
 

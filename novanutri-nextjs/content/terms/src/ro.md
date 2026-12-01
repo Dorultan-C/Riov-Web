@@ -1,6 +1,6 @@
 # Termenii și condițiile Riov
 
-**Ultima actualizare: 18 octombrie 2026** · Versiunea 2.1
+**Ultima actualizare: 1 decembrie 2026** · Versiunea 2.2
 
 ## 1. Cine suntem
 
@@ -17,7 +17,7 @@ Prin crearea unui cont sau prin utilizarea Serviciilor, accepți prezenții Term
 
 Datele tale cu caracter personal sunt prelucrate conform **Politicii noastre de confidențialitate**, care este un document separat. Acceptarea prezenților Termeni **nu** reprezintă consimțământ pentru vreo prelucrare de date. Ori de câte ori avem nevoie de consimțământul tău (de exemplu pentru datele privind sănătatea, scanerul AI sau notificări), ți-l cerem separat, iar tu îl poți refuza sau retrage.
 
-**Utilizatorii din Italia.** Dacă contul tău este înregistrat în Italia, trebuie, de asemenea, să aprobi separat, în sensul articolelor 1341 și 1342 din Codul civil italian, următoarele clauze: secțiunea 10 (interdicția de a crea baze de date concurente), secțiunile 12.2–12.4 (limitări ale răspunderii), secțiunea 13 (suspendare și încetare) și secțiunea 15 (modificarea prezenților Termeni). Acest lucru nu afectează drepturile pe care ți le conferă Codul italian al consumului.
+**Aprobarea specifică a anumitor clauze.** La înregistrare, îți cerem, de asemenea, să aprobi separat următoarele clauze: secțiunea 10 (utilizare acceptabilă, inclusiv interdicția de a crea baze de date concurente), secțiunile 12.2–12.4 (limitări ale răspunderii), secțiunea 13 (suspendare și încetare) și secțiunea 15 (modificarea prezenților Termeni). Pentru utilizatorii din Italia, această aprobare este dată în sensul articolelor 1341 și 1342 din Codul civil italian. Acest lucru nu afectează drepturile pe care ți le conferă legislația imperativă privind protecția consumatorilor, inclusiv Codul italian al consumului.
 
 ## 3. Condiții de eligibilitate
 
