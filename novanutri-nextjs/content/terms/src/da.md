@@ -1,6 +1,6 @@
 # Riovs vilkår og betingelser
 
-**Senest opdateret: 18. oktober 2026** · Version 2.1
+**Senest opdateret: 1. december 2026** · Version 2.2
 
 ## 1. Hvem vi er
 
@@ -17,7 +17,7 @@ Ved at oprette en konto eller bruge Tjenesterne accepterer du disse Vilkår.
 
 Dine personoplysninger behandles i henhold til vores særskilte **privatlivspolitik**. Accept af disse Vilkår er **ikke** et samtykke til nogen behandling af personoplysninger. Når vi har brug for dit samtykke (for eksempel til helbredsdata, AI-scanneren eller notifikationer), beder vi om det særskilt, og du kan afslå eller trække det tilbage.
 
-**Brugere i Italien.** Hvis din konto er registreret i Italien, skal du desuden særskilt godkende følgende bestemmelser i henhold til artikel 1341 og 1342 i den italienske civillov (Codice civile): afsnit 10 (forbud mod at opbygge konkurrerende databaser), afsnit 12.2–12.4 (ansvarsbegrænsninger), afsnit 13 (suspension og ophør) og afsnit 15 (ændringer af disse Vilkår). Dette berører ikke dine rettigheder efter den italienske forbrugerlov (Codice del Consumo).
+**Særskilt godkendelse af visse bestemmelser.** Når du opretter dig, beder vi dig desuden om særskilt at godkende følgende bestemmelser: afsnit 10 (acceptabel brug, herunder forbuddet mod at opbygge konkurrerende databaser), afsnit 12.2–12.4 (ansvarsbegrænsninger), afsnit 13 (suspension og ophør) og afsnit 15 (ændringer af disse Vilkår). For brugere i Italien gives denne godkendelse i henhold til artikel 1341 og 1342 i den italienske civillov (Codice civile). Dette berører ikke de rettigheder, du har efter ufravigelig forbrugerlovgivning, herunder den italienske forbrugerlov (Codice del Consumo).
 
 ## 3. Betingelser for brug
 

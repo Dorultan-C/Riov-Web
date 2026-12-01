@@ -1,6 +1,6 @@
 # Riov Terms and Conditions
 
-**Last updated: 18 October 2026** · Version 2.1
+**Last updated: 1 December 2026** · Version 2.2
 
 ## 1. Who we are
 
@@ -17,7 +17,7 @@ By creating an account or using the Services, you agree to these Terms.
 
 Your personal data is handled under our separate **Privacy Policy**. Accepting these Terms is **not** consent to any data processing. Wherever we need consent (for example for health data, the AI scanner or notifications), we ask for it separately, and you can refuse or withdraw it.
 
-**Users in Italy.** If your account is registered in Italy, you must also separately approve, for the purposes of Articles 1341 and 1342 of the Italian Civil Code, the following clauses: section 10 (no competing databases), sections 12.2–12.4 (limitations of liability), section 13 (suspension and termination) and section 15 (changes to these Terms). This does not affect your rights under the Italian Consumer Code.
+**Specific approval of certain clauses.** When you sign up, we also ask you to separately approve the following clauses: section 10 (acceptable use, including the ban on building competing databases), sections 12.2–12.4 (limitations of liability), section 13 (suspension and termination) and section 15 (changes to these Terms). For users in Italy, this approval is given for the purposes of Articles 1341 and 1342 of the Italian Civil Code. This does not affect any rights you have under mandatory consumer law, including the Italian Consumer Code.
 
 ## 3. Eligibility
 

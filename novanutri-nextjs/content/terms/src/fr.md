@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation de Riov
 
-**Dernière mise à jour : 18 octobre 2026** · Version 2.1
+**Dernière mise à jour : 1er décembre 2026** · Version 2.2
 
 ## 1. Qui sommes-nous
 
@@ -17,7 +17,7 @@ En créant un compte ou en utilisant les Services, vous acceptez les présentes 
 
 Vos données personnelles sont traitées conformément à notre **Politique de confidentialité**, qui est un document distinct. Accepter les présentes Conditions ne vaut **pas** consentement à un quelconque traitement de données. Chaque fois que nous avons besoin de votre consentement (par exemple pour les données de santé, le scanner IA ou les notifications), nous vous le demandons séparément, et vous pouvez le refuser ou le retirer.
 
-**Utilisateurs en Italie.** Si votre compte est enregistré en Italie, vous devez en outre approuver séparément, aux fins des articles 1341 et 1342 du Code civil italien, les clauses suivantes : section 10 (interdiction de constituer des bases de données concurrentes), sections 12.2 à 12.4 (limitations de responsabilité), section 13 (suspension et résiliation) et section 15 (modifications des présentes Conditions). Cela n'affecte pas les droits que vous confère le Code de la consommation italien.
+**Approbation spécifique de certaines clauses.** Lors de votre inscription, nous vous demandons également d'approuver séparément les clauses suivantes : section 10 (utilisation acceptable, y compris l'interdiction de constituer des bases de données concurrentes), sections 12.2 à 12.4 (limitations de responsabilité), section 13 (suspension et résiliation) et section 15 (modifications des présentes Conditions). Pour les utilisateurs en Italie, cette approbation est donnée aux fins des articles 1341 et 1342 du Code civil italien. Cela n'affecte pas les droits que vous confère le droit impératif de la consommation, y compris le Code de la consommation italien.
 
 ## 3. Conditions d'accès
 
