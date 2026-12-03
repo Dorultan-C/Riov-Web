@@ -1,9 +1,9 @@
 /**
- * Marketing-site languages. Eight, including German.
+ * Marketing-site languages. Nine, including German and Portuguese.
  * Privacy, Terms, and the Riov app stay on LEGAL_LANGS (seven) until later work.
- * Order matches the existing legal-page switchers, with Deutsch last.
+ * Order matches the existing legal-page switchers, with Deutsch and Português last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
@@ -46,6 +46,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "ro", htmlLang: "ro", name: "Română", switcherLabel: "Limbă" },
   { code: "da", htmlLang: "da", name: "Dansk", switcherLabel: "Sprog" },
   { code: "de", htmlLang: "de", name: "Deutsch", switcherLabel: "Sprache" },
+  { code: "pt", htmlLang: "pt-PT", name: "Português", switcherLabel: "Idioma" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {
@@ -93,7 +94,7 @@ export function localizedLegalPath(pathname: string, lang: SiteLang): string | n
       const segment = path.slice(prefix.length);
       if (!isSiteLang(segment)) return null;
     }
-    // German has no legal document. Stay on the current URL and only refresh the chrome.
+    // German and Portuguese have no legal document. Stay on the current URL and only refresh the chrome.
     if (!isLegalLang(lang)) return path;
     return lang === "en" ? `/${root}` : `/${root}/${lang}`;
   }
