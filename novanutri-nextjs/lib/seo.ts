@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { SiteMessages } from "@/content/site";
-import { LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
+import { APP_LANGS, LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
 import { SITE_ORIGIN } from "@/lib/privacy";
 
 export { SITE_ORIGIN };
@@ -218,7 +218,7 @@ export function structuredData(messages: SiteMessages, pathname: string) {
       description,
       applicationCategory: "HealthApplication",
       operatingSystem: "iOS, Android",
-      inLanguage: [...LEGAL_LANGS],
+      inLanguage: [...APP_LANGS],
       isAccessibleForFree: true,
       offers: {
         "@type": "Offer",
