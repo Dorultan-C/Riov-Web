@@ -185,12 +185,12 @@ const messages = {
     kicker: "Licencja własnościowa i closed source",
     ownershipLabel: "1. Własność:",
     ownershipBody:
-      "Cały kod źródłowy, dokumentacja, projekty UI/UX, algorytmy i powiązane pliki tego oprogramowania są wyłączną własnością Riov.",
+      "Wszelkie prawa do całego kodu źródłowego, dokumentacji, projektów UI/UX, algorytmów i powiązanych plików tego oprogramowania przysługują wyłącznie Riov.",
     restrictionsLabel: "2. Ograniczenia:",
     restrictionA:
-      "Zabrania się kopiowania, zwielokrotniania, rozpowszechniania, publikowania, wyświetlania, odtwarzania, modyfikowania, tworzenia utworów zależnych, przesyłania lub jakiegokolwiek wykorzystywania tych treści. Zabrania się również rozpowszechniania jakiejkolwiek części tych treści przez jakąkolwiek sieć, w tym sieć lokalną, sprzedawania ich lub oferowania ich sprzedaży, a także wykorzystywania tych treści do budowy jakiejkolwiek bazy danych.",
+      "Zabrania się kopiowania, zwielokrotniania, rozpowszechniania, publikowania, wyświetlania, odtwarzania, modyfikowania, sporządzania opracowań, przesyłania lub jakiegokolwiek innego wykorzystywania tych treści. Zabrania się również rozpowszechniania jakiejkolwiek części tych treści za pośrednictwem jakiejkolwiek sieci, w tym sieci lokalnej, sprzedawania tych treści lub oferowania ich do sprzedaży, a także wykorzystywania tych treści do budowy jakiejkolwiek bazy danych.",
     restrictionB:
-      "Zabrania się poddawania oprogramowania inżynierii wstecznej, dekompilacji lub dezasemblacji, z wyjątkiem przypadków, w których prawo na to bezwzględnie zezwala.",
+      "Zabrania się poddawania oprogramowania inżynierii wstecznej, dekompilacji lub dezasemblacji, z wyjątkiem przypadków, w których jest to dozwolone na mocy bezwzględnie obowiązujących przepisów prawa.",
     restrictionC:
       "Zabrania się wykorzystywania kodu źródłowego lub oprogramowania do celów komercyjnych bez wyraźnej, pisemnej zgody właściciela.",
     warrantyLabel: "3. Brak gwarancji:",
@@ -199,7 +199,7 @@ const messages = {
     liability:
       "W ŻADNYM WYPADKU PODMIOT UPRAWNIONY Z TYTUŁU PRAW AUTORSKICH ANI WSPÓŁTWÓRCY NIE PONOSZĄ ODPOWIEDZIALNOŚCI ZA JAKIEKOLWIEK SZKODY BEZPOŚREDNIE, POŚREDNIE, UBOCZNE, SZCZEGÓLNE, PRZYKŁADOWE LUB NASTĘPCZE. Bezwzględnie obowiązująca odpowiedzialność ustawowa pozostaje bez zmian.",
     closing:
-      "Nieuprawnione korzystanie z tego kodu jest ściśle zabronione i stanowi naruszenie prawa autorskiego.",
+      "Nieuprawnione korzystanie z tego kodu jest ściśle zabronione i stanowi naruszenie praw autorskich.",
   },
   faq: {
     kicker: "Pytania",
