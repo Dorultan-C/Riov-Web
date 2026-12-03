@@ -33,7 +33,7 @@ const messages = {
     line3: "Wydawaj mniej.",
     body: "Riov układa Twój śródziemnomorski plan posiłków na tydzień lub maksymalnie na miesiąc, śledzi to, co jesz, i tworzy listę zakupów. Koszty to szacunki na podstawie cen półkowych w supermarketach w Europie i Stanach Zjednoczonych i mogą się zmienić lub różnić w sklepie.",
     googlePlayAlt: "Pobierz z Google Play",
-    appStoreAlt: "Pobierz z App Store",
+    appStoreAlt: "Pobierz w App Store",
     appLanguagesNote:
       "Aplikacja jest obecnie dostępna w językach: angielskim, hiszpańskim, katalońskim, francuskim, włoskim, rumuńskim i duńskim, ale jeszcze nie po polsku.",
     qrAlt: "Zeskanuj, aby pobrać Riov",
