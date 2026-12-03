@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Quelles langues et quelles unités Riov prend-il en charge ?",
-        a: "Ce site est disponible en anglais, espagnol, catalan, français, italien, roumain, danois, allemand et portugais. L'application est disponible en anglais, espagnol, catalan, français, italien, roumain et danois, et n'est pas encore disponible en allemand ni en portugais. Dans l'application, vous pouvez passer des unités métriques aux unités américaines.",
+        a: "Ce site est disponible en anglais, espagnol, catalan, français, italien, roumain, danois, allemand, portugais et polonais. L'application est disponible en anglais, espagnol, catalan, français, italien, roumain et danois, et n'est pas encore disponible en allemand, en portugais ni en polonais. Dans l'application, vous pouvez passer des unités métriques aux unités américaines.",
       },
       {
         q: "Combien coûte Riov ?",
