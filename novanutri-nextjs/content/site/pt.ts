@@ -172,8 +172,8 @@ const messages = {
     communityBody:
       "Segue-nos para truques de receitas económicas, novidades da app e os bastidores da construção.",
     rights: "Todos os direitos reservados.",
-    terms: "Termos e Condições (inglês)",
-    privacy: "Política de Privacidade (inglês)",
+    terms: "Termos e Condições (em inglês)",
+    privacy: "Política de Privacidade (em inglês)",
     license: "Licença",
   },
   license: {
@@ -187,9 +187,9 @@ const messages = {
       "Todo o código-fonte, a documentação, os designs de UI/UX, os algoritmos e os ficheiros associados a este software são propriedade exclusiva de Riov.",
     restrictionsLabel: "2. Restrições:",
     restrictionA:
-      "Não é permitido copiar, reproduzir, distribuir, publicar, exibir, executar, modificar, criar obras derivadas, transmitir nem, de qualquer outra forma, explorar esses conteúdos, nem distribuir qualquer parte dos mesmos através de qualquer rede, incluindo uma rede local, vendê-los ou colocá-los à venda, nem utilizar esses conteúdos para construir qualquer tipo de base de dados.",
+      "Não é permitido copiar, reproduzir, distribuir, publicar, exibir, executar, modificar, criar obras derivadas, transmitir ou, de qualquer outra forma, explorar esses conteúdos. Também não é permitido distribuir qualquer parte desses conteúdos através de qualquer rede, incluindo uma rede local, vender esses conteúdos ou colocá-los à venda, nem utilizá-los para construir qualquer tipo de base de dados.",
     restrictionB:
-      "Não é permitido fazer engenharia inversa, descompilar ou desassemblar o software, salvo nos casos em que a lei o permita de forma imperativa.",
+      "Não é permitido fazer engenharia inversa, descompilar ou desassemblar o software, salvo na medida em que a lei o permita imperativamente.",
     restrictionC:
       "Não é permitido utilizar o código-fonte ou o software para fins comerciais sem autorização expressa e por escrito do titular.",
     warrantyLabel: "3. Sem garantia:",
