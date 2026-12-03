@@ -174,7 +174,7 @@ const messages = {
       "Volg ons voor voordelige recepttrucs, app-updates en een kijkje achter de schermen.",
     rights: "Alle rechten voorbehouden.",
     terms: "Algemene voorwaarden (Engels)",
-    privacy: "Privacybeleid (Engels)",
+    privacy: "Privacyverklaring (Engels)",
     license: "Licentie",
   },
   license: {
@@ -185,21 +185,21 @@ const messages = {
     kicker: "Propriëtaire en closed-source-licentie",
     ownershipLabel: "1. Eigendom:",
     ownershipBody:
-      "Alle broncode, documentatie, UI/UX-ontwerpen, algoritmen en bijbehorende bestanden van deze software zijn het exclusieve eigendom van Riov.",
+      "De rechten op alle broncode, documentatie, UI/UX-ontwerpen, algoritmen en bijbehorende bestanden van deze software berusten uitsluitend bij Riov.",
     restrictionsLabel: "2. Beperkingen:",
     restrictionA:
-      "Het is niet toegestaan deze inhoud te kopiëren, te verveelvoudigen, te verspreiden, te publiceren, weer te geven, uit te voeren, te wijzigen, afgeleide werken daarvan te maken, te verzenden of op enigerlei wijze te exploiteren. Evenmin is het toegestaan een deel van deze inhoud via een netwerk, waaronder een lokaal netwerk, te verspreiden, te verkopen of te koop aan te bieden, of deze inhoud te gebruiken om enig soort database op te bouwen.",
+      "Het is niet toegestaan deze inhoud te kopiëren, te verveelvoudigen, te verspreiden, openbaar te maken, weer te geven, uit te voeren, te wijzigen, daarvan afgeleide werken te maken, te verzenden of op enigerlei andere wijze te exploiteren. Evenmin is het toegestaan een deel van deze inhoud via een netwerk, waaronder een lokaal netwerk, te verspreiden, deze inhoud te verkopen of te koop aan te bieden, of deze inhoud te gebruiken om enig soort database op te bouwen.",
     restrictionB:
-      "Het is niet toegestaan de software te reverse-engineeren, te decompileren of te disassembleren, behalve voor zover de wet dit dwingend toestaat.",
+      "Het is niet toegestaan de software te reverse-engineeren, te decompileren of te disassembleren, behalve voor zover dit op grond van dwingend recht is toegestaan.",
     restrictionC:
       "Het is niet toegestaan de broncode of de software voor commerciële doeleinden te gebruiken zonder uitdrukkelijke schriftelijke toestemming van de eigenaar.",
     warrantyLabel: "3. Geen garantie:",
     warrantyBody:
-      "DEZE SOFTWARE WORDT DOOR DE AUTEURSRECHTHEBBENDEN EN MEDEWERKERS AANGEBODEN „ZOALS DEZE IS” EN ELKE UITDRUKKELIJKE OF STILZWIJGENDE GARANTIE, DAARONDER BEGREPEN, MAAR NIET BEPERKT TOT, DE STILZWIJGENDE GARANTIES VAN VERKOOPBAARHEID EN GESCHIKTHEID VOOR EEN BEPAALD DOEL, WORDT VAN DE HAND GEWEZEN.",
+      "DEZE SOFTWARE WORDT DOOR DE AUTEURSRECHTHEBBENDEN EN MEDEWERKERS AANGEBODEN „ZOALS DEZE IS” EN ELKE UITDRUKKELIJKE OF STILZWIJGENDE GARANTIE, DAARONDER BEGREPEN, MAAR NIET BEPERKT TOT, DE STILZWIJGENDE GARANTIES VAN VERKOOPBAARHEID EN GESCHIKTHEID VOOR EEN BEPAALD DOEL, WORDT UITGESLOTEN.",
     liability:
       "IN GEEN GEVAL ZIJN DE AUTEURSRECHTHEBBENDE OF DE MEDEWERKERS AANSPRAKELIJK VOOR ENIGE DIRECTE, INDIRECTE, INCIDENTELE, BIJZONDERE, VOORBEELDIGE OF GEVOLGSCHADE. Dwingende wettelijke aansprakelijkheid blijft onverlet.",
     closing:
-      "Ongeoorloofd gebruik van deze code is ten strengste verboden en vormt een schending van het auteursrecht.",
+      "Ongeoorloofd gebruik van deze code is ten strengste verboden en vormt een inbreuk op het auteursrecht.",
   },
   faq: {
     kicker: "Vragen",
