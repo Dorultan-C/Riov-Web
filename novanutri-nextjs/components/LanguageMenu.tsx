@@ -16,6 +16,7 @@ const LANG_UI: Record<SiteLang, { short: string; englishName: string; flag: Flag
   da: { short: "DA", englishName: "Danish", flag: "dk" },
   de: { short: "DE", englishName: "German", flag: "de" },
   pt: { short: "PT", englishName: "Portuguese", flag: "pt" },
+  nl: { short: "NL", englishName: "Dutch", flag: "nl" },
   pl: { short: "PL", englishName: "Polish", flag: "pl" },
 };
 

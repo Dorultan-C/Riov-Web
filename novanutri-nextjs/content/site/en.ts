@@ -241,7 +241,7 @@ const messages = {
       },
       {
         q: "Which languages and units does Riov support?",
-        a: "This website is available in English, Spanish, Catalan, French, Italian, Romanian, Danish, German, Portuguese and Polish. The app is available in English, Spanish, Catalan, French, Italian, Romanian and Danish, and is not yet available in German, Portuguese or Polish. In the app you can switch between metric units and US customary units.",
+        a: "This website is available in English, Spanish, Catalan, French, Italian, Romanian, Danish, German, Portuguese, Dutch and Polish. The app is available in English, Spanish, Catalan, French, Italian, Romanian and Danish, and is not yet available in German, Portuguese, Dutch or Polish. In the app you can switch between metric units and US customary units.",
       },
       {
         q: "How much does Riov cost?",
