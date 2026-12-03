@@ -32,7 +32,7 @@ const messages = {
     line3: "Gasta menos.",
     body: "O Riov cria o teu plano de refeições mediterrânico para uma semana ou até um mês, regista o que comes e prepara a lista de compras. Os custos são estimativas com base nos preços das prateleiras dos supermercados na Europa e nos Estados Unidos, e podem alterar-se ou ser diferentes na loja.",
     googlePlayAlt: "Disponível no Google Play",
-    appStoreAlt: "Transferir na App Store",
+    appStoreAlt: "Descarregar na App Store",
     appLanguagesNote:
       "A app está atualmente disponível em inglês, espanhol, catalão, francês, italiano, romeno e dinamarquês, mas ainda não em português.",
     qrAlt: "Digitaliza para descarregar Riov",
