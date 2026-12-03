@@ -315,6 +315,8 @@ export default function Hero() {
                 </div>
                 <span className="max-w-24 text-sm font-bold uppercase tracking-wider text-muted">{t.scan}</span>
               </div>
+
+              {t.appLanguagesNote ? <p className="app-languages-note">{t.appLanguagesNote}</p> : null}
             </div>
           </div>
         </div>

@@ -2,7 +2,7 @@ const messages = {
   meta: {
     title: "Riov | Plan smarter. Eat better. Spend less.",
     description:
-      "Riov builds Mediterranean meal plans for a week or up to a month around your diet and calorie target, with real supermarket prices in Europe and the US.",
+      "Riov builds Mediterranean meal plans for a week or up to a month around your diet and calorie target. Costs are estimates from supermarket shelves in Europe and the United States, and they can change or differ in store.",
   },
   nav: {
     logoAlt: "Riov Logo",
@@ -26,9 +26,11 @@ const messages = {
     line1: "Plan smarter.",
     line2: "Eat better.",
     line3: "Spend less.",
-    body: "Riov builds your Mediterranean meal plan for a week or up to a month, tracks what you eat, and writes the shopping list. Costs use real supermarket prices in Europe and the United States.",
+    body: "Riov builds your Mediterranean meal plan for a week or up to a month, tracks what you eat, and writes the shopping list. Costs are estimates from supermarket shelves in Europe and the United States, and they can change or differ in store.",
     googlePlayAlt: "Get it on Google Play",
     appStoreAlt: "Download on the App Store",
+    appLanguagesNote:
+      "The app is currently available in English, Spanish, Catalan, French, Italian, Romanian and Danish, but not yet in German.",
     qrAlt: "Scan to download Riov",
     scan: "Scan to Download",
     mockupAlt: "Riov App Interface",
@@ -70,16 +72,16 @@ const messages = {
         "Plan your entire week in seconds. Keep track of what's inside your Virtual Fridge to drastically reduce food waste.",
       shoppingTitle: "Smart Shopping Organizer",
       shoppingBody:
-        "Your meal plan automatically generates a highly organized shopping list, categorized by supermarket aisles to save you time. Recipe and list costs use real supermarket prices in Europe and the United States.",
+        "Your meal plan automatically generates a highly organized shopping list, categorized by supermarket aisles to save you time. Recipe and list costs are estimates from supermarket shelves in Europe and the United States, and they can change or differ in store.",
     },
     health: {
       category: "Health, Wallet & Safety",
       mediterraneanTitle: "Mediterranean Plans & Nutrition",
       mediterraneanBody:
-        "Generate a Mediterranean plan for a week or up to 31 days from clinical guidelines (vegetables, legumes, fish and lean proteins) while you track your daily macros. A custom plan can follow your diet type and a daily calorie target.",
-      allergyTitle: "Clinical Dietary & Allergy Control",
+        "Generate a Mediterranean plan for a week or up to 31 days from food-group guidelines (vegetables, legumes, fish and lean proteins) while you track your daily macros. A custom plan can follow your diet type and a daily calorie target.",
+      allergyTitle: "Diet & Allergy Filter",
       allergyBody:
-        "Navigate recipes safely. Set strict food allergies (like gluten or dairy) or list disliked ingredients, and Riov will automatically filter your meals.",
+        "Navigate recipes safely. Set strict food allergies (like gluten or dairy) or list disliked ingredients, and Riov will automatically filter your meals. Allergen information can be incomplete, so always check the label if you have an allergy.",
     },
   },
   about: {
@@ -131,12 +133,12 @@ const messages = {
   collaborations: {
     metaTitle: "Collaborations | Riov",
     metaDescription:
-      "Promote your products inside Riov meal plans and shopping lists. Brands pay a flat €0.01 per appearance per item. Link clicks are not charged.",
+      "Promote your products inside Riov meal plans and shopping lists. Brands pay a flat €0.01 per appearance per item, plus applicable VAT. Link clicks are not charged.",
     kicker: "For brands",
     headlineLead: "Put your products ",
     headlineHighlight: "in the plan.",
     pitch:
-      "Brands can promote their products linked to Riov ingredients. A local sausage brand, for example, appears in a generated meal plan instead of a generic “sausage”. Sponsored ingredients show up on users’ shopping lists with a link to the product. Brands are billed a flat €0.01 per appearance per item, and link clicks are not counted or charged. Get in touch through the contact form.",
+      "Brands can promote their products linked to Riov ingredients. A local sausage brand, for example, appears in a generated meal plan instead of a generic “sausage”. Sponsored ingredients show up on users’ shopping lists with a link to the product. Each sponsored item is labeled “Sponsored” or “Ad”. Brands are billed a flat €0.01 per appearance per item, plus applicable VAT, and link clicks are not counted or charged. Get in touch through the contact form.",
     cta: "Become a partner",
   },
   contact: {
@@ -154,6 +156,10 @@ const messages = {
     messagePlaceholder: "How can we help you?",
     sending: "Sending...",
     submit: "Send Message",
+    privacyNote: "We use your details only to reply to you. Read more in the {link}.",
+    privacyLink: "Privacy Policy",
+    captchaConsent:
+      "I agree to load Google reCAPTCHA, which may store or read information on this device, so this form can be checked for spam.",
     captchaLoading: "reCAPTCHA is still loading. Please try again in a moment.",
     error: "Something went wrong. Please try again.",
   },
@@ -174,18 +180,19 @@ const messages = {
     kicker: "Proprietary and Closed Source License",
     ownershipLabel: "1. Ownership:",
     ownershipBody:
-      "All source code, documentation, UI/UX designs, algorithms, and associated files contained in this repository are the exclusive property of Riov.",
+      "All source code, documentation, UI/UX designs, algorithms, and associated files of this software are the exclusive property of Riov.",
     restrictionsLabel: "2. Restrictions:",
     restrictionA:
       "You may not copy, reproduce, distribute, publish, display, perform, modify, create derivative works, transmit, or in any way exploit any such content, nor may you distribute any part of this content over any network, including a local area network, sell or offer it for sale, or use such content to construct any kind of database.",
-    restrictionB: "You may not reverse engineer, decompile, or disassemble the software.",
+    restrictionB:
+      "You may not reverse engineer, decompile, or disassemble the software, except where the law mandatorily allows it.",
     restrictionC:
       "You may not use the source code or software for any commercial purposes without explicit, written permission from the owner.",
     warrantyLabel: "3. No Warranty:",
     warrantyBody:
       'THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.',
     liability:
-      "IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES.",
+      "IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES. Mandatory statutory liability remains unaffected.",
     closing:
       "Unauthorized use of this code is strictly prohibited and constitutes a violation of copyright law.",
   },
@@ -202,7 +209,7 @@ const messages = {
       },
       {
         q: "What is the best app for a cheap Mediterranean meal plan?",
-        a: "Riov builds Mediterranean plans from clinical food-group guidelines, with more vegetables, legumes, fish and lean proteins. Each recipe shows an estimated cost, and the shopping list adds those costs up, using real supermarket prices in Europe and the United States.",
+        a: "Riov builds Mediterranean plans from food-group guidelines, with more vegetables, legumes, fish and lean proteins. Each recipe shows an estimated cost, and the shopping list adds those costs up. Costs are estimates from supermarket shelves in Europe and the United States, and they can change or differ in store.",
       },
       {
         q: "Can an app make a weekly meal plan on a budget for weight loss?",
@@ -214,7 +221,7 @@ const messages = {
       },
       {
         q: "Which countries does Riov have prices for?",
-        a: "Real supermarket prices are available in Europe and the United States. Riov has its own shop prices for the 27 European Union countries and the United Kingdom: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and the United Kingdom. The United States is included as well, including its 50 states. When a product has no local supermarket price, Riov shows a labeled estimate based on Spanish prices.",
+        a: "Costs are estimates from supermarket shelves in Europe and the United States, and they can change or differ in store. Riov has its own shop prices for the 27 European Union countries and the United Kingdom: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and the United Kingdom. The United States is included as well, including its 50 states. When a product has no local supermarket price, Riov shows a labeled estimate based on Spanish prices.",
       },
       {
         q: "Can Riov plan a whole month of meals?",
@@ -234,11 +241,11 @@ const messages = {
       },
       {
         q: "Which languages and units does Riov support?",
-        a: "The app and this website are available in English, Spanish, Catalan, French, Italian, Romanian and Danish. In the app you can switch between metric units and US customary units.",
+        a: "This website is available in English, Spanish, Catalan, French, Italian, Romanian, Danish and German. The app is available in English, Spanish, Catalan, French, Italian, Romanian and Danish, and is not yet available in German. In the app you can switch between metric units and US customary units.",
       },
       {
         q: "How much does Riov cost?",
-        a: "The app is currently free, and paid features are not offered yet. A brand that places a product in a meal plan pays a flat €0.01 each time that item appears. Clicks on the product link are not charged.",
+        a: "The app is currently free, and paid features are not offered yet. A brand that places a product in a meal plan pays a flat €0.01, plus applicable VAT, each time that item appears. Clicks on the product link are not charged.",
       },
     ],
   },

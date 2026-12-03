@@ -5,7 +5,7 @@ const messages = {
   meta: {
     title: "Riov | Planifică mai bine. Mănâncă mai bine. Cheltuiește mai puțin.",
     description:
-      "Riov face planuri mediteraneene pentru o săptămână sau până la o lună, după dietă și calorii, cu prețuri reale de supermarket din Europa și SUA.",
+      "Riov face planuri mediteraneene pentru o săptămână sau până la o lună, după dietă și calorii. Costurile sunt estimări după prețurile de pe rafturile supermarketurilor din Europa și din Statele Unite, și se pot schimba sau diferi în magazin.",
   },
   nav: {
     logoAlt: "Logoul Riov",
@@ -29,9 +29,11 @@ const messages = {
     line1: "Planifică mai bine.",
     line2: "Mănâncă mai bine.",
     line3: "Cheltuiește mai puțin.",
-    body: "Riov îți face planul de mese mediteraneean pentru o săptămână sau până la o lună, urmărește ce mănânci și pregătește lista de cumpărături. Prețurile sunt de la supermarketuri reale din Europa și din Statele Unite.",
+    body: "Riov îți face planul de mese mediteraneean pentru o săptămână sau până la o lună, urmărește ce mănânci și pregătește lista de cumpărături. Costurile sunt estimări după prețurile de pe rafturile supermarketurilor din Europa și din Statele Unite, și se pot schimba sau diferi în magazin.",
     googlePlayAlt: "Descarcă de pe Google Play",
     appStoreAlt: "Descarcă din App Store",
+    appLanguagesNote:
+      "Aplicația este momentan disponibilă în engleză, spaniolă, catalană, franceză, italiană, română și daneză. Nu este încă disponibilă în germană.",
     qrAlt: "Scanează pentru a descărca Riov",
     scan: "Scanează pentru a descărca",
     mockupAlt: "Interfața aplicației Riov",
@@ -73,16 +75,16 @@ const messages = {
         "Planifică toată săptămâna în câteva secunde. Ține evidența a ceea ce ai în Frigiderul virtual ca să reduci cu adevărat risipa de mâncare.",
       shoppingTitle: "Organizator inteligent de cumpărături",
       shoppingBody:
-        "Planul de mese generează automat o listă de cumpărături bine organizată, grupată pe rafturile supermarketului ca să economisești timp. Costul rețetelor și al listei folosește prețuri reale de supermarket din Europa și din Statele Unite.",
+        "Planul de mese generează automat o listă de cumpărături bine organizată, grupată pe rafturile supermarketului ca să economisești timp. Costurile rețetelor și ale listei sunt estimări după prețurile de pe rafturile supermarketurilor din Europa și din Statele Unite, și se pot schimba sau diferi în magazin.",
     },
     health: {
       category: "Sănătate, buget și siguranță",
       mediterraneanTitle: "Planuri mediteraneene și nutriție",
       mediterraneanBody:
-        "Generează un plan mediteraneean pentru o săptămână sau până la 31 de zile, după ghiduri clinice (legume, leguminoase, pește și proteine slabe), urmărindu-ți macrourile zilnice. Un plan personalizat poate urma tipul tău de dietă și un obiectiv de calorii pe zi.",
-      allergyTitle: "Control clinic al dietelor și alergiilor",
+        "Generează un plan mediteraneean pentru o săptămână sau până la 31 de zile, după ghiduri pe grupe de alimente (legume, leguminoase, pește și proteine slabe), urmărindu-ți macrourile zilnice. Un plan personalizat poate urma tipul tău de dietă și un obiectiv de calorii pe zi.",
+      allergyTitle: "Filtru de dietă și alergii",
       allergyBody:
-        "Parcurge rețetele în siguranță. Setează alergii alimentare stricte (cum ar fi glutenul sau lactatele) sau ingredientele care nu-ți plac, iar Riov îți va filtra mesele automat.",
+        "Parcurge rețetele în siguranță. Setează alergii alimentare stricte (cum ar fi glutenul sau lactatele) sau ingredientele care nu-ți plac, iar Riov îți va filtra mesele automat. Informațiile despre alergeni pot fi incomplete: dacă ai o alergie, verifică mereu eticheta.",
     },
   },
   about: {
@@ -134,12 +136,12 @@ const messages = {
   collaborations: {
     metaTitle: "Colaborări | Riov",
     metaDescription:
-      "Promovează-ți produsele în planurile de mese și în listele de cumpărături Riov. Mărcile plătesc 0,01 € fix per apariție și per articol. Clicurile nu se taxează.",
+      "Promovează-ți produsele în planurile de mese și în listele de cumpărături Riov. Mărcile plătesc 0,01 € fix per apariție și per articol, plus TVA aplicabilă. Clicurile nu se taxează.",
     kicker: "Pentru mărci",
     headlineLead: "Pune-ți marca ",
     headlineHighlight: "în plan.",
     pitch:
-      "Mărcile își pot promova produsele legate de ingredientele Riov. O marcă locală de cârnați, de exemplu, apare în planul de mese generat în locul unui generic «cârnați». Ingredientele sponsorizate apar pe lista de cumpărături a utilizatorilor, cu un link către produs. Mărcile sunt facturate cu o sumă fixă de 0,01 € per apariție și per articol, iar clicurile pe link nu sunt numărate și nu se taxează. Mărcile iau legătura prin formularul de contact.",
+      "Mărcile își pot promova produsele legate de ingredientele Riov. O marcă locală de cârnați, de exemplu, apare în planul de mese generat în locul unui generic «cârnați». Ingredientele sponsorizate apar pe lista de cumpărături a utilizatorilor, cu un link către produs. Fiecare este marcat «Sponsorizat» sau «Reclamă». Mărcile sunt facturate cu o sumă fixă de 0,01 € per apariție și per articol, plus TVA aplicabilă, iar clicurile pe link nu sunt numărate și nu se taxează. Mărcile iau legătura prin formularul de contact.",
     cta: "Devino partener",
   },
   contact: {
@@ -157,6 +159,10 @@ const messages = {
     messagePlaceholder: "Cum te putem ajuta?",
     sending: "Se trimite...",
     submit: "Trimite mesajul",
+    privacyNote: "Folosim datele tale doar ca să îți răspundem. Mai multe în {link}.",
+    privacyLink: "Politica de confidențialitate",
+    captchaConsent:
+      "Sunt de acord să se încarce Google reCAPTCHA, care poate stoca sau citi informații pe acest dispozitiv, ca formularul să fie verificat împotriva spamului.",
     captchaLoading: "reCAPTCHA se încarcă încă. Încearcă din nou într-o clipă.",
     error: "Ceva nu a funcționat. Încearcă din nou.",
   },
@@ -177,18 +183,18 @@ const messages = {
     kicker: "Licență proprietară și cu sursă închisă",
     ownershipLabel: "1. Proprietate:",
     ownershipBody:
-      "Întregul cod sursă, documentația, designurile UI/UX, algoritmii și fișierele asociate din acest depozit sunt proprietatea exclusivă a Riov.",
+      "Întregul cod sursă, documentația, designurile UI/UX, algoritmii și fișierele asociate ale acestui software sunt proprietatea exclusivă a Riov.",
     restrictionsLabel: "2. Restricții:",
     restrictionA:
       "Nu poți copia, reproduce, distribui, publica, afișa, executa, modifica, crea opere derivate, transmite sau exploata în vreun fel acest conținut, nici distribui vreo parte a acestui conținut prin vreo rețea, inclusiv o rețea locală, nici vinde sau oferi spre vânzare, și nici folosi acest conținut pentru a construi vreo bază de date.",
-    restrictionB: "Nu poți face inginerie inversă, decompila sau dezasambla software-ul.",
+    restrictionB: "Nu poți face inginerie inversă, decompila sau dezasambla software-ul, cu excepția cazurilor în care legea o permite în mod imperativ.",
     restrictionC:
       "Nu poți folosi codul sursă sau software-ul în scopuri comerciale fără permisiunea explicită, în scris, a proprietarului.",
     warrantyLabel: "3. Fără garanție:",
     warrantyBody:
       "Acest software este furnizat de titularii drepturilor de autor și de colaboratori „ca atare”, iar orice garanție expresă sau implicită, inclusiv, dar fără a se limita la, garanțiile implicite de vandabilitate și de adecvare pentru un anumit scop, este exclusă.",
     liability:
-      "În niciun caz titularul drepturilor de autor sau colaboratorii nu vor fi răspunzători pentru daune directe, indirecte, incidentale, speciale, exemplare sau pe cale de consecință.",
+      "În niciun caz titularul drepturilor de autor sau colaboratorii nu vor fi răspunzători pentru daune directe, indirecte, incidentale, speciale, exemplare sau pe cale de consecință. Răspunderea legală imperativă rămâne neafectată.",
     closing:
       "Utilizarea neautorizată a acestui cod este strict interzisă și constituie o încălcare a legii drepturilor de autor.",
   },
@@ -204,7 +210,7 @@ const messages = {
       },
       {
         q: "Care este cea mai bună aplicație pentru un plan de mese mediteraneean ieftin?",
-        a: "Riov construiește planuri mediteraneene după ghiduri clinice pe grupe de alimente, cu mai multe legume, leguminoase, pește și proteine slabe. Fiecare rețetă arată un cost estimat, iar lista de cumpărături le adună, cu prețuri reale de supermarket din Europa și din Statele Unite.",
+        a: "Riov construiește planuri mediteraneene după ghiduri pe grupe de alimente, cu mai multe legume, leguminoase, pește și proteine slabe. Fiecare rețetă arată un cost estimat, iar lista de cumpărături le adună. Costurile sunt estimări după prețurile de pe rafturile supermarketurilor din Europa și din Statele Unite, și se pot schimba sau diferi în magazin.",
       },
       {
         q: "Poate o aplicație să facă un plan săptămânal în buget pentru slăbit?",
@@ -216,7 +222,7 @@ const messages = {
       },
       {
         q: "În ce țări are Riov prețuri?",
-        a: "Prețuri reale de supermarket sunt disponibile în Europa și în Statele Unite. Riov are prețuri proprii de magazin pentru cele 27 de țări ale Uniunii Europene și Regatul Unit: Austria, Belgia, Bulgaria, Croația, Cipru, Cehia, Danemarca, Estonia, Finlanda, Franța, Germania, Grecia, Ungaria, Irlanda, Italia, Letonia, Lituania, Luxemburg, Malta, Țările de Jos, Polonia, Portugalia, România, Slovacia, Slovenia, Spania, Suedia și Regatul Unit. Sunt incluse și Statele Unite, cu cele 50 de state. Când un produs nu are preț local de supermarket, Riov arată o estimare etichetată, pe baza prețurilor din Spania.",
+        a: "Costurile sunt estimări după prețurile de pe rafturile supermarketurilor din Europa și din Statele Unite, și se pot schimba sau diferi în magazin. Riov are prețuri proprii de magazin pentru cele 27 de țări ale Uniunii Europene și Regatul Unit: Austria, Belgia, Bulgaria, Croația, Cipru, Cehia, Danemarca, Estonia, Finlanda, Franța, Germania, Grecia, Ungaria, Irlanda, Italia, Letonia, Lituania, Luxemburg, Malta, Țările de Jos, Polonia, Portugalia, România, Slovacia, Slovenia, Spania, Suedia și Regatul Unit. Sunt incluse și Statele Unite, cu cele 50 de state. Când un produs nu are preț local de supermarket, Riov arată o estimare etichetată, pe baza prețurilor din Spania.",
       },
       {
         q: "Poate Riov să planifice o lună de mese?",
@@ -236,11 +242,11 @@ const messages = {
       },
       {
         q: "Ce limbi și unități acceptă Riov?",
-        a: "Aplicația și acest site sunt în engleză, spaniolă, catalană, franceză, italiană, română și daneză. În aplicație poți folosi unități metrice sau unități din sistemul american.",
+        a: "Acest site este în engleză, spaniolă, catalană, franceză, italiană, română, daneză și germană. Aplicația este în engleză, spaniolă, catalană, franceză, italiană, română și daneză, și nu este încă disponibilă în germană. În aplicație poți folosi unități metrice sau unități din sistemul american.",
       },
       {
         q: "Cât costă Riov?",
-        a: "Aplicația este gratuită deocamdată, iar funcțiile cu plată nu sunt oferite încă. Un brand care plasează un produs într-un plan de mese plătește 0,01 € fix de fiecare dată când articolul apare. Clicurile pe linkul produsului nu se taxează.",
+        a: "Aplicația este gratuită deocamdată, iar funcțiile cu plată nu sunt oferite încă. Un brand care plasează un produs într-un plan de mese plătește 0,01 € fix, plus TVA aplicabilă, de fiecare dată când articolul apare. Clicurile pe linkul produsului nu se taxează.",
       },
     ],
   },

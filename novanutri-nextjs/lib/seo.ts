@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { SiteMessages } from "@/content/site";
-import { SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
+import { LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
 import { SITE_ORIGIN } from "@/lib/privacy";
 
 export { SITE_ORIGIN };
@@ -60,6 +60,7 @@ const OG_LOCALE: Record<SiteLang, string> = {
   it: "it_IT",
   ro: "ro_RO",
   da: "da_DK",
+  de: "de_DE",
 };
 
 /** Confirmed product facts for SoftwareApplication.featureList. English, not marketing claims. */
@@ -71,10 +72,10 @@ const FEATURE_LIST = [
   "Ratings, reviews and review photos",
   "AI food photo scanner and daily nutrition diary",
   "Shopping list generated from the meal plan",
-  "Real supermarket prices in Europe and the United States",
+  "Estimated costs from supermarket shelves in Europe and the United States; prices can change and may differ in store",
   "PDF and text export of the plan and shopping list",
   "Metric and US customary units",
-  "English, Spanish, Catalan, French, Italian, Romanian and Danish",
+  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German",
   "Allergy and disliked-ingredient filters",
   "Cooking mode with step-by-step instructions",
   "Favourites and recipes you submit",
@@ -147,7 +148,7 @@ export function publicPagePaths(): { path: string; priority: number }[] {
     { path: "/llms.txt", priority: 0.5 },
     { path: "/llms-full.txt", priority: 0.4 },
   ];
-  for (const lang of SITE_LANGS) {
+  for (const lang of LEGAL_LANGS) {
     if (lang === "en") continue;
     pages.push({ path: `/privacy/${lang}`, priority: 0.3 });
     pages.push({ path: `/terms/${lang}`, priority: 0.3 });
@@ -217,7 +218,7 @@ export function structuredData(messages: SiteMessages, pathname: string) {
       description,
       applicationCategory: "HealthApplication",
       operatingSystem: "iOS, Android",
-      inLanguage: [...SITE_LANGS],
+      inLanguage: [...LEGAL_LANGS],
       isAccessibleForFree: true,
       offers: {
         "@type": "Offer",
