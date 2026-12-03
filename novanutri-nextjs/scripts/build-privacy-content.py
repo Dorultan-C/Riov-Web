@@ -11,9 +11,10 @@ META = {
   'it': {'htmlLang':'it','title':'Informativa sulla privacy','policyTitle':'Informativa sulla privacy di Riov','lastUpdated':'Ultimo aggiornamento: 18 novembre 2026','version':'Versione 2.5','languageName':'Italiano','path':'it'},
   'ro': {'htmlLang':'ro','title':'Politică de confidențialitate','policyTitle':'Politica de confidențialitate Riov','lastUpdated':'Ultima actualizare: 18 noiembrie 2026','version':'Versiunea 2.5','languageName':'Română','path':'ro'},
   'da': {'htmlLang':'da','title':'Privatlivspolitik','policyTitle':'Riovs privatlivspolitik','lastUpdated':'Senest opdateret: 18. november 2026','version':'Version 2.5','languageName':'Dansk','path':'da'},
+  'de': {'htmlLang':'de','title':'Datenschutzerklärung','policyTitle':'Datenschutzerklärung von Riov','lastUpdated':'Zuletzt aktualisiert: 18. November 2026','version':'Version 2.5','languageName':'Deutsch','path':'de'},
 }
 SWITCHER = {
-  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog'
+  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache'
 }
 
 def md_to_html(md: str) -> str:
@@ -61,9 +62,10 @@ import fr from './fr';
 import it from './it';
 import ro from './ro';
 import da from './da';
+import de from './de';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];

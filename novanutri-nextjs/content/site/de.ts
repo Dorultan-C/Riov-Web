@@ -171,8 +171,8 @@ const messages = {
     communityBody:
       "Folge uns für günstige Rezept-Hacks, App-Neuigkeiten und Einblicke hinter die Kulissen.",
     rights: "Alle Rechte vorbehalten.",
-    terms: "Allgemeine Geschäftsbedingungen (Englisch)",
-    privacy: "Datenschutzerklärung (Englisch)",
+    terms: "Allgemeine Geschäftsbedingungen",
+    privacy: "Datenschutzerklärung",
     license: "Lizenz",
   },
   license: {

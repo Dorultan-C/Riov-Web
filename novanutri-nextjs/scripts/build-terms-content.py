@@ -12,9 +12,10 @@ META = {
   'it': {'htmlLang':'it','title':'Termini e condizioni','termsTitle':'Termini e condizioni di Riov','lastUpdated':'Ultimo aggiornamento: 1 dicembre 2026','version':'Versione 2.2','languageName':'Italiano','path':'it'},
   'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 1 decembrie 2026','version':'Versiunea 2.2','languageName':'Română','path':'ro'},
   'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 1. december 2026','version':'Version 2.2','languageName':'Dansk','path':'da'},
+  'de': {'htmlLang':'de','title':'Allgemeine Geschäftsbedingungen','termsTitle':'Allgemeine Geschäftsbedingungen von Riov','lastUpdated':'Zuletzt aktualisiert: 1. Dezember 2026','version':'Version 2.2','languageName':'Deutsch','path':'de'},
 }
 SWITCHER = {
-  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog'
+  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache'
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -64,9 +65,10 @@ import fr from './fr';
 import it from './it';
 import ro from './ro';
 import da from './da';
+import de from './de';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];
