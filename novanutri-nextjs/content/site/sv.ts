@@ -143,7 +143,7 @@ const messages = {
     headlineLead: "Placera produkterna ",
     headlineHighlight: "i planen.",
     pitch:
-      "Varumärken kan marknadsföra produkter kopplade till Riovs ingredienser. Ett lokalt korvmärke kan till exempel dyka upp i en genererad matplan i stället för en allmän ”korv”. Sponsrade ingredienser visas på användarnas inköpslistor med en länk till produkten. Varje sponsrad artikel märks som ”Sponsrad” eller ”Annons”. Varumärken debiteras en fast avgift på 0,01 € per visning per artikel, plus tillämplig moms, och klick på länken räknas inte och debiteras inte. Kontakta oss via kontaktformuläret.",
+      "Varumärken kan marknadsföra produkter kopplade till Riovs ingredienser. Ett lokalt korvmärke kan till exempel dyka upp i en genererad matplan i stället för en allmän ”korv”. Sponsrade ingredienser visas på användarnas inköpslistor med en länk till produkten. Varje sponsrad artikel märks tydligt som ”Annons”. Varumärken debiteras en fast avgift på 0,01 € per visning per artikel, plus tillämplig moms, och klick på länken räknas inte och debiteras inte. Kontakta oss via kontaktformuläret.",
     cta: "Bli partner",
   },
   contact: {
@@ -190,7 +190,7 @@ const messages = {
     restrictionA:
       "Det är inte tillåtet att kopiera, mångfaldiga, sprida, offentliggöra, visa, framföra, ändra, skapa bearbetningar av, överföra eller på något sätt utnyttja sådant innehåll. Det är inte heller tillåtet att sprida någon del av innehållet via något nätverk, inklusive ett lokalt nätverk, sälja det eller erbjuda det till försäljning, eller använda sådant innehåll för att bygga någon typ av databas.",
     restrictionB:
-      "Det är inte tillåtet att bakåtkompilera, dekompilera eller disassemblera programvaran, utom där lagen tvingande tillåter det.",
+      "Det är inte tillåtet att bakåtkompilera, dekompilera eller disassemblera programvaran, utom i den mån tvingande lagstiftning tillåter det.",
     restrictionC:
       "Det är inte tillåtet att använda källkoden eller programvaran för kommersiella ändamål utan uttryckligt, skriftligt tillstånd från ägaren.",
     warrantyLabel: "3. Ingen garanti:",
@@ -199,7 +199,7 @@ const messages = {
     liability:
       "UPPHOVSRÄTTSINNEHAVAREN ELLER MEDVERKANDE SKA UNDER INGA OMSTÄNDIGHETER ANSVARA FÖR NÅGRA DIREKTA, INDIREKTA, TILLFÄLLIGA, SÄRSKILDA, EXEMPLARISKA ELLER FÖLJDSKADOR. Tvingande lagstadgat ansvar påverkas inte.",
     closing:
-      "Obehörig användning av den här koden är strängt förbjuden och utgör ett brott mot upphovsrätten.",
+      "Obehörig användning av den här koden är strängt förbjuden och utgör intrång i upphovsrätten.",
   },
   faq: {
     kicker: "Frågor",
