@@ -32,8 +32,8 @@ const messages = {
     line2: "Ät bättre.",
     line3: "Spendera mindre.",
     body: "Riov tar fram din medelhavsplan för en vecka eller upp till en månad, följer vad du äter och skriver inköpslistan. Kostnaderna är uppskattningar utifrån stormarknadspriser i Europa och Förenta staterna och kan ändras eller skilja sig i butiken.",
-    googlePlayAlt: "Hämta den på Google Play",
-    appStoreAlt: "Ladda ned i App Store",
+    googlePlayAlt: "Ladda ned på Google Play",
+    appStoreAlt: "Hämta i App Store",
     appLanguagesNote:
       "Appen är för närvarande tillgänglig på engelska, spanska, katalanska, franska, italienska, rumänska och danska, men inte ännu på svenska.",
     qrAlt: "Skanna för att hämta Riov",
