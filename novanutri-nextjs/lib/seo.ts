@@ -62,6 +62,8 @@ const OG_LOCALE: Record<SiteLang, string> = {
   da: "da_DK",
   de: "de_DE",
   pt: "pt_PT",
+  nl: "nl_NL",
+  pl: "pl_PL",
   sv: "sv_SE",
 };
 
@@ -77,7 +79,7 @@ const FEATURE_LIST = [
   "Estimated costs from supermarket shelves in Europe and the United States; prices can change and may differ in store",
   "PDF and text export of the plan and shopping list",
   "Metric and US customary units",
-  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German, Portuguese or Swedish",
+  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German, Portuguese, Dutch, Polish or Swedish",
   "Allergy and disliked-ingredient filters",
   "Cooking mode with step-by-step instructions",
   "Favourites and recipes you submit",

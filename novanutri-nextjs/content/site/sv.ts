@@ -246,7 +246,7 @@ const messages = {
       },
       {
         q: "Vilka språk och enheter stöder Riov?",
-        a: "Den här webbplatsen finns på svenska, engelska, spanska, katalanska, franska, italienska, rumänska, danska, tyska och portugisiska. Appen finns på engelska, spanska, katalanska, franska, italienska, rumänska och danska, och är inte ännu tillgänglig på tyska, portugisiska eller svenska. I appen kan du växla mellan metriska enheter och amerikanska måttenheter.",
+        a: "Den här webbplatsen finns på svenska, engelska, spanska, katalanska, franska, italienska, rumänska, danska, tyska, portugisiska, nederländska och polska. Appen finns på engelska, spanska, katalanska, franska, italienska, rumänska och danska, och är inte ännu tillgänglig på tyska, portugisiska, nederländska, polska eller svenska. I appen kan du växla mellan metriska enheter och amerikanska måttenheter.",
       },
       {
         q: "Vad kostar Riov?",
