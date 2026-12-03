@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { SiteMessages } from "@/content/site";
-import { APP_LANGS, LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
+import { APP_LANGS, htmlLangFor, LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
 import { SITE_ORIGIN } from "@/lib/privacy";
 
 export { SITE_ORIGIN };
@@ -61,6 +61,7 @@ const OG_LOCALE: Record<SiteLang, string> = {
   ro: "ro_RO",
   da: "da_DK",
   de: "de_DE",
+  pt: "pt_PT",
 };
 
 /** Confirmed product facts for SoftwareApplication.featureList. English, not marketing claims. */
@@ -75,7 +76,7 @@ const FEATURE_LIST = [
   "Estimated costs from supermarket shelves in Europe and the United States; prices can change and may differ in store",
   "PDF and text export of the plan and shopping list",
   "Metric and US customary units",
-  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German",
+  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German or Portuguese",
   "Allergy and disliked-ingredient filters",
   "Cooking mode with step-by-step instructions",
   "Favourites and recipes you submit",
@@ -207,7 +208,7 @@ export function structuredData(messages: SiteMessages, pathname: string) {
       name: "Riov",
       url: SITE_ORIGIN,
       description,
-      inLanguage: [...SITE_LANGS],
+      inLanguage: SITE_LANGS.map((code) => htmlLangFor(code)),
       publisher: { "@id": orgId },
     },
     {

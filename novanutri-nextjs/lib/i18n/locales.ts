@@ -1,19 +1,19 @@
 /**
- * Marketing-site languages. Eight, including German.
- * Privacy and Terms cover every site language. The Riov app itself stays on
- * APP_LANGS (seven): it is not available in German.
- * Order matches the legal-page switchers, with Deutsch last.
+ * Marketing-site languages. Nine, including German and Portuguese.
+ * Privacy and Terms cover every site language except Portuguese. The Riov app
+ * itself stays on APP_LANGS (seven): it is not available in German or Portuguese.
+ * Order matches the legal-page switchers, with Deutsch and Português last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. */
+/** Languages that have a Privacy Policy and Terms page. Portuguese uses the English documents. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has a site and legal pages, not an app locale. */
+/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese has a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -50,6 +50,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "ro", htmlLang: "ro", name: "Română", switcherLabel: "Limbă" },
   { code: "da", htmlLang: "da", name: "Dansk", switcherLabel: "Sprog" },
   { code: "de", htmlLang: "de", name: "Deutsch", switcherLabel: "Sprache" },
+  { code: "pt", htmlLang: "pt-PT", name: "Português", switcherLabel: "Idioma" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {

@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -119,6 +119,20 @@ function Germany() {
   );
 }
 
+function Portugal() {
+  return (
+    <Svg label="Portugal">
+      <rect width="24" height="40" fill="#006600" />
+      <rect x="24" width="36" height="40" fill="#FF0000" />
+      <circle cx="24" cy="20" r="8" fill="#FFCC00" />
+      <path d="M20.7 16.1 h6.6 v5.1 a3.3 3.3 0 0 1-6.6 0 z" fill="#FF0000" stroke="#fff" strokeWidth="0.55" />
+      <rect x="20.7" y="16.1" width="6.6" height="2.35" fill="#fff" />
+      <rect x="23.55" y="16.1" width="0.9" height="7.3" fill="#003399" />
+      <rect x="20.7" y="17.85" width="6.6" height="0.65" fill="#003399" />
+    </Svg>
+  );
+}
+
 const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   uk: UnitedKingdom,
   es: Spain,
@@ -128,6 +142,7 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   ro: Romania,
   dk: Denmark,
   de: Germany,
+  pt: Portugal,
 };
 
 export function Flag({ id }: { id: FlagId }) {

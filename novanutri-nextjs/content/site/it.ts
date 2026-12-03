@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Quali lingue e unità supporta Riov?",
-        a: "Questo sito è in inglese, spagnolo, catalano, francese, italiano, rumeno, danese e tedesco. L'app è in inglese, spagnolo, catalano, francese, italiano, rumeno e danese, e non è ancora disponibile in tedesco. Nell'app puoi usare unità metriche o del sistema statunitense.",
+        a: "Questo sito è in inglese, spagnolo, catalano, francese, italiano, rumeno, danese, tedesco e portoghese. L'app è in inglese, spagnolo, catalano, francese, italiano, rumeno e danese, e non è ancora disponibile in tedesco né in portoghese. Nell'app puoi usare unità metriche o del sistema statunitense.",
       },
       {
         q: "Quanto costa Riov?",
