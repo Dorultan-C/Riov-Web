@@ -12,6 +12,7 @@ import nl from "./nl";
 import pl from "./pl";
 import sv from "./sv";
 import cs from "./cs";
+import el from "./el";
 
 export type { SiteMessages };
 
@@ -22,7 +23,7 @@ export type { SiteMessages };
  * The header selector and the saved language apply without further wiring
  * on any route rendered through `AppShell`.
  */
-const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da, de, pt, nl, pl, sv, cs };
+const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da, de, pt, nl, pl, sv, cs, el };
 
 export function getSiteMessages(lang: SiteLang): SiteMessages {
   return MESSAGES[lang];

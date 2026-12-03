@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Hvilke sprog og enheder understøtter Riov?",
-        a: "Dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk og tjekkisk. Appen findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk, og er endnu ikke tilgængelig på tysk, portugisisk, nederlandsk, polsk, svensk eller tjekkisk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
+        a: "Dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk og græsk. Appen findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk, og er endnu ikke tilgængelig på tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk eller græsk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
       },
       {
         q: "Hvad koster Riov?",
