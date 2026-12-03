@@ -5,7 +5,7 @@ const messages = {
   meta: {
     title: "Riov | Planlæg klogere. Spis bedre. Brug færre penge.",
     description:
-      "Riov laver middelhavsmadplaner for en uge eller op til en måned ud fra din kost og dine kalorier, med rigtige supermarkedspriser i Europa og USA.",
+      "Riov laver middelhavsmadplaner for en uge eller op til en måned ud fra din kost og dine kalorier. Priserne er skøn ud fra supermarkedernes hyldepriser i Europa og USA, og de kan ændre sig eller være anderledes i butikken.",
   },
   nav: {
     logoAlt: "Riov-logo",
@@ -29,9 +29,11 @@ const messages = {
     line1: "Planlæg klogere.",
     line2: "Spis bedre.",
     line3: "Brug færre penge.",
-    body: "Riov laver din middelhavsmadplan for en uge eller op til en måned, følger hvad du spiser, og skriver indkøbslisten. Priserne er fra rigtige supermarkeder i Europa og USA.",
+    body: "Riov laver din middelhavsmadplan for en uge eller op til en måned, følger hvad du spiser, og skriver indkøbslisten. Priserne er skøn ud fra supermarkedernes hyldepriser i Europa og USA, og de kan ændre sig eller være anderledes i butikken.",
     googlePlayAlt: "Hent den på Google Play",
     appStoreAlt: "Hent den i App Store",
+    appLanguagesNote:
+      "Appen er i øjeblikket tilgængelig på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk. Den er endnu ikke tilgængelig på tysk.",
     qrAlt: "Scan for at hente Riov",
     scan: "Scan for at hente",
     mockupAlt: "Riov-appens brugerflade",
@@ -73,16 +75,16 @@ const messages = {
         "Planlæg hele ugen på få sekunder. Hold styr på, hvad der er i dit virtuelle køleskab, så du mindsker madspild markant.",
       shoppingTitle: "Smart indkøbsorganisator",
       shoppingBody:
-        "Din madplan laver automatisk en velorganiseret indkøbsliste, sorteret efter supermarkedets gange, så du sparer tid. Prisen på opskrifter og på listen bruger rigtige supermarkedspriser i Europa og USA.",
+        "Din madplan laver automatisk en velorganiseret indkøbsliste, sorteret efter supermarkedets gange, så du sparer tid. Prisen på opskrifter og på listen er skøn ud fra supermarkedernes hyldepriser i Europa og USA, og de kan ændre sig eller være anderledes i butikken.",
     },
     health: {
       category: "Sundhed, pengepung og sikkerhed",
       mediterraneanTitle: "Middelhavsplaner og ernæring",
       mediterraneanBody:
-        "Lav en middelhavsplan for en uge eller op til 31 dage ud fra kliniske anbefalinger (grøntsager, bælgfrugter, fisk og magre proteiner), mens du følger dine daglige makroer. En tilpasset plan kan følge din kosttype og et dagligt kaloriemål.",
-      allergyTitle: "Klinisk styring af kost og allergi",
+        "Lav en middelhavsplan for en uge eller op til 31 dage ud fra anbefalinger for fødevaregrupper (grøntsager, bælgfrugter, fisk og magre proteiner), mens du følger dine daglige makroer. En tilpasset plan kan følge din kosttype og et dagligt kaloriemål.",
+      allergyTitle: "Filter til kost og allergi",
       allergyBody:
-        "Find opskrifter sikkert. Angiv strenge fødevareallergier (som gluten eller mejeri) eller ingredienser, du ikke kan lide, så filtrerer Riov dine måltider automatisk.",
+        "Find opskrifter sikkert. Angiv strenge fødevareallergier (som gluten eller mejeri) eller ingredienser, du ikke kan lide, så filtrerer Riov dine måltider automatisk. Oplysninger om allergener kan være ufuldstændige, så læs altid etiketten, hvis du har en allergi.",
     },
   },
   about: {
@@ -134,12 +136,12 @@ const messages = {
   collaborations: {
     metaTitle: "Samarbejder | Riov",
     metaDescription:
-      "Promovér dine produkter i Riovs madplaner og indkøbslister. Mærker betaler faste 0,01 € pr. visning pr. vare. Klik faktureres ikke.",
+      "Promovér dine produkter i Riovs madplaner og indkøbslister. Mærker betaler faste 0,01 € pr. visning pr. vare, plus gældende moms. Klik faktureres ikke.",
     kicker: "Til mærker",
     headlineLead: "Få dit mærke ",
     headlineHighlight: "med i planen.",
     pitch:
-      "Mærker kan promovere deres produkter, som er knyttet til Riov-ingredienser. Et lokalt pølsemærke kan for eksempel optræde i en genereret madplan i stedet for en generisk «pølse». Sponsorerede ingredienser vises på brugernes indkøbsliste med et link til produktet. Mærker faktureres et fast beløb på 0,01 € pr. visning pr. vare, og klik på linket tælles ikke og faktureres ikke. Mærker tager kontakt via kontaktformularen.",
+      "Mærker kan promovere deres produkter, som er knyttet til Riov-ingredienser. Et lokalt pølsemærke kan for eksempel optræde i en genereret madplan i stedet for en generisk «pølse». Sponsorerede ingredienser vises på brugernes indkøbsliste med et link til produktet. Hver er mærket «Sponsoreret» eller «Annonce». Mærker faktureres et fast beløb på 0,01 € pr. visning pr. vare, plus gældende moms, og klik på linket tælles ikke og faktureres ikke. Mærker tager kontakt via kontaktformularen.",
     cta: "Bliv partner",
   },
   contact: {
@@ -157,6 +159,10 @@ const messages = {
     messagePlaceholder: "Hvordan kan vi hjælpe?",
     sending: "Sender...",
     submit: "Send besked",
+    privacyNote: "Vi bruger dine oplysninger kun til at svare dig. Læs mere i {link}.",
+    privacyLink: "Privatlivspolitik",
+    captchaConsent:
+      "Jeg samtykker til at indlæse Google reCAPTCHA, som kan gemme eller læse oplysninger på denne enhed, så formularen kan tjekkes for spam.",
     captchaLoading: "reCAPTCHA indlæses stadig. Prøv igen om et øjeblik.",
     error: "Noget gik galt. Prøv igen.",
   },
@@ -177,18 +183,18 @@ const messages = {
     kicker: "Proprietær closed source-licens",
     ownershipLabel: "1. Ejerskab:",
     ownershipBody:
-      "Al kildekode, dokumentation, UI/UX-design, algoritmer og tilhørende filer i dette repository er Riovs eksklusive ejendom.",
+      "Al kildekode, dokumentation, UI/UX-design, algoritmer og tilhørende filer i denne software er Riovs eksklusive ejendom.",
     restrictionsLabel: "2. Begrænsninger:",
     restrictionA:
       "Du må ikke kopiere, reproducere, distribuere, udgive, vise, opføre, ændre, skabe afledte værker, overføre eller på nogen måde udnytte sådant indhold, og du må heller ikke distribuere nogen del af indholdet over noget netværk, herunder et lokalnet, sælge eller udbyde det til salg eller bruge indholdet til at opbygge nogen form for database.",
-    restrictionB: "Du må ikke reverse engineere, dekompilere eller adskille softwaren.",
+    restrictionB: "Du må ikke reverse engineere, dekompilere eller adskille softwaren, undtagen hvor loven ufravigeligt tillader det.",
     restrictionC:
       "Du må ikke bruge kildekoden eller softwaren til kommercielle formål uden udtrykkelig skriftlig tilladelse fra ejeren.",
     warrantyLabel: "3. Ingen garanti:",
     warrantyBody:
       "Denne software leveres af rettighedshaverne og bidragyderne \"som den er\", og alle udtrykkelige eller underforståede garantier, herunder, men ikke begrænset til, underforståede garantier for salgbarhed og egnethed til et bestemt formål, fraskrives.",
     liability:
-      "Under ingen omstændigheder hæfter rettighedshaveren eller bidragyderne for direkte, indirekte, hændelige, særlige, eksemplariske eller følgeskader.",
+      "Under ingen omstændigheder hæfter rettighedshaveren eller bidragyderne for direkte, indirekte, hændelige, særlige, eksemplariske eller følgeskader. Ufravigeligt lovbestemt ansvar berøres ikke.",
     closing:
       "Uautoriseret brug af denne kode er strengt forbudt og udgør en krænkelse af ophavsretsloven.",
   },
@@ -204,7 +210,7 @@ const messages = {
       },
       {
         q: "Hvad er den bedste app til en billig middelhavsmadplan?",
-        a: "Riov laver middelhavsplaner ud fra kliniske retningslinjer for fødevaregrupper, med flere grøntsager, bælgfrugter, fisk og magre proteiner. Hver opskrift viser en anslået pris, og indkøbslisten lægger dem sammen med rigtige supermarkedspriser i Europa og USA.",
+        a: "Riov laver middelhavsplaner ud fra retningslinjer for fødevaregrupper, med flere grøntsager, bælgfrugter, fisk og magre proteiner. Hver opskrift viser en anslået pris, og indkøbslisten lægger dem sammen. Priserne er skøn ud fra supermarkedernes hyldepriser i Europa og USA, og de kan ændre sig eller være anderledes i butikken.",
       },
       {
         q: "Kan en app lave en ugentlig madplan på budget til vægttab?",
@@ -216,7 +222,7 @@ const messages = {
       },
       {
         q: "Hvilke lande har Riov priser for?",
-        a: "Rigtige supermarkedspriser findes i Europa og i USA. Riov har egne butikspriser for de 27 EU-lande og Det Forenede Kongerige: Østrig, Belgien, Bulgarien, Kroatien, Cypern, Tjekkiet, Danmark, Estland, Finland, Frankrig, Tyskland, Grækenland, Ungarn, Irland, Italien, Letland, Litauen, Luxembourg, Malta, Nederlandene, Polen, Portugal, Rumænien, Slovakiet, Slovenien, Spanien, Sverige og Det Forenede Kongerige. USA er også med, inklusive alle 50 stater. Når en vare ikke har en lokal supermarkedspris, viser Riov et mærket estimat ud fra spanske priser.",
+        a: "Priserne er skøn ud fra supermarkedernes hyldepriser i Europa og USA, og de kan ændre sig eller være anderledes i butikken. Riov har egne butikspriser for de 27 EU-lande og Det Forenede Kongerige: Østrig, Belgien, Bulgarien, Kroatien, Cypern, Tjekkiet, Danmark, Estland, Finland, Frankrig, Tyskland, Grækenland, Ungarn, Irland, Italien, Letland, Litauen, Luxembourg, Malta, Nederlandene, Polen, Portugal, Rumænien, Slovakiet, Slovenien, Spanien, Sverige og Det Forenede Kongerige. USA er også med, inklusive alle 50 stater. Når en vare ikke har en lokal supermarkedspris, viser Riov et mærket estimat ud fra spanske priser.",
       },
       {
         q: "Kan Riov planlægge en hel måneds måltider?",
@@ -236,11 +242,11 @@ const messages = {
       },
       {
         q: "Hvilke sprog og enheder understøtter Riov?",
-        a: "Appen og dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
+        a: "Dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk, dansk og tysk. Appen findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk, og er endnu ikke tilgængelig på tysk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
       },
       {
         q: "Hvad koster Riov?",
-        a: "Appen er gratis i øjeblikket, og betalte funktioner tilbydes ikke endnu. Et brand, der placerer et produkt i en madplan, betaler et fast beløb på 0,01 € hver gang varen vises. Klik på produktlinket koster ikke noget.",
+        a: "Appen er gratis i øjeblikket, og betalte funktioner tilbydes ikke endnu. Et brand, der placerer et produkt i en madplan, betaler et fast beløb på 0,01 €, plus gældende moms, hver gang varen vises. Klik på produktlinket koster ikke noget.",
       },
     ],
   },

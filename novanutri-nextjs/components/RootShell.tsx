@@ -1,6 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
-import { Providers } from "@/app/providers";
 import { themeInitScript } from "@/lib/theme";
 import "@/app/globals.css";
 
@@ -30,10 +29,8 @@ export default function RootShell({
     >
       <body className="min-h-full flex flex-col font-sans" suppressHydrationWarning>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-        <Providers>
-          {children}
-          <Analytics />
-        </Providers>
+        {children}
+        <Analytics />
       </body>
     </html>
   );

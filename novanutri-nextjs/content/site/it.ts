@@ -5,7 +5,7 @@ const messages = {
   meta: {
     title: "Riov | Pianifica meglio. Mangia meglio. Spendi meno.",
     description:
-      "Riov crea piani mediterranei per una settimana o fino a un mese in base alla dieta e alle calorie, con prezzi reali dei supermercati in Europa e negli USA.",
+      "Riov crea piani mediterranei per una settimana o fino a un mese in base alla dieta e alle calorie. I costi sono stime ricavate dai prezzi a scaffale dei supermercati in Europa e negli Stati Uniti, e possono cambiare o essere diversi in negozio.",
   },
   nav: {
     logoAlt: "Logo di Riov",
@@ -29,9 +29,11 @@ const messages = {
     line1: "Pianifica meglio.",
     line2: "Mangia meglio.",
     line3: "Spendi meno.",
-    body: "Riov crea il tuo piano pasti mediterraneo per una settimana o fino a un mese, segue ciò che mangi e prepara la lista della spesa. I prezzi sono di supermercati reali in Europa e negli Stati Uniti.",
+    body: "Riov crea il tuo piano pasti mediterraneo per una settimana o fino a un mese, segue ciò che mangi e prepara la lista della spesa. I costi sono stime ricavate dai prezzi a scaffale dei supermercati in Europa e negli Stati Uniti, e possono cambiare o essere diversi in negozio.",
     googlePlayAlt: "Disponibile su Google Play",
     appStoreAlt: "Scarica sull'App Store",
+    appLanguagesNote:
+      "L'app è attualmente disponibile in inglese, spagnolo, catalano, francese, italiano, rumeno e danese. Non è ancora disponibile in tedesco.",
     qrAlt: "Scansiona per scaricare Riov",
     scan: "Scansiona per scaricare",
     mockupAlt: "Interfaccia dell'app Riov",
@@ -73,16 +75,16 @@ const messages = {
         "Pianifica l'intera settimana in pochi secondi. Tieni sotto controllo ciò che c'è nel Frigorifero virtuale per ridurre davvero lo spreco di cibo.",
       shoppingTitle: "Organizzatore della spesa intelligente",
       shoppingBody:
-        "Il piano pasti genera automaticamente una lista della spesa molto ordinata, suddivisa per corsie del supermercato per farti risparmiare tempo. Il costo delle ricette e della lista usa prezzi reali dei supermercati in Europa e negli Stati Uniti.",
+        "Il piano pasti genera automaticamente una lista della spesa molto ordinata, suddivisa per corsie del supermercato per farti risparmiare tempo. I costi delle ricette e della lista sono stime ricavate dai prezzi a scaffale dei supermercati in Europa e negli Stati Uniti, e possono cambiare o essere diversi in negozio.",
     },
     health: {
       category: "Salute, portafoglio e sicurezza",
       mediterraneanTitle: "Piani mediterranei e nutrizione",
       mediterraneanBody:
-        "Genera un piano mediterraneo per una settimana o fino a 31 giorni secondo linee guida cliniche (verdure, legumi, pesce e proteine magre) mentre segui i macro giornalieri. Un piano personalizzato può seguire il tuo tipo di dieta e un obiettivo di calorie al giorno.",
-      allergyTitle: "Controllo clinico di diete e allergie",
+        "Genera un piano mediterraneo per una settimana o fino a 31 giorni secondo linee guida sui gruppi di alimenti (verdure, legumi, pesce e proteine magre) mentre segui i macro giornalieri. Un piano personalizzato può seguire il tuo tipo di dieta e un obiettivo di calorie al giorno.",
+      allergyTitle: "Filtro per dieta e allergie",
       allergyBody:
-        "Consulta le ricette in sicurezza. Imposta allergie alimentari rigide (come glutine o latticini) o gli ingredienti che non ti piacciono, e Riov filtrerà i pasti automaticamente.",
+        "Consulta le ricette in sicurezza. Imposta allergie alimentari rigide (come glutine o latticini) o gli ingredienti che non ti piacciono, e Riov filtrerà i pasti automaticamente. Le informazioni sugli allergeni possono essere incomplete: se hai un'allergia, controlla sempre l'etichetta.",
     },
   },
   about: {
@@ -134,12 +136,12 @@ const messages = {
   collaborations: {
     metaTitle: "Collaborazioni | Riov",
     metaDescription:
-      "Promuovi i tuoi prodotti nei piani pasti e nelle liste della spesa di Riov. I marchi pagano 0,01 € fissi per comparsa e per articolo. I clic non vengono addebitati.",
+      "Promuovi i tuoi prodotti nei piani pasti e nelle liste della spesa di Riov. I marchi pagano 0,01 € fissi per comparsa e per articolo, più l'IVA applicabile. I clic non vengono addebitati.",
     kicker: "Per i marchi",
     headlineLead: "Metti il tuo marchio ",
     headlineHighlight: "nel piano.",
     pitch:
-      "I marchi possono promuovere i propri prodotti collegati agli ingredienti di Riov. Un marchio locale di salsicce, per esempio, compare nel piano pasti generato al posto di una «salsiccia» generica. Gli ingredienti sponsorizzati compaiono nella lista della spesa degli utenti, con un link al prodotto. Ai marchi viene addebitato un importo fisso di 0,01 € per comparsa e per articolo, e i clic sul link non vengono conteggiati né addebitati. I marchi si mettono in contatto tramite il modulo di contatto.",
+      "I marchi possono promuovere i propri prodotti collegati agli ingredienti di Riov. Un marchio locale di salsicce, per esempio, compare nel piano pasti generato al posto di una «salsiccia» generica. Gli ingredienti sponsorizzati compaiono nella lista della spesa degli utenti, con un link al prodotto. Ognuno è contrassegnato come «Sponsorizzato» o «Annuncio». Ai marchi viene addebitato un importo fisso di 0,01 € per comparsa e per articolo, più l'IVA applicabile, e i clic sul link non vengono conteggiati né addebitati. I marchi si mettono in contatto tramite il modulo di contatto.",
     cta: "Diventa partner",
   },
   contact: {
@@ -157,6 +159,10 @@ const messages = {
     messagePlaceholder: "Come possiamo aiutarti?",
     sending: "Invio...",
     submit: "Invia il messaggio",
+    privacyNote: "Usiamo i tuoi dati solo per risponderti. Maggiori informazioni nella {link}.",
+    privacyLink: "Informativa sulla privacy",
+    captchaConsent:
+      "Acconsento al caricamento di Google reCAPTCHA, che può memorizzare o leggere informazioni su questo dispositivo, per controllare che il modulo non sia spam.",
     captchaLoading: "reCAPTCHA è ancora in caricamento. Riprova tra un momento.",
     error: "Qualcosa è andato storto. Riprova.",
   },
@@ -177,18 +183,18 @@ const messages = {
     kicker: "Licenza proprietaria e closed source",
     ownershipLabel: "1. Titolarità:",
     ownershipBody:
-      "Tutto il codice sorgente, la documentazione, i design UI/UX, gli algoritmi e i file associati contenuti in questo repository sono proprietà esclusiva di Riov.",
+      "Tutto il codice sorgente, la documentazione, i design UI/UX, gli algoritmi e i file associati di questo software sono proprietà esclusiva di Riov.",
     restrictionsLabel: "2. Restrizioni:",
     restrictionA:
       "Non puoi copiare, riprodurre, distribuire, pubblicare, mostrare, eseguire, modificare, creare opere derivate, trasmettere o sfruttare in alcun modo tali contenuti, né distribuire alcuna parte di questi contenuti su qualsiasi rete, inclusa una rete locale, venderli o offrirli in vendita, né usare tali contenuti per costruire alcun tipo di database.",
-    restrictionB: "Non puoi fare reverse engineering, decompilare o disassemblare il software.",
+    restrictionB: "Non puoi fare reverse engineering, decompilare o disassemblare il software, salvo nei casi in cui la legge lo consenta in modo imperativo.",
     restrictionC:
       "Non puoi usare il codice sorgente o il software per scopi commerciali senza l'autorizzazione esplicita e scritta del titolare.",
     warrantyLabel: "3. Nessuna garanzia:",
     warrantyBody:
       "Questo software è fornito dai titolari del copyright e dai collaboratori «così com'è», e si esclude qualsiasi garanzia espressa o implicita, incluse, a titolo esemplificativo, le garanzie implicite di commerciabilità e di idoneità a uno scopo particolare.",
     liability:
-      "In nessun caso il titolare del copyright o i collaboratori saranno responsabili per danni diretti, indiretti, incidentali, speciali, esemplari o consequenziali.",
+      "In nessun caso il titolare del copyright o i collaboratori saranno responsabili per danni diretti, indiretti, incidentali, speciali, esemplari o consequenziali. La responsabilità prevista da norme inderogabili resta impregiudicata.",
     closing:
       "L'uso non autorizzato di questo codice è severamente vietato e costituisce una violazione della legge sul diritto d'autore.",
   },
@@ -204,7 +210,7 @@ const messages = {
       },
       {
         q: "Qual è la migliore app per un piano pasti mediterraneo economico?",
-        a: "Riov crea piani mediterranei da linee guida cliniche sui gruppi di alimenti, con più verdura, legumi, pesce e proteine magre. Ogni ricetta mostra un costo stimato e la lista della spesa li somma, con prezzi reali dei supermercati in Europa e negli Stati Uniti.",
+        a: "Riov crea piani mediterranei da linee guida sui gruppi di alimenti, con più verdura, legumi, pesce e proteine magre. Ogni ricetta mostra un costo stimato e la lista della spesa li somma. I costi sono stime ricavate dai prezzi a scaffale dei supermercati in Europa e negli Stati Uniti, e possono cambiare o essere diversi in negozio.",
       },
       {
         q: "Un'app può fare un piano settimanale in budget per dimagrire?",
@@ -216,7 +222,7 @@ const messages = {
       },
       {
         q: "In quali Paesi Riov ha i prezzi?",
-        a: "I prezzi reali dei supermercati sono disponibili in Europa e negli Stati Uniti. Riov ha prezzi propri di negozio per i 27 Paesi dell'Unione europea e il Regno Unito: Austria, Belgio, Bulgaria, Croazia, Cipro, Repubblica Ceca, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Ungheria, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Romania, Slovacchia, Slovenia, Spagna, Svezia e Regno Unito. Sono inclusi anche gli Stati Uniti, con i 50 stati. Se un prodotto non ha un prezzo locale di supermercato, Riov mostra una stima indicata come tale, basata sui prezzi spagnoli.",
+        a: "I costi sono stime ricavate dai prezzi a scaffale dei supermercati in Europa e negli Stati Uniti, e possono cambiare o essere diversi in negozio. Riov ha prezzi propri di negozio per i 27 Paesi dell'Unione europea e il Regno Unito: Austria, Belgio, Bulgaria, Croazia, Cipro, Repubblica Ceca, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Ungheria, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Romania, Slovacchia, Slovenia, Spagna, Svezia e Regno Unito. Sono inclusi anche gli Stati Uniti, con i 50 stati. Se un prodotto non ha un prezzo locale di supermercato, Riov mostra una stima indicata come tale, basata sui prezzi spagnoli.",
       },
       {
         q: "Riov può pianificare un mese di pasti?",
@@ -236,11 +242,11 @@ const messages = {
       },
       {
         q: "Quali lingue e unità supporta Riov?",
-        a: "L'app e questo sito sono in inglese, spagnolo, catalano, francese, italiano, rumeno e danese. Nell'app puoi usare unità metriche o del sistema statunitense.",
+        a: "Questo sito è in inglese, spagnolo, catalano, francese, italiano, rumeno, danese e tedesco. L'app è in inglese, spagnolo, catalano, francese, italiano, rumeno e danese, e non è ancora disponibile in tedesco. Nell'app puoi usare unità metriche o del sistema statunitense.",
       },
       {
         q: "Quanto costa Riov?",
-        a: "L'app per ora è gratuita e le funzioni a pagamento non sono ancora offerte. Un marchio che inserisce un prodotto in un piano pasti paga 0,01 € fissi ogni volta che quell'articolo compare. I clic sul link del prodotto non si pagano.",
+        a: "L'app per ora è gratuita e le funzioni a pagamento non sono ancora offerte. Un marchio che inserisce un prodotto in un piano pasti paga 0,01 € fissi, più l'IVA applicabile, ogni volta che quell'articolo compare. I clic sul link del prodotto non si pagano.",
       },
     ],
   },

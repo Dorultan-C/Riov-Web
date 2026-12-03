@@ -6,6 +6,7 @@ import fr from "./fr";
 import it from "./it";
 import ro from "./ro";
 import da from "./da";
+import de from "./de";
 
 export type { SiteMessages };
 
@@ -16,7 +17,7 @@ export type { SiteMessages };
  * The header selector and the saved language apply without further wiring
  * on any route rendered through `AppShell`.
  */
-const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da };
+const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da, de };
 
 export function getSiteMessages(lang: SiteLang): SiteMessages {
   return MESSAGES[lang];

@@ -1,12 +1,20 @@
 /**
- * The seven languages Riov ships in.
- * Same set as the Privacy Policy / Terms locales in this repo and as
- * `RESOURCES` in the app (`Riov/src/i18n/index.ts`).
- * Order matches the existing legal-page switchers.
+ * Marketing-site languages. Eight, including German.
+ * Privacy, Terms, and the Riov app stay on LEGAL_LANGS (seven) until later work.
+ * Order matches the existing legal-page switchers, with Deutsch last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
+
+/** Languages that have a Privacy Policy and Terms page. The app uses this same set. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
+
+export type LegalLang = (typeof LEGAL_LANGS)[number];
+
+export function isLegalLang(lang: SiteLang): lang is LegalLang {
+  return (LEGAL_LANGS as readonly string[]).includes(lang);
+}
 
 export const DEFAULT_SITE_LANG: SiteLang = "en";
 
@@ -37,6 +45,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "it", htmlLang: "it", name: "Italiano", switcherLabel: "Lingua" },
   { code: "ro", htmlLang: "ro", name: "Română", switcherLabel: "Limbă" },
   { code: "da", htmlLang: "da", name: "Dansk", switcherLabel: "Sprog" },
+  { code: "de", htmlLang: "de", name: "Deutsch", switcherLabel: "Sprache" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {
@@ -58,11 +67,13 @@ export function normalizePath(pathname: string): string {
 }
 
 export function privacyPath(lang: SiteLang): string {
-  return lang === "en" ? "/privacy" : `/privacy/${lang}`;
+  if (lang === "en" || !isLegalLang(lang)) return "/privacy";
+  return `/privacy/${lang}`;
 }
 
 export function termsPath(lang: SiteLang): string {
-  return lang === "en" ? "/terms" : `/terms/${lang}`;
+  if (lang === "en" || !isLegalLang(lang)) return "/terms";
+  return `/terms/${lang}`;
 }
 
 const LEGAL_ROOTS = ["privacy", "terms"] as const;
@@ -75,11 +86,15 @@ const LEGAL_ROOTS = ["privacy", "terms"] as const;
 export function localizedLegalPath(pathname: string, lang: SiteLang): string | null {
   const path = normalizePath(pathname);
   for (const root of LEGAL_ROOTS) {
-    if (path === `/${root}`) return lang === "en" ? `/${root}` : `/${root}/${lang}`;
+    const onRoot = path === `/${root}`;
     const prefix = `/${root}/`;
-    if (!path.startsWith(prefix)) continue;
-    const segment = path.slice(prefix.length);
-    if (!isSiteLang(segment)) return null;
+    if (!onRoot && !path.startsWith(prefix)) continue;
+    if (!onRoot) {
+      const segment = path.slice(prefix.length);
+      if (!isSiteLang(segment)) return null;
+    }
+    // German has no legal document. Stay on the current URL and only refresh the chrome.
+    if (!isLegalLang(lang)) return path;
     return lang === "en" ? `/${root}` : `/${root}/${lang}`;
   }
   return null;

@@ -5,7 +5,7 @@ const messages = {
   meta: {
     title: "Riov | Planifica millor. Menja millor. Gasta menys.",
     description:
-      "Riov crea plans mediterranis per a una setmana o fins a un mes segons la teva dieta i les calories, amb preus reals de supermercat a Europa i als EUA.",
+      "Riov crea plans mediterranis per a una setmana o fins a un mes segons la teva dieta i les calories. Els costos són estimacions a partir dels preus dels lineals de supermercat a Europa i als Estats Units, i poden canviar o ser diferents a la botiga.",
   },
   nav: {
     logoAlt: "Logotip de Riov",
@@ -29,9 +29,11 @@ const messages = {
     line1: "Planifica millor.",
     line2: "Menja millor.",
     line3: "Gasta menys.",
-    body: "Riov crea el teu pla d'àpats mediterrani per a una setmana o fins a un mes, controla el que menges i prepara la llista de la compra. Els preus són de supermercats reals a Europa i als Estats Units.",
+    body: "Riov crea el teu pla d'àpats mediterrani per a una setmana o fins a un mes, controla el que menges i prepara la llista de la compra. Els costos són estimacions a partir dels preus dels lineals de supermercat a Europa i als Estats Units, i poden canviar o ser diferents a la botiga.",
     googlePlayAlt: "Aconsegueix-la a Google Play",
     appStoreAlt: "Descarrega-la a l'App Store",
+    appLanguagesNote:
+      "L'app està actualment disponible en anglès, espanyol, català, francès, italià, romanès i danès. Encara no està disponible en alemany.",
     qrAlt: "Escaneja per descarregar Riov",
     scan: "Escaneja per descarregar",
     mockupAlt: "Interfície de l'app Riov",
@@ -73,16 +75,16 @@ const messages = {
         "Planifica tota la setmana en segons. Controla què hi ha a la Nevera virtual per reduir de debò el malbaratament d'aliments.",
       shoppingTitle: "Organitzador de la compra intel·ligent",
       shoppingBody:
-        "El pla d'àpats genera automàticament una llista de la compra molt ordenada, classificada pels passadissos del supermercat per estalviar-te temps. El cost de les receptes i de la llista fa servir preus reals de supermercat a Europa i als Estats Units.",
+        "El pla d'àpats genera automàticament una llista de la compra molt ordenada, classificada pels passadissos del supermercat per estalviar-te temps. Els costos de les receptes i de la llista són estimacions a partir dels preus dels lineals de supermercat a Europa i als Estats Units, i poden canviar o ser diferents a la botiga.",
     },
     health: {
       category: "Salut, butxaca i seguretat",
       mediterraneanTitle: "Plans mediterranis i nutrició",
       mediterraneanBody:
-        "Genera un pla mediterrani per a una setmana o fins a 31 dies segons pautes clíniques (verdures, llegums, peix i proteïnes magres) mentre controles els macros diaris. Un pla personalitzat pot seguir el teu tipus de dieta i un objectiu de calories al dia.",
-      allergyTitle: "Control clínic de dietes i al·lèrgies",
+        "Genera un pla mediterrani per a una setmana o fins a 31 dies segons pautes de grups d'aliments (verdures, llegums, peix i proteïnes magres) mentre controles els macros diaris. Un pla personalitzat pot seguir el teu tipus de dieta i un objectiu de calories al dia.",
+      allergyTitle: "Filtre de dieta i al·lèrgies",
       allergyBody:
-        "Consulta les receptes amb seguretat. Indica al·lèrgies alimentàries estrictes (com el gluten o els làctics) o ingredients que no t'agraden, i Riov filtrarà els àpats automàticament.",
+        "Consulta les receptes amb seguretat. Indica al·lèrgies alimentàries estrictes (com el gluten o els làctics) o ingredients que no t'agraden, i Riov filtrarà els àpats automàticament. La informació sobre al·lèrgens pot ser incompleta: si tens una al·lèrgia, comprova sempre l'etiqueta.",
     },
   },
   about: {
@@ -134,12 +136,12 @@ const messages = {
   collaborations: {
     metaTitle: "Col·laboracions | Riov",
     metaDescription:
-      "Promociona els teus productes als plans d'àpats i a les llistes de la compra de Riov. Les marques paguen 0,01 € fixos per aparició i per article. Els clics no es cobren.",
+      "Promociona els teus productes als plans d'àpats i a les llistes de la compra de Riov. Les marques paguen 0,01 € fixos per aparició i per article, més l'IVA aplicable. Els clics no es cobren.",
     kicker: "Per a marques",
     headlineLead: "Posa la teva marca ",
     headlineHighlight: "al pla.",
     pitch:
-      "Les marques poden promocionar els seus productes vinculats als ingredients de Riov. Una marca local de salsitxes, per exemple, apareix al pla d'àpats generat en lloc d'una «salsitxa» genèrica. Els ingredients patrocinats apareixen a la llista de la compra dels usuaris amb un enllaç al producte. A les marques se'ls factura una tarifa fixa de 0,01 € per aparició i per article, i els clics a l'enllaç no es compten ni es cobren. Les marques es posen en contacte a través del formulari de contacte.",
+      "Les marques poden promocionar els seus productes vinculats als ingredients de Riov. Una marca local de salsitxes, per exemple, apareix al pla d'àpats generat en lloc d'una «salsitxa» genèrica. Els ingredients patrocinats apareixen a la llista de la compra dels usuaris amb un enllaç al producte. Cadascun porta l'etiqueta «Patrocinat» o «Anunci». A les marques se'ls factura una tarifa fixa de 0,01 € per aparició i per article, més l'IVA aplicable, i els clics a l'enllaç no es compten ni es cobren. Les marques es posen en contacte a través del formulari de contacte.",
     cta: "Fes-te soci",
   },
   contact: {
@@ -157,6 +159,10 @@ const messages = {
     messagePlaceholder: "Com et podem ajudar?",
     sending: "Enviant...",
     submit: "Enviar el missatge",
+    privacyNote: "Fem servir les teves dades només per respondre't. Més informació a la {link}.",
+    privacyLink: "Política de privadesa",
+    captchaConsent:
+      "Accepto que es carregui Google reCAPTCHA, que pot desar o llegir informació en aquest dispositiu, per comprovar que el formulari no és spam.",
     captchaLoading: "reCAPTCHA encara s'està carregant. Torna-ho a provar d'aquí a un moment.",
     error: "Alguna cosa ha anat malament. Torna-ho a provar.",
   },
@@ -177,18 +183,18 @@ const messages = {
     kicker: "Llicència propietària i de codi tancat",
     ownershipLabel: "1. Titularitat:",
     ownershipBody:
-      "Tot el codi font, la documentació, els dissenys d'UI/UX, els algoritmes i els fitxers associats continguts en aquest repositori són propietat exclusiva de Riov.",
+      "Tot el codi font, la documentació, els dissenys d'UI/UX, els algoritmes i els fitxers associats d'aquest programari són propietat exclusiva de Riov.",
     restrictionsLabel: "2. Restriccions:",
     restrictionA:
       "No pots copiar, reproduir, distribuir, publicar, mostrar, executar, modificar, crear obres derivades, transmetre ni explotar de cap manera aquest contingut, ni distribuir cap part d'aquest contingut a través de cap xarxa, inclosa una xarxa d'àrea local, vendre'l o oferir-lo a la venda, ni utilitzar aquest contingut per construir cap mena de base de dades.",
-    restrictionB: "No pots fer enginyeria inversa, descompilar ni desassemblar el programari.",
+    restrictionB: "No pots fer enginyeria inversa, descompilar ni desassemblar el programari, excepte quan la llei ho permeti de manera imperativa.",
     restrictionC:
       "No pots utilitzar el codi font ni el programari amb finalitats comercials sense el permís explícit i per escrit del titular.",
     warrantyLabel: "3. Sense garantia:",
     warrantyBody:
       "Aquest programari es proporciona pels titulars dels drets d'autor i els col·laboradors «tal qual», i es rebutja qualsevol garantia expressa o implícita, incloses, entre d'altres, les garanties implícites de comercialitat i d'adequació a una finalitat concreta.",
     liability:
-      "En cap cas el titular dels drets d'autor o els col·laboradors seran responsables de cap dany directe, indirecte, incidental, especial, exemplar o conseqüent.",
+      "En cap cas el titular dels drets d'autor o els col·laboradors seran responsables de cap dany directe, indirecte, incidental, especial, exemplar o conseqüent. La responsabilitat legal imperativa no es veu afectada.",
     closing:
       "L'ús no autoritzat d'aquest codi està estrictament prohibit i constitueix una infracció de la llei de drets d'autor.",
   },
@@ -204,7 +210,7 @@ const messages = {
       },
       {
         q: "Quina és la millor app per a un pla d'àpats mediterrani econòmic?",
-        a: "Riov crea plans mediterranis a partir de pautes clíniques de grups d'aliments, amb més verdura, llegums, peix i proteïnes magres. Cada recepta mostra un cost estimat i la llista de la compra els suma, amb preus reals de supermercat a Europa i als Estats Units.",
+        a: "Riov crea plans mediterranis a partir de pautes de grups d'aliments, amb més verdura, llegums, peix i proteïnes magres. Cada recepta mostra un cost estimat i la llista de la compra els suma. Els costos són estimacions a partir dels preus dels lineals de supermercat a Europa i als Estats Units, i poden canviar o ser diferents a la botiga.",
       },
       {
         q: "Una app pot fer un pla setmanal amb pressupost per perdre pes?",
@@ -216,7 +222,7 @@ const messages = {
       },
       {
         q: "En quins països té preus Riov?",
-        a: "Hi ha preus reals de supermercat a Europa i als Estats Units. Riov té preus propis de botiga per als 27 països de la Unió Europea i el Regne Unit: Àustria, Bèlgica, Bulgària, Croàcia, Xipre, República Txeca, Dinamarca, Estònia, Finlàndia, França, Alemanya, Grècia, Hongria, Irlanda, Itàlia, Letònia, Lituània, Luxemburg, Malta, Països Baixos, Polònia, Portugal, Romania, Eslovàquia, Eslovènia, Espanya, Suècia i el Regne Unit. Els Estats Units també hi són, amb els 50 estats. Si un producte no té preu local de supermercat, Riov mostra una estimació etiquetada a partir de preus espanyols.",
+        a: "Els costos són estimacions a partir dels preus dels lineals de supermercat a Europa i als Estats Units, i poden canviar o ser diferents a la botiga. Riov té preus propis de botiga per als 27 països de la Unió Europea i el Regne Unit: Àustria, Bèlgica, Bulgària, Croàcia, Xipre, República Txeca, Dinamarca, Estònia, Finlàndia, França, Alemanya, Grècia, Hongria, Irlanda, Itàlia, Letònia, Lituània, Luxemburg, Malta, Països Baixos, Polònia, Portugal, Romania, Eslovàquia, Eslovènia, Espanya, Suècia i el Regne Unit. Els Estats Units també hi són, amb els 50 estats. Si un producte no té preu local de supermercat, Riov mostra una estimació etiquetada a partir de preus espanyols.",
       },
       {
         q: "Riov pot planificar un mes d'àpats?",
@@ -236,11 +242,11 @@ const messages = {
       },
       {
         q: "Quines llengües i unitats admet Riov?",
-        a: "L'app i aquest web són en anglès, espanyol, català, francès, italià, romanès i danès. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
+        a: "Aquest web és en anglès, espanyol, català, francès, italià, romanès, danès i alemany. L'app és en anglès, espanyol, català, francès, italià, romanès i danès, i encara no és en alemany. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
       },
       {
         q: "Quant costa Riov?",
-        a: "L'app és gratuïta de moment i encara no hi ha funcions de pagament. Una marca que col·loca un producte en un pla d'àpats paga 0,01 € fixos cada vegada que aquest article apareix. Els clics a l'enllaç del producte no es cobren.",
+        a: "L'app és gratuïta de moment i encara no hi ha funcions de pagament. Una marca que col·loca un producte en un pla d'àpats paga 0,01 € fixos, més l'IVA aplicable, cada vegada que aquest article apareix. Els clics a l'enllaç del producte no es cobren.",
       },
     ],
   },

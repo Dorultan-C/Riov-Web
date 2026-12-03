@@ -1007,6 +1007,15 @@ html[data-theme="dark"] .hero {
   gap: 0.75rem;
 }
 
+.app-languages-note {
+  flex: 1 1 100%;
+  max-width: 36rem;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+
 .store-badge {
   display: block;
   width: 12rem;

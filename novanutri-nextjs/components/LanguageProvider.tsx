@@ -50,7 +50,9 @@ export function LanguageProvider({
   useEffect(() => {
     const path = normalizePath(pathname || "/");
     const documentLang = documentLangFromPath(path);
-    if (documentLang) {
+    // initialLang updates when a refresh rewrites <html lang> from the cookie.
+    // On a legal page, put the document language back.
+    if (documentLang && initialLang) {
       document.documentElement.lang = documentLang;
       return;
     }
@@ -58,7 +60,7 @@ export function LanguageProvider({
     if (path === "/") document.title = messages.meta.title;
     else if (path === "/license") document.title = messages.license.metaTitle;
     else if (path === "/collaborations") document.title = messages.collaborations.metaTitle;
-  }, [lang, messages, pathname]);
+  }, [initialLang, lang, messages, pathname]);
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
