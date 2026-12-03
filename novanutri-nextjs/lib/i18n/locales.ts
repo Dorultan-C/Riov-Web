@@ -1,16 +1,20 @@
 /**
  * Marketing-site languages. Eight, including German.
- * Privacy, Terms, and the Riov app stay on LEGAL_LANGS (seven) until later work.
- * Order matches the existing legal-page switchers, with Deutsch last.
+ * Privacy and Terms cover every site language. The Riov app itself stays on
+ * APP_LANGS (seven): it is not available in German.
+ * Order matches the legal-page switchers, with Deutsch last.
  */
 export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. The app uses this same set. */
-export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
+/** Languages that have a Privacy Policy and Terms page. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
+
+/** Languages the Riov mobile app ships in. German has a site and legal pages, not an app locale. */
+export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
   return (LEGAL_LANGS as readonly string[]).includes(lang);
@@ -93,7 +97,7 @@ export function localizedLegalPath(pathname: string, lang: SiteLang): string | n
       const segment = path.slice(prefix.length);
       if (!isSiteLang(segment)) return null;
     }
-    // German has no legal document. Stay on the current URL and only refresh the chrome.
+    // A site language without a legal document stays on the current URL.
     if (!isLegalLang(lang)) return path;
     return lang === "en" ? `/${root}` : `/${root}/${lang}`;
   }
