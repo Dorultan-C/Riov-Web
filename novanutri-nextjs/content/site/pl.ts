@@ -246,7 +246,7 @@ const messages = {
       },
       {
         q: "Jakie języki i jednostki obsługuje Riov?",
-        a: "Ta strona jest dostępna po polsku, angielsku, hiszpańsku, katalońsku, francusku, włosku, rumuńsku, duńsku, niemiecku, portugalsku, niderlandzku i szwedzku. Aplikacja jest dostępna po angielsku, hiszpańsku, katalońsku, francusku, włosku, rumuńsku i duńsku, i nie jest jeszcze dostępna po niemiecku, portugalsku, niderlandzku, polsku ani po szwedzku. W aplikacji możesz przełączać się między jednostkami metrycznymi a amerykańskimi jednostkami miary.",
+        a: "Ta strona jest dostępna po polsku, angielsku, hiszpańsku, katalońsku, francusku, włosku, rumuńsku, duńsku, niemiecku, portugalsku, niderlandzku, szwedzku i czesku. Aplikacja jest dostępna po angielsku, hiszpańsku, katalońsku, francusku, włosku, rumuńsku i duńsku, i nie jest jeszcze dostępna po niemiecku, portugalsku, niderlandzku, polsku, szwedzku ani po czesku. W aplikacji możesz przełączać się między jednostkami metrycznymi a amerykańskimi jednostkami miary.",
       },
       {
         q: "Ile kosztuje Riov?",

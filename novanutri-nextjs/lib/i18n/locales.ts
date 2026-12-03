@@ -1,19 +1,19 @@
 /**
- * Marketing-site languages. Twelve, including German, Portuguese, Dutch, Polish and Swedish.
- * Privacy and Terms cover every site language except Portuguese, Dutch, Polish and Swedish. The Riov app
- * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish or Swedish.
- * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski and Svenska last.
+ * Marketing-site languages. Thirteen, including German, Portuguese, Dutch, Polish, Swedish and Czech.
+ * Privacy and Terms cover every site language except Portuguese, Dutch, Polish, Swedish and Czech. The Riov app
+ * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish or Czech.
+ * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska and Čeština last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. Portuguese, Dutch, Polish and Swedish use the English documents. */
+/** Languages that have a Privacy Policy and Terms page. Portuguese, Dutch, Polish, Swedish and Czech use the English documents. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish and Swedish have a site only. */
+/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish and Czech have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -54,6 +54,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "nl", htmlLang: "nl-NL", name: "Nederlands", switcherLabel: "Taal" },
   { code: "pl", htmlLang: "pl-PL", name: "Polski", switcherLabel: "Język" },
   { code: "sv", htmlLang: "sv-SE", name: "Svenska", switcherLabel: "Språk" },
+  { code: "cs", htmlLang: "cs-CZ", name: "Čeština", switcherLabel: "Jazyk" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {
