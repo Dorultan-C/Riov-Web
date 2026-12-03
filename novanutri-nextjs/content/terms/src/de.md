@@ -13,7 +13,7 @@ Diese Angaben erfolgen gemäß Art. 10 des spanischen Gesetzes 34/2002 über Die
 
 ## 2. Annahme
 
-Mit der Erstellung eines Kontos oder der Nutzung der Dienste stimmen Sie diesen Bedingungen zu.
+Mit der Erstellung eines Kontos oder der Nutzung der Dienste stimmen Sie diesen Allgemeinen Geschäftsbedingungen (die „Bedingungen“) zu.
 
 Ihre personenbezogenen Daten werden gemäß unserer gesonderten **Datenschutzerklärung** verarbeitet. Die Annahme dieser Bedingungen ist **keine** Einwilligung in eine Datenverarbeitung. Wo wir eine Einwilligung benötigen (zum Beispiel für Gesundheitsdaten, den KI-Scanner oder Benachrichtigungen), holen wir sie gesondert ein, und Sie können sie verweigern oder widerrufen.
 
@@ -29,7 +29,7 @@ Das gesetzliche Mindestalter für die Nutzung von Riov beträgt **14** Jahre, od
 - **Gastkonten** sind an Ihr Gerät gebunden. Wenn Sie die App deinstallieren, sich abmelden oder Ihr Gerät verlieren, können Ihre Gastdaten verloren gehen. Wechseln Sie zu einem vollständigen Konto, um Ihre Daten zu behalten.
 - Halten Sie Ihre Zugangsdaten vertraulich und teilen Sie uns mit, wenn Ihr Konto ohne Ihre Erlaubnis genutzt wird. Sie sind für die Aktivitäten auf Ihrem Konto verantwortlich, es sei denn, sie beruhen auf unserem Verschulden.
 - Die Angaben, die Sie uns machen, müssen richtig sein.
-- Sie können Ihr Konto jederzeit in den Einstellungen löschen oder indem Sie eine E-Mail an [info@riov.app](mailto:info@riov.app) senden.
+- Sie können Ihr Konto jederzeit in den Einstellungen (Settings) löschen oder indem Sie eine E-Mail an [info@riov.app](mailto:info@riov.app) senden.
 
 ## 5. Die Dienste
 
@@ -38,7 +38,7 @@ Riov bietet:
 - einen Rezeptkatalog mit geschätzten Kosten und Nährwerten
 - den Kochmodus
 - einen Wochenplaner für Mahlzeiten mit automatischer Erstellung
-- die Einkaufsliste Korb
+- die Einkaufsliste Korb (Basket)
 - PDF- und Textexport
 - ein Ernährungstagebuch
 - einen KI-Lebensmittelscanner
@@ -48,7 +48,7 @@ Riov bietet:
 - Ernährungs- und Allergiefilter
 - Benachrichtigungen und ein Feedback-Formular
 
-Funktionen können sich ändern, verbessert oder im Laufe der Zeit eingestellt werden. Einige sind als Beta oder „demnächst verfügbar“ gekennzeichnet. Über Änderungen, die Sie erheblich betreffen, informieren wir Sie vorab.
+Funktionen können im Laufe der Zeit geändert, verbessert oder eingestellt werden. Einige sind als Beta oder „demnächst verfügbar“ gekennzeichnet. Über Änderungen, die Sie erheblich betreffen, informieren wir Sie vorab.
 
 **Kostenpflichtige Funktionen.** Die Dienste sind derzeit kostenlos. Wir können in Zukunft kostenpflichtige Funktionen einführen. Wenn wir das tun, werden Ihnen Preis, Abrechnung, Verlängerung, Kündigung und Widerrufsrechte vor jedem Kauf im Rahmen gesonderter Bedingungen angezeigt. Ihnen wird nichts ohne Ihre ausdrückliche Zustimmung berechnet.
 
@@ -77,12 +77,12 @@ Die Kosten pro Person und insgesamt sind **Schätzungen** auf Grundlage erfasste
 
 **Was dazugehört.** „Nutzerinhalte“ sind die Bewertungen, Wertungen, Fotos, Rezepte, das Feedback und sonstiges Material, das Sie einreichen.
 
-**Eigentum und Lizenz.** Sie behalten das Eigentum an Ihren Nutzerinhalten. Sie räumen Riov eine nicht ausschließliche, lizenzgebührenfreie, weltweite Lizenz ein, Ihre Nutzerinhalte innerhalb der Dienste und bei der Bewerbung der Dienste zu hosten, zu speichern, zu vervielfältigen, zu bearbeiten (zum Beispiel zu formatieren, in der Größe zu ändern oder zu übersetzen, auch mittels KI), anzuzeigen und zu verbreiten. Diese Lizenz gilt so lange, wie der Inhalt in den Diensten verbleibt.
+**Rechte und Lizenz.** Sie bleiben Inhaber der Rechte an Ihren Nutzerinhalten. Sie räumen Riov eine nicht ausschließliche, lizenzgebührenfreie, weltweite Lizenz ein, Ihre Nutzerinhalte innerhalb der Dienste und bei der Bewerbung der Dienste zu hosten, zu speichern, zu vervielfältigen, zu bearbeiten (zum Beispiel zu formatieren, in der Größe zu ändern oder zu übersetzen, auch mittels KI), anzuzeigen und zu verbreiten. Diese Lizenz gilt so lange, wie der Inhalt in den Diensten verbleibt.
 
 - Bei **veröffentlichten Rezepten** besteht die Lizenz nach der Löschung Ihres Kontos fort, damit die Pläne anderer Nutzer weiter funktionieren, Ihr Name wird jedoch entfernt.
 - Sie können uns jederzeit bitten, ein Rezept zu entfernen.
 
-**Was Sie zusichern.** Sie bestätigen, dass Sie Inhaber Ihrer Nutzerinhalte sind oder die Erlaubnis zu ihrer Verwendung haben und dass jedes Foto einer identifizierbaren Person mit deren Einwilligung geteilt wird.
+**Was Sie zusichern.** Sie bestätigen, dass Sie Inhaber der Rechte an Ihren Nutzerinhalten sind oder die Erlaubnis zu ihrer Verwendung haben und dass jedes Foto einer identifizierbaren Person mit deren Einwilligung geteilt wird.
 
 **Moderation.**
 
@@ -107,14 +107,14 @@ Sie dürfen nicht:
 
 Die App, die Website, ihre Software, ihr Design, der Name und das Logo von Riov sowie unsere Rezept- und Zutatendatenbank (ausgenommen Nutzerinhalte) gehören Riov oder seinen Lizenzgebern.
 
-Wir räumen Ihnen eine persönliche, nicht übertragbare, widerrufliche Lizenz ein, die App für ihren vorgesehenen Zweck zu nutzen. An Rezeptideen als solchen hat niemand Eigentum. Unsere konkreten Texte, Fotos und Zusammenstellungen sind geschützt.
+Wir räumen Ihnen eine persönliche, nicht übertragbare, widerrufliche Lizenz ein, die App für ihren vorgesehenen Zweck zu nutzen. Rezeptideen als solche gehören niemandem. Unsere konkreten Texte, Fotos und Zusammenstellungen sind geschützt.
 
 ## 12. Haftung
 
 1. Nichts in diesen Bedingungen schließt unsere Haftung aus oder beschränkt sie für:
    - Tod oder Personenschäden, die durch unsere Fahrlässigkeit verursacht wurden
-   - Betrug, Vorsatz oder grobe Fahrlässigkeit (*dolo o culpa grave*)
-   - die Haftung nach dem Verbraucherschutzrecht, einschließlich des spanischen Verbraucherschutzgesetzes (Königliches Gesetzesdekret 1/2007), oder alles andere, was rechtlich nicht beschränkt werden kann
+   - Arglist, Vorsatz oder grobe Fahrlässigkeit (*dolo o culpa grave*)
+   - die Haftung nach dem Verbraucherschutzrecht, einschließlich des spanischen Verbraucherschutzgesetzes (Real Decreto Legislativo 1/2007), oder alles andere, was rechtlich nicht beschränkt werden kann
 2. Im Übrigen haften wir nur für vorhersehbare Schäden, die durch unsere Verletzung dieser Bedingungen entstehen.
 3. Weil die Dienste derzeit kostenlos sind und soweit das Gesetz es zulässt, haften wir nicht für:
    - entgangenen Gewinn

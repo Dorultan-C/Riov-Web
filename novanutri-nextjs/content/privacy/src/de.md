@@ -13,7 +13,7 @@ Verantwortlicher für die Datenverarbeitung ist:
 - **Cristian Dorultan**, eine natürliche Person, die unter dem Handelsnamen „Riov“ tätig ist
 - E-Mail: **[info@riov.app](mailto:info@riov.app)**
 
-> Hinweis: Riov ist noch keine rechtlich gegründete Gesellschaft. Wenn eine Gesellschaft gegründet wird, wird dieser Abschnitt um ihren Namen, ihre eingetragene Anschrift und ihre Steuernummer ergänzt, und Sie werden über die Änderung informiert (siehe Abschnitt 15).
+> Hinweis: Riov ist noch keine rechtlich gegründete Gesellschaft. Wenn eine Gesellschaft gegründet wird, wird dieser Abschnitt um ihren Namen, ihren eingetragenen Sitz und ihre Steuernummer ergänzt, und Sie werden über die Änderung informiert (siehe Abschnitt 15).
 
 Wir haben keinen Datenschutzbeauftragten benannt, weil wir gesetzlich nicht dazu verpflichtet sind. Bitte richten Sie Datenschutzanfragen an [info@riov.app](mailto:info@riov.app).
 
@@ -24,7 +24,7 @@ Riov ist eine App für Essensplanung und Lebensmitteleinkauf. Ihre Hauptfunktion
 - **Rezeptkatalog:** Rezepte mit geschätzten Kosten pro Person und insgesamt, Nährwerten, Allergenen, Küchengeräten, Vorbereitungszeit und Portionen, verfügbar in mehreren Sprachen.
 - **Kochmodus:** Schritt-für-Schritt-Anleitungen mit Fotos und Timern.
 - **Wochenplaner für Mahlzeiten:** enthält die automatische Planerstellung, die auf Regeln innerhalb der App beruht und nicht auf KI.
-- **Korb:** eine Einkaufsliste, die aus Ihrem Plan erstellt wird.
+- **Korb (Basket):** eine Einkaufsliste, die aus Ihrem Plan erstellt wird.
 - **PDF-Export:** Exportieren Sie Ihren Plan oder Ihre Einkaufsliste als PDF oder kopieren Sie sie als Text.
 - **Ernährungstagebuch:** Verfolgen Sie Kalorien und Makros im Vergleich zu einem Ziel.
 - **KI-Lebensmittelscanner:** Fotografieren Sie Lebensmittel oder Zutaten, damit die App sie erkennen und die Nährwerte schätzen kann.
@@ -70,7 +70,7 @@ Daten über Ihre Allergien, Unverträglichkeiten, unbeliebten Zutaten, Ihre **Er
   Der Widerruf macht frühere Verarbeitungen nicht rechtswidrig.
 - **Neue Einwilligung.** Wir bitten Sie nur dann erneut um Ihre Einwilligung, wenn sich die Art der Verarbeitung dieser Daten wesentlich ändert.
 - **Andere Verwendungen.** Wir verwenden diese Daten nicht für Werbung oder für Profiling mit Rechtswirkung, und wir verkaufen sie niemals.
-- **KI-Anbieter.** Wir senden Ihre Allergien, Ihre Ernährungsform, Ihr Tagebuch oder Ihre Kontoidentität nicht an KI-Anbieter.
+- **KI-Anbieter.** Wir senden weder Ihre Allergien noch Ihre Ernährungsform, Ihr Tagebuch oder Ihre Kontoidentität an KI-Anbieter.
 
 Sie können Ihre Einwilligung zu Gesundheitsdaten jederzeit unter Menu › Health data & privacy erteilen, widerrufen oder löschen.
 
@@ -88,7 +88,7 @@ Sie können Ihre Einwilligung zu Gesundheitsdaten jederzeit unter Menu › Healt
 | Servicemitteilungen (Sicherheit, Änderungen der Bedingungen, Passwort-Zurücksetzung) | Vertrag / rechtliche Verpflichtung, Art. 6 Abs. 1 lit. b/c |
 | Feedback, Support und Kontaktformular | Berechtigtes Interesse daran, Ihnen zu antworten und die Dienste zu verbessern, Art. 6 Abs. 1 lit. f |
 | Warteliste der Website | Einwilligung, Art. 6 Abs. 1 lit. a |
-| Nutzungsanalyse in der App (Google Analytics for Firebase), um zu verstehen, welche Funktionen genutzt werden, und die App zu verbessern | Einwilligung, Art. 6 Abs. 1 lit. a. Das Speichern und Auslesen der Analysekennung auf Ihrem Gerät erfordert außerdem Ihre Einwilligung nach Art. 22.2 LSSI und gleichwertigen Vorschriften an Ihrem Wohnort. Sie ist ausgeschaltet, solange Sie sie nicht einschalten, und Sie können sie jederzeit widerrufen (Abschnitt 13) |
+| Nutzungsanalyse in der App (Google Analytics for Firebase), um zu verstehen, welche Funktionen genutzt werden, und die App zu verbessern | Einwilligung, Art. 6 Abs. 1 lit. a. Das Speichern und Auslesen der Analysekennung auf Ihrem Gerät erfordert außerdem Ihre Einwilligung nach Art. 22.2 LSSI und gleichwertigen Vorschriften an Ihrem Wohnort. Die Nutzungsanalyse ist ausgeschaltet, solange Sie sie nicht einschalten, und Sie können Ihre Einwilligung jederzeit widerrufen (Abschnitt 13) |
 | Website-Analyse (Vercel Analytics, cookielos und aggregiert) | Berechtigtes Interesse, Art. 6 Abs. 1 lit. f |
 | Zählung, welche Kanäle neue Registrierungen bringen (Registrierungsquelle) | Berechtigtes Interesse, Art. 6 Abs. 1 lit. f: zu verstehen, welche Werbung wirkt. Wird nur für Gesamtzahlen verwendet, niemals für Werbung und nie an Dritte weitergegeben. Sie können unter info@riov.app widersprechen |
 | Spam- und Missbrauchsprävention (reCAPTCHA im Kontaktformular) | Berechtigtes Interesse, Art. 6 Abs. 1 lit. f |
@@ -108,7 +108,7 @@ Wir verkaufen Ihre personenbezogenen Daten nicht. Wir geben sie nur an Dienstlei
 | Anbieter | Zweck | Standort |
 |---|---|---|
 | Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Anmeldung (einschließlich Google-Anmeldung), Datenbank, Dateispeicherung, Serverfunktionen, E-Mails zum Zurücksetzen von Passwörtern | EU/USA |
-| Google (Google Analytics for Firebase) | Nutzungsanalyse in der App, nur wenn Sie sie einschalten. Google handelt als unser Auftragsverarbeiter nach den Google Ads Data Processing Terms. Wir haben die Datenweitergabe an Google für dessen eigene Zwecke, Google-Signale und Werbefunktionen deaktiviert | EU/USA |
+| Google (Google Analytics for Firebase) | Nutzungsanalyse in der App, nur wenn Sie sie einschalten. Google handelt als unser Auftragsverarbeiter nach den Google Ads Data Processing Terms. Wir haben die Datenweitergabe an Google für dessen eigene Zwecke, Google Signals und Werbefunktionen deaktiviert | EU/USA |
 | OpenAI, L.L.C. / OpenAI Ireland Ltd. | KI-Lebensmittelscanner, Zutaten- und Nährwertschätzungen, Übersetzung | USA |
 | Vercel Inc. | Website-Hosting und Vercel Analytics (cookielos) | USA/EU |
 | Resend | Zustellung von Kontaktformular-Nachrichten an uns | USA |
@@ -155,7 +155,7 @@ Sie können unter [info@riov.app](mailto:info@riov.app) eine Kopie der maßgebli
 | Serverprotokolle | Bis zu 90 Tage |
 | Backups | Gelöschte Daten können bis zu 35 Tage in verschlüsselten Backups verbleiben und werden dann überschrieben |
 
-**Löschung.** Nutzen Sie „Delete Account“ in den Einstellungen oder senden Sie eine E-Mail an [info@riov.app](mailto:info@riov.app). Sowohl die manuelle Löschung als auch die automatische Löschung wegen Inaktivität entfernen vollständig:
+**Löschung.** Nutzen Sie „Delete Account“ in den Einstellungen (Settings) oder senden Sie eine E-Mail an [info@riov.app](mailto:info@riov.app). Sowohl die manuelle Löschung als auch die automatische Löschung wegen Inaktivität entfernen vollständig:
 
 - Ihre Datenbankeinträge (Cloud Firestore)
 - Ihre gespeicherten Dateien, einschließlich Scanner-Bildern, Bewertungsfotos und Feedback-Anhängen (Cloud Storage)
@@ -196,8 +196,8 @@ Das gesetzliche Mindestalter für die Nutzung von Riov beträgt **14** Jahre (Ar
 - **Vercel Analytics:** erfasst aggregierte Seitenaufrufe ohne Cookies und ohne Speicherung personenbezogener Kennungen.
 - **Google reCAPTCHA** (Kontaktformular): kann Cookies setzen und Geräte- und Interaktionsdaten erfassen, um Bots zu erkennen. Es gelten die [Datenschutzerklärung](https://policies.google.com/privacy) und die [Nutzungsbedingungen](https://policies.google.com/terms) von Google.
 - **Unbedingt erforderliche Speicherung:** wird nur verwendet, um die Website oder App zu betreiben, zum Beispiel um Sie angemeldet zu halten.
-- **App:** nutzt lokalen Gerätespeicher für Anmeldung, Einstellungen und Offline-Daten. Sie verwendet keine Werbekennungen oder Werbe-Tracker von Drittanbietern und verfolgt Sie nicht über Apps oder Websites anderer Unternehmen hinweg.
-- **Nutzungsanalyse (nur iOS- und Android-App, optional):** Wenn Sie **Share usage analytics** unter **Menu › Health data & privacy** einschalten oder die einmalige Frage dazu auf dem Startbildschirm mit **Yes** beantworten, verwendet die App Google Analytics for Firebase. Sie speichert eine App-Instanz-Kennung auf Ihrem Gerät und sendet Google Informationen darüber, wie Sie die App nutzen (siehe Abschnitt 3). Sie ist standardmäßig ausgeschaltet, und es wird nichts erhoben, bis Sie sie einschalten. Sie ist von Ihrer Einwilligung zu Gesundheitsdaten getrennt und wird nie für Werbung verwendet. Sie können sie jederzeit an derselben Stelle ausschalten: Die Erhebung endet, die Kennung auf Ihrem Gerät wird zurückgesetzt, und bereits erhobene Daten werden innerhalb von 2 Monaten automatisch gelöscht (Abschnitt 9). Der Widerruf berührt nicht die zuvor erfolgte Verarbeitung. Die Einstellung folgt Ihrem Konto: Wenn Sie Riov auf mehreren Geräten nutzen, hört ein anderes Gerät beim nächsten Laden Ihres Profils auf, Daten zu erheben.
+- **App:** nutzt lokalen Gerätespeicher für Anmeldung, Einstellungen und Offline-Daten. Die App verwendet keine Werbekennungen oder Werbe-Tracker von Drittanbietern und verfolgt Sie nicht über Apps oder Websites anderer Unternehmen hinweg.
+- **Nutzungsanalyse (nur iOS- und Android-App, optional):** Wenn Sie **Share usage analytics** unter **Menu › Health data & privacy** einschalten oder die einmalige Frage dazu auf dem Startbildschirm mit **Yes** beantworten, verwendet die App Google Analytics for Firebase. Die App speichert eine App-Instanz-Kennung auf Ihrem Gerät und sendet Google Informationen darüber, wie Sie die App nutzen (siehe Abschnitt 3). Die Nutzungsanalyse ist standardmäßig ausgeschaltet, und es wird nichts erhoben, bis Sie sie einschalten. Sie ist unabhängig von Ihrer Einwilligung zu Gesundheitsdaten und wird nie für Werbung verwendet. Sie können sie jederzeit an derselben Stelle ausschalten: Die Erhebung endet, die Kennung auf Ihrem Gerät wird zurückgesetzt, und bereits erhobene Daten werden innerhalb von 2 Monaten automatisch gelöscht (Abschnitt 9). Der Widerruf berührt nicht die zuvor erfolgte Verarbeitung. Die Einstellung folgt Ihrem Konto: Wenn Sie Riov auf mehreren Geräten nutzen, hört ein anderes Gerät beim nächsten Laden Ihres Profils auf, Daten zu erheben.
 
 Wir verwenden keine Werbe-Cookies. Wenn wir nicht unbedingt erforderliche Cookies hinzufügen, bitten wir zuvor über ein Cookie-Banner um Ihre Einwilligung und aktualisieren diesen Abschnitt.
 
