@@ -1,19 +1,19 @@
 /**
- * Marketing-site languages. Nine, including German and Portuguese.
- * Privacy and Terms cover every site language except Portuguese. The Riov app
- * itself stays on APP_LANGS (seven): it is not available in German or Portuguese.
- * Order matches the legal-page switchers, with Deutsch and Português last.
+ * Marketing-site languages. Ten, including German, Portuguese and Swedish.
+ * Privacy and Terms cover every site language except Portuguese and Swedish. The Riov app
+ * itself stays on APP_LANGS (seven): it is not available in German, Portuguese or Swedish.
+ * Order matches the legal-page switchers, with Deutsch, Português and Svenska last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "sv"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. Portuguese uses the English documents. */
+/** Languages that have a Privacy Policy and Terms page. Portuguese and Swedish use the English documents. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese has a site only. */
+/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese and Swedish have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -51,6 +51,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "da", htmlLang: "da", name: "Dansk", switcherLabel: "Sprog" },
   { code: "de", htmlLang: "de", name: "Deutsch", switcherLabel: "Sprache" },
   { code: "pt", htmlLang: "pt-PT", name: "Português", switcherLabel: "Idioma" },
+  { code: "sv", htmlLang: "sv-SE", name: "Svenska", switcherLabel: "Språk" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {
