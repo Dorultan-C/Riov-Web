@@ -29,7 +29,8 @@
   --color-secondary: #b45309;
   --color-tertiary: #0e7490;
   --color-danger: #b91c1c;
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  /* Geist, then Noto Sans for Greek, then Geist's metric fallback (RootShell). */
+  --font-sans: var(--font-geist-sans), var(--font-noto-sans), var(--font-geist-fallback), ui-sans-serif, system-ui, sans-serif;
 }
 
 html[data-theme="dark"] {
