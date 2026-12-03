@@ -1,60 +1,205 @@
 import { NextResponse } from "next/server";
 import { getAdminDb, hasAdminCredentials } from "@/firebaseAdmin";
-import { FieldValue } from "firebase-admin/firestore";
+import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { Resend } from "resend";
+import {
+  CONTACT_RATE_LIMIT_COLLECTION,
+  RECAPTCHA_SITEVERIFY_URL,
+  type ContactRateLimitRecord,
+  type RecaptchaSiteverifyPayload,
+  assessRecaptcha,
+  assessRequestSource,
+  clientIpFromHeaders,
+  contactEmailSubject,
+  contactNotificationHtml,
+  contactNotificationText,
+  contactRateLimitDocId,
+  contactRateWindows,
+  contactReplyTo,
+  hashContactIp,
+  honeypotFromBody,
+  hostnameFromHostHeader,
+  isContactBodyTooLarge,
+  isHoneypotFilled,
+  recaptchaSiteverifyFormBody,
+  utf8ByteLength,
+  validateContactSubmission,
+} from "@/lib/contactSecurity";
 
 // Never prerender or evaluate this route at build time.
 export const dynamic = "force-dynamic";
+// firebase-admin and node:crypto are Node APIs.
+export const runtime = "nodejs";
+
+const UNAVAILABLE = {
+  error: "Contact form is temporarily unavailable. Please try again later.",
+};
+const SPAM = { error: "Spam detected" };
+
+async function consumeContactRateLimit(ip: string, nowMs: number): Promise<"ok" | "limited"> {
+  const db = getAdminDb();
+  const windows = contactRateWindows(nowMs);
+  const hashedIp = hashContactIp(ip);
+  const refs = windows.map((window) =>
+    db.collection(CONTACT_RATE_LIMIT_COLLECTION).doc(contactRateLimitDocId(ip, window.windowId)),
+  );
+
+  return db.runTransaction(async (transaction) => {
+    const snaps = [];
+    for (const ref of refs) {
+      snaps.push(await transaction.get(ref));
+    }
+
+    const counts = snaps.map((snap) => {
+      const value = snap.get("count");
+      return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : 0;
+    });
+    if (windows.some((window, index) => counts[index] >= window.max)) {
+      return "limited" as const;
+    }
+
+    windows.forEach((window, index) => {
+      const record: ContactRateLimitRecord = {
+        hashedIp,
+        count: counts[index] + 1,
+        expiresAt: new Date(window.expiresAtMs),
+      };
+      transaction.set(refs[index], {
+        hashedIp: record.hashedIp,
+        count: record.count,
+        expiresAt: Timestamp.fromDate(record.expiresAt),
+      });
+    });
+    return "ok" as const;
+  });
+}
+
+async function readSiteverify(secret: string, token: string, remoteIp: string | undefined): Promise<
+  { ok: true; payload: RecaptchaSiteverifyPayload } | { ok: false; reason: string }
+> {
+  try {
+    const response = await fetch(RECAPTCHA_SITEVERIFY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: recaptchaSiteverifyFormBody({ secret, response: token, remoteIp }),
+    });
+    if (!response.ok) return { ok: false, reason: `siteverify HTTP ${response.status}` };
+    const payload: unknown = await response.json();
+    if (!payload || typeof payload !== "object") return { ok: false, reason: "siteverify returned a non-object" };
+    return { ok: true, payload };
+  } catch (error) {
+    console.error("Contact API: siteverify request failed", error);
+    return { ok: false, reason: "siteverify fetch failed" };
+  }
+}
 
 export async function POST(req: Request) {
+  const declaredLength = req.headers.get("content-length");
+  if (declaredLength && Number.isFinite(Number(declaredLength)) && isContactBodyTooLarge(Number(declaredLength))) {
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+
+  let raw: string;
+  try {
+    raw = await req.text();
+  } catch (error) {
+    console.error("Contact API: failed to read body", error);
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+  if (isContactBodyTooLarge(utf8ByteLength(raw))) {
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+
+  // Filled honeypot: pretend the form was accepted and skip every side effect.
+  if (isHoneypotFilled(honeypotFromBody(parsed))) {
+    return NextResponse.json({ success: true }, { status: 200 });
+  }
+
+  const validated = validateContactSubmission(parsed);
+  if (!validated.ok) {
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+
+  const source = assessRequestSource({
+    vercelEnv: process.env.VERCEL_ENV,
+    origin: req.headers.get("origin"),
+    referer: req.headers.get("referer"),
+  });
+  if (!source.ok) {
+    console.error("Contact API: rejected request source", source.reason);
+    return NextResponse.json(SPAM, { status: 403 });
+  }
+
   if (!hasAdminCredentials()) {
     console.error("Contact API: Firebase Admin credentials are not configured");
-    return NextResponse.json(
-      { error: "Contact form is temporarily unavailable. Please try again later." },
-      { status: 503 }
-    );
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
+  const { name, email, message, token } = validated.submission;
+  const ip = clientIpFromHeaders(req.headers);
+
+  try {
+    const limit = await consumeContactRateLimit(ip, Date.now());
+    if (limit === "limited") {
+      console.error("Contact API: rate limit exceeded", { hashedIp: hashContactIp(ip) });
+      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+    }
+  } catch (error) {
+    console.error("Contact API: rate limit check failed", error);
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
+  const secret = process.env.RECAPTCHA_SECRET_KEY;
+  if (!secret) {
+    console.error("Contact API: RECAPTCHA_SECRET_KEY is not configured");
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
+  const remoteIp = ip === "unknown" ? undefined : ip;
+  const siteverify = await readSiteverify(secret, token, remoteIp);
+  if (!siteverify.ok) {
+    console.error("Contact API: reCAPTCHA rejected", siteverify.reason);
+    return NextResponse.json(SPAM, { status: 403 });
+  }
+
+  const decision = assessRecaptcha(siteverify.payload, {
+    vercelEnv: process.env.VERCEL_ENV,
+    requestHostname: hostnameFromHostHeader(req.headers.get("host")),
+  });
+  if (!decision.ok) {
+    console.error("Contact API: reCAPTCHA rejected", decision.reason);
+    return NextResponse.json(SPAM, { status: 403 });
   }
 
   try {
-    const { name, email, message, token } = await req.json();
-
-    if (!name || !email || !message || !token) {
-      return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
-    }
-
-    // 1. Verify reCAPTCHA
-    const secretKey = process.env.RECAPTCHA_SECRET_KEY;
-    const verifyUrl = `https://www.google.com/recaptcha/api/siteverify?secret=${secretKey}&response=${token}`;
-    const captchaRes = await fetch(verifyUrl, { method: "POST" });
-    const captchaData = await captchaRes.json();
-
-    if (!captchaData.success || captchaData.score < 0.5) {
-      return NextResponse.json({ error: "Spam detected" }, { status: 403 });
-    }
-
-    // 2. Save to Firestore
     await getAdminDb().collection("contact_messages").add({
       name,
       email,
       message,
-      captchaScore: captchaData.score,
+      captchaScore: decision.score,
       timestamp: FieldValue.serverTimestamp(),
     });
 
-    // 3. Send email notification via Resend
     const resend = new Resend(process.env.RESEND_API_KEY);
-    await resend.emails.send({
-      from: "Riov App <onboarding@resend.dev>", // Resend's default testing address
-      to: "c.dorultan@gmail.com", // Your personal email to receive the notification
-      replyTo: email, // Allows you to hit "Reply" and email the user back directly
-      subject: `New Contact Request from ${name}`,
-      html: `
-        <h2>New Message from Riov Contact Form</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Message:</strong><br/>${message}</p>
-      `,
+    const replyTo = contactReplyTo(email);
+    const sent = await resend.emails.send({
+      from: "Riov App <onboarding@resend.dev>",
+      to: "c.dorultan@gmail.com",
+      subject: contactEmailSubject(name),
+      html: contactNotificationHtml({ name, email, message }),
+      text: contactNotificationText({ name, email, message }),
+      ...(replyTo ? { replyTo } : {}),
     });
+    if (sent.error) {
+      console.error("Contact API: notification email failed", sent.error);
+    }
 
     return NextResponse.json({ success: true }, { status: 200 });
   } catch (error) {

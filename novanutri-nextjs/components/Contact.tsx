@@ -47,7 +47,7 @@ export default function Contact() {
     executeRef.current = execute;
   }, []);
 
-  const handleContactSubmit = async (e: React.FormEvent) => {
+  const handleContactSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!name || !email || !message || !consent) return;
 
@@ -60,12 +60,16 @@ export default function Contact() {
         return;
       }
 
+      // Read before the first await. React clears currentTarget once the handler yields.
+      const websiteField = new FormData(e.currentTarget).get("website");
+      const website = typeof websiteField === "string" ? websiteField : "";
+
       const token = await executeRecaptcha("contact_submit");
 
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message, token }),
+        body: JSON.stringify({ name, email, message, token, website }),
       });
 
       if (!response.ok) {
@@ -103,7 +107,19 @@ export default function Contact() {
             </button>
           </div>
         ) : (
-          <form className="flex flex-col gap-6 text-left" onSubmit={handleContactSubmit}>
+          <form className="relative flex flex-col gap-6 text-left" onSubmit={handleContactSubmit}>
+            {/* Honeypot: people leave this empty. Clipped, not display:none, so bots still fill it. */}
+            <div aria-hidden="true" className="absolute m-[-1px] h-px w-px overflow-hidden whitespace-nowrap border-0 p-0 [clip:rect(0,0,0,0)]">
+              <label htmlFor="website">Website</label>
+              <input
+                type="text"
+                id="website"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                defaultValue=""
+              />
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="flex flex-col gap-2">
                 <label htmlFor="name" className="text-sm font-bold text-heading ml-1">
@@ -113,6 +129,7 @@ export default function Contact() {
                   type="text"
                   id="name"
                   required
+                  maxLength={100}
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder={t.namePlaceholder}
@@ -128,6 +145,7 @@ export default function Contact() {
                   type="email"
                   id="email"
                   required
+                  maxLength={254}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={t.emailPlaceholder}
@@ -143,6 +161,7 @@ export default function Contact() {
               <textarea
                 id="message"
                 required
+                maxLength={5000}
                 rows={5}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
