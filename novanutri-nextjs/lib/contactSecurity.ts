@@ -1,8 +1,8 @@
-import { createHash } from "node:crypto";
+import { createHmac } from "node:crypto";
 
 /**
  * Pure checks for POST /api/contact. The route applies these in order
- * (size, honeypot, fields, origin, rate limit, reCAPTCHA, then email).
+ * (size, honeypot, fields, origin, reCAPTCHA, rate limit, then email).
  * Nothing here talks to Google, Firestore, or Resend.
  */
 
@@ -25,6 +25,27 @@ export const CONTACT_RATE_DAY_MAX = 20;
 /** Name inserted into the email subject, after CR/LF are removed. */
 export const CONTACT_SUBJECT_NAME_MAX = 80;
 
+/**
+ * Honeypot field. Not an autofill token (`website`, `url`, `email`, `name`, `tel`).
+ * The form must use this same name and `autocomplete="off"`.
+ */
+export const CONTACT_HONEYPOT_FIELD = "riov_leave_blank";
+
+/**
+ * Wait before the fake honeypot 200 so the response is not obviously faster
+ * than a real send (siteverify, Firestore, and Resend).
+ */
+export const HONEYPOT_RESPONSE_DELAY_MS = 1000;
+
+/**
+ * HMAC key used only when `CONTACT_RATE_LIMIT_SALT` is missing.
+ * It is not secret. The route still rate-limits, and logs one warning.
+ */
+export const CONTACT_RATE_LIMIT_FALLBACK_KEY = "contact-rate-limit-unset-salt";
+
+const MISSING_SALT_WARNING =
+  "Contact API: CONTACT_RATE_LIMIT_SALT is not set. Rate limiting continues with a non-secret key.";
+
 const PRODUCTION_HOSTS = new Set(["riov.app", "www.riov.app"]);
 const PRODUCTION_ORIGINS = new Set(["https://riov.app", "https://www.riov.app"]);
 const LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "::1"]);
@@ -39,6 +60,10 @@ const HTML_ESCAPES: Record<string, string> = {
   '"': "&quot;",
   "'": "&#39;",
 };
+
+/** U+2028/U+2029 plus characters with the Unicode Bidi_Control property. */
+const SUBJECT_LINE_SEPARATORS = /[\u2028\u2029]/g;
+const SUBJECT_BIDI_CONTROLS = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/g;
 
 export type ValidatedContactSubmission = {
   name: string;
@@ -61,15 +86,14 @@ export type RecaptchaSiteverifyPayload = {
 /**
  * Hostname rule for a siteverify response.
  *
- * Production (`vercelEnv === "production"`) accepts only `riov.app` and
- * `www.riov.app`.
+ * Production allows only `riov.app` and `www.riov.app`. Production is every
+ * `vercelEnv` other than the explicit values `"preview"` and `"development"`,
+ * including a missing `VERCEL_ENV`.
  *
- * Preview and dev (`VERCEL_ENV` unset, `"preview"`, `"development"`, or any
- * other non-production value) also accept `localhost`, `127.0.0.1`, `::1`,
- * and the request's own hostname. That extra hostname is taken from the
- * `Host` header only — never from `x-forwarded-host` — and must match
- * siteverify's hostname exactly. Vercel sets `VERCEL_ENV=production` on
- * production deployments, so this branch does not run there.
+ * Preview and development also accept `localhost`, `127.0.0.1`, `::1`, and
+ * the request's own hostname. That extra hostname is taken from the `Host`
+ * header only — never from `x-forwarded-host` — and must match siteverify's
+ * hostname exactly.
  */
 export type RecaptchaHostnamePolicy = {
   vercelEnv: string | undefined;
@@ -87,11 +111,12 @@ export type RequestSourceInput = {
 };
 
 /**
- * Production origin rule. Outside production the check is skipped so preview
- * and local dev can post. In production, a present `Origin` must be
- * `https://riov.app` or `https://www.riov.app`. When `Origin` is absent and
- * `Referer` is present, the referer's origin must be one of those two.
- * Missing both headers is allowed; reCAPTCHA hostname still has to match.
+ * Origin rule. Non-production is only `VERCEL_ENV` exactly `"preview"` or
+ * `"development"`. A missing or any other value is production: a present
+ * `Origin` must be `https://riov.app` or `https://www.riov.app`. When
+ * `Origin` is absent and `Referer` is present, the referer's origin must be
+ * one of those two. Missing both headers is allowed; reCAPTCHA hostname
+ * still has to match.
  */
 export type RequestSourceDecision = { ok: true } | { ok: false; reason: "origin" | "referer" };
 
@@ -102,14 +127,25 @@ export type ContactRateWindow = {
 };
 
 /**
- * Document written to `contact_rate_limits`. The raw IP is never stored.
- * `expiresAt` is the end of the fixed window. A Firestore TTL policy on this
- * field has to be enabled in the Firebase console; this app only writes it.
+ * Document written to `contact_rate_limits`. The raw IP is never stored, and
+ * neither is an IP hash. The document id is an HMAC of the rate-limit bucket
+ * and the window. `expiresAt` is the end of the fixed window. A Firestore TTL
+ * policy on this field has to be enabled in the Firebase console; this app
+ * only writes the timestamp.
  */
 export type ContactRateLimitRecord = {
-  hashedIp: string;
   count: number;
   expiresAt: Date;
+};
+
+/**
+ * HMAC key for rate-limit document ids.
+ * `missing` is true when `CONTACT_RATE_LIMIT_SALT` is unset or blank.
+ * `key` is still set in that case so limiting continues.
+ */
+export type ContactRateLimitSalt = {
+  key: string;
+  missing: boolean;
 };
 
 export function utf8ByteLength(value: string): number {
@@ -122,14 +158,24 @@ export function isContactBodyTooLarge(byteLength: number): boolean {
 
 export function honeypotFromBody(body: unknown): unknown {
   if (!body || typeof body !== "object" || Array.isArray(body)) return undefined;
-  if (!("website" in body)) return undefined;
-  return (body as { website: unknown }).website;
+  const record = body as Record<string, unknown>;
+  if (!(CONTACT_HONEYPOT_FIELD in record)) return undefined;
+  return record[CONTACT_HONEYPOT_FIELD];
 }
 
 /** A filled honeypot is discarded. Blank or absent is a normal submission. */
-export function isHoneypotFilled(website: unknown): boolean {
-  if (typeof website === "string") return website.trim().length > 0;
-  return website != null;
+export function isHoneypotFilled(value: unknown): boolean {
+  if (typeof value === "string") return value.trim().length > 0;
+  return value != null;
+}
+
+let honeypotTripCount = 0;
+
+/** One counter event per filled honeypot. The submitted value is not logged. */
+export function noteHoneypotTrip(): number {
+  honeypotTripCount += 1;
+  console.warn("Contact API: honeypot_tripped", { count: honeypotTripCount });
+  return honeypotTripCount;
 }
 
 export function isValidContactEmail(email: string): boolean {
@@ -162,7 +208,12 @@ export function escapeHtml(value: string): string {
 }
 
 export function contactEmailSubject(name: string): string {
-  const singleLine = name.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/ {2,}/g, " ").trim();
+  const singleLine = name
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(SUBJECT_LINE_SEPARATORS, " ")
+    .replace(SUBJECT_BIDI_CONTROLS, "")
+    .replace(/ {2,}/g, " ")
+    .trim();
   const capped = singleLine.slice(0, CONTACT_SUBJECT_NAME_MAX);
   return `New Contact Request from ${capped || "someone"}`;
 }
@@ -225,11 +276,16 @@ function normalizeHostname(hostname: string): string {
   return trimmed.endsWith(".") ? trimmed.slice(0, -1) : trimmed;
 }
 
+/** Preview and local dev only. Missing or any other `VERCEL_ENV` is production. */
+export function isNonProductionVercelEnv(vercelEnv: string | undefined): boolean {
+  return vercelEnv === "preview" || vercelEnv === "development";
+}
+
 export function isAllowedRecaptchaHostname(hostname: string, policy: RecaptchaHostnamePolicy): boolean {
   const normalized = normalizeHostname(hostname);
   if (!normalized || /[\s/\\]/.test(normalized)) return false;
   if (PRODUCTION_HOSTS.has(normalized)) return true;
-  if (policy.vercelEnv === "production") return false;
+  if (!isNonProductionVercelEnv(policy.vercelEnv)) return false;
   if (LOCAL_HOSTS.has(normalized)) return true;
   const requestHost = policy.requestHostname ? normalizeHostname(policy.requestHostname) : "";
   return requestHost.length > 0 && normalized === requestHost;
@@ -262,7 +318,7 @@ function isProductionSiteOrigin(value: string): boolean {
 }
 
 export function assessRequestSource(input: RequestSourceInput): RequestSourceDecision {
-  if (input.vercelEnv !== "production") return { ok: true };
+  if (isNonProductionVercelEnv(input.vercelEnv)) return { ok: true };
   if (input.origin) {
     return isProductionSiteOrigin(input.origin) ? { ok: true } : { ok: false, reason: "origin" };
   }
@@ -272,27 +328,156 @@ export function assessRequestSource(input: RequestSourceInput): RequestSourceDec
   return { ok: true };
 }
 
+function firstForwardedAddress(value: string | null): string | null {
+  if (!value) return null;
+  const first = value.split(",")[0]?.trim() ?? "";
+  return first.length > 0 ? first : null;
+}
+
 export function clientIpFromHeaders(headers: { get(name: string): string | null }): string {
-  const forwarded = headers.get("x-forwarded-for");
-  if (forwarded) {
-    const first = forwarded.split(",")[0]?.trim() ?? "";
-    if (first) return first;
-  }
-  const realIp = headers.get("x-real-ip");
-  if (realIp) {
-    const first = realIp.split(",")[0]?.trim() ?? "";
-    if (first) return first;
-  }
-  return "unknown";
+  return (
+    firstForwardedAddress(headers.get("x-forwarded-for")) ??
+    firstForwardedAddress(headers.get("x-real-ip")) ??
+    firstForwardedAddress(headers.get("x-vercel-forwarded-for")) ??
+    "unknown"
+  );
 }
 
-export function hashContactIp(ip: string): string {
-  return createHash("sha256").update(ip, "utf8").digest("hex");
+function parseIpv4Octets(value: string): [number, number, number, number] | null {
+  const parts = value.split(".");
+  if (parts.length !== 4) return null;
+  const octets: [number, number, number, number] = [0, 0, 0, 0];
+  for (let index = 0; index < 4; index += 1) {
+    const part = parts[index];
+    if (!part || !/^\d{1,3}$/.test(part)) return null;
+    const octet = Number(part);
+    if (octet > 255) return null;
+    octets[index] = octet;
+  }
+  return octets;
 }
 
-/** SHA-256 of the IP plus the window. The raw IP is not the document id. */
-export function contactRateLimitDocId(ip: string, windowId: string): string {
-  return createHash("sha256").update(`${ip}\n${windowId}`, "utf8").digest("hex");
+function formatIpv4(octets: readonly [number, number, number, number]): string {
+  return `${octets[0]}.${octets[1]}.${octets[2]}.${octets[3]}`;
+}
+
+function parseHextets(side: string): number[] | null {
+  if (side === "") return [];
+  const parts = side.split(":");
+  const groups: number[] = [];
+  for (const part of parts) {
+    if (!/^[0-9a-fA-F]{1,4}$/.test(part)) return null;
+    groups.push(Number.parseInt(part, 16));
+  }
+  return groups;
+}
+
+/** Eight 16-bit groups, or null when `address` is not an IPv6 address. */
+function parseIpv6Hextets(address: string): number[] | null {
+  let text = address;
+  if (!text.includes(":")) return null;
+
+  const lastColon = text.lastIndexOf(":");
+  const tail = text.slice(lastColon + 1);
+  if (tail.includes(".")) {
+    const v4 = parseIpv4Octets(tail);
+    if (!v4) return null;
+    const high = ((v4[0] << 8) | v4[1]).toString(16);
+    const low = ((v4[2] << 8) | v4[3]).toString(16);
+    text = `${text.slice(0, lastColon + 1)}${high}:${low}`;
+  }
+
+  const halves = text.split("::");
+  if (halves.length > 2) return null;
+  const left = parseHextets(halves[0] ?? "");
+  if (!left) return null;
+  const right = halves.length === 2 ? parseHextets(halves[1] ?? "") : [];
+  if (!right) return null;
+  const written = left.length + right.length;
+  if (halves.length === 1) {
+    if (written !== 8) return null;
+    return left;
+  }
+  if (written > 8) return null;
+  return [...left, ...new Array<number>(8 - written).fill(0), ...right];
+}
+
+function isIpv4Mapped(hextets: readonly number[]): boolean {
+  return (
+    hextets[0] === 0 &&
+    hextets[1] === 0 &&
+    hextets[2] === 0 &&
+    hextets[3] === 0 &&
+    hextets[4] === 0 &&
+    hextets[5] === 0xffff
+  );
+}
+
+function formatIpv6Prefix64(hextets: readonly number[]): string {
+  const groups = [hextets[0], hextets[1], hextets[2], hextets[3]].map((part) => (part ?? 0).toString(16));
+  return `${groups.join(":")}::`;
+}
+
+/**
+ * Rate-limit identity. IPv4 stays the address. IPv4-mapped IPv6
+ * (`::ffff:a.b.c.d`) uses the embedded IPv4. Other IPv6 addresses use the
+ * /64 prefix so a rotating interface id stays in one bucket. Unparseable
+ * values keep their own bucket instead of sharing `unknown`.
+ */
+export function rateLimitIpBucket(ip: string): string {
+  let trimmed = ip.trim();
+  if (!trimmed || trimmed.toLowerCase() === "unknown") return "unknown";
+  if (trimmed.startsWith("[") && trimmed.endsWith("]")) trimmed = trimmed.slice(1, -1);
+  const zone = trimmed.indexOf("%");
+  if (zone >= 0) trimmed = trimmed.slice(0, zone);
+
+  const v4 = parseIpv4Octets(trimmed);
+  if (v4) return formatIpv4(v4);
+
+  const hextets = parseIpv6Hextets(trimmed);
+  if (!hextets || hextets.length !== 8) return trimmed.toLowerCase();
+  if (isIpv4Mapped(hextets)) {
+    const high = hextets[6] ?? 0;
+    const low = hextets[7] ?? 0;
+    return formatIpv4([(high >> 8) & 0xff, high & 0xff, (low >> 8) & 0xff, low & 0xff]);
+  }
+  return formatIpv6Prefix64(hextets);
+}
+
+function hmacSha256Hex(key: string, value: string): string {
+  return createHmac("sha256", key).update(value, "utf8").digest("hex");
+}
+
+/** HMAC-SHA256 of the rate-limit bucket. The key is the server salt. */
+export function hashContactIp(ip: string, key: string): string {
+  return hmacSha256Hex(key, rateLimitIpBucket(ip));
+}
+
+/** HMAC-SHA256 of the bucket plus the window. The raw IP is not the document id. */
+export function contactRateLimitDocId(ip: string, windowId: string, key: string): string {
+  return hmacSha256Hex(key, `${rateLimitIpBucket(ip)}\n${windowId}`);
+}
+
+let missingSaltWarned = false;
+
+export function contactRateLimitSalt(source: NodeJS.ProcessEnv = process.env): ContactRateLimitSalt {
+  const raw = source.CONTACT_RATE_LIMIT_SALT;
+  const salt = typeof raw === "string" ? raw.trim() : "";
+  if (salt) return { key: salt, missing: false };
+  return { key: CONTACT_RATE_LIMIT_FALLBACK_KEY, missing: true };
+}
+
+/**
+ * HMAC key for this process. When the env var is missing, logs one warning
+ * that does not include an IP, and returns the fallback key so limiting still runs.
+ */
+export function contactRateLimitKey(source: NodeJS.ProcessEnv = process.env): string {
+  const salt = contactRateLimitSalt(source);
+  if (salt.missing && !missingSaltWarned) {
+    missingSaltWarned = true;
+    console.warn(MISSING_SALT_WARNING);
+  }
+  return salt.key;
 }
 
 /** Fixed windows: 5 per 10 minutes and 20 per 24 hours, aligned to the Unix epoch. */

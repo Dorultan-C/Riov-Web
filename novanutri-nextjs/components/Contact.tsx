@@ -8,6 +8,9 @@ import { privacyPath } from "@/lib/i18n/locales";
 
 type ExecuteRecaptcha = (action: string) => Promise<string>;
 
+/** Must match CONTACT_HONEYPOT_FIELD in lib/contactSecurity.ts. Not an autofill token. */
+const HONEYPOT_FIELD = "riov_leave_blank";
+
 function RecaptchaBridge({ onReady }: { onReady: (execute: ExecuteRecaptcha | null) => void }) {
   const { executeRecaptcha } = useGoogleReCaptcha();
 
@@ -61,15 +64,15 @@ export default function Contact() {
       }
 
       // Read before the first await. React clears currentTarget once the handler yields.
-      const websiteField = new FormData(e.currentTarget).get("website");
-      const website = typeof websiteField === "string" ? websiteField : "";
+      const honeypotField = new FormData(e.currentTarget).get(HONEYPOT_FIELD);
+      const honeypot = typeof honeypotField === "string" ? honeypotField : "";
 
       const token = await executeRecaptcha("contact_submit");
 
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message, token, website }),
+        body: JSON.stringify({ name, email, message, token, [HONEYPOT_FIELD]: honeypot }),
       });
 
       if (!response.ok) {
@@ -110,11 +113,11 @@ export default function Contact() {
           <form className="relative flex flex-col gap-6 text-start" onSubmit={handleContactSubmit}>
             {/* Honeypot: people leave this empty. Clipped, not display:none, so bots still fill it. */}
             <div aria-hidden="true" className="absolute m-[-1px] h-px w-px overflow-hidden whitespace-nowrap border-0 p-0 [clip:rect(0,0,0,0)]">
-              <label htmlFor="website">Website</label>
+              <label htmlFor={HONEYPOT_FIELD}>Leave blank</label>
               <input
                 type="text"
-                id="website"
-                name="website"
+                id={HONEYPOT_FIELD}
+                name={HONEYPOT_FIELD}
                 dir="auto"
                 tabIndex={-1}
                 autoComplete="off"

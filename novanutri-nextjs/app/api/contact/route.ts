@@ -4,6 +4,7 @@ import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { Resend } from "resend";
 import {
   CONTACT_RATE_LIMIT_COLLECTION,
+  HONEYPOT_RESPONSE_DELAY_MS,
   RECAPTCHA_SITEVERIFY_URL,
   type ContactRateLimitRecord,
   type RecaptchaSiteverifyPayload,
@@ -14,13 +15,14 @@ import {
   contactNotificationHtml,
   contactNotificationText,
   contactRateLimitDocId,
+  contactRateLimitKey,
   contactRateWindows,
   contactReplyTo,
-  hashContactIp,
   honeypotFromBody,
   hostnameFromHostHeader,
   isContactBodyTooLarge,
   isHoneypotFilled,
+  noteHoneypotTrip,
   recaptchaSiteverifyFormBody,
   utf8ByteLength,
   validateContactSubmission,
@@ -37,11 +39,11 @@ const UNAVAILABLE = {
 const SPAM = { error: "Spam detected" };
 
 async function consumeContactRateLimit(ip: string, nowMs: number): Promise<"ok" | "limited"> {
+  const key = contactRateLimitKey();
   const db = getAdminDb();
   const windows = contactRateWindows(nowMs);
-  const hashedIp = hashContactIp(ip);
   const refs = windows.map((window) =>
-    db.collection(CONTACT_RATE_LIMIT_COLLECTION).doc(contactRateLimitDocId(ip, window.windowId)),
+    db.collection(CONTACT_RATE_LIMIT_COLLECTION).doc(contactRateLimitDocId(ip, window.windowId, key)),
   );
 
   return db.runTransaction(async (transaction) => {
@@ -60,12 +62,10 @@ async function consumeContactRateLimit(ip: string, nowMs: number): Promise<"ok" 
 
     windows.forEach((window, index) => {
       const record: ContactRateLimitRecord = {
-        hashedIp,
         count: counts[index] + 1,
         expiresAt: new Date(window.expiresAtMs),
       };
       transaction.set(refs[index], {
-        hashedIp: record.hashedIp,
         count: record.count,
         expiresAt: Timestamp.fromDate(record.expiresAt),
       });
@@ -82,15 +82,25 @@ async function readSiteverify(secret: string, token: string, remoteIp: string | 
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: recaptchaSiteverifyFormBody({ secret, response: token, remoteIp }),
+      signal: AbortSignal.timeout(5000),
     });
     if (!response.ok) return { ok: false, reason: `siteverify HTTP ${response.status}` };
     const payload: unknown = await response.json();
     if (!payload || typeof payload !== "object") return { ok: false, reason: "siteverify returned a non-object" };
     return { ok: true, payload };
   } catch (error) {
+    // Timeout and network failures fail closed. The caller responds 403.
     console.error("Contact API: siteverify request failed", error);
     return { ok: false, reason: "siteverify fetch failed" };
   }
+}
+
+async function honeypotSuccessResponse(): Promise<NextResponse> {
+  noteHoneypotTrip();
+  await new Promise<void>((resolve) => {
+    setTimeout(resolve, HONEYPOT_RESPONSE_DELAY_MS);
+  });
+  return NextResponse.json({ success: true }, { status: 200 });
 }
 
 export async function POST(req: Request) {
@@ -117,9 +127,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Invalid request" }, { status: 400 });
   }
 
-  // Filled honeypot: pretend the form was accepted and skip every side effect.
+  // Filled honeypot: same 200 as a real send, after a similar wait.
+  // No Firestore write, siteverify call, or email.
   if (isHoneypotFilled(honeypotFromBody(parsed))) {
-    return NextResponse.json({ success: true }, { status: 200 });
+    return honeypotSuccessResponse();
   }
 
   const validated = validateContactSubmission(parsed);
@@ -137,24 +148,8 @@ export async function POST(req: Request) {
     return NextResponse.json(SPAM, { status: 403 });
   }
 
-  if (!hasAdminCredentials()) {
-    console.error("Contact API: Firebase Admin credentials are not configured");
-    return NextResponse.json(UNAVAILABLE, { status: 503 });
-  }
-
   const { name, email, message, token } = validated.submission;
   const ip = clientIpFromHeaders(req.headers);
-
-  try {
-    const limit = await consumeContactRateLimit(ip, Date.now());
-    if (limit === "limited") {
-      console.error("Contact API: rate limit exceeded", { hashedIp: hashContactIp(ip) });
-      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
-    }
-  } catch (error) {
-    console.error("Contact API: rate limit check failed", error);
-    return NextResponse.json(UNAVAILABLE, { status: 503 });
-  }
 
   const secret = process.env.RECAPTCHA_SECRET_KEY;
   if (!secret) {
@@ -178,6 +173,22 @@ export async function POST(req: Request) {
     return NextResponse.json(SPAM, { status: 403 });
   }
 
+  if (!hasAdminCredentials()) {
+    console.error("Contact API: Firebase Admin credentials are not configured");
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
+  try {
+    const limit = await consumeContactRateLimit(ip, Date.now());
+    if (limit === "limited") {
+      console.error("Contact API: rate limit exceeded");
+      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+    }
+  } catch (error) {
+    console.error("Contact API: rate limit check failed", error);
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
   try {
     await getAdminDb().collection("contact_messages").add({
       name,
@@ -198,7 +209,10 @@ export async function POST(req: Request) {
       ...(replyTo ? { replyTo } : {}),
     });
     if (sent.error) {
-      console.error("Contact API: notification email failed", sent.error);
+      console.error(
+        "ALERT Contact API: Resend send failed. The contact notification email was not sent.",
+        sent.error,
+      );
     }
 
     return NextResponse.json({ success: true }, { status: 200 });

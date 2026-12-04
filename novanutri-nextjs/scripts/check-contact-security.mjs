@@ -1,13 +1,18 @@
 /**
  * Pure-function checks for the contact API. The repo has no test runner.
- * Run from novanutri-nextjs: node scripts/check-contact-security.mjs
+ * Run from novanutri-nextjs: npm run check:contact-security
  */
+import { createHash, createHmac } from "node:crypto";
+import { readFileSync } from "node:fs";
 import {
   CONTACT_EMAIL_MAX,
+  CONTACT_HONEYPOT_FIELD,
   CONTACT_MESSAGE_MAX,
   CONTACT_NAME_MAX,
   CONTACT_RATE_DAY_MAX,
+  CONTACT_RATE_LIMIT_FALLBACK_KEY,
   CONTACT_RATE_SHORT_MAX,
+  HONEYPOT_RESPONSE_DELAY_MS,
   MAX_CONTACT_BODY_BYTES,
   RECAPTCHA_MIN_SCORE,
   RECAPTCHA_SITEVERIFY_URL,
@@ -17,13 +22,18 @@ import {
   contactEmailSubject,
   contactNotificationHtml,
   contactRateLimitDocId,
+  contactRateLimitKey,
   contactRateWindows,
   contactReplyTo,
   escapeHtml,
   hashContactIp,
+  honeypotFromBody,
   hostnameFromHostHeader,
   isContactBodyTooLarge,
   isHoneypotFilled,
+  isNonProductionVercelEnv,
+  noteHoneypotTrip,
+  rateLimitIpBucket,
   recaptchaSiteverifyFormBody,
   validateContactSubmission,
 } from "../lib/contactSecurity.ts";
@@ -117,11 +127,40 @@ check(
   ).reason === "hostname",
 );
 check(
-  "localhost is accepted when VERCEL_ENV is unset",
+  "localhost is rejected when VERCEL_ENV is unset",
   assessRecaptcha(
     { success: true, score: 0.91, action: "contact_submit", hostname: "localhost" },
     { vercelEnv: undefined, requestHostname: "localhost" },
+  ).reason === "hostname",
+);
+check(
+  "riov.app is accepted when VERCEL_ENV is unset",
+  assessRecaptcha(
+    { success: true, score: 0.91, action: "contact_submit", hostname: "riov.app" },
+    { vercelEnv: undefined, requestHostname: "localhost" },
   ).ok === true,
+);
+check(
+  "empty VERCEL_ENV is treated as production",
+  assessRecaptcha(
+    { success: true, score: 0.9, action: "contact_submit", hostname: "localhost" },
+    { vercelEnv: "", requestHostname: "localhost" },
+  ).reason === "hostname",
+);
+check(
+  "an unexpected VERCEL_ENV is treated as production",
+  assessRecaptcha(
+    { success: true, score: 0.9, action: "contact_submit", hostname: "riov-web-git-abc.vercel.app" },
+    { vercelEnv: "staging", requestHostname: "riov-web-git-abc.vercel.app" },
+  ).reason === "hostname",
+);
+check(
+  "only preview and development are non-production",
+  isNonProductionVercelEnv("preview") === true &&
+    isNonProductionVercelEnv("development") === true &&
+    isNonProductionVercelEnv(undefined) === false &&
+    isNonProductionVercelEnv("production") === false &&
+    isNonProductionVercelEnv("staging") === false,
 );
 check(
   "127.0.0.1 is accepted in development",
@@ -181,6 +220,21 @@ check(
   contactEmailSubject("A".repeat(200)).endsWith("A".repeat(80)) &&
     !contactEmailSubject("A".repeat(200)).includes("A".repeat(81)),
 );
+check(
+  "subject turns unicode line separators into spaces",
+  contactEmailSubject("Ada\u2028Lovelace") === "New Contact Request from Ada Lovelace" &&
+    contactEmailSubject("Ada\u2029Lovelace") === "New Contact Request from Ada Lovelace",
+);
+const bidiSubject = contactEmailSubject("Ada\u202E\u2066Love\u200Flace");
+check(
+  "subject strips bidi controls",
+  bidiSubject === "New Contact Request from AdaLovelace" &&
+    !/[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069\u2028\u2029]/.test(bidiSubject),
+);
+check(
+  "subject falls back when the name is only bidi",
+  contactEmailSubject("\u202E\u202D\u200F\u061C") === "New Contact Request from someone",
+);
 
 check("replyTo set for a valid email", contactReplyTo("ada@example.com") === "ada@example.com");
 check("replyTo omitted for an invalid email", contactReplyTo("not-an-email") === undefined);
@@ -209,6 +263,17 @@ check("limits match the review", CONTACT_NAME_MAX === 100 && CONTACT_EMAIL_MAX =
 check("empty honeypot is not filled", isHoneypotFilled("") === false && isHoneypotFilled("   ") === false);
 check("absent honeypot is not filled", isHoneypotFilled(undefined) === false && isHoneypotFilled(null) === false);
 check("text honeypot is filled", isHoneypotFilled("https://spam.example") === true);
+check("honeypot field is not an autofill name", CONTACT_HONEYPOT_FIELD === "riov_leave_blank");
+check(
+  "honeypot reads the renamed field and ignores website",
+  isHoneypotFilled(honeypotFromBody({ [CONTACT_HONEYPOT_FIELD]: "https://spam.example" })) === true &&
+    isHoneypotFilled(honeypotFromBody({ website: "https://spam.example" })) === false &&
+    isHoneypotFilled(honeypotFromBody({ [CONTACT_HONEYPOT_FIELD]: "   " })) === false,
+);
+check(
+  "honeypot delay matches a real send",
+  HONEYPOT_RESPONSE_DELAY_MS >= 500 && HONEYPOT_RESPONSE_DELAY_MS <= 2000,
+);
 
 check("20 KB is allowed", isContactBodyTooLarge(MAX_CONTACT_BODY_BYTES) === false && MAX_CONTACT_BODY_BYTES === 20 * 1024);
 check("over 20 KB is rejected", isContactBodyTooLarge(MAX_CONTACT_BODY_BYTES + 1) === true);
@@ -243,6 +308,16 @@ check(
   "preview does not enforce the production origin",
   assessRequestSource({ vercelEnv: "preview", origin: "https://riov-web-git-abc.vercel.app", referer: null }).ok === true,
 );
+check(
+  "development does not enforce the production origin",
+  assessRequestSource({ vercelEnv: "development", origin: "https://evil.example", referer: null }).ok === true,
+);
+check(
+  "missing VERCEL_ENV enforces the production origin",
+  assessRequestSource({ vercelEnv: undefined, origin: "https://evil.example", referer: null }).reason === "origin" &&
+    assessRequestSource({ vercelEnv: undefined, origin: "https://www.riov.app", referer: null }).ok === true &&
+    assessRequestSource({ vercelEnv: "", origin: "https://evil.example", referer: null }).reason === "origin",
+);
 
 const headers = {
   get(name) {
@@ -262,6 +337,35 @@ check(
     },
   }) === "198.51.100.9",
 );
+check(
+  "client ip falls back to x-vercel-forwarded-for before unknown",
+  clientIpFromHeaders({
+    get(name) {
+      return name === "x-vercel-forwarded-for" ? "2001:db8::5, 10.0.0.1" : null;
+    },
+  }) === "2001:db8::5",
+);
+check(
+  "x-real-ip wins over x-vercel-forwarded-for",
+  clientIpFromHeaders({
+    get(name) {
+      if (name === "x-real-ip") return "198.51.100.9";
+      if (name === "x-vercel-forwarded-for") return "203.0.113.8";
+      return null;
+    },
+  }) === "198.51.100.9",
+);
+check(
+  "a blank forwarded list does not block the vercel fallback",
+  clientIpFromHeaders({
+    get(name) {
+      if (name === "x-forwarded-for") return "  , 10.0.0.1";
+      if (name === "x-vercel-forwarded-for") return "203.0.113.9";
+      return null;
+    },
+  }) === "203.0.113.9",
+);
+check("missing ip headers stay unknown", clientIpFromHeaders({ get() { return null; } }) === "unknown");
 check("host header drops the port", hostnameFromHostHeader("localhost:3000") === "localhost");
 check(
   "host header ignores a forwarded-host list",
@@ -269,18 +373,124 @@ check(
 );
 
 const ip = "203.0.113.5";
+const key = "test-salt-value";
 const windows = contactRateWindows(1_700_000_000_000);
 check("short window allows 5", windows[0].max === CONTACT_RATE_SHORT_MAX && CONTACT_RATE_SHORT_MAX === 5);
 check("day window allows 20", windows[1].max === CONTACT_RATE_DAY_MAX && CONTACT_RATE_DAY_MAX === 20);
-const shortId = contactRateLimitDocId(ip, windows[0].windowId);
-const dayId = contactRateLimitDocId(ip, windows[1].windowId);
-const hashed = hashContactIp(ip);
-check("rate-limit ids are sha256 hex and differ by window", /^[a-f0-9]{64}$/.test(shortId) && shortId !== dayId);
-check("stored hash is not the raw ip and is not the doc id", hashed !== ip && hashed !== shortId && !shortId.includes("."));
+check(
+  "windows carry expiresAt",
+  windows[0].expiresAtMs > 1_700_000_000_000 && windows[1].expiresAtMs > windows[0].expiresAtMs,
+);
+const shortId = contactRateLimitDocId(ip, windows[0].windowId, key);
+const dayId = contactRateLimitDocId(ip, windows[1].windowId, key);
+const hashed = hashContactIp(ip, key);
+const plainSha = createHash("sha256").update(ip, "utf8").digest("hex");
+const expectedHmac = createHmac("sha256", key).update(ip, "utf8").digest("hex");
+const expectedDoc = createHmac("sha256", key).update(`${ip}\n${windows[0].windowId}`, "utf8").digest("hex");
+check("ip hash is hmac-sha256 and not plain sha256", hashed === expectedHmac && hashed !== plainSha);
+check("doc id is hmac of the bucket and window", shortId === expectedDoc && /^[a-f0-9]{64}$/.test(shortId));
+check("doc ids differ by window and are not the raw ip", shortId !== dayId && hashed !== ip && shortId !== hashed && !shortId.includes("."));
+check(
+  "a different salt changes the doc id",
+  contactRateLimitDocId(ip, windows[0].windowId, "other-salt") !== shortId,
+);
 check(
   "adjacent 10-minute windows use different ids",
-  contactRateLimitDocId(ip, contactRateWindows(599_999)[0].windowId) !==
-    contactRateLimitDocId(ip, contactRateWindows(600_000)[0].windowId),
+  contactRateLimitDocId(ip, contactRateWindows(599_999)[0].windowId, key) !==
+    contactRateLimitDocId(ip, contactRateWindows(600_000)[0].windowId, key),
+);
+check(
+  "ipv6 /64 shares a bucket",
+  rateLimitIpBucket("2001:db8:85a3:0:0:8a2e:370:7334") === "2001:db8:85a3:0::" &&
+    rateLimitIpBucket("2001:0DB8:85a3:0000:ffff:ffff:ffff:ffff") === "2001:db8:85a3:0::" &&
+    hashContactIp("2001:db8:85a3::1", key) === hashContactIp("2001:db8:85a3:0:ffff::2", key),
+);
+check(
+  "adjacent ipv6 /64 is a different bucket",
+  rateLimitIpBucket("2001:db8:85a3:1::1") === "2001:db8:85a3:1::" &&
+    contactRateLimitDocId("2001:db8:85a3:1::1", "10m:1", key) !==
+      contactRateLimitDocId("2001:db8:85a3::1", "10m:1", key),
+);
+check(
+  "ipv4-mapped ipv6 uses the ipv4 bucket",
+  rateLimitIpBucket("::ffff:203.0.113.5") === "203.0.113.5" &&
+    rateLimitIpBucket("::FFFF:cb00:7105") === "203.0.113.5" &&
+    contactRateLimitDocId("::ffff:203.0.113.5", "10m:1", key) === contactRateLimitDocId("203.0.113.5", "10m:1", key),
+);
+check(
+  "ipv4 leading zeros share a bucket and neighbors do not",
+  rateLimitIpBucket("203.0.113.005") === "203.0.113.5" &&
+    contactRateLimitDocId("203.0.113.5", "10m:1", key) !== contactRateLimitDocId("203.0.113.6", "10m:1", key),
+);
+check(
+  "link-local zone id does not escape the /64",
+  rateLimitIpBucket("fe80::1%eth0") === "fe80:0:0:0::" &&
+    rateLimitIpBucket("[fe80::abcd%eth0]") === "fe80:0:0:0::",
+);
+check("unparseable ip is not the unknown bucket", rateLimitIpBucket("not-an-ip") === "not-an-ip");
+check("blank ip is the unknown bucket", rateLimitIpBucket("  ") === "unknown" && rateLimitIpBucket("Unknown") === "unknown");
+
+const saltWarnings = [];
+const originalWarn = console.warn;
+try {
+  console.warn = (message) => {
+    saltWarnings.push(String(message));
+  };
+  const missingA = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: undefined });
+  const missingB = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: "   " });
+  const present = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: "  real-salt  " });
+  check(
+    "missing salt still returns a key",
+    missingA === CONTACT_RATE_LIMIT_FALLBACK_KEY && missingB === missingA && missingA.length > 0,
+  );
+  check("missing salt logs one warning", saltWarnings.length === 1 && saltWarnings[0].includes("CONTACT_RATE_LIMIT_SALT"));
+  check(
+    "salt warning does not include an ip",
+    saltWarnings[0] && !/\b(?:\d{1,3}\.){3}\d{1,3}\b/.test(saltWarnings[0]) && !saltWarnings[0].includes("::"),
+  );
+  check("configured salt is trimmed and does not warn again", present === "real-salt" && saltWarnings.length === 1);
+} finally {
+  console.warn = originalWarn;
+}
+
+const honeypotLogs = [];
+const warnBeforeHoneypot = console.warn;
+try {
+  console.warn = (message, extra) => {
+    honeypotLogs.push(`${message} ${JSON.stringify(extra)}`);
+  };
+  const firstTrip = noteHoneypotTrip();
+  const secondTrip = noteHoneypotTrip();
+  check("honeypot trip logs a counter", firstTrip === 1 && secondTrip === 2 && honeypotLogs.length === 2);
+  check(
+    "honeypot log does not include the submitted value",
+    honeypotLogs.every((line) => line.includes("honeypot_tripped") && !line.includes("spam.example")),
+  );
+} finally {
+  console.warn = warnBeforeHoneypot;
+}
+
+const contactUi = readFileSync(new URL("../components/Contact.tsx", import.meta.url), "utf8");
+const routeSource = readFileSync(new URL("../app/api/contact/route.ts", import.meta.url), "utf8");
+const securitySource = readFileSync(new URL("../lib/contactSecurity.ts", import.meta.url), "utf8");
+const postSource = routeSource.slice(routeSource.indexOf("export async function POST"));
+check(
+  "form uses the honeypot field with autocomplete off",
+  contactUi.includes(`"${CONTACT_HONEYPOT_FIELD}"`) && contactUi.includes('autoComplete="off"'),
+);
+check("form no longer posts a website honeypot", !contactUi.includes('"website"') && !contactUi.includes("name=\"website\""));
+check("stored rate-limit record has no hashedIp", !securitySource.includes("hashedIp") && !routeSource.includes("hashedIp"));
+check("route still writes expiresAt", routeSource.includes("expiresAt: Timestamp.fromDate"));
+check("siteverify fetch times out", routeSource.includes("AbortSignal.timeout(5000)"));
+check(
+  "captcha runs before the rate-limit transaction",
+  postSource.indexOf("readSiteverify(") !== -1 && postSource.indexOf("readSiteverify(") < postSource.indexOf("consumeContactRateLimit("),
+);
+check(
+  "resend failure logs an alert and still returns success",
+  routeSource.includes(
+    "ALERT Contact API: Resend send failed. The contact notification email was not sent.",
+  ) && routeSource.includes("return NextResponse.json({ success: true }, { status: 200 })"),
 );
 
 if (failed > 0) {

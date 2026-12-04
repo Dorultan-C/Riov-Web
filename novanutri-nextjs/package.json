@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build && node scripts/check-css.mjs",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:contact-security": "node scripts/check-contact-security.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
