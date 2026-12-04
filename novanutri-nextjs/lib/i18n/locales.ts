@@ -1,28 +1,28 @@
 /**
- * Marketing-site languages. Sixteen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese.
- * Privacy covers every site language except Portuguese, Russian and Chinese. Terms cover every site language except
- * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese: those use the English terms. The Riov app
- * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian or Chinese.
- * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά, Русский and 简体中文 last.
+ * Marketing-site languages. Seventeen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic.
+ * Privacy covers every site language except Portuguese, Russian, Chinese and Arabic. Terms cover every site language except
+ * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic: those use the English terms. The Riov app
+ * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese or Arabic.
+ * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά, Русский, 简体中文 and العربية last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "ru", "zh"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "ru", "zh", "ar"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages with both a Privacy Policy and a Terms page. Do not add privacy-only locales, Russian or Chinese here. */
+/** Languages with both a Privacy Policy and a Terms page. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
 /**
  * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
- * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian and Chinese are not included.
+ * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian, Chinese and Arabic are not included.
  */
 export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
 
 export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese have a site only. */
+/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -55,7 +55,7 @@ export type SiteLocale = {
   name: string;
   /** Accessible label for the switcher, same string as the legal pages. */
   switcherLabel: string;
-  /** Absent means left to right. No locale sets this yet. */
+  /** Absent means left to right. Arabic sets "rtl". */
   dir?: TextDir;
 };
 
@@ -76,6 +76,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "el", htmlLang: "el-GR", name: "Ελληνικά", switcherLabel: "Γλώσσα" },
   { code: "ru", htmlLang: "ru", name: "Русский", switcherLabel: "Язык" },
   { code: "zh", htmlLang: "zh-Hans", name: "简体中文", switcherLabel: "语言" },
+  { code: "ar", htmlLang: "ar", name: "العربية", switcherLabel: "اللغة", dir: "rtl" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {
