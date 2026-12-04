@@ -246,7 +246,7 @@ const messages = {
       },
       {
         q: "Welke talen en eenheden ondersteunt Riov?",
-        a: "Deze website is beschikbaar in het Nederlands, Engels, Spaans, Catalaans, Frans, Italiaans, Roemeens, Deens, Duits, Portugees, Pools, Zweeds, Tsjechisch, Grieks en Russisch. De app is beschikbaar in het Engels, Spaans, Catalaans, Frans, Italiaans, Roemeens en Deens, en nog niet in het Duits, het Portugees, het Nederlands, het Pools, het Zweeds, het Tsjechisch, het Grieks of het Russisch. In de app kun je wisselen tussen metrische eenheden en Amerikaanse maateenheden.",
+        a: "Deze website is beschikbaar in het Nederlands, Engels, Spaans, Catalaans, Frans, Italiaans, Roemeens, Deens, Duits, Portugees, Pools, Zweeds, Tsjechisch, Grieks, Russisch en Chinees. De app is beschikbaar in het Engels, Spaans, Catalaans, Frans, Italiaans, Roemeens en Deens, en nog niet in het Duits, het Portugees, het Nederlands, het Pools, het Zweeds, het Tsjechisch, het Grieks, het Russisch of het Chinees. In de app kun je wisselen tussen metrische eenheden en Amerikaanse maateenheden.",
       },
       {
         q: "Wat kost Riov?",
