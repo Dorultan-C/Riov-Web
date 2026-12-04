@@ -174,7 +174,7 @@ const messages = {
       "Sleduj nás kvůli tipům na levné recepty, novinkám v aplikaci a pohledu do zákulisí vývoje.",
     rights: "Všechna práva vyhrazena.",
     terms: "Obchodní podmínky (v angličtině)",
-    privacy: "Zásady ochrany osobních údajů (v angličtině)",
+    privacy: "Zásady ochrany osobních údajů",
     license: "Licence",
   },
   license: {

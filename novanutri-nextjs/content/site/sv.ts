@@ -174,7 +174,7 @@ const messages = {
       "Följ oss för prisvärda receptknep, appnyheter och en titt bakom kulisserna.",
     rights: "Alla rättigheter förbehållna.",
     terms: "Användarvillkor (på engelska)",
-    privacy: "Integritetspolicy (på engelska)",
+    privacy: "Integritetspolicy",
     license: "Licens",
   },
   license: {

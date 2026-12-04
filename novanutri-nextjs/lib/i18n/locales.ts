@@ -1,6 +1,7 @@
 /**
  * Marketing-site languages. Sixteen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese.
- * Privacy and Terms cover every site language except Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese. The Riov app
+ * Privacy covers every site language except Portuguese, Russian and Chinese. Terms cover every site language except
+ * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese: those use the English terms. The Riov app
  * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian or Chinese.
  * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά, Русский and 简体中文 last.
  */
@@ -8,16 +9,28 @@ export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt",
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese use the English documents. */
+/** Languages with both a Privacy Policy and a Terms page. Do not add privacy-only locales, Russian or Chinese here. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
+
+/**
+ * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
+ * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian and Chinese are not included.
+ */
+export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
+
+export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
 /** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
   return (LEGAL_LANGS as readonly string[]).includes(lang);
+}
+
+export function isPrivacyLang(lang: SiteLang): lang is PrivacyLang {
+  return (PRIVACY_LANGS as readonly string[]).includes(lang);
 }
 
 /** Writing direction. Absent on a locale means left to right. */
@@ -36,7 +49,7 @@ const COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 
 export type SiteLocale = {
   code: SiteLang;
-  /** BCP 47 tag used on `<html lang>`. Matches the legal locale files. */
+  /** BCP 47 tag used on `<html lang>`. Matches the privacy locale files. */
   htmlLang: string;
   /** Native name, same string as the legal-page switcher. */
   name: string;
@@ -88,7 +101,7 @@ export function normalizePath(pathname: string): string {
 }
 
 export function privacyPath(lang: SiteLang): string {
-  if (lang === "en" || !isLegalLang(lang)) return "/privacy";
+  if (lang === "en" || !isPrivacyLang(lang)) return "/privacy";
   return `/privacy/${lang}`;
 }
 
@@ -102,6 +115,8 @@ const LEGAL_ROOTS = ["privacy", "terms"] as const;
 /**
  * When the visitor is on a privacy or terms URL, the header selector
  * navigates to that same document in the newly chosen language.
+ * A site language without a privacy page goes to the English policy.
+ * A site language without a terms page stays on the current URL.
  * Returns null on every other page (the copy re-renders in place).
  */
 export function localizedLegalPath(pathname: string, lang: SiteLang): string | null {
@@ -114,8 +129,13 @@ export function localizedLegalPath(pathname: string, lang: SiteLang): string | n
       const segment = path.slice(prefix.length);
       if (!isSiteLang(segment)) return null;
     }
-    // A site language without a legal document stays on the current URL.
-    if (!isLegalLang(lang)) return path;
+    if (root === "privacy") {
+      // No privacy page in this language: the English policy.
+      if (!isPrivacyLang(lang)) return "/privacy";
+    } else if (!isLegalLang(lang)) {
+      // A site language without terms stays on the current URL.
+      return path;
+    }
     return lang === "en" ? `/${root}` : `/${root}/${lang}`;
   }
   return null;
@@ -130,6 +150,8 @@ export function documentLangFromPath(pathname: string): string | null {
     if (!path.startsWith(prefix)) continue;
     const segment = path.slice(prefix.length);
     if (!isSiteLang(segment)) return null;
+    const available = root === "privacy" ? isPrivacyLang(segment) : isLegalLang(segment);
+    if (!available) return null;
     return htmlLangFor(segment);
   }
   return null;

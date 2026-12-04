@@ -174,7 +174,7 @@ const messages = {
       "Obserwuj nas, żeby mieć sprawdzone przepisy w dobrej cenie, nowości o aplikacji i kulisy powstawania Riov.",
     rights: "Wszelkie prawa zastrzeżone.",
     terms: "Regulamin (po angielsku)",
-    privacy: "Polityka prywatności (po angielsku)",
+    privacy: "Polityka prywatności",
     license: "Licencja",
   },
   license: {

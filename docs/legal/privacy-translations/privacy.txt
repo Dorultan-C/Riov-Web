@@ -1,0 +1,1130 @@
+Repo Dorultan-C/Riov-Web, site in novanutri-nextjs/. Start from current main (d702917 or later; it includes German privacy+terms from PRs #19/#21 and the nl/pl/sv/cs/el/pt website locales). Re-check what is on main before you start: if any of the five footers or legal lists already differ from what is described below, adapt and say so in the PR body.
+
+Goal: add the PRIVACY POLICY in Dutch (nl), Polish (pl), Swedish (sv), Czech (cs) and Greek (el). Open ONE DRAFT pull request and DO NOT merge it. Do not deploy, do not change Firebase config, and add NO npm dependencies. Terms and Conditions stay ENGLISH ONLY for these five locales: do not add any terms pages.
+
+Decisions (already made, do not change):
+1. Privacy pages live at /privacy/nl, /privacy/pl, /privacy/sv, /privacy/cs, /privacy/el, built exactly like the existing German page (pipeline: content/privacy/src/<lang>.md -> scripts/build-privacy-content.py -> content/privacy/<lang>.ts + content/privacy/index.ts). English stays at /privacy.
+2. Footer: for these five locales the Privacy link goes to the local page (/privacy/<code>) and the Terms link goes to the English /terms (unchanged). In content/site/{nl,pl,sv,cs,el}.ts change ONLY footer.privacy, removing the "(in English)" suffix; footer.terms KEEPS its suffix. New footer.privacy values (exact):
+   nl "Privacyverklaring" (was "Privacyverklaring (Engels)")
+   pl "Polityka prywatności" (was "Polityka prywatności (po angielsku)")
+   sv "Integritetspolicy" (was "Integritetspolicy (på engelska)")
+   cs "Zásady ochrany osobních údajů" (was "Zásady ochrany osobních údajů (v angličtině)")
+   el "Πολιτική απορρήτου" (was "Πολιτική απορρήτου (στα αγγλικά)")
+   Do NOT touch any other string in those files. In particular do NOT touch contact.privacyNote, contact.privacyLink or contact.captchaConsent (on hold).
+3. IMPORTANT coupling: lib/i18n/locales.ts LEGAL_LANGS (en es ca fr it ro da de) currently drives BOTH privacy and terms: privacyPath(), termsPath(), localizedLegalPath() (used by LanguageMenu), documentLangFromPath(), and lib/seo.ts publicPagePaths() (loops LEGAL_LANGS and adds both /privacy/<lang> and /terms/<lang> to the sitemap). Do NOT simply add the five codes to LEGAL_LANGS: that would send the footer, language selector and sitemap to /terms/nl etc., which 404 (terms-intl has dynamicParams=false). Instead:
+   - keep LEGAL_LANGS / LegalLang / isLegalLang unchanged (full legal: privacy + terms);
+   - add PRIVACY_LANGS = [...LEGAL_LANGS, "nl","pl","sv","cs","el"] with type PrivacyLang and isPrivacyLang();
+   - privacyPath(), the privacy branch of localizedLegalPath() and the privacy side of documentLangFromPath() use isPrivacyLang; termsPath(), the terms branch of localizedLegalPath() and the terms side keep isLegalLang;
+   - in lib/seo.ts publicPagePaths(): loop PRIVACY_LANGS for /privacy/<lang> and LEGAL_LANGS for /terms/<lang> (so the five get privacy sitemap entries but no terms entries);
+   - update the comments in locales.ts (the SITE_LOCALES comment says it matches the legal locale files: make it accurate: htmlLang matches the privacy locale files).
+   Note Contact.tsx calls privacyPath(lang): its privacy link will now point to the local policy for these five (link target only). Mention this in the PR body.
+4. Wire the new locales in: content/privacy/index.ts (generated: edit the script template, then regenerate) exports PRIVACY_LOCALES, TRANSLATED_LANGS and TranslatedLang: add nl pl sv cs el. lib/privacy.ts privacyAlternates(): add hreflang entries for nl, pl, sv, cs, el (same plain-code key style as the existing ones: en es ca fr it ro da de + x-default). The privacy [lang] route and layout need no structural change (generateStaticParams comes from TRANSLATED_LANGS; <html lang> comes from locale.htmlLang). PrivacyPolicyView builds its language switcher from PRIVACY_LOCALES, so the new languages appear there automatically: check it. Do NOT touch content/terms, lib/terms.ts, app/(terms-intl) or scripts/build-terms-content.py.
+5. scripts/build-privacy-content.py: add META and SWITCHER entries from the table below. `pip install markdown` is allowed as a LOCAL dev tool only to run the script; it must not be added to package.json or any lockfile. Run the script for all languages and check that the already existing locales (ca es fr it ro da de) regenerate with NO diff (if they do differ, revert those files and tell me why).
+6. The five markdown files below are FINAL. Copy them byte-for-byte to content/privacy/src/<code>.md (line 1 is the H1, line 3 the meta line; the script drops both and renders title/metaHtml from META). Do not edit, retranslate or "improve" any text. If you find a rendering problem, report it in the PR body instead of changing the text.
+7. All user-facing text stays in locale/content files; no hard-coded strings in components. Declare every TypeScript type change and list them in the PR body: new PRIVACY_LANGS / PrivacyLang / isPrivacyLang; TRANSLATED_LANGS and TranslatedLang widened by nl pl sv cs el; privacyAlternates() return keys; PrivacyLocale instances (htmlLang values).
+
+META / SWITCHER values (exact):
+nl: htmlLang "nl-NL", title "Privacyverklaring", policyTitle "Privacyverklaring van Riov", lastUpdated "Laatst bijgewerkt: 18 november 2026", version "Versie 2.5", languageName "Nederlands", path "nl", SWITCHER "Taal"
+pl: htmlLang "pl-PL", title "Polityka prywatności", policyTitle "Polityka prywatności Riov", lastUpdated "Ostatnia aktualizacja: 18 listopada 2026 r.", version "Wersja 2.5", languageName "Polski", path "pl", SWITCHER "Język"
+sv: htmlLang "sv-SE", title "Integritetspolicy", policyTitle "Riovs integritetspolicy", lastUpdated "Senast uppdaterad: 18 november 2026", version "Version 2.5", languageName "Svenska", path "sv", SWITCHER "Språk"
+cs: htmlLang "cs-CZ", title "Zásady ochrany osobních údajů", policyTitle "Zásady ochrany osobních údajů Riov", lastUpdated "Poslední aktualizace: 18. listopadu 2026", version "Verze 2.5", languageName "Čeština", path "cs", SWITCHER "Jazyk"
+el: htmlLang "el-GR", title "Πολιτική απορρήτου", policyTitle "Πολιτική απορρήτου του Riov", lastUpdated "Τελευταία ενημέρωση: 18 Νοεμβρίου 2026", version "Έκδοση 2.5", languageName "Ελληνικά", path "el", SWITCHER "Γλώσσα"
+
+Checks to run and report in the PR body: npm run typecheck (tsc) and the build. Lint is known broken on main (eslint-config-next under ESLint 9): note it, do not fix it. Then verify in the running site:
+- /privacy/nl, /privacy/pl, /privacy/sv, /privacy/cs, /privacy/el render, with <html lang> nl-NL, pl-PL, sv-SE, cs-CZ, el-GR, the right title, the meta line and the language switcher (it lists all 13 privacy languages incl. English);
+- /terms/nl, /terms/pl, /terms/sv, /terms/cs, /terms/el return 404;
+- with riov_lang=nl (and each other) the footer Privacy link goes to /privacy/<code> and the Terms link goes to English /terms; the footer labels read as in decision 2;
+- the header language selector on /privacy/<code> navigates to the same policy in the chosen language where it exists, and for languages without a policy to English /privacy; on /terms it behaves as before (de, es, ... only);
+- /sitemap.xml contains /privacy/nl|pl|sv|cs|el and does NOT contain /terms/nl|pl|sv|cs|el;
+- /privacy/de and the other existing privacy pages are unchanged; the Greek page renders Greek glyphs (the Greek font fallback is already on main if the fonts PR was merged; if not, note it).
+- headings, tables, bold and links render as in /privacy/de (compare). 
+
+PR: DRAFT, titled "Privacy Policy in Dutch, Polish, Swedish, Czech and Greek (draft)". Body: summary, the TypeScript types changed (decision 7), files changed, the PRIVACY_LANGS reasoning (decision 3), the Contact.tsx link-target side effect, checks run with results. Attach screenshots of /privacy/nl, /privacy/el and the footer in one of the five. End the body with: "Draft. Translations are AI-drafted and self-reviewed only; Counsel/native legal review pending. Terms stay English. Do not merge until Cristian approves."
+
+Files below: each block starts with "===== FILE <path> =====" and ends with "===== END FILE =====". The content between the two marker lines (exclusive) is the exact file content (UTF-8, LF, one trailing newline).
+
+===== FILE novanutri-nextjs/content/privacy/src/nl.md (Dutch) =====
+# Privacyverklaring van Riov
+
+**Laatst bijgewerkt: 18 november 2026** · Versie 2.5
+
+Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
+
+Deze verklaring staat los van onze Algemene voorwaarden (Terms and Conditions, beschikbaar in het Engels). Het aanvaarden van de voorwaarden betekent niet dat u toestemming geeft voor verwerking waarvoor toestemming nodig is. Waar wij uw toestemming nodig hebben, vragen wij daar apart om.
+
+## 1. Wie verantwoordelijk is voor uw gegevens (verwerkingsverantwoordelijke)
+
+De verwerkingsverantwoordelijke is:
+
+- **Cristian Dorultan**, een natuurlijke persoon die handelt onder de handelsnaam “Riov”
+- E-mail: **[info@riov.app](mailto:info@riov.app)**
+
+> Opmerking: Riov is nog geen wettelijk opgerichte onderneming. Wanneer er een onderneming wordt opgericht, wordt dit onderdeel bijgewerkt met de naam, het geregistreerde adres en het fiscaal identificatienummer ervan, en wordt u over de wijziging geïnformeerd (zie sectie 15).
+
+Wij hebben geen functionaris voor gegevensbescherming aangewezen, omdat wij daartoe wettelijk niet verplicht zijn. Stuur verzoeken over privacy naar [info@riov.app](mailto:info@riov.app).
+
+## 2. Wat de Diensten doen
+
+Riov is een app voor maaltijdplanning en boodschappen. De belangrijkste functies zijn:
+
+- **Receptencatalogus:** recepten met geschatte kosten per persoon en in totaal, voedingswaarden, allergenen, keukenbenodigdheden, bereidingstijd en aantal porties, beschikbaar in meerdere talen.
+- **Kookmodus:** stapsgewijze instructies met foto’s en timers.
+- **Wekelijkse maaltijdplanner:** met automatische planning, die op regels binnen de App draait en niet op AI.
+- **Mand (Basket):** een boodschappenlijst die wordt samengesteld uit uw plan.
+- **PDF-export:** exporteer uw plan of boodschappenlijst als PDF, of kopieer ze als tekst.
+- **Voedingsdagboek:** houd calorieën en macro’s bij ten opzichte van een doel.
+- **AI-voedingsscanner:** fotografeer eten of ingrediënten zodat de App ze kan herkennen en de voedingswaarden kan schatten.
+- **AI-vertaling:** receptinhoud en aankondigingen in de app worden door AI vertaald.
+- **Beoordelingen en foto’s:** waardeer recepten en beoordeel ze, met foto’s.
+- **Ingezonden recepten:** dien uw eigen recepten in; moderatoren controleren ze voordat ze worden gepubliceerd.
+- **Favorieten, voedingsvoorkeuren, allergieën en ingrediënten die u niet lekker vindt**, gebruikt om recepten te filteren.
+- **Meldingen:** meldingen in de app en pushmeldingen.
+- **Feedbackformulier:** u kunt screenshots of bestanden bijvoegen.
+- **Accountopties:** e-mail, inloggen met Google of een gastaccount.
+- **Prijsschattingen van supermarkten:** prijzen op basis van gevolgde supermarktgegevens voor uw regio. Wij kiezen het land voor de prijzen op basis van uw profiel of, als u er geen hebt ingesteld, op basis van de regio-instelling van uw apparaat, en slaan dat op bij uw maaltijdplannen en boodschappenlijst.
+- **Website:** informatie, een wachtlijst en een contactformulier.
+
+## 3. Welke gegevens wij verwerken
+
+| Categorie | Voorbeelden | Bron |
+|---|---|---|
+| Accountgegevens | E-mailadres, weergavenaam, gebruikers-ID, inlogmethode, wachtwoord (alleen als hash opgeslagen door Google Firebase), taal, regio | U / inloggen met Google |
+| Aanmeldbron | Het campagnelabel in de link waarmee u bij Riov bent gekomen (bijvoorbeeld ‘tiktok’ of ‘youtube’) en het moment waarop u zich hebt aangemeld | De link die u hebt gebruikt (wij gebruiken hiervoor geen cookies of opslag op het apparaat) |
+| Gegevens van gastaccounts | Anonieme gebruikers-ID en de inhoud die u als gast aanmaakt | Automatisch gegenereerd |
+| Profielgegevens | Profielfoto, voedingsdoelen, taal en regio | U / de instellingen van uw apparaat |
+| **Gezondheids- en voedingsgegevens (bijzondere categorie)** | Allergieën en intoleranties, ingrediënten die u niet lekker vindt, type dieet, voedingsdagboek, maaltijdlogs uit de kookmodus, opgeslagen resultaten van de scanner en van snel toevoegen | U (alleen met uitdrukkelijke toestemming, sectie 4) |
+| Door u aangemaakte inhoud | Maaltijdplannen, Mand, favorieten, kookgeschiedenis, beoordelingen, waarderingen, foto’s bij beoordelingen, ingezonden recepten en hun foto’s | U |
+| Scannerafbeeldingen | Foto’s die u maakt of uploadt voor de AI-voedingsscanner | U |
+| Feedback en ondersteuning | Feedbacktekst, bijlagen, berichten via het contactformulier (naam, e-mailadres, bericht) | U |
+| Meldingsgegevens | Pushtoken, meldingsvoorkeuren | Uw apparaat |
+| Technische gegevens | Apparaattype, besturingssysteem, appversie, IP-adres, foutlogs | Automatisch |
+| Gebruiksanalyse (alleen App, alleen als u deze inschakelt) | Welke schermen u opent en welke functies u gebruikt (bijvoorbeeld een maaltijdplan genereren of een item in de Mand afvinken); de ID’s van recepten die u bekijkt, als favoriet opslaat, kookt of beoordeelt, en uw sterrenwaardering; wanneer de App wordt geopend, bijgewerkt of (op Android) verwijderd; een door Google Analytics aangemaakte app-instantie-ID; apparaattype, besturingssysteem en App-versie; App-taal; of u een geregistreerd account, een gastaccount of een medewerkersaccount gebruikt; bij benadering de locatie (land of regio) die Google afleidt uit uw IP-adres. Wij sturen niet uw naam, e-mailadres, gebruikers-ID, gezondheids- en voedingsgegevens of iets wat u zelf typt | Uw apparaat, via Google Analytics for Firebase (met uw toestemming, sectie 13) |
+| Websitegegevens | E-mailadres voor de wachtlijst, anonieme gebruiksstatistieken (Vercel Analytics), reCAPTCHA-signalen | U / automatisch |
+
+Wij verwerken geen betaalkaartgegevens. Betaalde functies worden momenteel niet aangeboden (zie sectie 6).
+
+## 4. Gezondheids- en voedingsgegevens (artikel 9 AVG)
+
+Gegevens over uw allergieën, intoleranties, ingrediënten die u niet lekker vindt, **type dieet** (bijvoorbeeld veganistisch of mediterraan, wat gezondheidsproblemen of overtuigingen kan onthullen), voedingsdagboek, maaltijden die vanuit de kookmodus zijn gelogd en eten dat via de scanner of snel toevoegen is opgeslagen, kunnen informatie over uw gezondheid prijsgeven. Wij behandelen dit alles als **bijzondere categorieën van persoonsgegevens**. Wij verwerken het **uitsluitend met uw uitdrukkelijke toestemming** (art. 9 lid 2, onder a, AVG).
+
+- **Opt-in vóór gebruik.** U kunt deze toestemming geven bij het aanmaken van uw account, in een apart vakje dat niet is aangevinkt en optioneel is, of later in een apart, uitdrukkelijk opt-inscherm. Dat scherm verschijnt voordat u allergieën, ingrediënten die u niet lekker vindt of een type dieet invoert, het voedingsdagboek gebruikt, maaltijden vanuit de kookmodus logt of resultaten van de scanner of van snel toevoegen opslaat. Als u geen toestemming geeft, kunt u Riov nog steeds gebruiken, maar blijven deze functies uit.
+- **Optioneel.** Zonder toestemming blijven deze functies uitgeschakeld. U kunt de rest van de App nog steeds gebruiken. De maaltijdplangenerator werkt dan zonder uw persoonlijke filters en toont een allergenenwaarschuwing.
+- **Op elk moment beheren of intrekken** via **Menu › Health data & privacy**, of door te mailen naar [info@riov.app](mailto:info@riov.app). Wanneer u uw toestemming intrekt, kunt u kiezen voor:
+  - **intrekken en verwijderen:** uw gezondheids- en voedingsgegevens worden gewist (wij bewaren alleen een korte aantekening dat dit is gebeurd, zonder gezondheidsgegevens; zie sectie 9); of
+  - **intrekken en gegevens gepauzeerd bewaren:** de gegevens worden bewaard maar op geen enkele manier verwerkt, totdat u opnieuw toestemming geeft of ze worden verwijderd volgens de bewaarregels voor accounts in sectie 9.
+
+  Intrekking maakt eerdere verwerking niet onrechtmatig.
+- **Nieuwe toestemming.** Wij vragen u alleen opnieuw om toestemming als de manier waarop wij deze gegevens verwerken wezenlijk verandert.
+- **Ander gebruik.** Wij gebruiken deze gegevens niet voor reclame of voor profilering met rechtsgevolgen, en wij verkopen ze nooit.
+- **AI-aanbieders.** Wij sturen uw allergieën, dieet, dagboek of accountidentiteit niet naar AI-aanbieders.
+
+U kunt uw toestemming voor gezondheidsgegevens op elk moment geven, intrekken of verwijderen via Menu › Health data & privacy.
+
+## 5. Waarom wij uw gegevens gebruiken en op welke rechtsgrond
+
+| Doel | Rechtsgrond (AVG) |
+|---|---|
+| Uw account aanmaken en beheren (inclusief gast en inloggen met Google) en de kernfuncties leveren: catalogus, kookmodus, planner, Mand, PDF-export, favorieten | Uitvoering van een overeenkomst, art. 6 lid 1, onder b |
+| Filteren op allergieën, ingrediënten die u niet lekker vindt en dieet; voedingsdagboek; loggen vanuit de kookmodus; resultaten van de scanner of van snel toevoegen opslaan | Uitdrukkelijke toestemming, art. 6 lid 1, onder a + art. 9 lid 2, onder a |
+| AI-voedingsscanner (afbeeldingen worden ter analyse naar OpenAI gestuurd) | Toestemming, art. 6 lid 1, onder a, gevraagd vóór het eerste gebruik. Het opslaan van de resultaten in uw dagboek vereist ook de toestemming voor gezondheidsgegevens uit sectie 4 |
+| AI-vertaling van recepten en aankondigingen | Gerechtvaardigd belang bij het aanbieden van inhoud in meerdere talen, art. 6 lid 1, onder f. Het gaat alleen om receptteksten, niet om persoonsgegevens |
+| Beoordelingen, foto’s en ingezonden recepten publiceren en modereren | Overeenkomst, art. 6 lid 1, onder b; gerechtvaardigd belang bij het veilig en wettig houden van de community, art. 6 lid 1, onder f |
+| Prijsschattingen van supermarkten voor uw regio | Overeenkomst, art. 6 lid 1, onder b |
+| Pushmeldingen | Toestemming via de toestemmingsvraag van uw apparaat, art. 6 lid 1, onder a |
+| Servicemeldingen (beveiliging, wijzigingen in de voorwaarden, wachtwoordherstel) | Overeenkomst / wettelijke verplichting, art. 6 lid 1, onder b/c |
+| Feedback, ondersteuning en contactformulier | Gerechtvaardigd belang bij het beantwoorden van uw berichten en het verbeteren van de Diensten, art. 6 lid 1, onder f |
+| Wachtlijst van de website | Toestemming, art. 6 lid 1, onder a |
+| Gebruiksanalyse in de App (Google Analytics for Firebase), om te begrijpen welke functies worden gebruikt en de App te verbeteren | Toestemming, art. 6 lid 1, onder a. Voor het opslaan en uitlezen van de analyse-ID op uw apparaat is ook uw toestemming nodig op grond van art. 22.2 LSSI en gelijkwaardige regels waar u woont. De gebruiksanalyse staat uit tenzij u haar inschakelt, en u kunt uw toestemming op elk moment intrekken (sectie 13) |
+| Websiteanalyse (Vercel Analytics, cookieloos en geaggregeerd) | Gerechtvaardigd belang, art. 6 lid 1, onder f |
+| Tellen via welke kanalen nieuwe aanmeldingen binnenkomen (aanmeldbron) | Gerechtvaardigd belang, art. 6 lid 1, onder f: begrijpen welke promotie werkt. Alleen gebruikt voor totaaltellingen, nooit voor reclame en niet met anderen gedeeld. U kunt bezwaar maken via info@riov.app |
+| Spam- en misbruikpreventie (reCAPTCHA op het contactformulier) | Gerechtvaardigd belang, art. 6 lid 1, onder f |
+| Beveiliging, fraudepreventie, foutdiagnose | Gerechtvaardigd belang, art. 6 lid 1, onder f |
+| Voldoen aan wettelijke verplichtingen en verdedigen tegen juridische claims | Art. 6 lid 1, onder c / art. 6 lid 1, onder f |
+
+Waar wij ons baseren op een gerechtvaardigd belang, hebben wij dat afgewogen tegen uw rechten, en u kunt daartegen op elk moment bezwaar maken (sectie 11). Wij nemen geen besluiten over u die uitsluitend op geautomatiseerde verwerking zijn gebaseerd en rechtsgevolgen hebben of u anderszins in aanmerkelijke mate treffen. AI-functies doen alleen suggesties of schattingen. Zij beslissen niets over u.
+
+## 6. Betaalde functies
+
+Betaalde functies worden momenteel niet aangeboden. Als wij ze invoeren, vertellen wij u de prijs en de voorwaarden vóór enige aankoop. Betalingen worden dan afgehandeld door de Apple App Store of Google Play, en mogelijk door een aanbieder van abonnementsbeheer. Wij actualiseren deze verklaring voordat zulke verwerking begint.
+
+## 7. Wie uw gegevens ontvangt (verwerkers en ontvangers)
+
+Wij verkopen uw persoonsgegevens niet. Wij delen ze alleen met dienstverleners die ze namens ons verwerken op grond van verwerkersovereenkomsten (art. 28 AVG):
+
+| Aanbieder | Doel | Locatie |
+|---|---|---|
+| Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Inloggen (inclusief inloggen met Google), database, bestandsopslag, serverfuncties, e-mails voor wachtwoordherstel | EU/VS |
+| Google (Google Analytics for Firebase) | Gebruiksanalyse in de App, alleen als u deze inschakelt. Google treedt op als onze verwerker onder de Google Ads Data Processing Terms. Wij hebben het delen van gegevens met Google voor eigen doeleinden van Google, Google Signals en advertentiefuncties uitgeschakeld | EU/VS |
+| OpenAI, L.L.C. / OpenAI Ireland Ltd. | AI-voedingsscanner, schattingen van ingrediënten en voedingswaarden, vertaling | VS |
+| Vercel Inc. | Hosting van de website en Vercel Analytics (cookieloos) | VS/EU |
+| Resend | Berichten van het contactformulier naar ons versturen | VS |
+| Google reCAPTCHA | Het contactformulier tegen spam beschermen | VS |
+| Expo (650 Industries, Inc.) | Pushmeldingen bezorgen (samen met de Apple Push Notification service en Firebase Cloud Messaging) | VS |
+| Apple en Google (App Store / Google Play) | Distributie van de App; betalingen als betaalde functies worden ingevoerd | VS/EU |
+
+Op grond van onze overeenkomst met de API van OpenAI gebruikt OpenAI gegevens die via de API worden verzonden niet om zijn modellen te trainen.
+
+Andere ontvangers:
+
+- **Andere gebruikers:** zien uw openbare weergavenaam, beoordelingen, waarderingen, foto’s bij beoordelingen en gepubliceerde recepten.
+- **Beheerders en moderatoren van Riov:** een klein aantal bevoegde personen heeft toegang tot account- en profielgegevens om ondersteuning te bieden, inhoud te modereren, misbruik aan te pakken en de Diensten te laten draaien. Zij zijn gebonden aan geheimhouding, en hun toegang is beperkt tot wat elke taak vereist.
+- **Autoriteiten:** wij verstrekken gegevens wanneer de wet dat vereist.
+
+## 8. Internationale doorgiften
+
+Sommige aanbieders zijn gevestigd in, of hebben toegang tot gegevens vanuit, de Verenigde Staten of andere landen buiten de Europese Economische Ruimte. In die gevallen berusten doorgiften op:
+
+- het **EU–US Data Privacy Framework**, wanneer de aanbieder is gecertificeerd (art. 45 AVG), en/of
+- de **standaardcontractbepalingen van de Europese Commissie** (art. 46 AVG), samen met aanvullende waarborgen waar nodig.
+
+**Google Analytics for Firebase:** Google baseert zich op het EU-US Data Privacy Framework (en de UK Extension daarvan) voor doorgiften aan Google LLC in de VS, en op de standaardcontractbepalingen van de Commissie in de Google Ads Data Processing Terms wanneer het Framework niet van toepassing is. Voor gebruikers in de EU registreert of bewaart Google Analytics geen IP-adressen; het gebruikt ze alleen om bij benadering de locatie af te leiden.
+
+U kunt een kopie van de relevante waarborgen opvragen via [info@riov.app](mailto:info@riov.app).
+
+## 9. Hoe lang wij gegevens bewaren
+
+| Gegevens | Bewaartermijn |
+|---|---|
+| Account, profiel, plannen, Mand, favorieten | Totdat u uw account verwijdert, of totdat het wegens inactiviteit wordt verwijderd (zie hieronder) |
+| Aanmeldbron | 12 maanden vanaf de aanmelding, daarna verwijderd (totaaltellingen mogen worden bewaard) |
+| Gezondheids- en voedingsgegevens | Totdat u uw toestemming intrekt en voor verwijdering kiest, of uw account verwijdert. Gepauzeerde gegevens worden volgens dezelfde accountregels verwijderd |
+| Aantekeningen dat wij uw gezondheidsgegevens hebben verwijderd (account-ID, datum, wat is verwijderd; geen gezondheidsgegevens) | 3 jaar vanaf de verwijdering, om aan te tonen dat wij uw verzoek hebben uitgevoerd |
+| Gastaccounts | Verwijderd na 12 maanden inactiviteit |
+| Inactieve geregistreerde accounts | Na 23 maanden inactiviteit sturen wij een waarschuwingsmail. Het account wordt na 24 maanden verwijderd, en nooit minder dan 30 dagen na de waarschuwing. Opnieuw inloggen annuleert de verwijdering. Beheerdersaccounts zijn uitgezonderd, evenals geregistreerde accounts zonder e-mailadres, omdat die niet kunnen worden gewaarschuwd |
+| Scannerafbeeldingen | Opgeslagen in uw account en daarmee verwijderd |
+| Beoordelingen en foto’s bij beoordelingen | Verwijderd wanneer u ze verwijdert of uw account verwijdert |
+| Ingezonden recepten | Recepten in afwachting (niet gepubliceerd) worden met uw account verwijderd. Gepubliceerde recepten blijven bewaard zodat de catalogus en de plannen van andere gebruikers blijven werken, maar uw naam wordt verwijderd |
+| Feedback in de app en bijlagen | Verwijderd met uw account |
+| Berichten via het contactformulier van de website | 12 maanden |
+| Wachtlijst van de website | Totdat u zich uitschrijft of de App wordt gelanceerd, afhankelijk van wat zich het eerst voordoet |
+| Gebruiksanalyse (Google Analytics for Firebase) | Gegevens op gebeurtenis- en gebruikersniveau worden na 2 maanden automatisch verwijderd. Geaggregeerde rapporten, waarmee u niet wordt geïdentificeerd, worden hierdoor niet geraakt. Omdat deze gegevens niet aan uw account zijn gekoppeld, worden ze door het verwijderen van uw account niet eerder verwijderd; ze verlopen nog steeds binnen 2 maanden |
+| Serverlogs | Maximaal 90 dagen |
+| Back-ups | Verwijderde gegevens kunnen maximaal 35 dagen in versleutelde back-ups blijven staan en worden daarna overschreven |
+
+**Verwijdering.** Gebruik “Delete Account” in de instellingen (Settings) of mail naar [info@riov.app](mailto:info@riov.app). Zowel handmatige verwijdering als automatische verwijdering wegens inactiviteit verwijdert volledig:
+
+- uw databasegegevens (Cloud Firestore)
+- uw opgeslagen bestanden, waaronder scannerafbeeldingen, foto’s bij beoordelingen en bijlagen bij feedback (Cloud Storage)
+- uw inloggegevens (Firebase Authentication)
+
+De enige uitzonderingen zijn gepubliceerde recepten (bewaard zonder uw naam), de aantekening dat wij uw gezondheidsgegevens hebben verwijderd (3 jaar bewaard, zie de tabel hierboven), de hierboven genoemde back-upperiode en alles wat wij wettelijk moeten bewaren. Waar de LOPDGDD dit vereist (art. 32), worden dergelijke gegevens geblokkeerd en alleen bewaard om ze beschikbaar te stellen aan rechters en autoriteiten zolang rechtsvorderingen nog mogelijk zijn.
+
+De gebruiksanalyse (sectie 13) is niet aan uw account gekoppeld, dus het verwijderen van uw account verwijdert haar niet; zij wordt automatisch binnen 2 maanden verwijderd.
+
+## 10. Beveiliging
+
+Wij gebruiken versleuteling tijdens het transport (TLS), versleuteling in rust door Google Cloud, beveiligingsregels van Firebase die elke gebruiker beperken tot zijn eigen gegevens, beperkte beheerdersrollen en API-sleutels die aan de serverzijde worden bewaard. Geen enkel systeem is volledig veilig. Als een inbreuk in verband met persoonsgegevens waarschijnlijk een risico voor uw rechten inhoudt, melden wij dit aan de AEPD en, waar vereist, aan u.
+
+## 11. Uw rechten
+
+U hebt het recht om:
+
+- **Inzage** in uw gegevens te krijgen en een kopie te ontvangen.
+- **Rectificatie** van onjuiste gegevens te verkrijgen.
+- **Wissing** (“recht op vergetelheid”) te verkrijgen.
+- **Beperking** van de verwerking te verkrijgen.
+- **Overdraagbaarheid:** de gegevens die u hebt verstrekt te ontvangen in een gestructureerd, machineleesbaar formaat.
+- **Bezwaar** te maken tegen verwerking op basis van gerechtvaardigd belang.
+- **Uw toestemming in te trekken** op elk moment, zonder dat dit van invloed is op eerdere verwerking.
+- **Niet te worden onderworpen** aan besluiten die uitsluitend op geautomatiseerde verwerking zijn gebaseerd.
+- **Digitale rechten op grond van de LOPDGDD**, waaronder het geven van instructies over uw gegevens na uw overlijden (art. 3 en art. 96).
+
+Om een recht uit te oefenen, mailt u **[info@riov.app](mailto:info@riov.app)** of gebruikt u de instellingen in de app. Wij antwoorden binnen één maand. Deze termijn kan voor complexe verzoeken met twee maanden worden verlengd; in dat geval laten wij het u weten. Wij kunnen u vragen uw identiteit te verifiëren. Het uitoefenen van uw rechten is gratis.
+
+**Klachten:** u kunt een klacht indienen bij de Spaanse gegevensbeschermingsautoriteit (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) of bij de toezichthoudende autoriteit van de plaats waar u woont of werkt.
+
+## 12. Minimumleeftijd
+
+De wettelijke minimumleeftijd voor het gebruik van Riov is **14** (art. 7 LOPDGDD). Als u buiten Spanje woont en uw land een hogere leeftijd voor digitale toestemming hanteert (bijvoorbeeld 15 in Frankrijk of 16 in Roemenië), geldt die leeftijd. Onder die leeftijd verwerken wij uw gegevens alleen met toestemming van een ouder of voogd. Om overal één regel toe te passen, vragen wij bij het aanmaken van een account elke gebruiker te bevestigen dat hij **minstens 16 jaar oud is, of toestemming van een ouder of voogd heeft**. Wij verzamelen niet bewust gegevens van kinderen onder de toepasselijke leeftijd zonder die toestemming. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens. Ouders of voogden kunnen contact opnemen via [info@riov.app](mailto:info@riov.app).
+
+## 13. Website, cookies en vergelijkbare technologieën
+
+- **Vercel Analytics:** registreert geaggregeerde paginabezoeken zonder cookies en zonder persoonlijke identificatiegegevens op te slaan.
+- **Google reCAPTCHA** (contactformulier): kan cookies plaatsen en apparaat- en interactiegegevens verzamelen om bots te herkennen. Het [Privacybeleid](https://policies.google.com/privacy) en de [Servicevoorwaarden](https://policies.google.com/terms) van Google zijn van toepassing.
+- **Strikt noodzakelijke opslag:** uitsluitend gebruikt om de site of App te laten werken, bijvoorbeeld om u ingelogd te houden.
+- **App:** gebruikt lokale opslag op het apparaat voor inloggen, instellingen en offlinegegevens. De App gebruikt geen advertentie-ID’s of advertentietrackers van derden en volgt u niet over de apps of websites van andere bedrijven.
+- **Gebruiksanalyse (alleen iOS- en Android-App, optioneel):** als u **Share usage analytics** inschakelt via **Menu › Health data & privacy**, of **Yes** antwoordt op de eenmalige vraag hierover op het startscherm, gebruikt de App Google Analytics for Firebase. De App slaat een app-instantie-ID op uw apparaat op en stuurt Google informatie over hoe u de App gebruikt (zie sectie 3). De gebruiksanalyse staat standaard uit en er wordt niets verzameld totdat u haar inschakelt. Zij staat los van uw toestemming voor gezondheidsgegevens en wordt nooit voor reclame gebruikt. U kunt haar op elk moment uitschakelen op dezelfde plek: het verzamelen stopt, de ID op uw apparaat wordt gereset en reeds verzamelde gegevens worden binnen 2 maanden automatisch verwijderd (sectie 9). Intrekking heeft geen invloed op verwerking die eerder heeft plaatsgevonden. De instelling volgt uw account: als u Riov op meerdere apparaten gebruikt, stopt een ander apparaat met verzamelen zodra het uw profiel de volgende keer laadt.
+
+Wij gebruiken geen advertentiecookies. Als wij niet-essentiële cookies toevoegen, vragen wij eerst uw toestemming via een cookiebanner en actualiseren wij dit onderdeel.
+
+## 14. Inloggen met een sociaal account
+
+Als u inlogt met Google, ontvangen wij uw naam, e-mailadres en Google-account-ID van Google. Wij ontvangen uw Google-wachtwoord niet.
+
+## 15. Wijzigingen in deze verklaring
+
+Wij kunnen deze verklaring bijwerken, bijvoorbeeld wanneer wij een onderneming oprichten of functies toevoegen. Over wezenlijke wijzigingen informeren wij u in de App of per e-mail voordat ze ingaan. Als een wijziging nieuwe toestemming vereist, vragen wij daarom.
+
+## 16. Contact
+
+Cristian Dorultan, handelend onder de naam Riov, Spanje · **[info@riov.app](mailto:info@riov.app)**
+===== END FILE =====
+
+===== FILE novanutri-nextjs/content/privacy/src/pl.md (Polish) =====
+# Polityka prywatności Riov
+
+**Ostatnia aktualizacja: 18 listopada 2026 r.** · Wersja 2.5
+
+Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są Państwa dane osobowe, gdy korzystają Państwo z mobilnej aplikacji Riov („Aplikacja”) oraz ze strony internetowej www.riov.app („Strona”), łącznie zwanych „Usługami”. Została sporządzona tak, aby spełniać wymogi unijnego ogólnego rozporządzenia o ochronie danych (rozporządzenie (UE) 2016/679, „RODO”) oraz hiszpańskiej ustawy organicznej 3/2018 o ochronie danych osobowych i gwarancji praw cyfrowych („LOPDGDD”).
+
+Niniejsza Polityka jest odrębna od naszego Regulaminu (Terms and Conditions, dostępnego w języku angielskim). Zaakceptowanie Regulaminu nie oznacza wyrażenia zgody na jakiekolwiek przetwarzanie, które jej wymaga. Tam, gdzie potrzebujemy Państwa zgody, prosimy o nią osobno.
+
+## 1. Kto odpowiada za Państwa dane (administrator)
+
+Administratorem danych jest:
+
+- **Cristian Dorultan**, osoba fizyczna prowadząca działalność pod nazwą handlową „Riov”
+- E-mail: **[info@riov.app](mailto:info@riov.app)**
+
+> Uwaga: Riov nie jest jeszcze prawnie zarejestrowaną firmą. Gdy firma zostanie zarejestrowana, ta sekcja zostanie zaktualizowana o jej nazwę, adres rejestrowy i numer identyfikacji podatkowej, a Państwo zostaną poinformowani o tej zmianie (zob. sekcja 15).
+
+Nie wyznaczyliśmy inspektora ochrony danych, ponieważ nie mamy takiego prawnego obowiązku. Wszelkie wnioski dotyczące prywatności prosimy kierować na adres [info@riov.app](mailto:info@riov.app).
+
+## 2. Czym zajmują się Usługi
+
+Riov to aplikacja do planowania posiłków i zakupów spożywczych. Jej główne funkcje to:
+
+- **Katalog przepisów:** przepisy z szacunkowym kosztem na osobę i łącznie, wartościami odżywczymi, alergenami, wyposażeniem, czasem przygotowania i liczbą porcji, dostępne w kilku językach.
+- **Tryb gotowania:** instrukcje krok po kroku ze zdjęciami i minutnikami.
+- **Tygodniowy planer posiłków:** obejmuje automatyczne generowanie planu, które działa w oparciu o reguły wbudowane w Aplikację, a nie o AI.
+- **Koszyk (Basket):** lista zakupów tworzona na podstawie Państwa planu.
+- **Eksport do PDF:** eksport planu lub listy zakupów do pliku PDF albo skopiowanie ich jako tekstu.
+- **Dziennik żywieniowy:** śledzenie kalorii i makroskładników względem celu.
+- **Skaner żywności z AI:** zdjęcie jedzenia lub składników, dzięki któremu Aplikacja może je rozpoznać i oszacować wartości odżywcze.
+- **Tłumaczenie przez AI:** treść przepisów i ogłoszenia w aplikacji są tłumaczone przez AI.
+- **Opinie i zdjęcia:** ocenianie przepisów i wystawianie opinii, także ze zdjęciami.
+- **Przesyłane przepisy:** przesyłanie własnych przepisów, które przed opublikowaniem sprawdzają moderatorzy.
+- **Ulubione, preferencje żywieniowe, alergie i składniki, których Państwo nie lubią**, wykorzystywane do filtrowania przepisów.
+- **Powiadomienia:** powiadomienia w aplikacji i powiadomienia push.
+- **Formularz opinii:** można dołączyć zrzuty ekranu lub pliki.
+- **Opcje konta:** e-mail, logowanie przez Google lub konto gościa.
+- **Szacunkowe ceny w supermarketach:** ceny pochodzące ze śledzonych danych supermarketów dla Państwa regionu. Kraj dla cen wybieramy na podstawie Państwa profilu albo, jeśli go Państwo nie ustawili, na podstawie ustawienia regionu na urządzeniu i zapisujemy go razem z planami posiłków i listą zakupów.
+- **Strona:** informacje, lista oczekujących i formularz kontaktowy.
+
+## 3. Jakie dane przetwarzamy
+
+| Kategoria | Przykłady | Źródło |
+|---|---|---|
+| Dane konta | Adres e-mail, nazwa wyświetlana, identyfikator użytkownika, metoda logowania, hasło (przechowywane wyłącznie jako skrót przez Google Firebase), język, region | Państwo / logowanie przez Google |
+| Źródło rejestracji | Etykieta kampanii w linku, którego użyli Państwo, aby trafić do Riov (na przykład „tiktok” lub „youtube”), oraz moment rejestracji | Link, którego użyli Państwo (nie używamy w tym celu plików cookie ani pamięci urządzenia) |
+| Dane konta gościa | Anonimowy identyfikator użytkownika i treści utworzone jako gość | Generowane automatycznie |
+| Dane profilu | Zdjęcie profilowe, cele żywieniowe, język i region | Państwo / ustawienia urządzenia |
+| **Dane dotyczące zdrowia i diety (szczególna kategoria)** | Alergie i nietolerancje, nielubiane składniki, rodzaj diety, dziennik żywieniowy, wpisy o posiłkach z trybu gotowania, zapisy ze skanera i szybkiego dodawania | Państwo (wyłącznie za wyraźną zgodą, sekcja 4) |
+| Treści tworzone przez Państwa | Plany posiłków, Koszyk, ulubione, historia gotowania, opinie, oceny, zdjęcia do opinii, przesłane przepisy i ich zdjęcia | Państwo |
+| Obrazy ze skanera | Zdjęcia wykonane lub przesłane przez Państwa do skanera żywności z AI | Państwo |
+| Opinie i wsparcie | Treść opinii, załączniki, wiadomości z formularza kontaktowego (imię, e-mail, wiadomość) | Państwo |
+| Dane powiadomień | Token push, preferencje powiadomień | Państwa urządzenie |
+| Dane techniczne | Typ urządzenia, system operacyjny, wersja aplikacji, adres IP, logi błędów | Automatycznie |
+| Analityka użycia (tylko Aplikacja, tylko jeśli Państwo ją włączą) | Jakie ekrany Państwo otwierają i z jakich funkcji korzystają (na przykład generowanie planu posiłków lub odznaczanie pozycji w Koszyku); identyfikatory przepisów, które Państwo wyświetlają, zapisują jako ulubione, gotują lub oceniają, oraz Państwa ocena w gwiazdkach; kiedy Aplikacja jest otwierana, aktualizowana lub (na Androidzie) usuwana; identyfikator instancji aplikacji utworzony przez Google Analytics; typ urządzenia, system operacyjny i wersja Aplikacji; język Aplikacji; czy korzystają Państwo z konta zarejestrowanego, konta gościa czy konta pracownika; przybliżona lokalizacja (kraj lub region) wyprowadzana przez Google z Państwa adresu IP. Nie wysyłamy Państwa imienia i nazwiska, adresu e-mail, identyfikatora użytkownika, danych dotyczących zdrowia i diety ani niczego, co Państwo wpisują | Państwa urządzenie, za pośrednictwem Google Analytics for Firebase (za Państwa zgodą, sekcja 13) |
+| Dane Strony | E-mail na liście oczekujących, anonimowe statystyki użycia (Vercel Analytics), sygnały reCAPTCHA | Państwo / automatycznie |
+
+Nie przetwarzamy danych kart płatniczych. Funkcje płatne nie są obecnie oferowane (zob. sekcja 6).
+
+## 4. Dane dotyczące zdrowia i diety (art. 9 RODO)
+
+Dane o Państwa alergiach, nietolerancjach, nielubianych składnikach, **rodzaju diety** (na przykład wegańskiej lub śródziemnomorskiej, co może ujawniać stan zdrowia lub przekonania), dzienniku żywieniowym, posiłkach zapisanych w trybie gotowania oraz jedzeniu zapisanym przez skaner lub szybkie dodawanie mogą ujawniać informacje o Państwa zdrowiu. Traktujemy je wszystkie jako **dane szczególnej kategorii**. Przetwarzamy je **wyłącznie za Państwa wyraźną zgodą** (art. 9 ust. 2 lit. a RODO).
+
+- **Zgoda przed użyciem (opt-in).** Zgodę tę mogą Państwo wyrazić podczas rejestracji, w osobnym, niezaznaczonym i dobrowolnym polu wyboru, albo później, na osobnym ekranie wyraźnej zgody. Ekran ten pojawia się, zanim wprowadzą Państwo alergie, nielubiane składniki lub rodzaj diety, skorzystają z dziennika żywieniowego, zapiszą posiłki z trybu gotowania albo zapiszą wyniki skanera lub szybkiego dodawania. Jeśli Państwo jej nie wyrażą, nadal mogą Państwo korzystać z Riov, ale te funkcje pozostają wyłączone.
+- **Dobrowolność.** Bez zgody te funkcje pozostają wyłączone. Z pozostałej części Aplikacji nadal mogą Państwo korzystać. Generator planu posiłków działa wtedy bez Państwa osobistych filtrów i wyświetla ostrzeżenie o alergenach.
+- **Zarządzanie zgodą lub jej cofnięcie w dowolnym momencie** w **Menu › Health data & privacy** albo e-mailem na adres [info@riov.app](mailto:info@riov.app). Po cofnięciu zgody mogą Państwo wybrać:
+  - **cofnięcie zgody i usunięcie:** Państwa dane dotyczące zdrowia i diety zostaną usunięte (zachowujemy jedynie krótką adnotację, że to nastąpiło, bez danych dotyczących zdrowia; zob. sekcja 9); albo
+  - **cofnięcie zgody i wstrzymanie danych:** dane są przechowywane, ale w żaden sposób nieprzetwarzane, do czasu ponownego wyrażenia zgody lub usunięcia ich zgodnie z zasadami przechowywania danych konta w sekcji 9.
+
+  Cofnięcie zgody nie czyni wcześniejszego przetwarzania niezgodnym z prawem.
+- **Nowa zgoda.** Poprosimy o zgodę ponownie tylko wtedy, gdy sposób przetwarzania tych danych istotnie się zmieni.
+- **Inne wykorzystanie.** Nie wykorzystujemy tych danych do reklamy ani do profilowania wywołującego skutki prawne i nigdy ich nie sprzedajemy.
+- **Dostawcy AI.** Nie wysyłamy Państwa alergii, diety, dziennika ani tożsamości konta do dostawców AI.
+
+W każdej chwili mogą Państwo wyrazić, cofnąć lub usunąć zgodę na przetwarzanie danych dotyczących zdrowia w Menu › Health data & privacy.
+
+## 5. Po co wykorzystujemy Państwa dane i na jakiej podstawie prawnej
+
+| Cel | Podstawa prawna (RODO) |
+|---|---|
+| Tworzenie i prowadzenie Państwa konta (w tym konta gościa i logowania przez Google) oraz zapewnianie podstawowych funkcji: katalogu, trybu gotowania, planera, Koszyka, eksportu do PDF, ulubionych | Wykonanie umowy, art. 6 ust. 1 lit. b |
+| Filtrowanie według alergii, nielubianych składników i diety; dziennik żywieniowy; zapisywanie posiłków z trybu gotowania; zapisywanie wyników skanera lub szybkiego dodawania | Wyraźna zgoda, art. 6 ust. 1 lit. a + art. 9 ust. 2 lit. a |
+| Skaner żywności z AI (obrazy wysyłane do OpenAI w celu analizy) | Zgoda, art. 6 ust. 1 lit. a, o którą pytamy przed pierwszym użyciem. Zapisanie wyników w dzienniku wymaga także zgody na przetwarzanie danych dotyczących zdrowia z sekcji 4 |
+| Tłumaczenie przepisów i ogłoszeń przez AI | Prawnie uzasadniony interes polegający na oferowaniu treści w kilku językach, art. 6 ust. 1 lit. f. Dotyczy to wyłącznie tekstu przepisów, a nie danych osobowych |
+| Publikowanie opinii, zdjęć i przesłanych przepisów oraz ich moderowanie | Umowa, art. 6 ust. 1 lit. b; prawnie uzasadniony interes polegający na dbaniu o bezpieczeństwo i zgodność z prawem społeczności, art. 6 ust. 1 lit. f |
+| Szacunkowe ceny w supermarketach dla Państwa regionu | Umowa, art. 6 ust. 1 lit. b |
+| Powiadomienia push | Zgoda wyrażana w oknie uprawnień na urządzeniu, art. 6 ust. 1 lit. a |
+| Wiadomości serwisowe (bezpieczeństwo, zmiany regulaminu, reset hasła) | Umowa / obowiązek prawny, art. 6 ust. 1 lit. b/c |
+| Opinie, wsparcie i formularz kontaktowy | Prawnie uzasadniony interes polegający na odpowiadaniu Państwu i ulepszaniu Usług, art. 6 ust. 1 lit. f |
+| Lista oczekujących na Stronie | Zgoda, art. 6 ust. 1 lit. a |
+| Analityka użycia w Aplikacji (Google Analytics for Firebase), aby zrozumieć, z jakich funkcji się korzysta, i ulepszać Aplikację | Zgoda, art. 6 ust. 1 lit. a. Zapisywanie i odczytywanie identyfikatora analitycznego na Państwa urządzeniu wymaga także Państwa zgody na podstawie art. 22.2 LSSI oraz równoważnych przepisów obowiązujących w miejscu Państwa zamieszkania. Analityka jest wyłączona, dopóki Państwo jej nie włączą, i w każdej chwili mogą Państwo cofnąć zgodę (sekcja 13) |
+| Analityka Strony (Vercel Analytics, bez plików cookie i w formie zagregowanej) | Prawnie uzasadniony interes, art. 6 ust. 1 lit. f |
+| Zliczanie, które kanały przynoszą nowe rejestracje (źródło rejestracji) | Prawnie uzasadniony interes, art. 6 ust. 1 lit. f: zrozumienie, jaka promocja działa. Wykorzystywane wyłącznie do ogólnych zliczeń, nigdy do reklamy i nieudostępniane nikomu. Mogą Państwo wnieść sprzeciw pod adresem info@riov.app |
+| Zapobieganie spamowi i nadużyciom (reCAPTCHA w formularzu kontaktowym) | Prawnie uzasadniony interes, art. 6 ust. 1 lit. f |
+| Bezpieczeństwo, zapobieganie oszustwom, diagnostyka błędów | Prawnie uzasadniony interes, art. 6 ust. 1 lit. f |
+| Wypełnianie obowiązków prawnych i obrona przed roszczeniami | Art. 6 ust. 1 lit. c / art. 6 ust. 1 lit. f |
+
+Tam, gdzie opieramy się na prawnie uzasadnionym interesie, zważyliśmy go z Państwa prawami, a sprzeciw mogą Państwo wnieść w dowolnym momencie (sekcja 11). Nie podejmujemy wobec Państwa decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, które wywołują skutki prawne lub w podobny sposób istotnie na Państwa wpływają. Funkcje AI jedynie sugerują lub szacują. Nie rozstrzygają niczego w Państwa sprawie.
+
+## 6. Funkcje płatne
+
+Funkcje płatne nie są obecnie oferowane. Jeśli je wprowadzimy, poinformujemy Państwa o cenie i warunkach przed jakimkolwiek zakupem. Płatności byłyby wówczas obsługiwane przez Apple App Store lub Google Play, a ewentualnie także przez dostawcę usług zarządzania subskrypcjami. Zaktualizujemy niniejszą Politykę, zanim rozpocznie się takie przetwarzanie.
+
+## 7. Kto otrzymuje Państwa dane (podmioty przetwarzające i odbiorcy)
+
+Nie sprzedajemy Państwa danych osobowych. Udostępniamy je wyłącznie dostawcom usług, którzy przetwarzają je w naszym imieniu na podstawie umów powierzenia przetwarzania danych (art. 28 RODO):
+
+| Dostawca | Cel | Lokalizacja |
+|---|---|---|
+| Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Logowanie (w tym przez Google), baza danych, przechowywanie plików, funkcje serwerowe, e-maile do resetu hasła | UE/USA |
+| Google (Google Analytics for Firebase) | Analityka użycia w Aplikacji, tylko jeśli Państwo ją włączą. Google działa jako nasz podmiot przetwarzający na podstawie Google Ads Data Processing Terms. Wyłączyliśmy udostępnianie danych Google do jego własnych celów, Google Signals oraz funkcje reklamowe | UE/USA |
+| OpenAI, L.L.C. / OpenAI Ireland Ltd. | Skaner żywności z AI, szacowanie składników i wartości odżywczych, tłumaczenie | USA |
+| Vercel Inc. | Hosting Strony i Vercel Analytics (bez plików cookie) | USA/UE |
+| Resend | Wysyłanie nam wiadomości z formularza kontaktowego | USA |
+| Google reCAPTCHA | Ochrona formularza kontaktowego przed spamem | USA |
+| Expo (650 Industries, Inc.) | Dostarczanie powiadomień push (razem z Apple Push Notification service i Firebase Cloud Messaging) | USA |
+| Apple i Google (App Store / Google Play) | Dystrybucja Aplikacji; płatności, jeśli zostaną wprowadzone funkcje płatne | USA/UE |
+
+Zgodnie z naszą umową dotyczącą API OpenAI, OpenAI nie wykorzystuje danych wysyłanych przez API do trenowania swoich modeli.
+
+Pozostali odbiorcy:
+
+- **Inni użytkownicy:** widzą Państwa publiczną nazwę wyświetlaną, opinie, oceny, zdjęcia do opinii i opublikowane przepisy.
+- **Administratorzy i moderatorzy Riov:** niewielka liczba upoważnionych osób ma dostęp do danych konta i profilu, aby zapewniać wsparcie, moderować treści, przeciwdziałać nadużyciom i obsługiwać Usługi. Osoby te są związane obowiązkiem poufności, a ich dostęp jest ograniczony do tego, czego wymaga dane zadanie.
+- **Organy:** ujawniamy dane, gdy wymaga tego prawo.
+
+## 8. Międzynarodowe przekazywanie danych
+
+Niektórzy dostawcy mają siedzibę w Stanach Zjednoczonych lub innych krajach spoza Europejskiego Obszaru Gospodarczego albo uzyskują stamtąd dostęp do danych. W takich przypadkach przekazywanie danych opiera się na:
+
+- **EU–US Data Privacy Framework**, jeśli dostawca posiada certyfikat (art. 45 RODO), i/lub
+- **standardowych klauzulach umownych Komisji Europejskiej** (art. 46 RODO), wraz z dodatkowymi zabezpieczeniami, gdy są potrzebne.
+
+**Google Analytics for Firebase:** Google opiera się na EU-US Data Privacy Framework (i jego rozszerzeniu dla Wielkiej Brytanii, UK Extension) w odniesieniu do przekazywania danych do Google LLC w USA oraz na standardowych klauzulach umownych Komisji zawartych w Google Ads Data Processing Terms, gdy Framework nie ma zastosowania. W przypadku użytkowników w UE Google Analytics nie rejestruje ani nie przechowuje adresów IP; wykorzystuje je wyłącznie do wyprowadzenia przybliżonej lokalizacji.
+
+Kopię odpowiednich zabezpieczeń mogą Państwo uzyskać, pisząc na adres [info@riov.app](mailto:info@riov.app).
+
+## 9. Jak długo przechowujemy dane
+
+| Dane | Okres przechowywania |
+|---|---|
+| Konto, profil, plany, Koszyk, ulubione | Do czasu usunięcia przez Państwa konta lub do jego usunięcia z powodu braku aktywności (poniżej) |
+| Źródło rejestracji | 12 miesięcy od rejestracji, następnie usuwane (ogólne zliczenia mogą być zachowane) |
+| Dane dotyczące zdrowia i diety | Do czasu cofnięcia przez Państwa zgody i wyboru usunięcia albo usunięcia konta. Dane wstrzymane są usuwane na tych samych zasadach co konto |
+| Adnotacje o usunięciu Państwa danych dotyczących zdrowia (identyfikator konta, data, co usunięto; bez danych dotyczących zdrowia) | 3 lata od usunięcia, aby wykazać, że uwzględniliśmy Państwa żądanie |
+| Konta gości | Usuwane po 12 miesiącach braku aktywności |
+| Nieaktywne konta zarejestrowane | Po 23 miesiącach braku aktywności wysyłamy e-mail z ostrzeżeniem. Konto jest usuwane po 24 miesiącach, nigdy wcześniej niż 30 dni po ostrzeżeniu. Ponowne zalogowanie anuluje usunięcie. Konta administratorów są wyłączone z tej zasady, tak samo jak konta zarejestrowane bez adresu e-mail, ponieważ nie można ich ostrzec |
+| Obrazy ze skanera | Przechowywane na Państwa koncie i usuwane razem z nim |
+| Opinie i zdjęcia do opinii | Usuwane, gdy Państwo je usuną lub usuną konto |
+| Przesłane przepisy | Oczekujące (nieopublikowane) przepisy są usuwane razem z kontem. Opublikowane przepisy są zachowywane, aby katalog i plany innych użytkowników nadal działały, ale Państwa imię i nazwisko jest usuwane |
+| Opinie w aplikacji i załączniki | Usuwane razem z kontem |
+| Wiadomości z formularza kontaktowego na Stronie | 12 miesięcy |
+| Lista oczekujących na Stronie | Do czasu wypisania się lub uruchomienia Aplikacji, w zależności od tego, co nastąpi wcześniej |
+| Analityka użycia (Google Analytics for Firebase) | Dane zdarzeń i dane na poziomie użytkownika są automatycznie usuwane po 2 miesiącach. Raporty zagregowane, które Państwa nie identyfikują, nie są tym objęte. Ponieważ te dane nie są powiązane z Państwa kontem, usunięcie konta nie usuwa ich wcześniej; nadal wygasają w ciągu 2 miesięcy |
+| Logi serwera | Do 90 dni |
+| Kopie zapasowe | Usunięte dane mogą pozostać w zaszyfrowanych kopiach zapasowych przez maksymalnie 35 dni, a następnie są nadpisywane |
+
+**Usuwanie.** Prosimy skorzystać z opcji „Delete Account” w ustawieniach (Settings) albo napisać na adres [info@riov.app](mailto:info@riov.app). Zarówno ręczne usunięcie, jak i automatyczne usunięcie z powodu braku aktywności w pełni usuwają:
+
+- Państwa rekordy w bazie danych (Cloud Firestore)
+- Państwa przechowywane pliki, w tym obrazy ze skanera, zdjęcia do opinii i załączniki do opinii (Cloud Storage)
+- Państwa dane logowania (Firebase Authentication)
+
+Jedynymi wyjątkami są opublikowane przepisy (zachowywane bez Państwa imienia i nazwiska), adnotacja o usunięciu Państwa danych dotyczących zdrowia (przechowywana przez 3 lata, zob. tabela powyżej), wskazany wyżej okres przechowywania kopii zapasowych oraz wszystko, co musimy przechowywać na mocy prawa. Tam, gdzie wymaga tego LOPDGDD (art. 32), takie dane są blokowane i przechowywane wyłącznie po to, by udostępnić je sądom i organom, dopóki możliwe są roszczenia prawne.
+
+Analityka użycia (sekcja 13) nie jest powiązana z Państwa kontem, więc usunięcie konta jej nie usuwa; jest ona automatycznie usuwana w ciągu 2 miesięcy.
+
+## 10. Bezpieczeństwo
+
+Stosujemy szyfrowanie podczas przesyłania (TLS), szyfrowanie danych w spoczynku zapewniane przez Google Cloud, reguły bezpieczeństwa Firebase ograniczające każdego użytkownika do jego własnych danych, ograniczone role administratorów oraz klucze API przechowywane po stronie serwera. Żaden system nie jest całkowicie bezpieczny. Jeśli naruszenie ochrony danych osobowych będzie prawdopodobnie skutkowało ryzykiem naruszenia Państwa praw, powiadomimy AEPD oraz, jeśli jest to wymagane, Państwa.
+
+## 11. Państwa prawa
+
+Przysługuje Państwu prawo do:
+
+- **Dostępu** do swoich danych i otrzymania ich kopii.
+- **Sprostowania** nieprawidłowych danych.
+- **Usunięcia** („prawo do bycia zapomnianym”).
+- **Ograniczenia** przetwarzania.
+- **Przenoszenia:** otrzymania danych, które Państwo przekazali, w ustrukturyzowanym, powszechnie używanym formacie nadającym się do odczytu maszynowego.
+- **Sprzeciwu** wobec przetwarzania opartego na prawnie uzasadnionym interesie.
+- **Cofnięcia zgody** w dowolnym momencie, bez wpływu na wcześniejsze przetwarzanie.
+- **Niepodlegania** decyzjom opartym wyłącznie na zautomatyzowanym przetwarzaniu.
+- **Korzystania z praw cyfrowych wynikających z LOPDGDD**, w tym wydania wskazówek dotyczących Państwa danych po śmierci (art. 3 i art. 96).
+
+Aby skorzystać z prawa, prosimy napisać na adres **[info@riov.app](mailto:info@riov.app)** lub skorzystać z ustawień w aplikacji. Odpowiemy w ciągu jednego miesiąca. Termin ten może zostać przedłużony o dwa miesiące w przypadku złożonych wniosków, o czym Państwa poinformujemy. Możemy poprosić o weryfikację tożsamości. Skorzystanie z Państwa praw jest bezpłatne.
+
+**Skargi:** mogą Państwo złożyć skargę do hiszpańskiego organu ochrony danych (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) lub do organu nadzorczego właściwego dla miejsca Państwa zamieszkania lub pracy.
+
+## 12. Minimalny wiek
+
+Minimalny wiek prawny do korzystania z Riov wynosi **14** lat (art. 7 LOPDGDD). Jeśli mieszkają Państwo poza Hiszpanią, a Państwa kraj ustanawia wyższy wiek zgody w środowisku cyfrowym (na przykład 15 lat we Francji lub 16 lat w Rumunii), obowiązuje ten wiek. Poniżej tego wieku przetwarzamy Państwa dane wyłącznie za zgodą rodzica lub opiekuna prawnego. Aby stosować jedną zasadę wszędzie, przy rejestracji prosimy każdego użytkownika o potwierdzenie, że ma **co najmniej 16 lat lub zgodę rodzica albo opiekuna prawnego**. Nie zbieramy świadomie danych dzieci poniżej obowiązującego wieku bez takiej zgody. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane. Rodzice lub opiekunowie prawni mogą skontaktować się pod adresem [info@riov.app](mailto:info@riov.app).
+
+## 13. Strona, pliki cookie i podobne technologie
+
+- **Vercel Analytics:** rejestruje zagregowane odwiedziny stron bez plików cookie i bez przechowywania danych identyfikujących osoby.
+- **Google reCAPTCHA** (formularz kontaktowy): może zapisywać pliki cookie i zbierać dane o urządzeniu i interakcji w celu wykrywania botów. Zastosowanie mają [Polityka prywatności](https://policies.google.com/privacy) i [Warunki korzystania z usług](https://policies.google.com/terms) Google.
+- **Pamięć ściśle niezbędna:** wykorzystywana wyłącznie do działania Strony lub Aplikacji, na przykład do utrzymania Państwa zalogowania.
+- **Aplikacja:** korzysta z lokalnej pamięci urządzenia na potrzeby logowania, ustawień i danych offline. Aplikacja nie wykorzystuje identyfikatorów reklamowych ani zewnętrznych narzędzi śledzących w celach reklamowych i nie śledzi Państwa w aplikacjach ani na stronach innych firm.
+- **Analityka użycia (tylko Aplikacja na iOS i Androida, opcjonalnie):** jeśli Państwo włączą **Share usage analytics** w **Menu › Health data & privacy** albo odpowiedzą **Yes** na jednorazowe pytanie na ten temat na ekranie głównym, Aplikacja korzysta z Google Analytics for Firebase. Aplikacja zapisuje na Państwa urządzeniu identyfikator instancji aplikacji i wysyła do Google informacje o tym, jak Państwo z niej korzystają (zob. sekcja 3). Analityka jest domyślnie wyłączona i nic nie jest zbierane, dopóki Państwo jej nie włączą. Jest odrębna od Państwa zgody na przetwarzanie danych dotyczących zdrowia i nigdy nie jest wykorzystywana do reklamy. Mogą Państwo wyłączyć ją w dowolnym momencie w tym samym miejscu: zbieranie danych ustaje, identyfikator na Państwa urządzeniu jest resetowany, a dane już zebrane są automatycznie usuwane w ciągu 2 miesięcy (sekcja 9). Cofnięcie zgody nie wpływa na przetwarzanie, które miało miejsce wcześniej. Ustawienie jest powiązane z Państwa kontem, więc jeśli korzystają Państwo z Riov na kilku urządzeniach, inne urządzenie przestaje zbierać dane przy następnym wczytaniu Państwa profilu.
+
+Nie używamy reklamowych plików cookie. Jeśli dodamy nieistotne pliki cookie, najpierw poprosimy o Państwa zgodę za pomocą banera cookie i zaktualizujemy tę sekcję.
+
+## 14. Logowanie przez konto społecznościowe
+
+Jeśli logują się Państwo przez Google, otrzymujemy od Google Państwa imię i nazwisko, adres e-mail i identyfikator konta Google. Nie otrzymujemy Państwa hasła do konta Google.
+
+## 15. Zmiany niniejszej Polityki
+
+Możemy aktualizować niniejszą Politykę, na przykład gdy zarejestrujemy firmę lub dodamy funkcje. O istotnych zmianach poinformujemy Państwa w Aplikacji lub e-mailem, zanim wejdą w życie. Jeśli zmiana wymaga nowej zgody, poprosimy o nią.
+
+## 16. Kontakt
+
+Cristian Dorultan, działający pod nazwą Riov, Hiszpania · **[info@riov.app](mailto:info@riov.app)**
+===== END FILE =====
+
+===== FILE novanutri-nextjs/content/privacy/src/sv.md (Swedish) =====
+# Riovs integritetspolicy
+
+**Senast uppdaterad: 18 november 2026** · Version 2.5
+
+Den här integritetspolicyn förklarar hur dina personuppgifter behandlas när du använder mobilappen Riov (”Appen”) och webbplatsen www.riov.app (”Webbplatsen”), tillsammans ”Tjänsterna”. Den är utformad för att uppfylla EU:s dataskyddsförordning (förordning (EU) 2016/679, ”GDPR”) och Spaniens organiska lag 3/2018 om skydd av personuppgifter och garanti för digitala rättigheter (”LOPDGDD”).
+
+Den här policyn är skild från våra Användarvillkor (Terms and Conditions, tillgängliga på engelska). Att godkänna villkoren innebär inte att du samtycker till någon behandling som kräver samtycke. Där vi behöver ditt samtycke frågar vi efter det separat.
+
+## 1. Vem som ansvarar för dina uppgifter (personuppgiftsansvarig)
+
+Personuppgiftsansvarig är:
+
+- **Cristian Dorultan**, en enskild person som bedriver verksamhet under handelsnamnet ”Riov”
+- E-post: **[info@riov.app](mailto:info@riov.app)**
+
+> Obs: Riov är ännu inte ett juridiskt bildat företag. När ett företag bildas uppdateras det här avsnittet med dess namn, registrerade adress och skatteidentifikationsnummer, och du får besked om ändringen (se avsnitt 15).
+
+Vi har inte utsett något dataskyddsombud eftersom vi inte är skyldiga enligt lag att göra det. Skicka alla integritetsrelaterade förfrågningar till [info@riov.app](mailto:info@riov.app).
+
+## 2. Vad Tjänsterna gör
+
+Riov är en app för måltidsplanering och matinköp. Dess huvudfunktioner är:
+
+- **Receptkatalog:** recept med uppskattad kostnad per person och totalt, näringsinnehåll, allergener, utrustning, förberedelsetid och antal portioner, tillgängliga på flera språk.
+- **Tillagningsläge:** steg-för-steg-instruktioner med foton och timers.
+- **Veckovis måltidsplanerare:** inkluderar automatisk planeringsgenerering, som körs på regler i Appen och inte på AI.
+- **Varukorg (Basket):** en inköpslista som byggs utifrån din plan.
+- **PDF-export:** exportera din plan eller inköpslista som PDF, eller kopiera den som text.
+- **Näringsdagbok:** följ kalorier och makron mot ett mål.
+- **AI-matskanner:** fotografera mat eller ingredienser så att Appen kan identifiera dem och uppskatta näringsinnehållet.
+- **AI-översättning:** receptinnehåll och meddelanden i appen översätts av AI.
+- **Recensioner och foton:** betygsätt och recensera recept, med foton.
+- **Inskickade recept:** skicka in egna recept, som granskas av moderatorer innan de publiceras.
+- **Favoriter, kostpreferenser, allergier och ingredienser du ogillar**, som används för att filtrera recept.
+- **Aviseringar:** aviseringar i appen och pushnotiser.
+- **Feedbackformulär:** du kan bifoga skärmdumpar eller filer.
+- **Kontoalternativ:** e-post, Google-inloggning eller ett gästkonto.
+- **Prisuppskattningar för stormarknader:** priser hämtade från spårade stormarknadsdata för din region. Vi väljer land för priserna utifrån din profil eller, om du inte har angett något, utifrån enhetens regioninställning, och sparar det tillsammans med dina måltidsplaner och din inköpslista.
+- **Webbplats:** information, en väntelista och ett kontaktformulär.
+
+## 3. Vilka uppgifter vi behandlar
+
+| Kategori | Exempel | Källa |
+|---|---|---|
+| Kontouppgifter | E-post, visningsnamn, användar-ID, inloggningsmetod, lösenord (lagras endast som hash av Google Firebase), språk, region | Du / Google-inloggning |
+| Registreringskälla | Kampanjetiketten i länken du använde för att nå Riov (till exempel ’tiktok’ eller ’youtube’) och när du registrerade dig | Länken du använde (vi använder inte cookies eller enhetslagring för detta) |
+| Uppgifter från gästkonton | Anonymt användar-ID och det innehåll du skapar som gäst | Skapas automatiskt |
+| Profiluppgifter | Profilfoto, näringsmål, språk och region | Du / dina enhetsinställningar |
+| **Hälso- och kostdata (särskild kategori)** | Allergier och intoleranser, ingredienser du ogillar, kosttyp, näringsdagbok, måltidsloggar från tillagningsläget, sparade resultat från skannern och snabbtillägg | Du (endast med uttryckligt samtycke, avsnitt 4) |
+| Innehåll du skapar | Måltidsplaner, Varukorg, favoriter, tillagningshistorik, recensioner, betyg, recensionsfoton, inskickade recept och deras foton | Du |
+| Skannerbilder | Foton du tar eller laddar upp för AI-matskannern | Du |
+| Feedback och support | Feedbacktext, bilagor, meddelanden via kontaktformuläret (namn, e-post, meddelande) | Du |
+| Aviseringsdata | Pushtoken, aviseringsinställningar | Din enhet |
+| Tekniska data | Enhetstyp, operativsystem, appversion, IP-adress, felloggar | Automatiskt |
+| Användningsanalys (endast Appen, endast om du slår på den) | Vilka skärmar du öppnar och vilka funktioner du använder (till exempel att skapa en måltidsplan eller bocka av en artikel i Varukorgen); ID:n för recept som du tittar på, sparar som favoriter, lagar eller betygsätter, och ditt stjärnbetyg; när Appen öppnas, uppdateras eller (på Android) avinstalleras; ett app-instans-ID som skapas av Google Analytics; enhetstyp, operativsystem och appversion; appens språk; om du använder ett registrerat konto, ett gästkonto eller ett personalkonto; ungefärlig plats (land eller region) som Google härleder från din IP-adress. Vi skickar inte ditt namn, din e-postadress, ditt användar-ID, dina hälso- och kostdata eller något du skriver | Din enhet, via Google Analytics for Firebase (med ditt samtycke, avsnitt 13) |
+| Webbplatsdata | E-post till väntelistan, anonym användningsstatistik (Vercel Analytics), reCAPTCHA-signaler | Du / automatiskt |
+
+Vi behandlar inte betalkortsuppgifter. Betalfunktioner erbjuds för närvarande inte (se avsnitt 6).
+
+## 4. Hälso- och kostdata (artikel 9 GDPR)
+
+Uppgifter om dina allergier, intoleranser, ingredienser du ogillar, **kosttyp** (till exempel vegansk kost eller medelhavskost, vilket kan avslöja hälsotillstånd eller övertygelser), näringsdagbok, måltider som loggats från tillagningsläget samt mat som sparats via skannern eller snabbtillägg kan avslöja information om din hälsa. Vi behandlar allt detta som **särskilda kategorier av personuppgifter**. Vi behandlar det **endast med ditt uttryckliga samtycke** (art. 9.2 a GDPR).
+
+- **Opt-in före användning.** Du kan lämna detta samtycke när du registrerar dig, i en separat ruta som är obockad och frivillig, eller senare på en separat skärm för uttryckligt opt-in. Skärmen visas innan du anger allergier, ogillade ingredienser eller kosttyp, använder näringsdagboken, loggar måltider från tillagningsläget eller sparar resultat från skannern eller snabbtillägg. Om du inte lämnar det kan du fortfarande använda Riov, men dessa funktioner förblir avstängda.
+- **Frivilligt.** Utan samtycke förblir dessa funktioner avstängda. Du kan fortfarande använda resten av Appen. Generatorn för måltidsplaner fungerar då utan dina personliga filter och visar en allergenvarning.
+- **Hantera eller återkalla när som helst** i **Menu › Health data & privacy**, eller genom att mejla [info@riov.app](mailto:info@riov.app). När du återkallar kan du välja att:
+  - **återkalla och radera:** dina hälso- och kostdata raderas (vi behåller bara en kort notering om att detta gjorts, utan hälsodata; se avsnitt 9); eller
+  - **återkalla och låta uppgifterna vara pausade:** uppgifterna sparas men behandlas inte på något sätt, tills du samtycker igen eller de raderas enligt reglerna för kontolagring i avsnitt 9.
+
+  Ett återkallande gör inte tidigare behandling olaglig.
+- **Nytt samtycke.** Vi ber om ditt samtycke igen endast om sättet vi behandlar dessa data på ändras väsentligt.
+- **Annan användning.** Vi använder inte dessa data för reklam eller för profilering med rättsliga följder, och vi säljer dem aldrig.
+- **AI-leverantörer.** Vi skickar inte dina allergier, din kost, din dagbok eller din kontoidentitet till AI-leverantörer.
+
+Du kan lämna, återkalla eller radera ditt samtycke till hälsodata när som helst i Menu › Health data & privacy.
+
+## 5. Varför vi använder dina uppgifter och på vilken rättslig grund
+
+| Ändamål | Rättslig grund (GDPR) |
+|---|---|
+| Skapa och driva ditt konto (inklusive gäst- och Google-inloggning) och tillhandahålla kärnfunktionerna: katalog, tillagningsläge, planerare, Varukorg, PDF-export, favoriter | Fullgörande av avtal, art. 6.1 b |
+| Filtrering efter allergier, ogillade ingredienser och kost; näringsdagbok; loggning från tillagningsläget; sparande av resultat från skannern eller snabbtillägg | Uttryckligt samtycke, art. 6.1 a + art. 9.2 a |
+| AI-matskanner (bilder skickas till OpenAI för analys) | Samtycke, art. 6.1 a, som begärs före första användningen. Att spara resultaten i din dagbok kräver också samtycket till hälsodata i avsnitt 4 |
+| AI-översättning av recept och meddelanden | Berättigat intresse av att erbjuda innehåll på flera språk, art. 6.1 f. Detta gäller endast receptext, inte personuppgifter |
+| Publicering av recensioner, foton och inskickade recept samt moderering av dem | Avtal, art. 6.1 b; berättigat intresse av att hålla communityn säker och laglig, art. 6.1 f |
+| Prisuppskattningar för stormarknader i din region | Avtal, art. 6.1 b |
+| Pushnotiser | Samtycke via enhetens behörighetsfråga, art. 6.1 a |
+| Servicemeddelanden (säkerhet, ändringar av villkor, återställning av lösenord) | Avtal / rättslig förpliktelse, art. 6.1 b/c |
+| Feedback, support och kontaktformulär | Berättigat intresse av att svara dig och förbättra Tjänsterna, art. 6.1 f |
+| Webbplatsens väntelista | Samtycke, art. 6.1 a |
+| Användningsanalys i Appen (Google Analytics for Firebase), för att förstå vilka funktioner som används och förbättra Appen | Samtycke, art. 6.1 a. Att lagra och läsa analysidentifieraren på din enhet kräver också ditt samtycke enligt art. 22.2 LSSI och motsvarande regler där du bor. Användningsanalysen är avstängd om du inte slår på den, och du kan återkalla ditt samtycke när som helst (avsnitt 13) |
+| Webbplatsanalys (Vercel Analytics, cookiefri och aggregerad) | Berättigat intresse, art. 6.1 f |
+| Räkna vilka kanaler som ger nya registreringar (registreringskälla) | Berättigat intresse, art. 6.1 f: att förstå vilken marknadsföring som fungerar. Används endast för övergripande antal, aldrig för reklam och delas inte med någon. Du kan invända via info@riov.app |
+| Förebyggande av spam och missbruk (reCAPTCHA i kontaktformuläret) | Berättigat intresse, art. 6.1 f |
+| Säkerhet, bedrägeriförebyggande, felsökning | Berättigat intresse, art. 6.1 f |
+| Uppfylla rättsliga förpliktelser och försvara rättsliga anspråk | Art. 6.1 c / art. 6.1 f |
+
+Där vi åberopar berättigat intresse har vi vägt det mot dina rättigheter, och du kan invända när som helst (avsnitt 11). Vi fattar inga beslut om dig som enbart grundas på automatiserad behandling och som har rättsliga följder eller på liknande sätt väsentligt påverkar dig. AI-funktioner föreslår eller uppskattar bara. De avgör ingenting om dig.
+
+## 6. Betalfunktioner
+
+Betalfunktioner erbjuds för närvarande inte. Om vi inför dem berättar vi pris och villkor före varje köp. Betalningar skulle då hanteras av Apple App Store eller Google Play, och möjligen av en leverantör av prenumerationshantering. Vi uppdaterar den här policyn innan sådan behandling börjar.
+
+## 7. Vem som tar emot dina uppgifter (personuppgiftsbiträden och mottagare)
+
+Vi säljer inte dina personuppgifter. Vi delar dem endast med tjänsteleverantörer som behandlar dem för vår räkning enligt personuppgiftsbiträdesavtal (art. 28 GDPR):
+
+| Leverantör | Ändamål | Plats |
+|---|---|---|
+| Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Inloggning (inklusive Google-inloggning), databas, fillagring, serverfunktioner, e-post för återställning av lösenord | EU/USA |
+| Google (Google Analytics for Firebase) | Användningsanalys i Appen, endast om du slår på den. Google agerar som vårt personuppgiftsbiträde enligt Google Ads Data Processing Terms. Vi har stängt av datadelning med Google för Googles egna ändamål, Google Signals och reklamfunktioner | EU/USA |
+| OpenAI, L.L.C. / OpenAI Ireland Ltd. | AI-matskanner, uppskattningar av ingredienser och näringsinnehåll, översättning | USA |
+| Vercel Inc. | Webbhotell för Webbplatsen och Vercel Analytics (cookiefri) | USA/EU |
+| Resend | Skickar kontaktformulärsmeddelanden till oss | USA |
+| Google reCAPTCHA | Skyddar kontaktformuläret mot spam | USA |
+| Expo (650 Industries, Inc.) | Leverans av pushnotiser (tillsammans med Apple Push Notification service och Firebase Cloud Messaging) | USA |
+| Apple och Google (App Store / Google Play) | Distribution av Appen; betalningar om betalfunktioner införs | USA/EU |
+
+Enligt vårt avtal om OpenAI:s API använder OpenAI inte data som skickas via API:et för att träna sina modeller.
+
+Andra mottagare:
+
+- **Andra användare:** ser ditt offentliga visningsnamn, dina recensioner, betyg, recensionsfoton och publicerade recept.
+- **Administratörer och moderatorer på Riov:** ett litet antal behöriga personer kan komma åt konto- och profiluppgifter för att ge support, moderera innehåll, hantera missbruk och driva Tjänsterna. De är bundna av sekretess, och deras åtkomst är begränsad till vad varje uppgift kräver.
+- **Myndigheter:** vi lämnar ut uppgifter när lagen kräver det.
+
+## 8. Internationella överföringar
+
+Vissa leverantörer är baserade i, eller kommer åt uppgifter från, USA eller andra länder utanför Europeiska ekonomiska samarbetsområdet. I sådana fall grundas överföringarna på:
+
+- **EU–US Data Privacy Framework**, när leverantören är certifierad (art. 45 GDPR), och/eller
+- **Europeiska kommissionens standardavtalsklausuler** (art. 46 GDPR), tillsammans med kompletterande skyddsåtgärder vid behov.
+
+**Google Analytics for Firebase:** Google åberopar EU-US Data Privacy Framework (och dess UK Extension) för överföringar till Google LLC i USA, och kommissionens standardavtalsklausuler i Google Ads Data Processing Terms när ramverket inte är tillämpligt. För användare i EU loggar eller lagrar Google Analytics inte IP-adresser; de används bara för att härleda ungefärlig plats.
+
+Du kan be om en kopia av de aktuella skyddsåtgärderna på [info@riov.app](mailto:info@riov.app).
+
+## 9. Hur länge vi sparar uppgifter
+
+| Uppgifter | Lagringstid |
+|---|---|
+| Konto, profil, planer, Varukorg, favoriter | Tills du raderar ditt konto, eller tills det raderas på grund av inaktivitet (se nedan) |
+| Registreringskälla | 12 månader från registreringen, därefter raderas den (övergripande antal kan sparas) |
+| Hälso- och kostdata | Tills du återkallar samtycket och väljer radering, eller raderar ditt konto. Pausade data raderas enligt samma kontoregler |
+| Noteringar om att vi raderat dina hälsodata (konto-ID, datum, vad som raderades; inga hälsodata) | 3 år från raderingen, för att visa att vi uppfyllde din begäran |
+| Gästkonton | Raderas efter 12 månaders inaktivitet |
+| Inaktiva registrerade konton | Efter 23 månaders inaktivitet skickar vi ett varningsmejl. Kontot raderas efter 24 månader, och aldrig tidigare än 30 dagar efter varningen. Om du loggar in igen avbryts raderingen. Administratörskonton är undantagna, liksom registrerade konton utan e-postadress eftersom de inte kan varnas |
+| Skannerbilder | Lagras i ditt konto och raderas tillsammans med det |
+| Recensioner och recensionsfoton | Raderas när du raderar dem eller ditt konto |
+| Inskickade recept | Väntande (opublicerade) recept raderas med ditt konto. Publicerade recept sparas så att katalogen och andra användares planer fortsätter fungera, men ditt namn tas bort |
+| Feedback i appen och bilagor | Raderas med ditt konto |
+| Kontaktformulärsmeddelanden på Webbplatsen | 12 månader |
+| Webbplatsens väntelista | Tills du avanmäler dig eller Appen lanseras, beroende på vilket som inträffar först |
+| Användningsanalys (Google Analytics for Firebase) | Händelse- och användarnivådata raderas automatiskt efter 2 månader. Aggregerade rapporter, som inte identifierar dig, påverkas inte. Eftersom dessa data inte är kopplade till ditt konto raderas de inte tidigare om du raderar kontot; de upphör ändå inom 2 månader |
+| Serverloggar | Upp till 90 dagar |
+| Säkerhetskopior | Raderade data kan finnas kvar i krypterade säkerhetskopior i upp till 35 dagar och skrivs sedan över |
+
+**Radering.** Använd ”Delete Account” i inställningarna (Settings) eller mejla [info@riov.app](mailto:info@riov.app). Både manuell radering och automatisk radering vid inaktivitet tar helt bort:
+
+- dina databasposter (Cloud Firestore)
+- dina lagrade filer, inklusive skannerbilder, recensionsfoton och feedbackbilagor (Cloud Storage)
+- din inloggningspost (Firebase Authentication)
+
+De enda undantagen är publicerade recept (sparas utan ditt namn), noteringen om att vi raderat dina hälsodata (sparas i 3 år, se tabellen ovan), säkerhetskopieringsperioden ovan och sådant vi måste spara enligt lag. Där LOPDGDD kräver det (art. 32) spärras sådana data och sparas bara för att göras tillgängliga för domstolar och myndigheter så länge rättsliga anspråk fortfarande kan göras gällande.
+
+Användningsanalys (avsnitt 13) är inte kopplad till ditt konto, så om du raderar kontot tas den inte bort; den raderas automatiskt inom 2 månader.
+
+## 10. Säkerhet
+
+Vi använder kryptering vid överföring (TLS), kryptering i vila som tillhandahålls av Google Cloud, säkerhetsregler i Firebase som begränsar varje användare till sina egna data, begränsade administratörsroller och API-nycklar som förvaras på serversidan. Inget system är helt säkert. Om en personuppgiftsincident sannolikt medför en risk för dina rättigheter underrättar vi AEPD och, där det krävs, dig.
+
+## 11. Dina rättigheter
+
+Du har rätt att:
+
+- **Få tillgång** till dina uppgifter och få en kopia.
+- **Få rättelse** av felaktiga uppgifter.
+- **Få radering** (”rätten att bli bortglömd”).
+- **Få begränsning** av behandlingen.
+- **Dataportabilitet:** få de uppgifter du har lämnat i ett strukturerat, maskinläsbart format.
+- **Invända** mot behandling som grundas på berättigat intresse.
+- **Återkalla samtycke** när som helst, utan att det påverkar tidigare behandling.
+- **Inte bli föremål** för beslut som enbart grundas på automatiserad behandling.
+- **Digitala rättigheter enligt LOPDGDD**, inklusive att lämna anvisningar om dina uppgifter efter din död (art. 3 och art. 96).
+
+För att utöva en rättighet mejlar du **[info@riov.app](mailto:info@riov.app)** eller använder inställningarna i appen. Vi svarar inom en månad. Tiden kan förlängas med två månader för komplexa begäranden, och då meddelar vi dig. Vi kan be dig verifiera din identitet. Det är kostnadsfritt att utöva dina rättigheter.
+
+**Klagomål:** du kan lämna in ett klagomål till den spanska dataskyddsmyndigheten (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) eller till tillsynsmyndigheten där du bor eller arbetar.
+
+## 12. Lägsta ålder
+
+Den lagliga lägsta åldern för att använda Riov är **14** år (art. 7 LOPDGDD). Om du bor utanför Spanien och ditt land har en högre ålder för digitalt samtycke (till exempel 15 i Frankrike eller 16 i Rumänien) gäller den åldern. Under den åldern behandlar vi dina uppgifter endast med samtycke från en förälder eller vårdnadshavare. För att tillämpa en och samma regel överallt ber vi vid registreringen varje användare bekräfta att de är **minst 16 år, eller har en förälders eller vårdnadshavares samtycke**. Vi samlar inte medvetet in uppgifter från barn under tillämplig ålder utan sådant samtycke. Om vi får veta att vi har gjort det raderar vi uppgifterna. Föräldrar eller vårdnadshavare kan kontakta [info@riov.app](mailto:info@riov.app).
+
+## 13. Webbplats, cookies och liknande tekniker
+
+- **Vercel Analytics:** registrerar aggregerade sidbesök utan cookies och utan att lagra personliga identifierare.
+- **Google reCAPTCHA** (kontaktformuläret): kan sätta cookies och samla in enhets- och interaktionsdata för att upptäcka botar. Googles [integritetspolicy](https://policies.google.com/privacy) och [användarvillkor](https://policies.google.com/terms) gäller.
+- **Absolut nödvändig lagring:** används bara för att driva webbplatsen eller Appen, till exempel för att hålla dig inloggad.
+- **Appen:** använder lokal enhetslagring för inloggning, inställningar och offlinedata. Appen använder inte reklam-ID eller reklamspårare från tredje part och spårar dig inte i andra företags appar eller på deras webbplatser.
+- **Användningsanalys (endast iOS- och Android-Appen, valfritt):** om du slår på **Share usage analytics** i **Menu › Health data & privacy**, eller svarar **Yes** på engångsfrågan om detta på startskärmen, använder Appen Google Analytics for Firebase. Appen lagrar ett app-instans-ID på din enhet och skickar information till Google om hur du använder Appen (se avsnitt 3). Användningsanalysen är avstängd som standard och inget samlas in förrän du slår på den. Den är skild från ditt samtycke till hälsodata och används aldrig för reklam. Du kan stänga av den när som helst på samma ställe: insamlingen upphör, identifieraren på din enhet återställs och redan insamlade data raderas automatiskt inom 2 månader (avsnitt 9). Ett återkallande påverkar inte behandling som skett tidigare. Inställningen följer ditt konto, så om du använder Riov på flera enheter slutar en annan enhet samla in nästa gång den läser in din profil.
+
+Vi använder inga reklamcookies. Om vi lägger till icke-nödvändiga cookies ber vi först om ditt samtycke via en cookiebanner och uppdaterar det här avsnittet.
+
+## 14. Social inloggning
+
+Om du loggar in med Google får vi ditt namn, din e-postadress och ditt Google-konto-ID från Google. Vi får inte ditt Google-lösenord.
+
+## 15. Ändringar av den här policyn
+
+Vi kan uppdatera den här policyn, till exempel när vi bildar ett företag eller lägger till funktioner. Vi informerar dig om väsentliga ändringar i appen eller via e-post innan de träder i kraft. Där en ändring kräver nytt samtycke ber vi om det.
+
+## 16. Kontakt
+
+Cristian Dorultan, verksam som Riov, Spanien · **[info@riov.app](mailto:info@riov.app)**
+===== END FILE =====
+
+===== FILE novanutri-nextjs/content/privacy/src/cs.md (Czech) =====
+# Zásady ochrany osobních údajů Riov
+
+**Poslední aktualizace: 18. listopadu 2026** · Verze 2.5
+
+Tyto Zásady ochrany osobních údajů vysvětlují, jak se zpracovávají vaše osobní údaje, když používáte mobilní aplikaci Riov („Aplikace“) a webové stránky www.riov.app („Web“), společně „Služby“. Byly vypracovány tak, aby splňovaly obecné nařízení EU o ochraně osobních údajů (nařízení (EU) 2016/679, „GDPR“) a španělský organický zákon 3/2018 o ochraně osobních údajů a zaručení digitálních práv („LOPDGDD“).
+
+Tyto Zásady jsou oddělené od našich Obchodních podmínek (Terms and Conditions, dostupných v angličtině). Přijetí obchodních podmínek neznamená, že souhlasíte s jakýmkoli zpracováním, které souhlas vyžaduje. Kde potřebujeme váš souhlas, žádáme o něj samostatně.
+
+## 1. Kdo odpovídá za vaše údaje (správce)
+
+Správcem údajů je:
+
+- **Cristian Dorultan**, fyzická osoba, která působí pod obchodním jménem „Riov“
+- E-mail: **[info@riov.app](mailto:info@riov.app)**
+
+> Poznámka: Riov zatím není právně zřízená společnost. Až bude společnost založena, bude tento oddíl aktualizován o její název, registrovanou adresu a daňové identifikační číslo a o změně budete informováni (viz oddíl 15).
+
+Nejmenovali jsme pověřence pro ochranu osobních údajů, protože nám to zákon neukládá. Veškeré žádosti týkající se ochrany soukromí posílejte na [info@riov.app](mailto:info@riov.app).
+
+## 2. Co Služby dělají
+
+Riov je aplikace pro plánování jídel a nákupů potravin. Jejími hlavními funkcemi jsou:
+
+- **Katalog receptů:** recepty s odhadovanou cenou na osobu i celkem, výživovými hodnotami, alergeny, vybavením, dobou přípravy a počtem porcí, k dispozici v několika jazycích.
+- **Režim vaření:** návody krok za krokem s fotografiemi a časovači.
+- **Týdenní plánovač jídel:** zahrnuje automatické vytváření plánu, které běží na pravidlech uvnitř Aplikace, nikoli na AI.
+- **Košík (Basket):** nákupní seznam sestavený z vašeho plánu.
+- **Export do PDF:** exportujte svůj plán nebo nákupní seznam jako PDF, nebo je zkopírujte jako text.
+- **Výživový deník:** sledujte kalorie a makra vůči cíli.
+- **Skener jídla s AI:** vyfotografujte jídlo nebo suroviny, aby je Aplikace dokázala rozpoznat a odhadnout výživové hodnoty.
+- **Překlad pomocí AI:** obsah receptů a oznámení v aplikaci překládá AI.
+- **Recenze a fotografie:** hodnoťte recepty a pište k nim recenze, včetně fotografií.
+- **Odeslané recepty:** odesílejte vlastní recepty, které před zveřejněním kontrolují moderátoři.
+- **Oblíbené, stravovací preference, alergie a suroviny, které nemáte rádi**, používané k filtrování receptů.
+- **Oznámení:** oznámení v aplikaci a push oznámení.
+- **Formulář zpětné vazby:** můžete přiložit snímky obrazovky nebo soubory.
+- **Možnosti účtu:** e-mail, přihlášení přes Google nebo hostovský účet.
+- **Odhady cen v supermarketech:** ceny převzaté ze sledovaných dat supermarketů pro váš region. Zemi pro ceny vybíráme podle vašeho profilu nebo, pokud jste žádnou nenastavili, podle nastavení regionu ve vašem zařízení a ukládáme ji spolu s vašimi plány jídel a nákupním seznamem.
+- **Web:** informace, čekací listina a kontaktní formulář.
+
+## 3. Jaké údaje zpracováváme
+
+| Kategorie | Příklady | Zdroj |
+|---|---|---|
+| Údaje o účtu | E-mail, zobrazované jméno, ID uživatele, způsob přihlášení, heslo (ukládá se pouze jako hash u Google Firebase), jazyk, region | Vy / přihlášení přes Google |
+| Zdroj registrace | Označení kampaně v odkazu, kterým jste se k Riov dostali (například ‚tiktok‘ nebo ‚youtube‘), a okamžik registrace | Odkaz, který jste použili (nepoužíváme k tomu cookies ani úložiště zařízení) |
+| Údaje hostovského účtu | Anonymní ID uživatele a obsah, který vytvoříte jako host | Generováno automaticky |
+| Údaje profilu | Profilová fotografie, výživové cíle, jazyk a region | Vy / nastavení vašeho zařízení |
+| **Zdravotní a stravovací údaje (zvláštní kategorie)** | Alergie a intolerance, suroviny, které nemáte rádi, typ stravy, výživový deník, záznamy jídel z režimu vaření, uložené výsledky ze skeneru a rychlého přidání | Vy (pouze s výslovným souhlasem, oddíl 4) |
+| Obsah, který vytvoříte | Plány jídel, Košík, oblíbené, historie vaření, recenze, hodnocení, fotografie k recenzím, odeslané recepty a jejich fotografie | Vy |
+| Snímky ze skeneru | Fotografie, které pořídíte nebo nahrajete pro skener jídla s AI | Vy |
+| Zpětná vazba a podpora | Text zpětné vazby, přílohy, zprávy z kontaktního formuláře (jméno, e-mail, zpráva) | Vy |
+| Údaje o oznámeních | Push token, nastavení oznámení | Vaše zařízení |
+| Technické údaje | Typ zařízení, operační systém, verze aplikace, IP adresa, chybové logy | Automaticky |
+| Analytika používání (pouze Aplikace, pouze pokud ji zapnete) | Které obrazovky otevíráte a které funkce používáte (například vytvoření plánu jídel nebo odškrtnutí položky v Košíku); ID receptů, které si prohlížíte, ukládáte mezi oblíbené, vaříte nebo hodnotíte, a vaše hodnocení hvězdičkami; kdy se Aplikace otevře, aktualizuje nebo (v Androidu) odinstaluje; ID instance aplikace vytvořené službou Google Analytics; typ zařízení, operační systém a verze Aplikace; jazyk Aplikace; zda používáte registrovaný účet, hostovský účet nebo účet zaměstnance; přibližná poloha (země nebo region), kterou Google odvozuje z vaší IP adresy. Neposíláme vaše jméno, e-mail, ID uživatele, zdravotní a stravovací údaje ani nic, co napíšete | Vaše zařízení, prostřednictvím Google Analytics for Firebase (s vaším souhlasem, oddíl 13) |
+| Údaje z Webu | E-mail do čekací listiny, anonymní statistiky používání (Vercel Analytics), signály reCAPTCHA | Vy / automaticky |
+
+Nezpracováváme údaje o platebních kartách. Placené funkce se v současné době nenabízejí (viz oddíl 6).
+
+## 4. Zdravotní a stravovací údaje (článek 9 GDPR)
+
+Údaje o vašich alergiích, intolerancích, surovinách, které nemáte rádi, **typu stravy** (například veganská nebo středomořská, což může odhalit zdravotní stav nebo přesvědčení), výživovém deníku, jídlech zaznamenaných z režimu vaření a jídle uloženém prostřednictvím skeneru nebo rychlého přidání mohou odhalovat informace o vašem zdraví. Všechny je považujeme za **zvláštní kategorie osobních údajů**. Zpracováváme je **pouze s vaším výslovným souhlasem** (čl. 9 odst. 2 písm. a) GDPR).
+
+- **Opt-in před použitím.** Tento souhlas můžete udělit při registraci, v samostatném, nezaškrtnutém a nepovinném políčku, nebo později na samostatné obrazovce s výslovným opt-inem. Tato obrazovka se zobrazí dříve, než zadáte alergie, suroviny, které nemáte rádi, nebo typ stravy, začnete používat výživový deník, zaznamenávat jídla z režimu vaření nebo ukládat výsledky ze skeneru či rychlého přidání. Pokud souhlas neudělíte, můžete Riov dál používat, ale tyto funkce zůstanou vypnuté.
+- **Nepovinné.** Bez souhlasu zůstanou tyto funkce vypnuté. Zbytek Aplikace můžete dál používat. Generátor plánů jídel pak funguje bez vašich osobních filtrů a zobrazuje upozornění na alergeny.
+- **Správa nebo odvolání kdykoli** v **Menu › Health data & privacy** nebo e-mailem na [info@riov.app](mailto:info@riov.app). Když souhlas odvoláte, můžete zvolit:
+  - **odvolání a smazání:** vaše zdravotní a stravovací údaje se vymažou (uchováváme pouze krátký záznam, že se tak stalo, bez zdravotních údajů; viz oddíl 9); nebo
+  - **odvolání a pozastavení údajů:** údaje se uchovají, ale nijak se nezpracovávají, dokud znovu neudělíte souhlas nebo dokud se nesmažou podle pravidel uchovávání účtů v oddílu 9.
+
+  Odvolání souhlasu neznamená, že dřívější zpracování bylo protiprávní.
+- **Nový souhlas.** O souhlas požádáme znovu jen tehdy, pokud se způsob zpracování těchto údajů podstatně změní.
+- **Jiné použití.** Tyto údaje nepoužíváme k reklamě ani k profilování s právními účinky a nikdy je neprodáváme.
+- **Poskytovatelé AI.** Vaše alergie, stravu, deník ani identitu účtu neposíláme poskytovatelům AI.
+
+Souhlas se zdravotními údaji můžete kdykoli udělit, odvolat nebo smazat v Menu › Health data & privacy.
+
+## 5. Proč vaše údaje používáme a na jakém právním základě
+
+| Účel | Právní základ (GDPR) |
+|---|---|
+| Vytvoření a provoz vašeho účtu (včetně hostovského účtu a přihlášení přes Google) a poskytování základních funkcí: katalog, režim vaření, plánovač, Košík, export do PDF, oblíbené | Plnění smlouvy, čl. 6 odst. 1 písm. b) |
+| Filtrování podle alergií, surovin, které nemáte rádi, a stravy; výživový deník; zaznamenávání z režimu vaření; ukládání výsledků ze skeneru nebo rychlého přidání | Výslovný souhlas, čl. 6 odst. 1 písm. a) + čl. 9 odst. 2 písm. a) |
+| Skener jídla s AI (snímky se k analýze odesílají společnosti OpenAI) | Souhlas, čl. 6 odst. 1 písm. a), vyžádaný před prvním použitím. Uložení výsledků do vašeho deníku vyžaduje také souhlas se zdravotními údaji z oddílu 4 |
+| Překlad receptů a oznámení pomocí AI | Oprávněný zájem nabízet obsah ve více jazycích, čl. 6 odst. 1 písm. f). Týká se pouze textu receptů, nikoli osobních údajů |
+| Zveřejňování recenzí, fotografií a odeslaných receptů a jejich moderování | Smlouva, čl. 6 odst. 1 písm. b); oprávněný zájem udržovat komunitu bezpečnou a v souladu s právem, čl. 6 odst. 1 písm. f) |
+| Odhady cen v supermarketech pro váš region | Smlouva, čl. 6 odst. 1 písm. b) |
+| Push oznámení | Souhlas prostřednictvím výzvy k oprávnění ve vašem zařízení, čl. 6 odst. 1 písm. a) |
+| Servisní zprávy (zabezpečení, změny podmínek, obnovení hesla) | Smlouva / právní povinnost, čl. 6 odst. 1 písm. b)/c) |
+| Zpětná vazba, podpora a kontaktní formulář | Oprávněný zájem odpovídat vám a zlepšovat Služby, čl. 6 odst. 1 písm. f) |
+| Čekací listina na Webu | Souhlas, čl. 6 odst. 1 písm. a) |
+| Analytika používání v Aplikaci (Google Analytics for Firebase), abychom pochopili, které funkce se používají, a mohli Aplikaci zlepšovat | Souhlas, čl. 6 odst. 1 písm. a). Ukládání a čtení analytického identifikátoru ve vašem zařízení vyžaduje také váš souhlas podle čl. 22 odst. 2 LSSI a rovnocenných pravidel v místě, kde žijete. Analytika je vypnutá, dokud ji nezapnete, a souhlas můžete kdykoli odvolat (oddíl 13) |
+| Analytika Webu (Vercel Analytics, bez cookies a agregovaná) | Oprávněný zájem, čl. 6 odst. 1 písm. f) |
+| Počítání, které kanály přivádějí nové registrace (zdroj registrace) | Oprávněný zájem, čl. 6 odst. 1 písm. f): pochopit, jaká propagace funguje. Používá se pouze pro celkové počty, nikdy k reklamě a s nikým se nesdílí. Můžete vznést námitku na info@riov.app |
+| Prevence spamu a zneužití (reCAPTCHA v kontaktním formuláři) | Oprávněný zájem, čl. 6 odst. 1 písm. f) |
+| Zabezpečení, prevence podvodů, diagnostika chyb | Oprávněný zájem, čl. 6 odst. 1 písm. f) |
+| Plnění právních povinností a obhajoba právních nároků | Čl. 6 odst. 1 písm. c) / čl. 6 odst. 1 písm. f) |
+
+Tam, kde se opíráme o oprávněný zájem, zvážili jsme jej oproti vašim právům a můžete proti němu kdykoli vznést námitku (oddíl 11). Nepřijímáme o vás rozhodnutí založená výhradně na automatizovaném zpracování, která by měla právní nebo obdobně významné účinky. Funkce AI pouze navrhují nebo odhadují. O vás nerozhodují.
+
+## 6. Placené funkce
+
+Placené funkce se v současné době nenabízejí. Pokud je zavedeme, sdělíme vám cenu a podmínky před jakýmkoli nákupem. Platby by pak zpracovával Apple App Store nebo Google Play a případně poskytovatel správy předplatného. Tyto Zásady aktualizujeme dříve, než takové zpracování začne.
+
+## 7. Kdo vaše údaje dostává (zpracovatelé a příjemci)
+
+Vaše osobní údaje neprodáváme. Sdílíme je pouze s poskytovateli služeb, kteří je zpracovávají naším jménem na základě smluv o zpracování osobních údajů (čl. 28 GDPR):
+
+| Poskytovatel | Účel | Umístění |
+|---|---|---|
+| Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Přihlášení (včetně přihlášení přes Google), databáze, ukládání souborů, serverové funkce, e-maily pro obnovení hesla | EU/USA |
+| Google (Google Analytics for Firebase) | Analytika používání v Aplikaci, pouze pokud ji zapnete. Google jedná jako náš zpracovatel podle Google Ads Data Processing Terms. Vypnuli jsme sdílení údajů s Googlem pro jeho vlastní účely, Google Signals a reklamní funkce | EU/USA |
+| OpenAI, L.L.C. / OpenAI Ireland Ltd. | Skener jídla s AI, odhady surovin a výživových hodnot, překlad | USA |
+| Vercel Inc. | Hosting Webu a Vercel Analytics (bez cookies) | USA/EU |
+| Resend | Odesílání zpráv z kontaktního formuláře nám | USA |
+| Google reCAPTCHA | Ochrana kontaktního formuláře před spamem | USA |
+| Expo (650 Industries, Inc.) | Doručování push oznámení (spolu se službami Apple Push Notification service a Firebase Cloud Messaging) | USA |
+| Apple a Google (App Store / Google Play) | Distribuce Aplikace; platby, pokud budou zavedeny placené funkce | USA/EU |
+
+Podle naší smlouvy k API OpenAI nepoužívá OpenAI údaje odeslané přes API k trénování svých modelů.
+
+Další příjemci:
+
+- **Ostatní uživatelé:** vidí vaše veřejné zobrazované jméno, recenze, hodnocení, fotografie k recenzím a zveřejněné recepty.
+- **Administrátoři a moderátoři Riov:** malý počet oprávněných osob má přístup k údajům o účtu a profilu, aby poskytovali podporu, moderovali obsah, řešili zneužití a provozovali Služby. Jsou vázáni mlčenlivostí a jejich přístup je omezen na to, co vyžaduje daný úkol.
+- **Orgány veřejné moci:** údaje zpřístupňujeme, když to vyžaduje právo.
+
+## 8. Mezinárodní předávání údajů
+
+Někteří poskytovatelé sídlí ve Spojených státech nebo v jiných zemích mimo Evropský hospodářský prostor, případně k údajům z těchto zemí přistupují. V takových případech se předávání opírá o:
+
+- **EU–US Data Privacy Framework**, pokud je poskytovatel certifikován (čl. 45 GDPR), a/nebo
+- **standardní smluvní doložky Evropské komise** (čl. 46 GDPR) spolu s dodatečnými zárukami, kde je to nutné.
+
+**Google Analytics for Firebase:** Google se při předávání údajů společnosti Google LLC v USA opírá o EU-US Data Privacy Framework (a jeho UK Extension) a tam, kde se Framework nepoužije, o standardní smluvní doložky Komise obsažené v Google Ads Data Processing Terms. U uživatelů v EU Google Analytics IP adresy nezaznamenává ani neukládá; používá je pouze k odvození přibližné polohy.
+
+O kopii příslušných záruk můžete požádat na [info@riov.app](mailto:info@riov.app).
+
+## 9. Jak dlouho údaje uchováváme
+
+| Údaje | Doba uchování |
+|---|---|
+| Účet, profil, plány, Košík, oblíbené | Dokud svůj účet nesmažete, nebo dokud se nesmaže pro nečinnost (viz níže) |
+| Zdroj registrace | 12 měsíců od registrace, poté se smaže (celkové počty mohou být zachovány) |
+| Zdravotní a stravovací údaje | Dokud neodvoláte souhlas a nezvolíte smazání, nebo dokud nesmažete účet. Pozastavené údaje se mažou podle stejných pravidel pro účty |
+| Záznamy o tom, že jsme smazali vaše zdravotní údaje (ID účtu, datum, co bylo smazáno; žádné zdravotní údaje) | 3 roky od smazání, abychom prokázali, že jsme vaší žádosti vyhověli |
+| Hostovské účty | Smazány po 12 měsících nečinnosti |
+| Nečinné registrované účty | Po 23 měsících nečinnosti odešleme upozorňující e-mail. Účet se smaže po 24 měsících, nejdříve však 30 dní po upozornění. Opětovné přihlášení smazání zruší. Administrátorské účty jsou vyňaty, stejně jako registrované účty bez e-mailové adresy, protože je nelze upozornit |
+| Snímky ze skeneru | Uloženy ve vašem účtu a smazány spolu s ním |
+| Recenze a fotografie k recenzím | Smazány, když je smažete vy nebo když smažete svůj účet |
+| Odeslané recepty | Čekající (nezveřejněné) recepty se smažou spolu s vaším účtem. Zveřejněné recepty se uchovají, aby katalog a plány ostatních uživatelů dál fungovaly, ale vaše jméno se odstraní |
+| Zpětná vazba v aplikaci a přílohy | Smazány spolu s vaším účtem |
+| Zprávy z kontaktního formuláře na Webu | 12 měsíců |
+| Čekací listina na Webu | Dokud se neodhlásíte nebo dokud se nespustí Aplikace, podle toho, co nastane dříve |
+| Analytika používání (Google Analytics for Firebase) | Údaje na úrovni událostí a uživatelů se automaticky mažou po 2 měsících. Agregované přehledy, které vás neidentifikují, se to netýká. Protože tyto údaje nejsou propojeny s vaším účtem, smazání účtu je nesmaže dříve; stále vyprší do 2 měsíců |
+| Serverové logy | Až 90 dní |
+| Zálohy | Smazané údaje mohou zůstat v šifrovaných zálohách až 35 dní a poté se přepíšou |
+
+**Smazání.** Použijte „Delete Account“ v nastavení (Settings) nebo napište na [info@riov.app](mailto:info@riov.app). Ruční smazání i automatické smazání pro nečinnost zcela odstraní:
+
+- vaše záznamy v databázi (Cloud Firestore)
+- vaše uložené soubory, včetně snímků ze skeneru, fotografií k recenzím a příloh zpětné vazby (Cloud Storage)
+- váš přihlašovací záznam (Firebase Authentication)
+
+Jedinými výjimkami jsou zveřejněné recepty (uchované bez vašeho jména), záznam o tom, že jsme smazali vaše zdravotní údaje (uchovaný 3 roky, viz tabulka výše), výše uvedená doba uchování záloh a vše, co musíme uchovávat ze zákona. Tam, kde to vyžaduje LOPDGDD (čl. 32), se takové údaje blokují a uchovávají se pouze proto, aby mohly být zpřístupněny soudům a orgánům, dokud jsou právní nároky ještě možné.
+
+Analytika používání (oddíl 13) není propojena s vaším účtem, proto její údaje smazáním účtu neodstraníte; automaticky se smažou do 2 měsíců.
+
+## 10. Zabezpečení
+
+Používáme šifrování při přenosu (TLS), šifrování v klidu poskytované službou Google Cloud, bezpečnostní pravidla Firebase, která omezují každého uživatele na jeho vlastní údaje, omezené administrátorské role a klíče API uchovávané na straně serveru. Žádný systém není zcela bezpečný. Pokud porušení zabezpečení osobních údajů pravděpodobně povede k riziku pro vaše práva, oznámíme to AEPD a tam, kde je to vyžadováno, také vám.
+
+## 11. Vaše práva
+
+Máte tato práva:
+
+- **Přístup** ke svým údajům a získání jejich kopie.
+- **Oprava** nepřesných údajů.
+- **Výmaz** („právo být zapomenut“).
+- **Omezení** zpracování.
+- **Přenositelnost:** získání údajů, které jste poskytli, ve strukturovaném, strojově čitelném formátu.
+- **Námitka** proti zpracování založenému na oprávněném zájmu.
+- **Odvolání souhlasu** kdykoli, aniž by tím bylo dotčeno dřívější zpracování.
+- **Právo nebýt předmětem** rozhodnutí založených výhradně na automatizovaném zpracování.
+- **Digitální práva podle LOPDGDD**, včetně udělení pokynů ohledně vašich údajů po smrti (čl. 3 a čl. 96).
+
+Chcete-li některé právo uplatnit, napište na **[info@riov.app](mailto:info@riov.app)** nebo použijte nastavení v aplikaci. Odpovíme do jednoho měsíce. Tuto lhůtu lze u složitých žádostí prodloužit o dva měsíce; v takovém případě vás budeme informovat. Můžeme vás požádat o ověření totožnosti. Uplatnění vašich práv je bezplatné.
+
+**Stížnosti:** stížnost můžete podat u španělského úřadu pro ochranu osobních údajů (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) nebo u dozorového úřadu v místě, kde žijete nebo pracujete.
+
+## 12. Minimální věk
+
+Zákonný minimální věk pro používání Riov je **14** let (čl. 7 LOPDGDD). Pokud žijete mimo Španělsko a vaše země stanoví vyšší věk pro digitální souhlas (například 15 ve Francii nebo 16 v Rumunsku), platí tento věk. Pod touto věkovou hranicí zpracováváme vaše údaje jen se souhlasem rodiče nebo zákonného zástupce. Abychom všude uplatňovali jedno pravidlo, žádáme při registraci každého uživatele, aby potvrdil, že mu je **nejméně 16 let, nebo že má souhlas rodiče či zákonného zástupce**. Vědomě neshromažďujeme údaje od dětí pod příslušnou věkovou hranicí bez tohoto souhlasu. Pokud zjistíme, že jsme tak učinili, údaje smažeme. Rodiče nebo zákonní zástupci mohou kontaktovat [info@riov.app](mailto:info@riov.app).
+
+## 13. Web, cookies a podobné technologie
+
+- **Vercel Analytics:** zaznamenává agregované návštěvy stránek bez cookies a bez ukládání osobních identifikátorů.
+- **Google reCAPTCHA** (kontaktní formulář): může ukládat cookies a shromažďovat údaje o zařízení a interakci, aby odhalila boty. Platí [Zásady ochrany soukromí](https://policies.google.com/privacy) a [Smluvní podmínky](https://policies.google.com/terms) společnosti Google.
+- **Nezbytně nutné úložiště:** používá se pouze k provozu Webu nebo Aplikace, například k tomu, abyste zůstali přihlášeni.
+- **Aplikace:** používá místní úložiště zařízení pro přihlášení, nastavení a offline data. Aplikace nepoužívá reklamní identifikátory ani reklamní sledovače třetích stran a nesleduje vás napříč aplikacemi či weby jiných společností.
+- **Analytika používání (pouze Aplikace pro iOS a Android, volitelná):** pokud zapnete **Share usage analytics** v **Menu › Health data & privacy** nebo odpovíte **Yes** na jednorázovou otázku o ní na úvodní obrazovce, Aplikace používá Google Analytics for Firebase. Aplikace ve vašem zařízení uloží ID instance aplikace a odešle společnosti Google informace o tom, jak Aplikaci používáte (viz oddíl 3). Analytika je ve výchozím stavu vypnutá a dokud ji nezapnete, nic se neshromažďuje. Je oddělená od vašeho souhlasu se zdravotními údaji a nikdy se nepoužívá k reklamě. Můžete ji kdykoli vypnout na stejném místě: shromažďování se zastaví, identifikátor ve vašem zařízení se resetuje a již shromážděné údaje se automaticky smažou do 2 měsíců (oddíl 9). Odvolání nemá vliv na zpracování, které proběhlo dříve. Nastavení se řídí vaším účtem, takže pokud používáte Riov na více zařízeních, jiné zařízení přestane shromažďovat údaje při příštím načtení vašeho profilu.
+
+Nepoužíváme reklamní cookies. Pokud přidáme nepovinné cookies, nejprve vás požádáme o souhlas prostřednictvím cookie lišty a aktualizujeme tento oddíl.
+
+## 14. Přihlášení přes sociální účet
+
+Pokud se přihlásíte přes Google, obdržíme od Googlu vaše jméno, e-mailovou adresu a ID účtu Google. Heslo k vašemu účtu Google neobdržíme.
+
+## 15. Změny těchto Zásad
+
+Tyto Zásady můžeme aktualizovat, například když založíme společnost nebo přidáme funkce. O podstatných změnách vás budeme informovat v aplikaci nebo e-mailem dříve, než vstoupí v platnost. Pokud změna vyžaduje nový souhlas, požádáme o něj.
+
+## 16. Kontakt
+
+Cristian Dorultan, působící jako Riov, Španělsko · **[info@riov.app](mailto:info@riov.app)**
+===== END FILE =====
+
+===== FILE novanutri-nextjs/content/privacy/src/el.md (Greek) =====
+# Πολιτική απορρήτου του Riov
+
+**Τελευταία ενημέρωση: 18 Νοεμβρίου 2026** · Έκδοση 2.5
+
+Η παρούσα Πολιτική απορρήτου εξηγεί πώς επεξεργάζονται τα δεδομένα προσωπικού χαρακτήρα σας όταν χρησιμοποιείτε την εφαρμογή κινητού Riov (η «Εφαρμογή») και τον ιστότοπο www.riov.app (ο «Ιστότοπος»), από κοινού οι «Υπηρεσίες». Έχει συνταχθεί ώστε να συμμορφώνεται με τον Γενικό Κανονισμό για την Προστασία Δεδομένων της ΕΕ (Κανονισμός (ΕΕ) 2016/679, «ΓΚΠΔ») και με τον ισπανικό Οργανικό Νόμο 3/2018 για την προστασία των δεδομένων προσωπικού χαρακτήρα και τη διασφάλιση των ψηφιακών δικαιωμάτων («LOPDGDD»).
+
+Η παρούσα Πολιτική είναι χωριστή από τους Όρους και προϋποθέσεις μας (Terms and Conditions, διαθέσιμους στα αγγλικά). Η αποδοχή των Όρων δεν σημαίνει ότι δίνετε τη συγκατάθεσή σας σε οποιαδήποτε επεξεργασία απαιτεί συγκατάθεση. Όπου χρειαζόμαστε τη συγκατάθεσή σας, τη ζητούμε ξεχωριστά.
+
+## 1. Ποιος είναι υπεύθυνος για τα δεδομένα σας (υπεύθυνος επεξεργασίας)
+
+Υπεύθυνος επεξεργασίας των δεδομένων είναι:
+
+- **Cristian Dorultan**, φυσικό πρόσωπο που δραστηριοποιείται με την εμπορική επωνυμία «Riov»
+- Email: **[info@riov.app](mailto:info@riov.app)**
+
+> Σημείωση: Το Riov δεν είναι ακόμη νομικά συσταθείσα εταιρεία. Όταν συσταθεί εταιρεία, η παρούσα ενότητα θα ενημερωθεί με την επωνυμία, την καταχωρισμένη διεύθυνση και τον αριθμό φορολογικής ταυτοποίησής της, και θα ενημερωθείτε για την αλλαγή (βλ. ενότητα 15).
+
+Δεν έχουμε ορίσει Υπεύθυνο Προστασίας Δεδομένων, επειδή δεν υποχρεούμαστε σε αυτό από τον νόμο. Στείλτε κάθε αίτημα που αφορά το απόρρητο των δεδομένων σας στο [info@riov.app](mailto:info@riov.app).
+
+## 2. Τι κάνουν οι Υπηρεσίες
+
+Το Riov είναι μια εφαρμογή σχεδιασμού γευμάτων και αγορών τροφίμων. Τα βασικά χαρακτηριστικά της είναι:
+
+- **Κατάλογος συνταγών:** συνταγές με εκτιμώμενο κόστος ανά άτομο και συνολικά, διατροφικές αξίες, αλλεργιογόνα, εξοπλισμό, χρόνο προετοιμασίας και μερίδες, διαθέσιμες σε διάφορες γλώσσες.
+- **Λειτουργία μαγειρέματος:** οδηγίες βήμα προς βήμα με φωτογραφίες και χρονόμετρα.
+- **Εβδομαδιαίος σχεδιασμός γευμάτων:** περιλαμβάνει αυτόματη δημιουργία πλάνου, η οποία λειτουργεί με κανόνες μέσα στην Εφαρμογή και όχι με AI.
+- **Καλάθι (Basket):** μια λίστα αγορών που δημιουργείται από το πλάνο σας.
+- **Εξαγωγή σε PDF:** εξαγάγετε το πλάνο ή τη λίστα αγορών σας ως PDF ή αντιγράψτε τα ως κείμενο.
+- **Ημερολόγιο διατροφής:** παρακολουθήστε θερμίδες και μακροθρεπτικά σε σχέση με έναν στόχο.
+- **Σαρωτής φαγητού με AI:** φωτογραφίστε φαγητό ή υλικά ώστε η Εφαρμογή να τα αναγνωρίσει και να εκτιμήσει τη διατροφική αξία.
+- **Μετάφραση με AI:** το περιεχόμενο των συνταγών και οι ανακοινώσεις μέσα στην εφαρμογή μεταφράζονται από AI.
+- **Αξιολογήσεις και φωτογραφίες:** βαθμολογήστε συνταγές και γράψτε κριτικές, με φωτογραφίες.
+- **Υποβαλλόμενες συνταγές:** υποβάλετε δικές σας συνταγές, τις οποίες ελέγχουν συντονιστές πριν δημοσιευτούν.
+- **Αγαπημένα, διατροφικές προτιμήσεις, αλλεργίες και υλικά που δεν σας αρέσουν**, τα οποία χρησιμοποιούνται για το φιλτράρισμα των συνταγών.
+- **Ειδοποιήσεις:** ειδοποιήσεις μέσα στην εφαρμογή και ειδοποιήσεις push.
+- **Φόρμα σχολίων:** μπορείτε να επισυνάψετε στιγμιότυπα οθόνης ή αρχεία.
+- **Επιλογές λογαριασμού:** email, σύνδεση με Google ή λογαριασμός επισκέπτη.
+- **Εκτιμήσεις τιμών σούπερ μάρκετ:** τιμές που προέρχονται από δεδομένα σούπερ μάρκετ που παρακολουθούμε για την περιοχή σας. Επιλέγουμε τη χώρα για τις τιμές από το προφίλ σας ή, αν δεν έχετε ορίσει κάποια, από τη ρύθμιση περιοχής της συσκευής σας, και την αποθηκεύουμε μαζί με τα πλάνα γευμάτων και τη λίστα αγορών σας.
+- **Ιστότοπος:** πληροφορίες, λίστα αναμονής και φόρμα επικοινωνίας.
+
+## 3. Ποια δεδομένα επεξεργαζόμαστε
+
+| Κατηγορία | Παραδείγματα | Πηγή |
+|---|---|---|
+| Δεδομένα λογαριασμού | Email, εμφανιζόμενο όνομα, αναγνωριστικό χρήστη, μέθοδος σύνδεσης, κωδικός πρόσβασης (αποθηκεύεται μόνο ως hash από το Google Firebase), γλώσσα, περιοχή | Εσείς / σύνδεση με Google |
+| Πηγή εγγραφής | Η ετικέτα καμπάνιας στον σύνδεσμο που χρησιμοποιήσατε για να φτάσετε στο Riov (για παράδειγμα «tiktok» ή «youtube») και πότε εγγραφήκατε | Ο σύνδεσμος που χρησιμοποιήσατε (δεν χρησιμοποιούμε cookies ούτε αποθήκευση στη συσκευή γι' αυτό) |
+| Δεδομένα λογαριασμού επισκέπτη | Ανώνυμο αναγνωριστικό χρήστη και το περιεχόμενο που δημιουργείτε ως επισκέπτης | Δημιουργούνται αυτόματα |
+| Δεδομένα προφίλ | Φωτογραφία προφίλ, διατροφικοί στόχοι, γλώσσα και περιοχή | Εσείς / οι ρυθμίσεις της συσκευής σας |
+| **Δεδομένα υγείας και διατροφής (ειδική κατηγορία)** | Αλλεργίες και δυσανεξίες, υλικά που δεν σας αρέσουν, τύπος διατροφής, ημερολόγιο διατροφής, καταγραφές γευμάτων από τη λειτουργία μαγειρέματος, αποθηκεύσεις από τον σαρωτή και την ταχεία προσθήκη | Εσείς (μόνο με ρητή συγκατάθεση, ενότητα 4) |
+| Περιεχόμενο που δημιουργείτε | Πλάνα γευμάτων, Καλάθι, αγαπημένα, ιστορικό μαγειρέματος, κριτικές, βαθμολογίες, φωτογραφίες κριτικών, υποβαλλόμενες συνταγές και οι φωτογραφίες τους | Εσείς |
+| Εικόνες σαρωτή | Φωτογραφίες που τραβάτε ή ανεβάζετε για τον σαρωτή φαγητού με AI | Εσείς |
+| Σχόλια και υποστήριξη | Κείμενο σχολίων, συνημμένα, μηνύματα φόρμας επικοινωνίας (όνομα, email, μήνυμα) | Εσείς |
+| Δεδομένα ειδοποιήσεων | Token push, προτιμήσεις ειδοποιήσεων | Η συσκευή σας |
+| Τεχνικά δεδομένα | Τύπος συσκευής, λειτουργικό σύστημα, έκδοση εφαρμογής, διεύθυνση IP, αρχεία καταγραφής σφαλμάτων | Αυτόματα |
+| Αναλυτικά στοιχεία χρήσης (μόνο Εφαρμογή, μόνο αν τα ενεργοποιήσετε) | Ποιες οθόνες ανοίγετε και ποιες λειτουργίες χρησιμοποιείτε (για παράδειγμα δημιουργία πλάνου γευμάτων ή τσεκάρισμα ενός είδους στο Καλάθι)· τα αναγνωριστικά των συνταγών που βλέπετε, αποθηκεύετε ως αγαπημένες, μαγειρεύετε ή βαθμολογείτε, και η βαθμολογία σας σε αστέρια· πότε ανοίγει, ενημερώνεται ή (στο Android) αφαιρείται η Εφαρμογή· ένα αναγνωριστικό παρουσίας εφαρμογής που δημιουργεί το Google Analytics· τύπος συσκευής, λειτουργικό σύστημα και έκδοση Εφαρμογής· γλώσσα της Εφαρμογής· αν χρησιμοποιείτε εγγεγραμμένο λογαριασμό, λογαριασμό επισκέπτη ή λογαριασμό προσωπικού· κατά προσέγγιση τοποθεσία (χώρα ή περιοχή) που εξάγει η Google από τη διεύθυνση IP σας. Δεν στέλνουμε το όνομά σας, το email σας, το αναγνωριστικό χρήστη σας, τα δεδομένα υγείας και διατροφής σας ούτε οτιδήποτε πληκτρολογείτε | Η συσκευή σας, μέσω Google Analytics for Firebase (με τη συγκατάθεσή σας, ενότητα 13) |
+| Δεδομένα Ιστότοπου | Email λίστας αναμονής, ανώνυμα στατιστικά χρήσης (Vercel Analytics), σήματα reCAPTCHA | Εσείς / αυτόματα |
+
+Δεν επεξεργαζόμαστε δεδομένα καρτών πληρωμής. Οι επί πληρωμή λειτουργίες δεν προσφέρονται προς το παρόν (βλ. ενότητα 6).
+
+## 4. Δεδομένα υγείας και διατροφής (άρθρο 9 ΓΚΠΔ)
+
+Δεδομένα για τις αλλεργίες, τις δυσανεξίες, τα υλικά που δεν σας αρέσουν, τον **τύπο διατροφής** σας (για παράδειγμα vegan ή μεσογειακή, κάτι που μπορεί να αποκαλύψει προβλήματα υγείας ή πεποιθήσεις), το ημερολόγιο διατροφής, τα γεύματα που καταγράφονται από τη λειτουργία μαγειρέματος και το φαγητό που αποθηκεύεται μέσω του σαρωτή ή της ταχείας προσθήκης μπορούν να αποκαλύψουν πληροφορίες για την υγεία σας. Τα αντιμετωπίζουμε όλα ως **ειδικές κατηγορίες δεδομένων προσωπικού χαρακτήρα**. Τα επεξεργαζόμαστε **μόνο με τη ρητή συγκατάθεσή σας** (άρθρο 9 παρ. 2 στοιχ. α) ΓΚΠΔ).
+
+- **Συγκατάθεση (opt-in) πριν από τη χρήση.** Μπορείτε να δώσετε αυτή τη συγκατάθεση κατά την εγγραφή, σε ξεχωριστό πλαίσιο που δεν είναι προεπιλεγμένο και είναι προαιρετικό, ή αργότερα σε ξεχωριστή οθόνη ρητού opt-in. Η οθόνη αυτή εμφανίζεται πριν καταχωρίσετε αλλεργίες, υλικά που δεν σας αρέσουν ή τύπο διατροφής, χρησιμοποιήσετε το ημερολόγιο διατροφής, καταγράψετε γεύματα από τη λειτουργία μαγειρέματος ή αποθηκεύσετε αποτελέσματα του σαρωτή ή της ταχείας προσθήκης. Αν δεν τη δώσετε, μπορείτε να συνεχίσετε να χρησιμοποιείτε το Riov, αλλά αυτές οι λειτουργίες παραμένουν απενεργοποιημένες.
+- **Προαιρετικό.** Χωρίς συγκατάθεση, αυτές οι λειτουργίες παραμένουν απενεργοποιημένες. Μπορείτε να συνεχίσετε να χρησιμοποιείτε το υπόλοιπο της Εφαρμογής. Η δημιουργία πλάνου γευμάτων λειτουργεί τότε χωρίς τα προσωπικά σας φίλτρα και εμφανίζει προειδοποίηση για αλλεργιογόνα.
+- **Διαχείριση ή ανάκληση ανά πάσα στιγμή** στο **Menu › Health data & privacy** ή με email στο [info@riov.app](mailto:info@riov.app). Όταν ανακαλείτε τη συγκατάθεσή σας, μπορείτε να επιλέξετε:
+  - **ανάκληση και διαγραφή:** τα δεδομένα υγείας και διατροφής σας διαγράφονται (κρατάμε μόνο μια σύντομη εγγραφή ότι αυτό έγινε, χωρίς δεδομένα υγείας· βλ. ενότητα 9)· ή
+  - **ανάκληση και παύση των δεδομένων:** τα δεδομένα διατηρούνται αλλά δεν υφίστανται καμία επεξεργασία, μέχρι να συγκατατεθείτε ξανά ή να διαγραφούν σύμφωνα με τους κανόνες διατήρησης λογαριασμών της ενότητας 9.
+
+  Η ανάκληση δεν καθιστά παράνομη την προηγούμενη επεξεργασία.
+- **Νέα συγκατάθεση.** Θα ζητήσουμε ξανά τη συγκατάθεσή σας μόνο αν ο τρόπος επεξεργασίας αυτών των δεδομένων αλλάξει ουσιωδώς.
+- **Άλλες χρήσεις.** Δεν χρησιμοποιούμε αυτά τα δεδομένα για διαφήμιση ή για κατάρτιση προφίλ με έννομα αποτελέσματα, και δεν τα πουλάμε ποτέ.
+- **Πάροχοι AI.** Δεν στέλνουμε τις αλλεργίες, τη διατροφή, το ημερολόγιο ή την ταυτότητα του λογαριασμού σας σε παρόχους AI.
+
+Μπορείτε να δώσετε, να ανακαλέσετε ή να διαγράψετε τη συγκατάθεσή σας για τα δεδομένα υγείας ανά πάσα στιγμή στο Menu › Health data & privacy.
+
+## 5. Γιατί χρησιμοποιούμε τα δεδομένα σας και με ποια νομική βάση
+
+| Σκοπός | Νομική βάση (ΓΚΠΔ) |
+|---|---|
+| Δημιουργία και λειτουργία του λογαριασμού σας (συμπεριλαμβανομένων του λογαριασμού επισκέπτη και της σύνδεσης με Google) και παροχή των βασικών λειτουργιών: κατάλογος, λειτουργία μαγειρέματος, σχεδιασμός, Καλάθι, εξαγωγή σε PDF, αγαπημένα | Εκτέλεση σύμβασης, άρθρο 6 παρ. 1 στοιχ. β) |
+| Φιλτράρισμα βάσει αλλεργιών, υλικών που δεν σας αρέσουν και διατροφής· ημερολόγιο διατροφής· καταγραφή από τη λειτουργία μαγειρέματος· αποθήκευση αποτελεσμάτων του σαρωτή ή της ταχείας προσθήκης | Ρητή συγκατάθεση, άρθρο 6 παρ. 1 στοιχ. α) + άρθρο 9 παρ. 2 στοιχ. α) |
+| Σαρωτής φαγητού με AI (οι εικόνες αποστέλλονται στην OpenAI για ανάλυση) | Συγκατάθεση, άρθρο 6 παρ. 1 στοιχ. α), που ζητείται πριν από την πρώτη χρήση. Η αποθήκευση των αποτελεσμάτων στο ημερολόγιό σας απαιτεί επίσης τη συγκατάθεση για δεδομένα υγείας της ενότητας 4 |
+| Μετάφραση συνταγών και ανακοινώσεων με AI | Έννομο συμφέρον για την παροχή περιεχομένου σε διάφορες γλώσσες, άρθρο 6 παρ. 1 στοιχ. στ). Αφορά μόνο κείμενο συνταγών και όχι δεδομένα προσωπικού χαρακτήρα |
+| Δημοσίευση κριτικών, φωτογραφιών και υποβαλλόμενων συνταγών και έλεγχός τους | Σύμβαση, άρθρο 6 παρ. 1 στοιχ. β)· έννομο συμφέρον για τη διατήρηση της κοινότητας ασφαλούς και νόμιμης, άρθρο 6 παρ. 1 στοιχ. στ) |
+| Εκτιμήσεις τιμών σούπερ μάρκετ για την περιοχή σας | Σύμβαση, άρθρο 6 παρ. 1 στοιχ. β) |
+| Ειδοποιήσεις push | Συγκατάθεση μέσω του παραθύρου αδειών της συσκευής σας, άρθρο 6 παρ. 1 στοιχ. α) |
+| Μηνύματα υπηρεσίας (ασφάλεια, αλλαγές στους όρους, επαναφορά κωδικού πρόσβασης) | Σύμβαση / νομική υποχρέωση, άρθρο 6 παρ. 1 στοιχ. β)/γ) |
+| Σχόλια, υποστήριξη και φόρμα επικοινωνίας | Έννομο συμφέρον για την απάντηση σε εσάς και τη βελτίωση των Υπηρεσιών, άρθρο 6 παρ. 1 στοιχ. στ) |
+| Λίστα αναμονής του Ιστότοπου | Συγκατάθεση, άρθρο 6 παρ. 1 στοιχ. α) |
+| Αναλυτικά στοιχεία χρήσης στην Εφαρμογή (Google Analytics for Firebase), για να κατανοούμε ποιες λειτουργίες χρησιμοποιούνται και να βελτιώνουμε την Εφαρμογή | Συγκατάθεση, άρθρο 6 παρ. 1 στοιχ. α). Η αποθήκευση και η ανάγνωση του αναγνωριστικού αναλυτικών στοιχείων στη συσκευή σας απαιτεί επίσης τη συγκατάθεσή σας βάσει του άρθρου 22.2 LSSI και ισοδύναμων κανόνων στον τόπο διαμονής σας. Τα αναλυτικά στοιχεία είναι απενεργοποιημένα εκτός αν τα ενεργοποιήσετε και μπορείτε να ανακαλέσετε τη συγκατάθεσή σας ανά πάσα στιγμή (ενότητα 13) |
+| Αναλυτικά στοιχεία Ιστότοπου (Vercel Analytics, χωρίς cookies και συγκεντρωτικά) | Έννομο συμφέρον, άρθρο 6 παρ. 1 στοιχ. στ) |
+| Καταμέτρηση των καναλιών που φέρνουν νέες εγγραφές (πηγή εγγραφής) | Έννομο συμφέρον, άρθρο 6 παρ. 1 στοιχ. στ): κατανόηση του ποια προώθηση λειτουργεί. Χρησιμοποιείται μόνο για συνολικούς αριθμούς, ποτέ για διαφήμιση και δεν κοινοποιείται σε κανέναν. Μπορείτε να εναντιωθείτε στο info@riov.app |
+| Αποτροπή spam και κατάχρησης (reCAPTCHA στη φόρμα επικοινωνίας) | Έννομο συμφέρον, άρθρο 6 παρ. 1 στοιχ. στ) |
+| Ασφάλεια, πρόληψη απάτης, διάγνωση σφαλμάτων | Έννομο συμφέρον, άρθρο 6 παρ. 1 στοιχ. στ) |
+| Συμμόρφωση με νομικές υποχρεώσεις και υπεράσπιση νομικών αξιώσεων | Άρθρο 6 παρ. 1 στοιχ. γ) / άρθρο 6 παρ. 1 στοιχ. στ) |
+
+Όπου βασιζόμαστε στο έννομο συμφέρον, το έχουμε σταθμίσει έναντι των δικαιωμάτων σας και μπορείτε να εναντιωθείτε ανά πάσα στιγμή (ενότητα 11). Δεν λαμβάνουμε αποφάσεις για εσάς που βασίζονται αποκλειστικά σε αυτοματοποιημένη επεξεργασία και παράγουν έννομα αποτελέσματα ή σας επηρεάζουν σημαντικά με παρόμοιο τρόπο. Οι λειτουργίες AI απλώς προτείνουν ή εκτιμούν. Δεν αποφασίζουν τίποτα για εσάς.
+
+## 6. Επί πληρωμή λειτουργίες
+
+Οι επί πληρωμή λειτουργίες δεν προσφέρονται προς το παρόν. Αν τις εισαγάγουμε, θα σας ενημερώσουμε για την τιμή και τους όρους πριν από οποιαδήποτε αγορά. Οι πληρωμές θα διεκπεραιώνονται τότε από το Apple App Store ή το Google Play και πιθανώς από πάροχο διαχείρισης συνδρομών. Θα ενημερώσουμε την παρούσα Πολιτική πριν ξεκινήσει οποιαδήποτε τέτοια επεξεργασία.
+
+## 7. Ποιοι λαμβάνουν τα δεδομένα σας (εκτελούντες την επεξεργασία και αποδέκτες)
+
+Δεν πουλάμε τα δεδομένα προσωπικού χαρακτήρα σας. Τα κοινοποιούμε μόνο σε παρόχους υπηρεσιών που τα επεξεργάζονται για λογαριασμό μας βάσει συμβάσεων επεξεργασίας δεδομένων (άρθρο 28 ΓΚΠΔ):
+
+| Πάροχος | Σκοπός | Τοποθεσία |
+|---|---|---|
+| Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Google Cloud) | Σύνδεση (συμπεριλαμβανομένης της σύνδεσης με Google), βάση δεδομένων, αποθήκευση αρχείων, λειτουργίες διακομιστή, email επαναφοράς κωδικού πρόσβασης | ΕΕ/ΗΠΑ |
+| Google (Google Analytics for Firebase) | Αναλυτικά στοιχεία χρήσης στην Εφαρμογή, μόνο αν τα ενεργοποιήσετε. Η Google ενεργεί ως εκτελούσα την επεξεργασία για λογαριασμό μας βάσει των Google Ads Data Processing Terms. Έχουμε απενεργοποιήσει την κοινοποίηση δεδομένων στη Google για δικούς της σκοπούς, τα Google Signals και τις διαφημιστικές λειτουργίες | ΕΕ/ΗΠΑ |
+| OpenAI, L.L.C. / OpenAI Ireland Ltd. | Σαρωτής φαγητού με AI, εκτιμήσεις υλικών και διατροφικής αξίας, μετάφραση | ΗΠΑ |
+| Vercel Inc. | Φιλοξενία Ιστότοπου και Vercel Analytics (χωρίς cookies) | ΗΠΑ/ΕΕ |
+| Resend | Αποστολή μηνυμάτων της φόρμας επικοινωνίας σε εμάς | ΗΠΑ |
+| Google reCAPTCHA | Προστασία της φόρμας επικοινωνίας από spam | ΗΠΑ |
+| Expo (650 Industries, Inc.) | Παράδοση ειδοποιήσεων push (μαζί με το Apple Push Notification service και το Firebase Cloud Messaging) | ΗΠΑ |
+| Apple και Google (App Store / Google Play) | Διανομή της Εφαρμογής· πληρωμές αν εισαχθούν επί πληρωμή λειτουργίες | ΗΠΑ/ΕΕ |
+
+Βάσει της συμφωνίας μας με το API της OpenAI, η OpenAI δεν χρησιμοποιεί δεδομένα που αποστέλλονται μέσω του API για την εκπαίδευση των μοντέλων της.
+
+Άλλοι αποδέκτες:
+
+- **Άλλοι χρήστες:** βλέπουν το δημόσιο εμφανιζόμενο όνομά σας, τις κριτικές, τις βαθμολογίες, τις φωτογραφίες κριτικών και τις δημοσιευμένες συνταγές σας.
+- **Διαχειριστές και συντονιστές του Riov:** ένας μικρός αριθμός εξουσιοδοτημένων ατόμων έχει πρόσβαση σε δεδομένα λογαριασμού και προφίλ για να παρέχει υποστήριξη, να ελέγχει περιεχόμενο, να αντιμετωπίζει καταχρήσεις και να λειτουργεί τις Υπηρεσίες. Δεσμεύονται από εμπιστευτικότητα και η πρόσβασή τους περιορίζεται σε ό,τι απαιτεί κάθε εργασία.
+- **Αρχές:** κοινοποιούμε δεδομένα όταν το απαιτεί ο νόμος.
+
+## 8. Διεθνείς διαβιβάσεις
+
+Ορισμένοι πάροχοι εδρεύουν στις Ηνωμένες Πολιτείες ή σε άλλες χώρες εκτός του Ευρωπαϊκού Οικονομικού Χώρου ή έχουν πρόσβαση σε δεδομένα από εκεί. Στις περιπτώσεις αυτές οι διαβιβάσεις στηρίζονται:
+
+- στο **EU–US Data Privacy Framework**, όπου ο πάροχος είναι πιστοποιημένος (άρθρο 45 ΓΚΠΔ), και/ή
+- στις **τυποποιημένες συμβατικές ρήτρες της Ευρωπαϊκής Επιτροπής** (άρθρο 46 ΓΚΠΔ), μαζί με πρόσθετες εγγυήσεις όπου χρειάζεται.
+
+**Google Analytics for Firebase:** Η Google στηρίζεται στο EU-US Data Privacy Framework (και στην UK Extension του) για διαβιβάσεις στη Google LLC στις ΗΠΑ, και στις τυποποιημένες συμβατικές ρήτρες της Επιτροπής που περιλαμβάνονται στα Google Ads Data Processing Terms όπου το Framework δεν εφαρμόζεται. Για χρήστες στην ΕΕ, το Google Analytics δεν καταγράφει ούτε αποθηκεύει διευθύνσεις IP· τις χρησιμοποιεί μόνο για να εξαγάγει κατά προσέγγιση τοποθεσία.
+
+Μπορείτε να ζητήσετε αντίγραφο των σχετικών εγγυήσεων στο [info@riov.app](mailto:info@riov.app).
+
+## 9. Για πόσο διάστημα διατηρούμε τα δεδομένα
+
+| Δεδομένα | Διάρκεια διατήρησης |
+|---|---|
+| Λογαριασμός, προφίλ, πλάνα, Καλάθι, αγαπημένα | Μέχρι να διαγράψετε τον λογαριασμό σας ή μέχρι να διαγραφεί λόγω αδράνειας (βλ. παρακάτω) |
+| Πηγή εγγραφής | 12 μήνες από την εγγραφή και στη συνέχεια διαγράφεται (οι συνολικοί αριθμοί μπορεί να διατηρηθούν) |
+| Δεδομένα υγείας και διατροφής | Μέχρι να ανακαλέσετε τη συγκατάθεση και να επιλέξετε διαγραφή ή να διαγράψετε τον λογαριασμό σας. Τα δεδομένα σε παύση διαγράφονται σύμφωνα με τους ίδιους κανόνες λογαριασμού |
+| Εγγραφές ότι διαγράψαμε τα δεδομένα υγείας σας (αναγνωριστικό λογαριασμού, ημερομηνία, τι διαγράφηκε· χωρίς δεδομένα υγείας) | 3 έτη από τη διαγραφή, για να αποδείξουμε ότι ικανοποιήσαμε το αίτημά σας |
+| Λογαριασμοί επισκέπτη | Διαγράφονται μετά από 12 μήνες αδράνειας |
+| Ανενεργοί εγγεγραμμένοι λογαριασμοί | Μετά από 23 μήνες αδράνειας στέλνουμε email προειδοποίησης. Ο λογαριασμός διαγράφεται στους 24 μήνες και ποτέ νωρίτερα από 30 ημέρες μετά την προειδοποίηση. Η νέα σύνδεση ακυρώνει τη διαγραφή. Οι λογαριασμοί διαχειριστών εξαιρούνται, όπως και οι εγγεγραμμένοι λογαριασμοί χωρίς διεύθυνση email, επειδή δεν μπορούν να προειδοποιηθούν |
+| Εικόνες σαρωτή | Αποθηκεύονται στον λογαριασμό σας και διαγράφονται μαζί του |
+| Κριτικές και φωτογραφίες κριτικών | Διαγράφονται όταν τις διαγράψετε ή όταν διαγράψετε τον λογαριασμό σας |
+| Υποβαλλόμενες συνταγές | Οι εκκρεμείς (αδημοσίευτες) συνταγές διαγράφονται μαζί με τον λογαριασμό σας. Οι δημοσιευμένες συνταγές διατηρούνται ώστε ο κατάλογος και τα πλάνα των άλλων χρηστών να συνεχίσουν να λειτουργούν, αλλά το όνομά σας αφαιρείται |
+| Σχόλια μέσα στην εφαρμογή και συνημμένα | Διαγράφονται μαζί με τον λογαριασμό σας |
+| Μηνύματα φόρμας επικοινωνίας του Ιστότοπου | 12 μήνες |
+| Λίστα αναμονής του Ιστότοπου | Μέχρι να διαγραφείτε από αυτήν ή να κυκλοφορήσει η Εφαρμογή, όποιο από τα δύο συμβεί πρώτο |
+| Αναλυτικά στοιχεία χρήσης (Google Analytics for Firebase) | Τα δεδομένα επιπέδου συμβάντων και χρήστη διαγράφονται αυτόματα μετά από 2 μήνες. Οι συγκεντρωτικές αναφορές, που δεν σας προσδιορίζουν, δεν επηρεάζονται. Επειδή τα δεδομένα αυτά δεν συνδέονται με τον λογαριασμό σας, η διαγραφή του λογαριασμού σας δεν τα διαγράφει νωρίτερα· λήγουν και πάλι εντός 2 μηνών |
+| Αρχεία καταγραφής διακομιστή | Έως 90 ημέρες |
+| Αντίγραφα ασφαλείας | Τα διαγραμμένα δεδομένα μπορεί να παραμείνουν σε κρυπτογραφημένα αντίγραφα ασφαλείας έως 35 ημέρες και στη συνέχεια αντικαθίστανται |
+
+**Διαγραφή.** Χρησιμοποιήστε το «Delete Account» στις ρυθμίσεις (Settings) ή στείλτε email στο [info@riov.app](mailto:info@riov.app). Τόσο η χειροκίνητη διαγραφή όσο και η αυτόματη διαγραφή λόγω αδράνειας αφαιρούν πλήρως:
+
+- τις εγγραφές σας στη βάση δεδομένων (Cloud Firestore)
+- τα αποθηκευμένα αρχεία σας, συμπεριλαμβανομένων των εικόνων σαρωτή, των φωτογραφιών κριτικών και των συνημμένων σχολίων (Cloud Storage)
+- την εγγραφή σύνδεσής σας (Firebase Authentication)
+
+Οι μόνες εξαιρέσεις είναι οι δημοσιευμένες συνταγές (διατηρούνται χωρίς το όνομά σας), η εγγραφή ότι διαγράψαμε τα δεδομένα υγείας σας (διατηρείται για 3 έτη, βλ. τον παραπάνω πίνακα), η περίοδος αντιγράφων ασφαλείας που αναφέρεται παραπάνω και ό,τι υποχρεούμαστε να διατηρήσουμε βάσει νόμου. Όπου το απαιτεί ο LOPDGDD (άρθρο 32), τα δεδομένα αυτά δεσμεύονται και διατηρούνται μόνο ώστε να τίθενται στη διάθεση δικαστηρίων και αρχών, όσο εξακολουθούν να είναι δυνατές νομικές αξιώσεις.
+
+Τα αναλυτικά στοιχεία χρήσης (ενότητα 13) δεν συνδέονται με τον λογαριασμό σας, επομένως η διαγραφή του λογαριασμού σας δεν τα αφαιρεί· διαγράφονται αυτόματα εντός 2 μηνών.
+
+## 10. Ασφάλεια
+
+Χρησιμοποιούμε κρυπτογράφηση κατά τη μεταφορά (TLS), κρυπτογράφηση των αποθηκευμένων δεδομένων που παρέχεται από το Google Cloud, κανόνες ασφαλείας του Firebase που περιορίζουν κάθε χρήστη στα δικά του δεδομένα, περιορισμένους ρόλους διαχειριστή και κλειδιά API που φυλάσσονται από την πλευρά του διακομιστή. Κανένα σύστημα δεν είναι απολύτως ασφαλές. Αν μια παραβίαση δεδομένων προσωπικού χαρακτήρα ενδέχεται να θέσει σε κίνδυνο τα δικαιώματά σας, θα ενημερώσουμε την AEPD και, όπου απαιτείται, εσάς.
+
+## 11. Τα δικαιώματά σας
+
+Έχετε τα εξής δικαιώματα:
+
+- **Πρόσβαση** στα δεδομένα σας και λήψη αντιγράφου.
+- **Διόρθωση** ανακριβών δεδομένων.
+- **Διαγραφή** («δικαίωμα στη λήθη»).
+- **Περιορισμός** της επεξεργασίας.
+- **Φορητότητα:** λήψη των δεδομένων που μας παρείχατε σε δομημένο, κοινώς χρησιμοποιούμενο και αναγνώσιμο από μηχανήματα μορφότυπο.
+- **Εναντίωση** στην επεξεργασία που βασίζεται σε έννομο συμφέρον.
+- **Ανάκληση της συγκατάθεσης** ανά πάσα στιγμή, χωρίς να θίγεται η προηγούμενη επεξεργασία.
+- **Το δικαίωμα να μην υπόκεισθε** σε αποφάσεις που βασίζονται αποκλειστικά σε αυτοματοποιημένη επεξεργασία.
+- **Ψηφιακά δικαιώματα βάσει του LOPDGDD**, συμπεριλαμβανομένου του δικαιώματος να δώσετε οδηγίες για τα δεδομένα σας μετά τον θάνατό σας (άρθρο 3 και άρθρο 96).
+
+Για να ασκήσετε ένα δικαίωμα, στείλτε email στο **[info@riov.app](mailto:info@riov.app)** ή χρησιμοποιήστε τις ρυθμίσεις της εφαρμογής. Θα απαντήσουμε εντός ενός μηνός. Η προθεσμία αυτή μπορεί να παραταθεί κατά δύο μήνες για σύνθετα αιτήματα, οπότε θα σας ενημερώσουμε. Ενδέχεται να σας ζητήσουμε να επαληθεύσετε την ταυτότητά σας. Η άσκηση των δικαιωμάτων σας είναι δωρεάν.
+
+**Καταγγελίες:** μπορείτε να υποβάλετε καταγγελία στην Ισπανική Αρχή Προστασίας Δεδομένων (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ή στην εποπτική αρχή του τόπου διαμονής ή εργασίας σας.
+
+## 12. Ελάχιστη ηλικία
+
+Η νόμιμη ελάχιστη ηλικία για τη χρήση του Riov είναι τα **14** έτη (άρθρο 7 LOPDGDD). Αν ζείτε εκτός Ισπανίας και η χώρα σας ορίζει υψηλότερη ηλικία ψηφιακής συγκατάθεσης (για παράδειγμα 15 στη Γαλλία ή 16 στη Ρουμανία), ισχύει η ηλικία αυτή. Κάτω από την ηλικία αυτή, επεξεργαζόμαστε τα δεδομένα σας μόνο με τη συγκατάθεση γονέα ή κηδεμόνα. Για να εφαρμόζουμε έναν κανόνα παντού, κατά την εγγραφή ζητούμε από κάθε χρήστη να επιβεβαιώσει ότι είναι **τουλάχιστον 16 ετών ή ότι έχει τη συγκατάθεση του γονέα ή του κηδεμόνα του**. Δεν συλλέγουμε εν γνώσει μας δεδομένα παιδιών κάτω της ισχύουσας ηλικίας χωρίς τη συγκατάθεση αυτή. Αν διαπιστώσουμε ότι το κάναμε, θα τα διαγράψουμε. Γονείς ή κηδεμόνες μπορούν να επικοινωνήσουν στο [info@riov.app](mailto:info@riov.app).
+
+## 13. Ιστότοπος, cookies και παρόμοιες τεχνολογίες
+
+- **Vercel Analytics:** καταγράφει συγκεντρωτικές επισκέψεις σελίδων χωρίς cookies και χωρίς αποθήκευση προσωπικών αναγνωριστικών.
+- **Google reCAPTCHA** (φόρμα επικοινωνίας): μπορεί να ορίσει cookies και να συλλέξει δεδομένα συσκευής και αλληλεπίδρασης για τον εντοπισμό bots. Ισχύουν η [Πολιτική απορρήτου](https://policies.google.com/privacy) και οι [Όροι χρήσης](https://policies.google.com/terms) της Google.
+- **Απολύτως απαραίτητη αποθήκευση:** χρησιμοποιείται μόνο για τη λειτουργία του ιστότοπου ή της Εφαρμογής, για παράδειγμα για να παραμένετε συνδεδεμένοι.
+- **Εφαρμογή:** χρησιμοποιεί τοπική αποθήκευση της συσκευής για τη σύνδεση, τις ρυθμίσεις και τα δεδομένα εκτός σύνδεσης. Η Εφαρμογή δεν χρησιμοποιεί διαφημιστικά αναγνωριστικά ούτε εργαλεία παρακολούθησης διαφημίσεων τρίτων και δεν σας παρακολουθεί σε εφαρμογές ή ιστότοπους άλλων εταιρειών.
+- **Αναλυτικά στοιχεία χρήσης (μόνο Εφαρμογή iOS και Android, προαιρετικά):** αν ενεργοποιήσετε το **Share usage analytics** στο **Menu › Health data & privacy** ή απαντήσετε **Yes** στη μοναδική ερώτηση σχετικά με αυτό στην αρχική οθόνη, η Εφαρμογή χρησιμοποιεί το Google Analytics for Firebase. Η Εφαρμογή αποθηκεύει ένα αναγνωριστικό παρουσίας εφαρμογής στη συσκευή σας και στέλνει στη Google πληροφορίες για τον τρόπο που χρησιμοποιείτε την Εφαρμογή (βλ. ενότητα 3). Τα αναλυτικά στοιχεία χρήσης είναι απενεργοποιημένα από προεπιλογή και δεν συλλέγεται τίποτα μέχρι να τα ενεργοποιήσετε. Είναι ανεξάρτητα από τη συγκατάθεσή σας για τα δεδομένα υγείας και δεν χρησιμοποιούνται ποτέ για διαφήμιση. Μπορείτε να τα απενεργοποιήσετε ανά πάσα στιγμή στο ίδιο σημείο: η συλλογή σταματά, το αναγνωριστικό στη συσκευή σας επαναφέρεται και τα δεδομένα που έχουν ήδη συλλεγεί διαγράφονται αυτόματα εντός 2 μηνών (ενότητα 9). Η ανάκληση δεν επηρεάζει την επεξεργασία που έγινε πριν. Η ρύθμιση ακολουθεί τον λογαριασμό σας, οπότε αν χρησιμοποιείτε το Riov σε πολλές συσκευές, μια άλλη συσκευή σταματά να συλλέγει δεδομένα την επόμενη φορά που φορτώνει το προφίλ σας.
+
+Δεν χρησιμοποιούμε διαφημιστικά cookies. Αν προσθέσουμε μη απαραίτητα cookies, θα ζητήσουμε πρώτα τη συγκατάθεσή σας μέσω banner cookies και θα ενημερώσουμε αυτή την ενότητα.
+
+## 14. Σύνδεση μέσω κοινωνικού λογαριασμού
+
+Αν συνδεθείτε με Google, λαμβάνουμε από τη Google το όνομά σας, τη διεύθυνση email σας και το αναγνωριστικό του λογαριασμού σας Google. Δεν λαμβάνουμε τον κωδικό πρόσβασής σας στη Google.
+
+## 15. Αλλαγές στην παρούσα Πολιτική
+
+Ενδέχεται να ενημερώσουμε την παρούσα Πολιτική, για παράδειγμα όταν συστήσουμε εταιρεία ή προσθέσουμε λειτουργίες. Θα σας ενημερώσουμε για ουσιώδεις αλλαγές στην εφαρμογή ή μέσω email πριν αυτές τεθούν σε ισχύ. Όπου μια αλλαγή απαιτεί νέα συγκατάθεση, θα τη ζητήσουμε.
+
+## 16. Επικοινωνία
+
+Cristian Dorultan, με την επωνυμία Riov, Ισπανία · **[info@riov.app](mailto:info@riov.app)**
+===== END FILE =====
+

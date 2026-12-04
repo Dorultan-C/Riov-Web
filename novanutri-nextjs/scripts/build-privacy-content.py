@@ -12,9 +12,15 @@ META = {
   'ro': {'htmlLang':'ro','title':'Politică de confidențialitate','policyTitle':'Politica de confidențialitate Riov','lastUpdated':'Ultima actualizare: 18 noiembrie 2026','version':'Versiunea 2.5','languageName':'Română','path':'ro'},
   'da': {'htmlLang':'da','title':'Privatlivspolitik','policyTitle':'Riovs privatlivspolitik','lastUpdated':'Senest opdateret: 18. november 2026','version':'Version 2.5','languageName':'Dansk','path':'da'},
   'de': {'htmlLang':'de','title':'Datenschutzerklärung','policyTitle':'Datenschutzerklärung von Riov','lastUpdated':'Zuletzt aktualisiert: 18. November 2026','version':'Version 2.5','languageName':'Deutsch','path':'de'},
+  'nl': {'htmlLang':'nl-NL','title':'Privacyverklaring','policyTitle':'Privacyverklaring van Riov','lastUpdated':'Laatst bijgewerkt: 18 november 2026','version':'Versie 2.5','languageName':'Nederlands','path':'nl'},
+  'pl': {'htmlLang':'pl-PL','title':'Polityka prywatności','policyTitle':'Polityka prywatności Riov','lastUpdated':'Ostatnia aktualizacja: 18 listopada 2026 r.','version':'Wersja 2.5','languageName':'Polski','path':'pl'},
+  'sv': {'htmlLang':'sv-SE','title':'Integritetspolicy','policyTitle':'Riovs integritetspolicy','lastUpdated':'Senast uppdaterad: 18 november 2026','version':'Version 2.5','languageName':'Svenska','path':'sv'},
+  'cs': {'htmlLang':'cs-CZ','title':'Zásady ochrany osobních údajů','policyTitle':'Zásady ochrany osobních údajů Riov','lastUpdated':'Poslední aktualizace: 18. listopadu 2026','version':'Verze 2.5','languageName':'Čeština','path':'cs'},
+  'el': {'htmlLang':'el-GR','title':'Πολιτική απορρήτου','policyTitle':'Πολιτική απορρήτου του Riov','lastUpdated':'Τελευταία ενημέρωση: 18 Νοεμβρίου 2026','version':'Έκδοση 2.5','languageName':'Ελληνικά','path':'el'},
 }
 SWITCHER = {
-  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache'
+  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
+  'nl':'Taal','pl':'Język','sv':'Språk','cs':'Jazyk','el':'Γλώσσα',
 }
 
 def md_to_html(md: str) -> str:
@@ -63,9 +69,14 @@ import it from './it';
 import ro from './ro';
 import da from './da';
 import de from './de';
+import nl from './nl';
+import pl from './pl';
+import sv from './sv';
+import cs from './cs';
+import el from './el';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];

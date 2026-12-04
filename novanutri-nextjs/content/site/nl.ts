@@ -174,7 +174,7 @@ const messages = {
       "Volg ons voor voordelige recepttrucs, app-updates en een kijkje achter de schermen.",
     rights: "Alle rechten voorbehouden.",
     terms: "Algemene voorwaarden (Engels)",
-    privacy: "Privacyverklaring (Engels)",
+    privacy: "Privacyverklaring",
     license: "Licentie",
   },
   license: {
