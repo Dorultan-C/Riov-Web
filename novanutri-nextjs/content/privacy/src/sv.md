@@ -4,7 +4,7 @@
 
 Den här integritetspolicyn förklarar hur dina personuppgifter behandlas när du använder mobilappen Riov (”Appen”) och webbplatsen www.riov.app (”Webbplatsen”), tillsammans ”Tjänsterna”. Den är utformad för att uppfylla EU:s dataskyddsförordning (förordning (EU) 2016/679, ”GDPR”) och Spaniens organiska lag 3/2018 om skydd av personuppgifter och garanti för digitala rättigheter (”LOPDGDD”).
 
-Den här policyn är skild från våra Användarvillkor (Terms and Conditions, tillgängliga på engelska). Att godkänna villkoren innebär inte att du samtycker till någon behandling som kräver samtycke. Där vi behöver ditt samtycke frågar vi efter det separat.
+Den här policyn är skild från våra Användarvillkor (Terms and Conditions, för närvarande endast tillgängliga på engelska). Att godkänna villkoren innebär inte att du samtycker till någon behandling som kräver samtycke. Där vi behöver ditt samtycke frågar vi efter det separat.
 
 ## 1. Vem som ansvarar för dina uppgifter (personuppgiftsansvarig)
 

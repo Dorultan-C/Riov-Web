@@ -2,9 +2,9 @@
 
 **Poslední aktualizace: 18. listopadu 2026** · Verze 2.5
 
-Tyto Zásady ochrany osobních údajů vysvětlují, jak se zpracovávají vaše osobní údaje, když používáte mobilní aplikaci Riov („Aplikace“) a webové stránky www.riov.app („Web“), společně „Služby“. Byly vypracovány tak, aby splňovaly obecné nařízení EU o ochraně osobních údajů (nařízení (EU) 2016/679, „GDPR“) a španělský organický zákon 3/2018 o ochraně osobních údajů a zaručení digitálních práv („LOPDGDD“).
+Tyto Zásady ochrany osobních údajů vysvětlují, jak se zpracovávají vaše osobní údaje, když používáte mobilní aplikaci Riov („Aplikace“) a webové stránky www.riov.app („Web“), společně „Služby“. Byly vypracovány tak, aby splňovaly obecné nařízení EU o ochraně osobních údajů (nařízení (EU) 2016/679, „GDPR“) a španělský základní zákon (Ley Orgánica) 3/2018 o ochraně osobních údajů a zaručení digitálních práv („LOPDGDD“).
 
-Tyto Zásady jsou oddělené od našich Obchodních podmínek (Terms and Conditions, dostupných v angličtině). Přijetí obchodních podmínek neznamená, že souhlasíte s jakýmkoli zpracováním, které souhlas vyžaduje. Kde potřebujeme váš souhlas, žádáme o něj samostatně.
+Tyto Zásady jsou oddělené od našich Obchodních podmínek (Terms and Conditions, v současnosti dostupných pouze v angličtině). Přijetí obchodních podmínek neznamená, že souhlasíte s jakýmkoli zpracováním, které souhlas vyžaduje. Kde potřebujeme váš souhlas, žádáme o něj samostatně.
 
 ## 1. Kdo odpovídá za vaše údaje (správce)
 
@@ -67,7 +67,7 @@ Nezpracováváme údaje o platebních kartách. Placené funkce se v současné 
   - **odvolání a smazání:** vaše zdravotní a stravovací údaje se vymažou (uchováváme pouze krátký záznam, že se tak stalo, bez zdravotních údajů; viz oddíl 9); nebo
   - **odvolání a pozastavení údajů:** údaje se uchovají, ale nijak se nezpracovávají, dokud znovu neudělíte souhlas nebo dokud se nesmažou podle pravidel uchovávání účtů v oddílu 9.
 
-  Odvolání souhlasu neznamená, že dřívější zpracování bylo protiprávní.
+  Odvoláním souhlasu není dotčena zákonnost zpracování, které proběhlo před jeho odvoláním.
 - **Nový souhlas.** O souhlas požádáme znovu jen tehdy, pokud se způsob zpracování těchto údajů podstatně změní.
 - **Jiné použití.** Tyto údaje nepoužíváme k reklamě ani k profilování s právními účinky a nikdy je neprodáváme.
 - **Poskytovatelé AI.** Vaše alergie, stravu, deník ani identitu účtu neposíláme poskytovatelům AI.
@@ -199,7 +199,7 @@ Zákonný minimální věk pro používání Riov je **14** let (čl. 7 LOPDGDD)
 - **Aplikace:** používá místní úložiště zařízení pro přihlášení, nastavení a offline data. Aplikace nepoužívá reklamní identifikátory ani reklamní sledovače třetích stran a nesleduje vás napříč aplikacemi či weby jiných společností.
 - **Analytika používání (pouze Aplikace pro iOS a Android, volitelná):** pokud zapnete **Share usage analytics** v **Menu › Health data & privacy** nebo odpovíte **Yes** na jednorázovou otázku o ní na úvodní obrazovce, Aplikace používá Google Analytics for Firebase. Aplikace ve vašem zařízení uloží ID instance aplikace a odešle společnosti Google informace o tom, jak Aplikaci používáte (viz oddíl 3). Analytika je ve výchozím stavu vypnutá a dokud ji nezapnete, nic se neshromažďuje. Je oddělená od vašeho souhlasu se zdravotními údaji a nikdy se nepoužívá k reklamě. Můžete ji kdykoli vypnout na stejném místě: shromažďování se zastaví, identifikátor ve vašem zařízení se resetuje a již shromážděné údaje se automaticky smažou do 2 měsíců (oddíl 9). Odvolání nemá vliv na zpracování, které proběhlo dříve. Nastavení se řídí vaším účtem, takže pokud používáte Riov na více zařízeních, jiné zařízení přestane shromažďovat údaje při příštím načtení vašeho profilu.
 
-Nepoužíváme reklamní cookies. Pokud přidáme nepovinné cookies, nejprve vás požádáme o souhlas prostřednictvím cookie lišty a aktualizujeme tento oddíl.
+Nepoužíváme reklamní cookies. Pokud přidáme cookies, které nejsou nezbytně nutné, nejprve vás požádáme o souhlas prostřednictvím cookie lišty a aktualizujeme tento oddíl.
 
 ## 14. Přihlášení přes sociální účet
 

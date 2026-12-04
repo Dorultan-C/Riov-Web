@@ -4,7 +4,7 @@
 
 Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
 
-Deze verklaring staat los van onze Algemene voorwaarden (Terms and Conditions, beschikbaar in het Engels). Het aanvaarden van de voorwaarden betekent niet dat u toestemming geeft voor verwerking waarvoor toestemming nodig is. Waar wij uw toestemming nodig hebben, vragen wij daar apart om.
+Deze verklaring staat los van onze Algemene voorwaarden (Terms and Conditions, momenteel alleen beschikbaar in het Engels). Het aanvaarden van de voorwaarden betekent niet dat u toestemming geeft voor verwerking waarvoor toestemming nodig is. Waar wij uw toestemming nodig hebben, vragen wij daar apart om.
 
 ## 1. Wie verantwoordelijk is voor uw gegevens (verwerkingsverantwoordelijke)
 
@@ -93,7 +93,7 @@ U kunt uw toestemming voor gezondheidsgegevens op elk moment geven, intrekken of
 | Tellen via welke kanalen nieuwe aanmeldingen binnenkomen (aanmeldbron) | Gerechtvaardigd belang, art. 6 lid 1, onder f: begrijpen welke promotie werkt. Alleen gebruikt voor totaaltellingen, nooit voor reclame en niet met anderen gedeeld. U kunt bezwaar maken via info@riov.app |
 | Spam- en misbruikpreventie (reCAPTCHA op het contactformulier) | Gerechtvaardigd belang, art. 6 lid 1, onder f |
 | Beveiliging, fraudepreventie, foutdiagnose | Gerechtvaardigd belang, art. 6 lid 1, onder f |
-| Voldoen aan wettelijke verplichtingen en verdedigen tegen juridische claims | Art. 6 lid 1, onder c / art. 6 lid 1, onder f |
+| Voldoen aan wettelijke verplichtingen en onderbouwing van rechtsvorderingen | Art. 6 lid 1, onder c / art. 6 lid 1, onder f |
 
 Waar wij ons baseren op een gerechtvaardigd belang, hebben wij dat afgewogen tegen uw rechten, en u kunt daartegen op elk moment bezwaar maken (sectie 11). Wij nemen geen besluiten over u die uitsluitend op geautomatiseerde verwerking zijn gebaseerd en rechtsgevolgen hebben of u anderszins in aanmerkelijke mate treffen. AI-functies doen alleen suggesties of schattingen. Zij beslissen niets over u.
 
@@ -161,7 +161,7 @@ U kunt een kopie van de relevante waarborgen opvragen via [info@riov.app](mailto
 - uw opgeslagen bestanden, waaronder scannerafbeeldingen, foto’s bij beoordelingen en bijlagen bij feedback (Cloud Storage)
 - uw inloggegevens (Firebase Authentication)
 
-De enige uitzonderingen zijn gepubliceerde recepten (bewaard zonder uw naam), de aantekening dat wij uw gezondheidsgegevens hebben verwijderd (3 jaar bewaard, zie de tabel hierboven), de hierboven genoemde back-upperiode en alles wat wij wettelijk moeten bewaren. Waar de LOPDGDD dit vereist (art. 32), worden dergelijke gegevens geblokkeerd en alleen bewaard om ze beschikbaar te stellen aan rechters en autoriteiten zolang rechtsvorderingen nog mogelijk zijn.
+De enige uitzonderingen zijn gepubliceerde recepten (bewaard zonder uw naam), de aantekening dat wij uw gezondheidsgegevens hebben verwijderd (3 jaar bewaard, zie de tabel hierboven), de hierboven genoemde back-upperiode en alles wat wij wettelijk moeten bewaren. Waar de LOPDGDD dit vereist (art. 32), worden dergelijke gegevens afgeschermd (geblokkeerd) en alleen bewaard om ze beschikbaar te stellen aan rechters en autoriteiten zolang rechtsvorderingen nog mogelijk zijn.
 
 De gebruiksanalyse (sectie 13) is niet aan uw account gekoppeld, dus het verwijderen van uw account verwijdert haar niet; zij wordt automatisch binnen 2 maanden verwijderd.
 
@@ -207,7 +207,7 @@ Als u inlogt met Google, ontvangen wij uw naam, e-mailadres en Google-account-ID
 
 ## 15. Wijzigingen in deze verklaring
 
-Wij kunnen deze verklaring bijwerken, bijvoorbeeld wanneer wij een onderneming oprichten of functies toevoegen. Over wezenlijke wijzigingen informeren wij u in de App of per e-mail voordat ze ingaan. Als een wijziging nieuwe toestemming vereist, vragen wij daarom.
+Wij kunnen deze verklaring bijwerken, bijvoorbeeld wanneer wij een onderneming oprichten of functies toevoegen. Over wezenlijke wijzigingen informeren wij u in de App of per e-mail voordat ze ingaan. Als een wijziging nieuwe toestemming vereist, vragen wij u om die toestemming.
 
 ## 16. Contact
 

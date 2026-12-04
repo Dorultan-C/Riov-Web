@@ -4,7 +4,7 @@
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są Państwa dane osobowe, gdy korzystają Państwo z mobilnej aplikacji Riov („Aplikacja”) oraz ze strony internetowej www.riov.app („Strona”), łącznie zwanych „Usługami”. Została sporządzona tak, aby spełniać wymogi unijnego ogólnego rozporządzenia o ochronie danych (rozporządzenie (UE) 2016/679, „RODO”) oraz hiszpańskiej ustawy organicznej 3/2018 o ochronie danych osobowych i gwarancji praw cyfrowych („LOPDGDD”).
 
-Niniejsza Polityka jest odrębna od naszego Regulaminu (Terms and Conditions, dostępnego w języku angielskim). Zaakceptowanie Regulaminu nie oznacza wyrażenia zgody na jakiekolwiek przetwarzanie, które jej wymaga. Tam, gdzie potrzebujemy Państwa zgody, prosimy o nią osobno.
+Niniejsza Polityka jest odrębna od naszego Regulaminu (Terms and Conditions, obecnie dostępnego wyłącznie w języku angielskim). Zaakceptowanie Regulaminu nie oznacza wyrażenia zgody na jakiekolwiek przetwarzanie, które jej wymaga. Tam, gdzie potrzebujemy Państwa zgody, prosimy o nią osobno.
 
 ## 1. Kto odpowiada za Państwa dane (administrator)
 
@@ -122,7 +122,7 @@ Pozostali odbiorcy:
 
 - **Inni użytkownicy:** widzą Państwa publiczną nazwę wyświetlaną, opinie, oceny, zdjęcia do opinii i opublikowane przepisy.
 - **Administratorzy i moderatorzy Riov:** niewielka liczba upoważnionych osób ma dostęp do danych konta i profilu, aby zapewniać wsparcie, moderować treści, przeciwdziałać nadużyciom i obsługiwać Usługi. Osoby te są związane obowiązkiem poufności, a ich dostęp jest ograniczony do tego, czego wymaga dane zadanie.
-- **Organy:** ujawniamy dane, gdy wymaga tego prawo.
+- **Organy publiczne:** ujawniamy dane, gdy wymaga tego prawo.
 
 ## 8. Międzynarodowe przekazywanie danych
 
@@ -147,7 +147,7 @@ Kopię odpowiednich zabezpieczeń mogą Państwo uzyskać, pisząc na adres [inf
 | Nieaktywne konta zarejestrowane | Po 23 miesiącach braku aktywności wysyłamy e-mail z ostrzeżeniem. Konto jest usuwane po 24 miesiącach, nigdy wcześniej niż 30 dni po ostrzeżeniu. Ponowne zalogowanie anuluje usunięcie. Konta administratorów są wyłączone z tej zasady, tak samo jak konta zarejestrowane bez adresu e-mail, ponieważ nie można ich ostrzec |
 | Obrazy ze skanera | Przechowywane na Państwa koncie i usuwane razem z nim |
 | Opinie i zdjęcia do opinii | Usuwane, gdy Państwo je usuną lub usuną konto |
-| Przesłane przepisy | Oczekujące (nieopublikowane) przepisy są usuwane razem z kontem. Opublikowane przepisy są zachowywane, aby katalog i plany innych użytkowników nadal działały, ale Państwa imię i nazwisko jest usuwane |
+| Przesłane przepisy | Oczekujące (nieopublikowane) przepisy są usuwane razem z kontem. Opublikowane przepisy są zachowywane, aby katalog i plany innych użytkowników nadal działały, ale Państwa nazwa wyświetlana jest usuwana |
 | Opinie w aplikacji i załączniki | Usuwane razem z kontem |
 | Wiadomości z formularza kontaktowego na Stronie | 12 miesięcy |
 | Lista oczekujących na Stronie | Do czasu wypisania się lub uruchomienia Aplikacji, w zależności od tego, co nastąpi wcześniej |
@@ -161,7 +161,7 @@ Kopię odpowiednich zabezpieczeń mogą Państwo uzyskać, pisząc na adres [inf
 - Państwa przechowywane pliki, w tym obrazy ze skanera, zdjęcia do opinii i załączniki do opinii (Cloud Storage)
 - Państwa dane logowania (Firebase Authentication)
 
-Jedynymi wyjątkami są opublikowane przepisy (zachowywane bez Państwa imienia i nazwiska), adnotacja o usunięciu Państwa danych dotyczących zdrowia (przechowywana przez 3 lata, zob. tabela powyżej), wskazany wyżej okres przechowywania kopii zapasowych oraz wszystko, co musimy przechowywać na mocy prawa. Tam, gdzie wymaga tego LOPDGDD (art. 32), takie dane są blokowane i przechowywane wyłącznie po to, by udostępnić je sądom i organom, dopóki możliwe są roszczenia prawne.
+Jedynymi wyjątkami są opublikowane przepisy (zachowywane bez Państwa nazwy wyświetlanej), adnotacja o usunięciu Państwa danych dotyczących zdrowia (przechowywana przez 3 lata, zob. tabela powyżej), wskazany wyżej okres przechowywania kopii zapasowych oraz wszystko, co musimy przechowywać na mocy prawa. Tam, gdzie wymaga tego LOPDGDD (art. 32), takie dane są blokowane i przechowywane wyłącznie po to, by udostępnić je sądom i organom, dopóki możliwe są roszczenia prawne.
 
 Analityka użycia (sekcja 13) nie jest powiązana z Państwa kontem, więc usunięcie konta jej nie usuwa; jest ona automatycznie usuwana w ciągu 2 miesięcy.
 
@@ -199,7 +199,7 @@ Minimalny wiek prawny do korzystania z Riov wynosi **14** lat (art. 7 LOPDGDD). 
 - **Aplikacja:** korzysta z lokalnej pamięci urządzenia na potrzeby logowania, ustawień i danych offline. Aplikacja nie wykorzystuje identyfikatorów reklamowych ani zewnętrznych narzędzi śledzących w celach reklamowych i nie śledzi Państwa w aplikacjach ani na stronach innych firm.
 - **Analityka użycia (tylko Aplikacja na iOS i Androida, opcjonalnie):** jeśli Państwo włączą **Share usage analytics** w **Menu › Health data & privacy** albo odpowiedzą **Yes** na jednorazowe pytanie na ten temat na ekranie głównym, Aplikacja korzysta z Google Analytics for Firebase. Aplikacja zapisuje na Państwa urządzeniu identyfikator instancji aplikacji i wysyła do Google informacje o tym, jak Państwo z niej korzystają (zob. sekcja 3). Analityka jest domyślnie wyłączona i nic nie jest zbierane, dopóki Państwo jej nie włączą. Jest odrębna od Państwa zgody na przetwarzanie danych dotyczących zdrowia i nigdy nie jest wykorzystywana do reklamy. Mogą Państwo wyłączyć ją w dowolnym momencie w tym samym miejscu: zbieranie danych ustaje, identyfikator na Państwa urządzeniu jest resetowany, a dane już zebrane są automatycznie usuwane w ciągu 2 miesięcy (sekcja 9). Cofnięcie zgody nie wpływa na przetwarzanie, które miało miejsce wcześniej. Ustawienie jest powiązane z Państwa kontem, więc jeśli korzystają Państwo z Riov na kilku urządzeniach, inne urządzenie przestaje zbierać dane przy następnym wczytaniu Państwa profilu.
 
-Nie używamy reklamowych plików cookie. Jeśli dodamy nieistotne pliki cookie, najpierw poprosimy o Państwa zgodę za pomocą banera cookie i zaktualizujemy tę sekcję.
+Nie używamy reklamowych plików cookie. Jeśli dodamy pliki cookie, które nie są niezbędne, najpierw poprosimy o Państwa zgodę za pomocą banera cookie i zaktualizujemy tę sekcję.
 
 ## 14. Logowanie przez konto społecznościowe
 
