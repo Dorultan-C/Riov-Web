@@ -107,7 +107,7 @@ export default function Contact() {
             </button>
           </div>
         ) : (
-          <form className="relative flex flex-col gap-6 text-left" onSubmit={handleContactSubmit}>
+          <form className="relative flex flex-col gap-6 text-start" onSubmit={handleContactSubmit}>
             {/* Honeypot: people leave this empty. Clipped, not display:none, so bots still fill it. */}
             <div aria-hidden="true" className="absolute m-[-1px] h-px w-px overflow-hidden whitespace-nowrap border-0 p-0 [clip:rect(0,0,0,0)]">
               <label htmlFor="website">Website</label>
@@ -115,6 +115,7 @@ export default function Contact() {
                 type="text"
                 id="website"
                 name="website"
+                dir="auto"
                 tabIndex={-1}
                 autoComplete="off"
                 defaultValue=""
@@ -122,12 +123,13 @@ export default function Contact() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="flex flex-col gap-2">
-                <label htmlFor="name" className="text-sm font-bold text-heading ml-1">
+                <label htmlFor="name" className="text-sm font-bold text-heading ms-1">
                   {t.name}
                 </label>
                 <input
                   type="text"
                   id="name"
+                  dir="auto"
                   required
                   maxLength={100}
                   value={name}
@@ -138,12 +140,13 @@ export default function Contact() {
               </div>
 
               <div className="flex flex-col gap-2">
-                <label htmlFor="email" className="text-sm font-bold text-heading ml-1">
+                <label htmlFor="email" className="text-sm font-bold text-heading ms-1">
                   {t.email}
                 </label>
                 <input
                   type="email"
                   id="email"
+                  dir="ltr"
                   required
                   maxLength={254}
                   value={email}
@@ -155,11 +158,12 @@ export default function Contact() {
             </div>
 
             <div className="flex flex-col gap-2">
-              <label htmlFor="message" className="text-sm font-bold text-heading ml-1">
+              <label htmlFor="message" className="text-sm font-bold text-heading ms-1">
                 {t.message}
               </label>
               <textarea
                 id="message"
+                dir="auto"
                 required
                 maxLength={5000}
                 rows={5}

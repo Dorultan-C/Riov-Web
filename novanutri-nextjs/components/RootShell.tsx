@@ -1,8 +1,12 @@
-import { Geist, Geist_Mono, Noto_Sans } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Sans, Noto_Sans_Arabic } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { themeInitScript } from "@/lib/theme";
+import type { TextDir } from "@/lib/i18n/locales";
 import "@/app/globals.css";
 
+// Latin and Latin Extended are preloaded. Geist also emits Cyrillic,
+// Cyrillic Extended and Vietnamese. subsets only chooses the preload,
+// so those faces stay off every page's preload list.
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin", "latin-ext"],
@@ -14,12 +18,23 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// Greek fallback only. The variable axis covers the weights the site sets
+// Greek only. The variable axis covers the weights the site sets
 // (400, 500, 600, 650, 700, 800) in one file per subset. Not preloaded:
 // the browser fetches a file only when a Greek glyph is painted.
 const notoSans = Noto_Sans({
   variable: "--font-noto-sans",
   subsets: ["greek", "greek-ext"],
+  weight: "variable",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+});
+
+// Arabic only. Same variable axis, and not preloaded: a file is fetched
+// only when an Arabic glyph is painted.
+const notoArabic = Noto_Sans_Arabic({
+  variable: "--font-noto-arabic",
+  subsets: ["arabic"],
   weight: "variable",
   display: "swap",
   preload: false,
@@ -43,25 +58,30 @@ function metricFallback(fontFamily: string): string | undefined {
 /** Shared <html>/<body> shell used by every root layout (one per route group). */
 export default function RootShell({
   lang,
+  dir,
   children,
 }: {
   lang: string;
+  dir: TextDir;
   children: React.ReactNode;
 }) {
   // next/font's variable is "Family, Family Fallback". That Arial fallback has
-  // no unicode-range, so it would paint Greek before Noto Sans. Keep each
-  // primary face, and park Geist's metric fallback after Noto.
+  // no unicode-range, so it would paint Greek and Arabic before the Noto faces.
+  // Keep each primary face, and park Geist's metric fallback after them.
+  // Simplified Chinese uses the system CJK families in --font-sans, not a webfont.
   const fontFace = {
     "--font-geist-sans": primaryFamily(geistSans.style.fontFamily),
     "--font-noto-sans": primaryFamily(notoSans.style.fontFamily),
+    "--font-noto-arabic": primaryFamily(notoArabic.style.fontFamily),
     "--font-geist-fallback": metricFallback(geistSans.style.fontFamily) ?? "ui-sans-serif",
   } as React.CSSProperties;
 
   return (
     <html
       lang={lang}
+      dir={dir}
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${notoSans.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${notoSans.variable} ${notoArabic.variable} h-full antialiased`}
       style={fontFace}
     >
       <body className="min-h-full flex flex-col font-sans" suppressHydrationWarning>

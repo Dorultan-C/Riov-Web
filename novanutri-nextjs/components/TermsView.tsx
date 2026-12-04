@@ -8,7 +8,7 @@ const CONTENT_CLASS =
 export default function TermsView({ locale }: { locale: TermsLocale }) {
   const langs = Object.values(TERMS_LOCALES);
   return (
-    <main id="content" lang={locale.htmlLang} className="w-full bg-background min-h-screen py-12 px-6">
+    <main id="content" lang={locale.htmlLang} dir="ltr" className="w-full bg-background min-h-screen py-12 px-6">
       <div className="max-w-3xl mx-auto">
         <nav aria-label={locale.switcherLabel} className="mb-8 flex flex-wrap items-center gap-2 text-sm">
           <span className="text-muted font-medium mr-1">{locale.switcherLabel}:</span>

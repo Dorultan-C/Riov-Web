@@ -218,6 +218,7 @@ export default function Hero() {
         <div className="hero-grid">
           <div
             className="shot-carousel"
+            dir="ltr"
             ref={carouselRef}
             onMouseEnter={() => {
               if (window.matchMedia("(hover: hover)").matches) pause("hover");
@@ -246,7 +247,7 @@ export default function Hero() {
                       quality={70}
                     />
                   </div>
-                  <figcaption>{shot.caption}</figcaption>
+                  <figcaption dir="auto">{shot.caption}</figcaption>
                 </figure>
               ))}
             </div>

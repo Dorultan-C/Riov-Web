@@ -22,7 +22,7 @@ export default function LicenseView() {
 
           <div>
             <strong className="text-heading">{t.restrictionsLabel}</strong>
-            <ol className="list-[lower-alpha] pl-5 mt-3 space-y-3">
+            <ol className="list-[lower-alpha] ps-5 mt-3 space-y-3">
               <li>{t.restrictionA}</li>
               <li>{t.restrictionB}</li>
               <li>{t.restrictionC}</li>

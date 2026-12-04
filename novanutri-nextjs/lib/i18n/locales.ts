@@ -20,6 +20,9 @@ export function isLegalLang(lang: SiteLang): lang is LegalLang {
   return (LEGAL_LANGS as readonly string[]).includes(lang);
 }
 
+/** Writing direction. Absent on a locale means left to right. */
+export type TextDir = "ltr" | "rtl";
+
 export const DEFAULT_SITE_LANG: SiteLang = "en";
 
 /**
@@ -39,6 +42,8 @@ export type SiteLocale = {
   name: string;
   /** Accessible label for the switcher, same string as the legal pages. */
   switcherLabel: string;
+  /** Absent means left to right. No locale sets this yet. */
+  dir?: TextDir;
 };
 
 export const SITE_LOCALES: readonly SiteLocale[] = [
@@ -69,6 +74,10 @@ export function localeByCode(code: SiteLang): SiteLocale {
 
 export function htmlLangFor(code: SiteLang): string {
   return localeByCode(code).htmlLang;
+}
+
+export function dirFor(code: SiteLang): TextDir {
+  return localeByCode(code).dir ?? "ltr";
 }
 
 export function normalizePath(pathname: string): string {
