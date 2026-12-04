@@ -2,7 +2,8 @@ import { createHmac } from "node:crypto";
 
 /**
  * Pure checks for POST /api/contact. The route applies these in order
- * (size, honeypot, fields, origin, reCAPTCHA, rate limit, then email).
+ * (size, honeypot, fields, origin, rate-limit read, reCAPTCHA, rate-limit
+ * increment, then the stored message and email).
  * Nothing here talks to Google, Firestore, or Resend.
  */
 
@@ -22,6 +23,14 @@ export const CONTACT_RATE_SHORT_WINDOW_MS = 10 * 60 * 1000;
 export const CONTACT_RATE_SHORT_MAX = 5;
 export const CONTACT_RATE_DAY_WINDOW_MS = 24 * 60 * 60 * 1000;
 export const CONTACT_RATE_DAY_MAX = 20;
+/**
+ * Shared bucket when no client IP header is present.
+ * Stricter than the per-address windows so that bucket cannot send much mail.
+ */
+export const CONTACT_RATE_UNKNOWN_SHORT_MAX = 2;
+export const CONTACT_RATE_UNKNOWN_DAY_MAX = 5;
+/** Production and a missing VERCEL_ENV require a salt at least this long. */
+export const CONTACT_RATE_LIMIT_SALT_MIN_LENGTH = 32;
 /** Name inserted into the email subject, after CR/LF are removed. */
 export const CONTACT_SUBJECT_NAME_MAX = 80;
 
@@ -38,13 +47,16 @@ export const CONTACT_HONEYPOT_FIELD = "riov_leave_blank";
 export const HONEYPOT_RESPONSE_DELAY_MS = 1000;
 
 /**
- * HMAC key used only when `CONTACT_RATE_LIMIT_SALT` is missing.
- * It is not secret. The route still rate-limits, and logs one warning.
+ * HMAC key used only in explicit preview or development when the salt is missing.
+ * It is not secret. Production never uses it.
  */
 export const CONTACT_RATE_LIMIT_FALLBACK_KEY = "contact-rate-limit-unset-salt";
 
 const MISSING_SALT_WARNING =
-  "Contact API: CONTACT_RATE_LIMIT_SALT is not set. Rate limiting continues with a non-secret key.";
+  "Contact API: CONTACT_RATE_LIMIT_SALT is not set. Preview rate limiting continues with a non-secret key.";
+
+export const CONTACT_RATE_LIMIT_SALT_ERROR =
+  "Contact API: CONTACT_RATE_LIMIT_SALT is missing or shorter than 32 characters";
 
 const PRODUCTION_HOSTS = new Set(["riov.app", "www.riov.app"]);
 const PRODUCTION_ORIGINS = new Set(["https://riov.app", "https://www.riov.app"]);
@@ -64,6 +76,8 @@ const HTML_ESCAPES: Record<string, string> = {
 /** U+2028/U+2029 plus characters with the Unicode Bidi_Control property. */
 const SUBJECT_LINE_SEPARATORS = /[\u2028\u2029]/g;
 const SUBJECT_BIDI_CONTROLS = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/g;
+const SUBJECT_C1_CONTROLS = /[\u0080-\u009F]/g;
+const SUBJECT_ZERO_WIDTH = /[\u200B-\u200D\u2060\uFEFF]/g;
 
 export type ValidatedContactSubmission = {
   name: string;
@@ -140,13 +154,13 @@ export type ContactRateLimitRecord = {
 
 /**
  * HMAC key for rate-limit document ids.
- * `missing` is true when `CONTACT_RATE_LIMIT_SALT` is unset or blank.
- * `key` is still set in that case so limiting continues.
+ * Production (`VERCEL_ENV` `production` or unset) refuses a missing salt and
+ * any salt shorter than 32 characters. Preview and development use the
+ * fallback key only when the salt is missing or blank.
  */
-export type ContactRateLimitSalt = {
-  key: string;
-  missing: boolean;
-};
+export type ContactRateLimitKeyDecision =
+  | { ok: true; key: string; usedFallback: boolean }
+  | { ok: false; reason: "salt" };
 
 export function utf8ByteLength(value: string): number {
   return new TextEncoder().encode(value).byteLength;
@@ -210,8 +224,10 @@ export function escapeHtml(value: string): string {
 export function contactEmailSubject(name: string): string {
   const singleLine = name
     .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(SUBJECT_C1_CONTROLS, " ")
     .replace(SUBJECT_LINE_SEPARATORS, " ")
     .replace(SUBJECT_BIDI_CONTROLS, "")
+    .replace(SUBJECT_ZERO_WIDTH, "")
     .replace(/ {2,}/g, " ")
     .trim();
   const capped = singleLine.slice(0, CONTACT_SUBJECT_NAME_MAX);
@@ -336,11 +352,19 @@ function firstForwardedAddress(value: string | null): string | null {
 
 export function clientIpFromHeaders(headers: { get(name: string): string | null }): string {
   return (
-    firstForwardedAddress(headers.get("x-forwarded-for")) ??
-    firstForwardedAddress(headers.get("x-real-ip")) ??
     firstForwardedAddress(headers.get("x-vercel-forwarded-for")) ??
+    firstForwardedAddress(headers.get("x-real-ip")) ??
+    firstForwardedAddress(headers.get("x-forwarded-for")) ??
     "unknown"
   );
+}
+
+function stripIpDecorations(ip: string): string {
+  let trimmed = ip.trim();
+  if (trimmed.startsWith("[") && trimmed.endsWith("]")) trimmed = trimmed.slice(1, -1);
+  const zone = trimmed.indexOf("%");
+  if (zone >= 0) trimmed = trimmed.slice(0, zone);
+  return trimmed;
 }
 
 function parseIpv4Octets(value: string): [number, number, number, number] | null {
@@ -425,11 +449,8 @@ function formatIpv6Prefix64(hextets: readonly number[]): string {
  * values keep their own bucket instead of sharing `unknown`.
  */
 export function rateLimitIpBucket(ip: string): string {
-  let trimmed = ip.trim();
+  const trimmed = stripIpDecorations(ip);
   if (!trimmed || trimmed.toLowerCase() === "unknown") return "unknown";
-  if (trimmed.startsWith("[") && trimmed.endsWith("]")) trimmed = trimmed.slice(1, -1);
-  const zone = trimmed.indexOf("%");
-  if (zone >= 0) trimmed = trimmed.slice(0, zone);
 
   const v4 = parseIpv4Octets(trimmed);
   if (v4) return formatIpv4(v4);
@@ -458,26 +479,84 @@ export function contactRateLimitDocId(ip: string, windowId: string, key: string)
   return hmacSha256Hex(key, `${rateLimitIpBucket(ip)}\n${windowId}`);
 }
 
-let missingSaltWarned = false;
-
-export function contactRateLimitSalt(source: NodeJS.ProcessEnv = process.env): ContactRateLimitSalt {
-  const raw = source.CONTACT_RATE_LIMIT_SALT;
-  const salt = typeof raw === "string" ? raw.trim() : "";
-  if (salt) return { key: salt, missing: false };
-  return { key: CONTACT_RATE_LIMIT_FALLBACK_KEY, missing: true };
+/** True when `ip` is an IPv4 or IPv6 address. Brackets and a zone id are ignored. */
+export function isContactIpAddress(ip: string): boolean {
+  const trimmed = stripIpDecorations(ip);
+  if (!trimmed || trimmed.toLowerCase() === "unknown") return false;
+  if (parseIpv4Octets(trimmed)) return true;
+  const hextets = parseIpv6Hextets(trimmed);
+  return hextets !== null && hextets.length === 8;
 }
 
 /**
- * HMAC key for this process. When the env var is missing, logs one warning
- * that does not include an IP, and returns the fallback key so limiting still runs.
+ * `remoteip` for siteverify. Undefined unless the value is a real IP address.
+ * The rate-limit bucket is not sent.
  */
-export function contactRateLimitKey(source: NodeJS.ProcessEnv = process.env): string {
-  const salt = contactRateLimitSalt(source);
-  if (salt.missing && !missingSaltWarned) {
-    missingSaltWarned = true;
-    console.warn(MISSING_SALT_WARNING);
+export function contactSiteverifyRemoteIp(ip: string): string | undefined {
+  const trimmed = stripIpDecorations(ip);
+  if (!trimmed || trimmed.toLowerCase() === "unknown") return undefined;
+  const v4 = parseIpv4Octets(trimmed);
+  if (v4) return formatIpv4(v4);
+  const hextets = parseIpv6Hextets(trimmed);
+  if (!hextets || hextets.length !== 8) return undefined;
+  return trimmed.toLowerCase();
+}
+
+export function contactRateLimitMaxes(ip: string): readonly [number, number] {
+  if (rateLimitIpBucket(ip) === "unknown") {
+    return [CONTACT_RATE_UNKNOWN_SHORT_MAX, CONTACT_RATE_UNKNOWN_DAY_MAX];
   }
-  return salt.key;
+  return [CONTACT_RATE_SHORT_MAX, CONTACT_RATE_DAY_MAX];
+}
+
+/** True when either window is already at its max. Does not increment. */
+export function contactRateLimitExceeded(counts: readonly number[], maxes: readonly number[]): boolean {
+  return maxes.some((max, index) => (counts[index] ?? 0) >= max);
+}
+
+export function contactRateWindowsForIp(ip: string, nowMs: number): readonly [ContactRateWindow, ContactRateWindow] {
+  const windows = contactRateWindows(nowMs);
+  const [shortMax, dayMax] = contactRateLimitMaxes(ip);
+  return [
+    { ...windows[0], max: shortMax },
+    { ...windows[1], max: dayMax },
+  ];
+}
+
+/**
+ * Resolves the HMAC key. Does not log. Production and a missing `VERCEL_ENV`
+ * require at least 32 characters. Preview and development fall back only when
+ * the salt is missing or blank.
+ */
+export function resolveContactRateLimitKey(input: {
+  vercelEnv: string | undefined;
+  salt: string | undefined;
+}): ContactRateLimitKeyDecision {
+  const salt = typeof input.salt === "string" ? input.salt.trim() : "";
+  if (!isNonProductionVercelEnv(input.vercelEnv)) {
+    if (salt.length < CONTACT_RATE_LIMIT_SALT_MIN_LENGTH) return { ok: false, reason: "salt" };
+    return { ok: true, key: salt, usedFallback: false };
+  }
+  if (!salt) return { ok: true, key: CONTACT_RATE_LIMIT_FALLBACK_KEY, usedFallback: true };
+  return { ok: true, key: salt, usedFallback: false };
+}
+
+let missingSaltWarned = false;
+
+/** One warning when preview or development is using the non-secret fallback. The salt is not logged. */
+export function noteMissingContactRateLimitSalt(): void {
+  if (missingSaltWarned) return;
+  missingSaltWarned = true;
+  console.warn(MISSING_SALT_WARNING);
+}
+
+let unknownIpCount = 0;
+
+/** One counter event per request that has no client IP header. */
+export function noteUnknownIpBucket(): number {
+  unknownIpCount += 1;
+  console.warn("Contact API: unknown_ip_bucket", { count: unknownIpCount });
+  return unknownIpCount;
 }
 
 /** Fixed windows: 5 per 10 minutes and 20 per 24 hours, aligned to the Unix epoch. */

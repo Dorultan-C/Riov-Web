@@ -6,6 +6,7 @@ import {
   CONTACT_RATE_LIMIT_COLLECTION,
   HONEYPOT_RESPONSE_DELAY_MS,
   RECAPTCHA_SITEVERIFY_URL,
+  CONTACT_RATE_LIMIT_SALT_ERROR,
   type ContactRateLimitRecord,
   type RecaptchaSiteverifyPayload,
   assessRecaptcha,
@@ -15,15 +16,19 @@ import {
   contactNotificationHtml,
   contactNotificationText,
   contactRateLimitDocId,
-  contactRateLimitKey,
-  contactRateWindows,
+  contactRateLimitExceeded,
+  contactRateWindowsForIp,
   contactReplyTo,
+  contactSiteverifyRemoteIp,
   honeypotFromBody,
   hostnameFromHostHeader,
   isContactBodyTooLarge,
   isHoneypotFilled,
   noteHoneypotTrip,
+  noteMissingContactRateLimitSalt,
+  noteUnknownIpBucket,
   recaptchaSiteverifyFormBody,
+  resolveContactRateLimitKey,
   utf8ByteLength,
   validateContactSubmission,
 } from "@/lib/contactSecurity";
@@ -38,25 +43,50 @@ const UNAVAILABLE = {
 };
 const SPAM = { error: "Spam detected" };
 
-async function consumeContactRateLimit(ip: string, nowMs: number): Promise<"ok" | "limited"> {
-  const key = contactRateLimitKey();
+function storedCount(snap: { get(field: string): unknown }): number {
+  const value = snap.get("count");
+  return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : 0;
+}
+
+function rateLimitRefs(ip: string, nowMs: number, key: string) {
   const db = getAdminDb();
-  const windows = contactRateWindows(nowMs);
+  const windows = contactRateWindowsForIp(ip, nowMs);
   const refs = windows.map((window) =>
     db.collection(CONTACT_RATE_LIMIT_COLLECTION).doc(contactRateLimitDocId(ip, window.windowId, key)),
   );
+  return { windows, refs };
+}
 
-  return db.runTransaction(async (transaction) => {
+/** Read both counters. Does not increment, so a full window never calls siteverify. */
+async function readContactRateLimit(ip: string, nowMs: number, key: string): Promise<"ok" | "limited"> {
+  const { windows, refs } = rateLimitRefs(ip, nowMs, key);
+  const snaps = await Promise.all(refs.map((ref) => ref.get()));
+  const counts = snaps.map((snap) => storedCount(snap));
+  return contactRateLimitExceeded(
+    counts,
+    windows.map((window) => window.max),
+  )
+    ? "limited"
+    : "ok";
+}
+
+/** Increment after a passing captcha. The transaction re-checks the max. */
+async function consumeContactRateLimit(ip: string, nowMs: number, key: string): Promise<"ok" | "limited"> {
+  const { windows, refs } = rateLimitRefs(ip, nowMs, key);
+
+  return getAdminDb().runTransaction(async (transaction) => {
     const snaps = [];
     for (const ref of refs) {
       snaps.push(await transaction.get(ref));
     }
 
-    const counts = snaps.map((snap) => {
-      const value = snap.get("count");
-      return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : 0;
-    });
-    if (windows.some((window, index) => counts[index] >= window.max)) {
+    const counts = snaps.map((snap) => storedCount(snap));
+    if (
+      contactRateLimitExceeded(
+        counts,
+        windows.map((window) => window.max),
+      )
+    ) {
       return "limited" as const;
     }
 
@@ -151,14 +181,41 @@ export async function POST(req: Request) {
   const { name, email, message, token } = validated.submission;
   const ip = clientIpFromHeaders(req.headers);
 
+  if (!hasAdminCredentials()) {
+    console.error("Contact API: Firebase Admin credentials are not configured");
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
+  const saltDecision = resolveContactRateLimitKey({
+    vercelEnv: process.env.VERCEL_ENV,
+    salt: process.env.CONTACT_RATE_LIMIT_SALT,
+  });
+  if (!saltDecision.ok) {
+    console.error(CONTACT_RATE_LIMIT_SALT_ERROR);
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+  if (saltDecision.usedFallback) noteMissingContactRateLimitSalt();
+
+  if (ip === "unknown") noteUnknownIpBucket();
+
+  try {
+    const observed = await readContactRateLimit(ip, Date.now(), saltDecision.key);
+    if (observed === "limited") {
+      console.error("Contact API: rate limit exceeded");
+      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+    }
+  } catch (error) {
+    console.error("Contact API: rate limit check failed", error);
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+
   const secret = process.env.RECAPTCHA_SECRET_KEY;
   if (!secret) {
     console.error("Contact API: RECAPTCHA_SECRET_KEY is not configured");
     return NextResponse.json(UNAVAILABLE, { status: 503 });
   }
 
-  const remoteIp = ip === "unknown" ? undefined : ip;
-  const siteverify = await readSiteverify(secret, token, remoteIp);
+  const siteverify = await readSiteverify(secret, token, contactSiteverifyRemoteIp(ip));
   if (!siteverify.ok) {
     console.error("Contact API: reCAPTCHA rejected", siteverify.reason);
     return NextResponse.json(SPAM, { status: 403 });
@@ -173,13 +230,8 @@ export async function POST(req: Request) {
     return NextResponse.json(SPAM, { status: 403 });
   }
 
-  if (!hasAdminCredentials()) {
-    console.error("Contact API: Firebase Admin credentials are not configured");
-    return NextResponse.json(UNAVAILABLE, { status: 503 });
-  }
-
   try {
-    const limit = await consumeContactRateLimit(ip, Date.now());
+    const limit = await consumeContactRateLimit(ip, Date.now(), saltDecision.key);
     if (limit === "limited") {
       console.error("Contact API: rate limit exceeded");
       return NextResponse.json({ error: "Too many requests" }, { status: 429 });
@@ -197,7 +249,12 @@ export async function POST(req: Request) {
       captchaScore: decision.score,
       timestamp: FieldValue.serverTimestamp(),
     });
+  } catch (error) {
+    console.error("Contact API error:", error);
+    return NextResponse.json({ error: "Internal server error" }, { status: 500 });
+  }
 
+  try {
     const resend = new Resend(process.env.RESEND_API_KEY);
     const replyTo = contactReplyTo(email);
     const sent = await resend.emails.send({
@@ -214,10 +271,9 @@ export async function POST(req: Request) {
         sent.error,
       );
     }
-
-    return NextResponse.json({ success: true }, { status: 200 });
   } catch (error) {
-    console.error("Contact API error:", error);
-    return NextResponse.json({ error: "Internal server error" }, { status: 500 });
+    console.error("ALERT Contact API: Resend send threw after the message was stored.", error);
   }
+
+  return NextResponse.json({ success: true }, { status: 200 });
 }

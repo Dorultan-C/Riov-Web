@@ -11,7 +11,11 @@ import {
   CONTACT_NAME_MAX,
   CONTACT_RATE_DAY_MAX,
   CONTACT_RATE_LIMIT_FALLBACK_KEY,
+  CONTACT_RATE_LIMIT_SALT_ERROR,
+  CONTACT_RATE_LIMIT_SALT_MIN_LENGTH,
   CONTACT_RATE_SHORT_MAX,
+  CONTACT_RATE_UNKNOWN_DAY_MAX,
+  CONTACT_RATE_UNKNOWN_SHORT_MAX,
   HONEYPOT_RESPONSE_DELAY_MS,
   MAX_CONTACT_BODY_BYTES,
   RECAPTCHA_MIN_SCORE,
@@ -22,9 +26,12 @@ import {
   contactEmailSubject,
   contactNotificationHtml,
   contactRateLimitDocId,
-  contactRateLimitKey,
+  contactRateLimitExceeded,
+  contactRateLimitMaxes,
   contactRateWindows,
+  contactRateWindowsForIp,
   contactReplyTo,
+  contactSiteverifyRemoteIp,
   escapeHtml,
   hashContactIp,
   honeypotFromBody,
@@ -33,8 +40,11 @@ import {
   isHoneypotFilled,
   isNonProductionVercelEnv,
   noteHoneypotTrip,
+  noteMissingContactRateLimitSalt,
+  noteUnknownIpBucket,
   rateLimitIpBucket,
   recaptchaSiteverifyFormBody,
+  resolveContactRateLimitKey,
   validateContactSubmission,
 } from "../lib/contactSecurity.ts";
 
@@ -235,6 +245,17 @@ check(
   "subject falls back when the name is only bidi",
   contactEmailSubject("\u202E\u202D\u200F\u061C") === "New Contact Request from someone",
 );
+check(
+  "subject strips c1 controls",
+  contactEmailSubject("Ada\u0085Lovelace") === "New Contact Request from Ada Lovelace" &&
+    !contactEmailSubject("\u0080\u009F").includes("\u0080") &&
+    !contactEmailSubject("\u0080\u009F").includes("\u009F"),
+);
+check(
+  "subject strips zero-width characters and the bom",
+  contactEmailSubject("Ada\u200B\u200C\u200DLove\u2060lace\uFEFF") === "New Contact Request from AdaLovelace" &&
+    !/[\u200B-\u200D\u2060\uFEFF]/.test(contactEmailSubject("A\u200B\uFEFF")),
+);
 
 check("replyTo set for a valid email", contactReplyTo("ada@example.com") === "ada@example.com");
 check("replyTo omitted for an invalid email", contactReplyTo("not-an-email") === undefined);
@@ -322,38 +343,42 @@ check(
 const headers = {
   get(name) {
     const values = {
+      "x-vercel-forwarded-for": "2001:db8::5, 10.0.0.2",
       "x-forwarded-for": "203.0.113.5, 10.0.0.1",
       "x-real-ip": "198.51.100.9",
     };
     return values[name] ?? null;
   },
 };
-check("client ip is the first x-forwarded-for entry", clientIpFromHeaders(headers) === "203.0.113.5");
+check("client ip prefers x-vercel-forwarded-for", clientIpFromHeaders(headers) === "2001:db8::5");
 check(
-  "client ip falls back to x-real-ip",
+  "client ip uses the leftmost x-forwarded-for entry",
   clientIpFromHeaders({
     get(name) {
-      return name === "x-real-ip" ? "198.51.100.9" : null;
+      return name === "x-forwarded-for" ? "203.0.113.5, 10.0.0.1" : null;
     },
-  }) === "198.51.100.9",
+  }) === "203.0.113.5",
 );
 check(
-  "client ip falls back to x-vercel-forwarded-for before unknown",
-  clientIpFromHeaders({
-    get(name) {
-      return name === "x-vercel-forwarded-for" ? "2001:db8::5, 10.0.0.1" : null;
-    },
-  }) === "2001:db8::5",
-);
-check(
-  "x-real-ip wins over x-vercel-forwarded-for",
+  "x-real-ip wins over x-forwarded-for",
   clientIpFromHeaders({
     get(name) {
       if (name === "x-real-ip") return "198.51.100.9";
-      if (name === "x-vercel-forwarded-for") return "203.0.113.8";
+      if (name === "x-forwarded-for") return "203.0.113.5";
       return null;
     },
   }) === "198.51.100.9",
+);
+check(
+  "x-vercel-forwarded-for wins over x-real-ip",
+  clientIpFromHeaders({
+    get(name) {
+      if (name === "x-real-ip") return "198.51.100.9";
+      if (name === "x-vercel-forwarded-for") return "203.0.113.8, 10.0.0.1";
+      if (name === "x-forwarded-for") return "203.0.113.1";
+      return null;
+    },
+  }) === "203.0.113.8",
 );
 check(
   "a blank forwarded list does not block the vercel fallback",
@@ -429,28 +454,95 @@ check(
 );
 check("unparseable ip is not the unknown bucket", rateLimitIpBucket("not-an-ip") === "not-an-ip");
 check("blank ip is the unknown bucket", rateLimitIpBucket("  ") === "unknown" && rateLimitIpBucket("Unknown") === "unknown");
+check(
+  "M1 either window already at its max is limited and the unknown bucket is stricter",
+  CONTACT_RATE_UNKNOWN_SHORT_MAX < CONTACT_RATE_SHORT_MAX &&
+    CONTACT_RATE_UNKNOWN_DAY_MAX < CONTACT_RATE_DAY_MAX &&
+    contactRateLimitExceeded([CONTACT_RATE_SHORT_MAX, 0], contactRateLimitMaxes("203.0.113.5")) === true &&
+    contactRateLimitExceeded([0, CONTACT_RATE_DAY_MAX], contactRateLimitMaxes("203.0.113.5")) === true &&
+    contactRateLimitExceeded([CONTACT_RATE_SHORT_MAX - 1, CONTACT_RATE_DAY_MAX - 1], contactRateLimitMaxes("203.0.113.5")) ===
+      false &&
+    contactRateLimitExceeded([CONTACT_RATE_UNKNOWN_SHORT_MAX, 0], contactRateLimitMaxes("unknown")) === true &&
+    contactRateLimitExceeded(
+      [CONTACT_RATE_UNKNOWN_SHORT_MAX - 1, CONTACT_RATE_UNKNOWN_DAY_MAX - 1],
+      contactRateLimitMaxes("unknown"),
+    ) === false &&
+    contactRateWindowsForIp("unknown", 1_700_000_000_000)[0].max === CONTACT_RATE_UNKNOWN_SHORT_MAX &&
+    contactRateWindowsForIp("203.0.113.5", 1_700_000_000_000)[1].max === CONTACT_RATE_DAY_MAX,
+);
+check(
+  "remoteip is sent only for a parsed ip address",
+  contactSiteverifyRemoteIp("203.0.113.5") === "203.0.113.5" &&
+    contactSiteverifyRemoteIp("203.0.113.005") === "203.0.113.5" &&
+    contactSiteverifyRemoteIp("2001:DB8::1") === "2001:db8::1" &&
+    contactSiteverifyRemoteIp("[2001:db8::1]") === "2001:db8::1" &&
+    contactSiteverifyRemoteIp("fe80::1%eth0") === "fe80::1" &&
+    contactSiteverifyRemoteIp("unknown") === undefined &&
+    contactSiteverifyRemoteIp("not-an-ip") === undefined &&
+    contactSiteverifyRemoteIp("203.0.113.5.9") === undefined,
+);
 
-const saltWarnings = [];
+const salt32 = "s".repeat(CONTACT_RATE_LIMIT_SALT_MIN_LENGTH);
+const salt31 = "s".repeat(CONTACT_RATE_LIMIT_SALT_MIN_LENGTH - 1);
+const saltCanary = `do-not-log-${salt32}`;
+check("M2 salt minimum is 32 characters", CONTACT_RATE_LIMIT_SALT_MIN_LENGTH === 32);
+check(
+  "M2 production rejects a missing, blank, or short salt",
+  resolveContactRateLimitKey({ vercelEnv: "production", salt: undefined }).ok === false &&
+    resolveContactRateLimitKey({ vercelEnv: "production", salt: "   " }).ok === false &&
+    resolveContactRateLimitKey({ vercelEnv: "production", salt: "x" }).ok === false &&
+    resolveContactRateLimitKey({ vercelEnv: "production", salt: salt31 }).ok === false &&
+    resolveContactRateLimitKey({ vercelEnv: undefined, salt: salt31 }).ok === false &&
+    resolveContactRateLimitKey({ vercelEnv: "", salt: salt32 }).ok === true,
+);
+const productionKey = resolveContactRateLimitKey({ vercelEnv: "production", salt: `  ${saltCanary}  ` });
+check(
+  "M2 production accepts a trimmed salt of 32 or more",
+  productionKey.ok === true && productionKey.key === saltCanary && productionKey.usedFallback === false,
+);
+const previewMissing = resolveContactRateLimitKey({ vercelEnv: "preview", salt: "  " });
+const developmentMissing = resolveContactRateLimitKey({ vercelEnv: "development", salt: undefined });
+const previewShort = resolveContactRateLimitKey({ vercelEnv: "preview", salt: "x" });
+check(
+  "M2 preview and development keep the fallback only when the salt is missing",
+  previewMissing.ok === true &&
+    previewMissing.usedFallback === true &&
+    previewMissing.key === CONTACT_RATE_LIMIT_FALLBACK_KEY &&
+    developmentMissing.ok === true &&
+    developmentMissing.key === CONTACT_RATE_LIMIT_FALLBACK_KEY &&
+    previewShort.ok === true &&
+    previewShort.usedFallback === false &&
+    previewShort.key === "x",
+);
+
+const saltLogs = [];
 const originalWarn = console.warn;
+const originalError = console.error;
 try {
   console.warn = (message) => {
-    saltWarnings.push(String(message));
+    saltLogs.push(String(message));
   };
-  const missingA = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: undefined });
-  const missingB = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: "   " });
-  const present = contactRateLimitKey({ CONTACT_RATE_LIMIT_SALT: "  real-salt  " });
+  console.error = (message) => {
+    saltLogs.push(String(message));
+  };
+  resolveContactRateLimitKey({ vercelEnv: "production", salt: saltCanary });
+  resolveContactRateLimitKey({ vercelEnv: "preview", salt: undefined });
+  noteMissingContactRateLimitSalt();
+  noteMissingContactRateLimitSalt();
+  check("M2 resolving a key does not log", saltLogs.length === 1);
   check(
-    "missing salt still returns a key",
-    missingA === CONTACT_RATE_LIMIT_FALLBACK_KEY && missingB === missingA && missingA.length > 0,
+    "M2 salt warning does not include the salt or an ip",
+    saltLogs[0] &&
+      saltLogs[0].includes("CONTACT_RATE_LIMIT_SALT") &&
+      !saltLogs[0].includes(saltCanary) &&
+      !saltLogs[0].includes("do-not-log") &&
+      !/\b(?:\d{1,3}\.){3}\d{1,3}\b/.test(saltLogs[0]) &&
+      !CONTACT_RATE_LIMIT_SALT_ERROR.includes(saltCanary) &&
+      !CONTACT_RATE_LIMIT_SALT_ERROR.includes(CONTACT_RATE_LIMIT_FALLBACK_KEY),
   );
-  check("missing salt logs one warning", saltWarnings.length === 1 && saltWarnings[0].includes("CONTACT_RATE_LIMIT_SALT"));
-  check(
-    "salt warning does not include an ip",
-    saltWarnings[0] && !/\b(?:\d{1,3}\.){3}\d{1,3}\b/.test(saltWarnings[0]) && !saltWarnings[0].includes("::"),
-  );
-  check("configured salt is trimmed and does not warn again", present === "real-salt" && saltWarnings.length === 1);
 } finally {
   console.warn = originalWarn;
+  console.error = originalError;
 }
 
 const honeypotLogs = [];
@@ -470,6 +562,22 @@ try {
   console.warn = warnBeforeHoneypot;
 }
 
+const unknownLogs = [];
+const warnBeforeUnknown = console.warn;
+try {
+  console.warn = (message, extra) => {
+    unknownLogs.push(`${message} ${JSON.stringify(extra)}`);
+  };
+  const firstUnknown = noteUnknownIpBucket();
+  const secondUnknown = noteUnknownIpBucket();
+  check(
+    "unknown ip bucket logs a counter",
+    firstUnknown === 1 && secondUnknown === 2 && unknownLogs.every((line) => line.includes("unknown_ip_bucket")),
+  );
+} finally {
+  console.warn = warnBeforeUnknown;
+}
+
 const contactUi = readFileSync(new URL("../components/Contact.tsx", import.meta.url), "utf8");
 const routeSource = readFileSync(new URL("../app/api/contact/route.ts", import.meta.url), "utf8");
 const securitySource = readFileSync(new URL("../lib/contactSecurity.ts", import.meta.url), "utf8");
@@ -482,15 +590,24 @@ check("form no longer posts a website honeypot", !contactUi.includes('"website"'
 check("stored rate-limit record has no hashedIp", !securitySource.includes("hashedIp") && !routeSource.includes("hashedIp"));
 check("route still writes expiresAt", routeSource.includes("expiresAt: Timestamp.fromDate"));
 check("siteverify fetch times out", routeSource.includes("AbortSignal.timeout(5000)"));
+check("siteverify remote ip goes through the parser", routeSource.includes("contactSiteverifyRemoteIp("));
+const readAt = postSource.indexOf("readContactRateLimit(");
+const verifyAt = postSource.indexOf("readSiteverify(");
+const consumeAt = postSource.indexOf("consumeContactRateLimit(");
+const messageAt = postSource.indexOf('collection("contact_messages")');
+const sendAt = postSource.indexOf("emails.send");
 check(
-  "captcha runs before the rate-limit transaction",
-  postSource.indexOf("readSiteverify(") !== -1 && postSource.indexOf("readSiteverify(") < postSource.indexOf("consumeContactRateLimit("),
+  "M1 counters are read before siteverify and incremented only after it passes",
+  readAt !== -1 && verifyAt !== -1 && consumeAt !== -1 && readAt < verifyAt && verifyAt < consumeAt && consumeAt < messageAt,
 );
+check("M1 the message write and the email both follow the increment", messageAt < sendAt);
 check(
-  "resend failure logs an alert and still returns success",
-  routeSource.includes(
-    "ALERT Contact API: Resend send failed. The contact notification email was not sent.",
-  ) && routeSource.includes("return NextResponse.json({ success: true }, { status: 200 })"),
+  "a thrown resend send is caught after the message is stored and still returns success",
+  postSource.includes("ALERT Contact API: Resend send failed. The contact notification email was not sent.") &&
+    postSource.includes("ALERT Contact API: Resend send threw after the message was stored.") &&
+    sendAt < postSource.indexOf("Resend send threw") &&
+    postSource.indexOf("Resend send threw") < postSource.lastIndexOf("{ success: true }") &&
+    postSource.indexOf("Internal server error") < sendAt,
 );
 
 if (failed > 0) {
