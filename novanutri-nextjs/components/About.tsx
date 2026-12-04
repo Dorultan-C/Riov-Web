@@ -20,7 +20,7 @@ export default function About() {
           />
         </div>
 
-        <div className="flex flex-col items-start text-left">
+        <div className="flex flex-col items-start text-start">
           <span className="text-accent font-bold uppercase tracking-wider text-sm mb-3">
             {t.mission}
           </span>
@@ -37,7 +37,7 @@ export default function About() {
             {t.paragraph2}
           </p>
 
-          <div className="bg-surface-muted border-l-4 border-accent p-4 rounded-r-xl mb-10">
+          <div className="bg-surface-muted border-s-4 border-accent p-4 rounded-e-xl mb-10">
             <p className="text-sm text-heading font-medium italic">
               &quot;{t.quote}&quot;
             </p>

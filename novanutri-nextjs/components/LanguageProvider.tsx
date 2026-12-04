@@ -4,6 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { usePathname } from "next/navigation";
 import { getSiteMessages, type SiteMessages } from "@/content/site";
 import {
+  dirFor,
   documentLangFromPath,
   htmlLangFor,
   normalizePath,
@@ -50,6 +51,8 @@ export function LanguageProvider({
   useEffect(() => {
     const path = normalizePath(pathname || "/");
     const documentLang = documentLangFromPath(path);
+    // Direction follows the UI language, including on a legal page.
+    document.documentElement.dir = dirFor(lang);
     // initialLang updates when a refresh rewrites <html lang> from the cookie.
     // On a legal page, put the document language back.
     if (documentLang && initialLang) {
