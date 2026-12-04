@@ -68,6 +68,7 @@ const OG_LOCALE: Record<SiteLang, string> = {
   cs: "cs_CZ",
   el: "el_GR",
   ru: "ru_RU",
+  zh: "zh_CN",
 };
 
 /** Confirmed product facts for SoftwareApplication.featureList. English, not marketing claims. */
@@ -82,7 +83,7 @@ const FEATURE_LIST = [
   "Estimated costs from supermarket shelves in Europe and the United States; prices can change and may differ in store",
   "PDF and text export of the plan and shopping list",
   "Metric and US customary units",
-  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek or Russian",
+  "App languages: English, Spanish, Catalan, French, Italian, Romanian and Danish. Not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian or Chinese",
   "Allergy and disliked-ingredient filters",
   "Cooking mode with step-by-step instructions",
   "Favourites and recipes you submit",

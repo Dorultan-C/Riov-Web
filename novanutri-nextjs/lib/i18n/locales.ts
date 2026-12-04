@@ -1,19 +1,19 @@
 /**
- * Marketing-site languages. Fifteen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek and Russian.
- * Privacy and Terms cover every site language except Portuguese, Dutch, Polish, Swedish, Czech, Greek and Russian. The Riov app
- * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek or Russian.
- * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά and Русский last.
+ * Marketing-site languages. Sixteen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese.
+ * Privacy and Terms cover every site language except Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese. The Riov app
+ * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian or Chinese.
+ * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά, Русский and 简体中文 last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "ru"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "ru", "zh"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages that have a Privacy Policy and Terms page. Portuguese, Dutch, Polish, Swedish, Czech, Greek and Russian use the English documents. */
+/** Languages that have a Privacy Policy and Terms page. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese use the English documents. */
 export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek and Russian have a site only. */
+/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian and Chinese have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -62,6 +62,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "cs", htmlLang: "cs-CZ", name: "Čeština", switcherLabel: "Jazyk" },
   { code: "el", htmlLang: "el-GR", name: "Ελληνικά", switcherLabel: "Γλώσσα" },
   { code: "ru", htmlLang: "ru", name: "Русский", switcherLabel: "Язык" },
+  { code: "zh", htmlLang: "zh-Hans", name: "简体中文", switcherLabel: "语言" },
 ];
 
 export function isSiteLang(value: string | null | undefined): value is SiteLang {

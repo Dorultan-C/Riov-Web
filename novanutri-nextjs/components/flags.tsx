@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "ru";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "ru" | "cn";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -198,6 +198,29 @@ function Russia() {
   );
 }
 
+function starPoints(cx: number, cy: number, r: number, angle: number) {
+  const pts: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const radius = i % 2 === 0 ? r : r * 0.382;
+    const a = angle + (i * Math.PI) / 5;
+    pts.push(`${(cx + radius * Math.cos(a)).toFixed(2)},${(cy + radius * Math.sin(a)).toFixed(2)}`);
+  }
+  return pts.join(" ");
+}
+
+function China() {
+  const small: [number, number][] = [[20, 4], [24, 8], [24, 14], [20, 18]];
+  return (
+    <Svg label="China">
+      <rect width="60" height="40" fill="#EE1C25" />
+      <polygon points={starPoints(10, 10, 6, -Math.PI / 2)} fill="#FFFF00" />
+      {small.map(([x, y]) => (
+        <polygon key={`${x}-${y}`} points={starPoints(x, y, 2, Math.atan2(10 - y, 10 - x))} fill="#FFFF00" />
+      ))}
+    </Svg>
+  );
+}
+
 const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   uk: UnitedKingdom,
   es: Spain,
@@ -214,6 +237,7 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   cz: Czechia,
   gr: Greece,
   ru: Russia,
+  cn: China,
 };
 
 export function Flag({ id }: { id: FlagId }) {

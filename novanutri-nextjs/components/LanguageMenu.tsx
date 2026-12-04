@@ -22,6 +22,7 @@ const LANG_UI: Record<SiteLang, { short: string; englishName: string; flag: Flag
   cs: { short: "CS", englishName: "Czech", flag: "cz" },
   el: { short: "EL", englishName: "Greek", flag: "gr" },
   ru: { short: "RU", englishName: "Russian", flag: "ru" },
+  zh: { short: "ZH", englishName: "Chinese (Simplified)", flag: "cn" },
 };
 
 function fold(value: string) {
