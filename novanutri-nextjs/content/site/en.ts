@@ -251,6 +251,9 @@ const messages = {
   },
 };
 
-export type SiteMessages = typeof messages;
+export type SiteMessages = typeof messages & {
+  /** Optional locale-only notice. Unset locales render nothing. */
+  availabilityNote?: string;
+};
 
 export default messages;

@@ -111,6 +111,11 @@ export default function Footer() {
             <Link href="/license" className="hover:text-accent transition-colors">{t.footer.license}</Link>
           </div>
         </div>
+        {t.availabilityNote ? (
+          <p className="w-full max-w-3xl text-sm text-muted text-center leading-relaxed mt-6">
+            {t.availabilityNote}
+          </p>
+        ) : null}
       </div>
     </footer>
   );
