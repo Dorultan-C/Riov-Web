@@ -5,6 +5,7 @@
 import { createHash, createHmac } from "node:crypto";
 import { readFileSync } from "node:fs";
 import {
+  CONTACT_CAPTCHA_FAILURE_MAX,
   CONTACT_EMAIL_MAX,
   CONTACT_HONEYPOT_FIELD,
   CONTACT_MESSAGE_MAX,
@@ -22,9 +23,12 @@ import {
   RECAPTCHA_SITEVERIFY_URL,
   assessRecaptcha,
   assessRequestSource,
+  captchaFailureDocument,
   clientIpFromHeaders,
+  contactCaptchaFailuresExceeded,
   contactEmailSubject,
   contactNotificationHtml,
+  contactPrecheckLimited,
   contactRateLimitDocId,
   contactRateLimitExceeded,
   contactRateLimitMaxes,
@@ -45,6 +49,7 @@ import {
   rateLimitIpBucket,
   recaptchaSiteverifyFormBody,
   resolveContactRateLimitKey,
+  successfulSendShortDocument,
   validateContactSubmission,
 } from "../lib/contactSecurity.ts";
 
@@ -601,6 +606,57 @@ check(
   readAt !== -1 && verifyAt !== -1 && consumeAt !== -1 && readAt < verifyAt && verifyAt < consumeAt && consumeAt < messageAt,
 );
 check("M1 the message write and the email both follow the increment", messageAt < sendAt);
+const failureExpires = new Date(1_700_000_600_000);
+const afterFailure = captchaFailureDocument({ sendCount: 3, captchaFailures: 19, expiresAt: failureExpires });
+const afterSend = successfulSendShortDocument({ sendCount: 3, captchaFailures: 19, expiresAt: failureExpires });
+const readFn = routeSource.slice(
+  routeSource.indexOf("async function readContactRateLimit"),
+  routeSource.indexOf("async function consumeContactRateLimit"),
+);
+const blockedAt = postSource.indexOf("return tooManyRequests()");
+check(
+  "precheck blocks at 20 captcha failures",
+  CONTACT_CAPTCHA_FAILURE_MAX === 20 &&
+    contactCaptchaFailuresExceeded(20) === true &&
+    contactCaptchaFailuresExceeded(19) === false &&
+    contactPrecheckLimited({
+      sendCounts: [0, 0],
+      sendMaxes: [CONTACT_RATE_SHORT_MAX, CONTACT_RATE_DAY_MAX],
+      captchaFailures: 20,
+    }) === true &&
+    contactPrecheckLimited({
+      sendCounts: [0, 0],
+      sendMaxes: [CONTACT_RATE_SHORT_MAX, CONTACT_RATE_DAY_MAX],
+      captchaFailures: 19,
+    }) === false,
+);
+check(
+  "a blocked failure precheck returns 429 before siteverify",
+  readAt < blockedAt &&
+    blockedAt < verifyAt &&
+    readFn.includes("contactPrecheckLimited(") &&
+    readFn.includes("CONTACT_CAPTCHA_FAILURE_FIELD") &&
+    (readFn.match(/ref\.get\(/g) || []).length === 1,
+);
+check(
+  "a captcha failure increments only the failure counter",
+  afterFailure.captchaFailures === 20 &&
+    afterFailure.count === 3 &&
+    afterFailure.expiresAt === failureExpires &&
+    captchaFailureDocument({ sendCount: 0, captchaFailures: 0, expiresAt: failureExpires }).captchaFailures === 1 &&
+    postSource.indexOf("rejectFailedCaptcha(") > postSource.indexOf("if (!siteverify.ok)") &&
+    postSource.indexOf("rejectFailedCaptcha(", postSource.indexOf("if (!decision.ok)")) !== -1 &&
+    routeSource.includes("captchaFailureDocument("),
+);
+check(
+  "a successful send does not increment the captcha failure counter",
+  afterSend.count === 4 &&
+    afterSend.captchaFailures === 19 &&
+    afterSend.expiresAt === failureExpires &&
+    !postSource.slice(consumeAt).includes("rejectFailedCaptcha(") &&
+    !postSource.slice(consumeAt).includes("captchaFailureDocument(") &&
+    routeSource.includes("successfulSendShortDocument("),
+);
 check(
   "a thrown resend send is caught after the message is stored and still returns success",
   postSource.includes("ALERT Contact API: Resend send failed. The contact notification email was not sent.") &&

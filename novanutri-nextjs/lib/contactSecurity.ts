@@ -3,7 +3,8 @@ import { createHmac } from "node:crypto";
 /**
  * Pure checks for POST /api/contact. The route applies these in order
  * (size, honeypot, fields, origin, rate-limit read, reCAPTCHA, rate-limit
- * increment, then the stored message and email).
+ * increment, then the stored message and email). A failed captcha increments
+ * a separate counter on the 10-minute document and does not increment sends.
  * Nothing here talks to Google, Firestore, or Resend.
  */
 
@@ -150,6 +151,28 @@ export type ContactRateWindow = {
 export type ContactRateLimitRecord = {
   count: number;
   expiresAt: Date;
+};
+
+/** Failed siteverify attempts allowed in one 10-minute window, per IP hash. */
+export const CONTACT_CAPTCHA_FAILURE_MAX = 20;
+/** Field on the 10-minute `contact_rate_limits` document. Separate from `count`. */
+export const CONTACT_CAPTCHA_FAILURE_FIELD = "captchaFailures";
+
+/**
+ * 10-minute rate-limit document. `count` is successful sends. `captchaFailures`
+ * is failed captcha checks. `expiresAt` is the same TTL field as the send windows.
+ */
+export type ContactShortWindowRecord = {
+  count: number;
+  captchaFailures: number;
+  expiresAt: Date;
+};
+
+/** Values the precheck reads from the existing rate-limit documents. */
+export type ContactRateLimitPrecheck = {
+  sendCounts: readonly number[];
+  sendMaxes: readonly number[];
+  captchaFailures: number;
 };
 
 /**
@@ -509,9 +532,51 @@ export function contactRateLimitMaxes(ip: string): readonly [number, number] {
   return [CONTACT_RATE_SHORT_MAX, CONTACT_RATE_DAY_MAX];
 }
 
-/** True when either window is already at its max. Does not increment. */
+/** True when either send window is already at its max. Does not increment. */
 export function contactRateLimitExceeded(counts: readonly number[], maxes: readonly number[]): boolean {
   return maxes.some((max, index) => (counts[index] ?? 0) >= max);
+}
+
+export function contactCaptchaFailuresExceeded(count: number): boolean {
+  return count >= CONTACT_CAPTCHA_FAILURE_MAX;
+}
+
+/** True when send windows or the captcha-failure window should return 429. Does not increment. */
+export function contactPrecheckLimited(input: ContactRateLimitPrecheck): boolean {
+  return (
+    contactRateLimitExceeded(input.sendCounts, input.sendMaxes) ||
+    contactCaptchaFailuresExceeded(input.captchaFailures)
+  );
+}
+
+function nonnegativeCount(value: number): number {
+  return typeof value === "number" && Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+}
+
+/** Failed captcha: increment `captchaFailures` and leave the send count alone. */
+export function captchaFailureDocument(input: {
+  sendCount: number;
+  captchaFailures: number;
+  expiresAt: Date;
+}): ContactShortWindowRecord {
+  return {
+    count: nonnegativeCount(input.sendCount),
+    captchaFailures: nonnegativeCount(input.captchaFailures) + 1,
+    expiresAt: input.expiresAt,
+  };
+}
+
+/** Successful send on the 10-minute document: increment `count` and leave failures alone. */
+export function successfulSendShortDocument(input: {
+  sendCount: number;
+  captchaFailures: number;
+  expiresAt: Date;
+}): ContactShortWindowRecord {
+  return {
+    count: nonnegativeCount(input.sendCount) + 1,
+    captchaFailures: nonnegativeCount(input.captchaFailures),
+    expiresAt: input.expiresAt,
+  };
 }
 
 export function contactRateWindowsForIp(ip: string, nowMs: number): readonly [ContactRateWindow, ContactRateWindow] {

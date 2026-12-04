@@ -3,20 +3,23 @@ import { getAdminDb, hasAdminCredentials } from "@/firebaseAdmin";
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { Resend } from "resend";
 import {
+  CONTACT_CAPTCHA_FAILURE_FIELD,
   CONTACT_RATE_LIMIT_COLLECTION,
   HONEYPOT_RESPONSE_DELAY_MS,
   RECAPTCHA_SITEVERIFY_URL,
   CONTACT_RATE_LIMIT_SALT_ERROR,
   type ContactRateLimitRecord,
+  type ContactShortWindowRecord,
   type RecaptchaSiteverifyPayload,
   assessRecaptcha,
   assessRequestSource,
+  captchaFailureDocument,
   clientIpFromHeaders,
   contactEmailSubject,
   contactNotificationHtml,
   contactNotificationText,
+  contactPrecheckLimited,
   contactRateLimitDocId,
-  contactRateLimitExceeded,
   contactRateWindowsForIp,
   contactReplyTo,
   contactSiteverifyRemoteIp,
@@ -29,6 +32,7 @@ import {
   noteUnknownIpBucket,
   recaptchaSiteverifyFormBody,
   resolveContactRateLimitKey,
+  successfulSendShortDocument,
   utf8ByteLength,
   validateContactSubmission,
 } from "@/lib/contactSecurity";
@@ -42,37 +46,43 @@ const UNAVAILABLE = {
   error: "Contact form is temporarily unavailable. Please try again later.",
 };
 const SPAM = { error: "Spam detected" };
+const TOO_MANY = { error: "Too many requests" };
 
-function storedCount(snap: { get(field: string): unknown }): number {
-  const value = snap.get("count");
+function tooManyRequests(): NextResponse {
+  return NextResponse.json(TOO_MANY, { status: 429 });
+}
+
+function storedField(snap: { get(field: string): unknown }, field: string): number {
+  const value = snap.get(field);
   return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : 0;
 }
 
 function rateLimitRefs(ip: string, nowMs: number, key: string) {
   const db = getAdminDb();
   const windows = contactRateWindowsForIp(ip, nowMs);
+  const failureIndex = windows.findIndex((window) => window.windowId.startsWith("10m:"));
+  if (failureIndex < 0) throw new Error("Contact API: 10-minute rate-limit window is missing");
   const refs = windows.map((window) =>
     db.collection(CONTACT_RATE_LIMIT_COLLECTION).doc(contactRateLimitDocId(ip, window.windowId, key)),
   );
-  return { windows, refs };
+  return { windows, refs, failureIndex };
 }
 
-/** Read both counters. Does not increment, so a full window never calls siteverify. */
+/** Read the send counters and the captcha-failure field. Does not increment. */
 async function readContactRateLimit(ip: string, nowMs: number, key: string): Promise<"ok" | "limited"> {
-  const { windows, refs } = rateLimitRefs(ip, nowMs, key);
+  const { windows, refs, failureIndex } = rateLimitRefs(ip, nowMs, key);
   const snaps = await Promise.all(refs.map((ref) => ref.get()));
-  const counts = snaps.map((snap) => storedCount(snap));
-  return contactRateLimitExceeded(
-    counts,
-    windows.map((window) => window.max),
-  )
-    ? "limited"
-    : "ok";
+  const limited = contactPrecheckLimited({
+    sendCounts: snaps.map((snap) => storedField(snap, "count")),
+    sendMaxes: windows.map((window) => window.max),
+    captchaFailures: storedField(snaps[failureIndex], CONTACT_CAPTCHA_FAILURE_FIELD),
+  });
+  return limited ? "limited" : "ok";
 }
 
-/** Increment after a passing captcha. The transaction re-checks the max. */
+/** Increment send counters after a passing captcha. Failures on the 10-minute doc stay put. */
 async function consumeContactRateLimit(ip: string, nowMs: number, key: string): Promise<"ok" | "limited"> {
-  const { windows, refs } = rateLimitRefs(ip, nowMs, key);
+  const { windows, refs, failureIndex } = rateLimitRefs(ip, nowMs, key);
 
   return getAdminDb().runTransaction(async (transaction) => {
     const snaps = [];
@@ -80,20 +90,36 @@ async function consumeContactRateLimit(ip: string, nowMs: number, key: string): 
       snaps.push(await transaction.get(ref));
     }
 
-    const counts = snaps.map((snap) => storedCount(snap));
+    const sendCounts = snaps.map((snap) => storedField(snap, "count"));
+    const captchaFailures = storedField(snaps[failureIndex], CONTACT_CAPTCHA_FAILURE_FIELD);
     if (
-      contactRateLimitExceeded(
-        counts,
-        windows.map((window) => window.max),
-      )
+      contactPrecheckLimited({
+        sendCounts,
+        sendMaxes: windows.map((window) => window.max),
+        captchaFailures,
+      })
     ) {
       return "limited" as const;
     }
 
     windows.forEach((window, index) => {
+      const expiresAt = new Date(window.expiresAtMs);
+      if (index === failureIndex) {
+        const next: ContactShortWindowRecord = successfulSendShortDocument({
+          sendCount: sendCounts[index],
+          captchaFailures,
+          expiresAt,
+        });
+        transaction.set(refs[index], {
+          count: next.count,
+          captchaFailures: next.captchaFailures,
+          expiresAt: Timestamp.fromDate(next.expiresAt),
+        });
+        return;
+      }
       const record: ContactRateLimitRecord = {
-        count: counts[index] + 1,
-        expiresAt: new Date(window.expiresAtMs),
+        count: sendCounts[index] + 1,
+        expiresAt,
       };
       transaction.set(refs[index], {
         count: record.count,
@@ -101,6 +127,27 @@ async function consumeContactRateLimit(ip: string, nowMs: number, key: string): 
       });
     });
     return "ok" as const;
+  });
+}
+
+/** Count one failed captcha on the 10-minute document. Does not change the send count. */
+async function recordCaptchaFailure(ip: string, nowMs: number, key: string): Promise<void> {
+  const { windows, refs, failureIndex } = rateLimitRefs(ip, nowMs, key);
+  const ref = refs[failureIndex];
+  const expiresAt = new Date(windows[failureIndex].expiresAtMs);
+
+  await getAdminDb().runTransaction(async (transaction) => {
+    const snap = await transaction.get(ref);
+    const next: ContactShortWindowRecord = captchaFailureDocument({
+      sendCount: storedField(snap, "count"),
+      captchaFailures: storedField(snap, CONTACT_CAPTCHA_FAILURE_FIELD),
+      expiresAt,
+    });
+    transaction.set(ref, {
+      count: next.count,
+      captchaFailures: next.captchaFailures,
+      expiresAt: Timestamp.fromDate(next.expiresAt),
+    });
   });
 }
 
@@ -131,6 +178,18 @@ async function honeypotSuccessResponse(): Promise<NextResponse> {
     setTimeout(resolve, HONEYPOT_RESPONSE_DELAY_MS);
   });
   return NextResponse.json({ success: true }, { status: 200 });
+}
+
+/** Count the failure, then return the same spam response as before. */
+async function rejectFailedCaptcha(ip: string, key: string, reason: string): Promise<NextResponse> {
+  console.error("Contact API: reCAPTCHA rejected", reason);
+  try {
+    await recordCaptchaFailure(ip, Date.now(), key);
+  } catch (error) {
+    console.error("Contact API: captcha failure counter failed", error);
+    return NextResponse.json(UNAVAILABLE, { status: 503 });
+  }
+  return NextResponse.json(SPAM, { status: 403 });
 }
 
 export async function POST(req: Request) {
@@ -202,7 +261,7 @@ export async function POST(req: Request) {
     const observed = await readContactRateLimit(ip, Date.now(), saltDecision.key);
     if (observed === "limited") {
       console.error("Contact API: rate limit exceeded");
-      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+      return tooManyRequests();
     }
   } catch (error) {
     console.error("Contact API: rate limit check failed", error);
@@ -217,8 +276,7 @@ export async function POST(req: Request) {
 
   const siteverify = await readSiteverify(secret, token, contactSiteverifyRemoteIp(ip));
   if (!siteverify.ok) {
-    console.error("Contact API: reCAPTCHA rejected", siteverify.reason);
-    return NextResponse.json(SPAM, { status: 403 });
+    return rejectFailedCaptcha(ip, saltDecision.key, siteverify.reason);
   }
 
   const decision = assessRecaptcha(siteverify.payload, {
@@ -226,15 +284,14 @@ export async function POST(req: Request) {
     requestHostname: hostnameFromHostHeader(req.headers.get("host")),
   });
   if (!decision.ok) {
-    console.error("Contact API: reCAPTCHA rejected", decision.reason);
-    return NextResponse.json(SPAM, { status: 403 });
+    return rejectFailedCaptcha(ip, saltDecision.key, decision.reason);
   }
 
   try {
     const limit = await consumeContactRateLimit(ip, Date.now(), saltDecision.key);
     if (limit === "limited") {
       console.error("Contact API: rate limit exceeded");
-      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+      return tooManyRequests();
     }
   } catch (error) {
     console.error("Contact API: rate limit check failed", error);
