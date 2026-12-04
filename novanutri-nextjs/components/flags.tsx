@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "ru" | "cn";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -221,6 +221,16 @@ function China() {
   );
 }
 
+// Arabic is not one country's language: a neutral language tile, not a national flag (FlagId "arabic", like "catalonia").
+function ArabicLanguage() {
+  return (
+    <Svg label="Arabic">
+      <rect width="60" height="40" fill="#1F6F5C" />
+      <text x="30" y="28" textAnchor="middle" fontSize="22" fontWeight="700" fill="#fff">ع</text>
+    </Svg>
+  );
+}
+
 const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   uk: UnitedKingdom,
   es: Spain,
@@ -238,6 +248,7 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   gr: Greece,
   ru: Russia,
   cn: China,
+  arabic: ArabicLanguage,
 };
 
 export function Flag({ id }: { id: FlagId }) {
