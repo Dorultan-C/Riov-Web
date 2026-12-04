@@ -244,7 +244,7 @@ const messages = {
       },
       {
         q: "Welche Sprachen und Einheiten unterstützt Riov?",
-        a: "Diese Website ist auf Deutsch sowie auf Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch, Dänisch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch und Griechisch verfügbar. Die App ist derzeit in sieben Sprachen verfügbar (Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch und Dänisch) und noch nicht auf Deutsch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch oder Griechisch. In der App kannst du zwischen metrischen Einheiten und US-amerikanischen Maßeinheiten wechseln.",
+        a: "Diese Website ist auf Deutsch sowie auf Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch, Dänisch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch und Russisch verfügbar. Die App ist derzeit in sieben Sprachen verfügbar (Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch und Dänisch) und noch nicht auf Deutsch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch oder Russisch. In der App kannst du zwischen metrischen Einheiten und US-amerikanischen Maßeinheiten wechseln.",
       },
       {
         q: "Was kostet Riov?",

@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Ce limbi și unități acceptă Riov?",
-        a: "Acest site este în engleză, spaniolă, catalană, franceză, italiană, română, daneză, germană, portugheză, neerlandeză, poloneză, suedeză, cehă și greacă. Aplicația este în engleză, spaniolă, catalană, franceză, italiană, română și daneză, și nu este încă disponibilă în germană, în portugheză, în neerlandeză, în poloneză, în suedeză, în cehă sau în greacă. În aplicație poți folosi unități metrice sau unități din sistemul american.",
+        a: "Acest site este în engleză, spaniolă, catalană, franceză, italiană, română, daneză, germană, portugheză, neerlandeză, poloneză, suedeză, cehă, greacă și rusă. Aplicația este în engleză, spaniolă, catalană, franceză, italiană, română și daneză, și nu este încă disponibilă în germană, în portugheză, în neerlandeză, în poloneză, în suedeză, în cehă, în greacă sau în rusă. În aplicație poți folosi unități metrice sau unități din sistemul american.",
       },
       {
         q: "Cât costă Riov?",

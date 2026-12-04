@@ -241,7 +241,7 @@ const messages = {
       },
       {
         q: "Which languages and units does Riov support?",
-        a: "This website is available in English, Spanish, Catalan, French, Italian, Romanian, Danish, German, Portuguese, Dutch, Polish, Swedish, Czech and Greek. The app is available in English, Spanish, Catalan, French, Italian, Romanian and Danish, and is not yet available in German, Portuguese, Dutch, Polish, Swedish, Czech or Greek. In the app you can switch between metric units and US customary units.",
+        a: "This website is available in English, Spanish, Catalan, French, Italian, Romanian, Danish, German, Portuguese, Dutch, Polish, Swedish, Czech, Greek and Russian. The app is available in English, Spanish, Catalan, French, Italian, Romanian and Danish, and is not yet available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek or Russian. In the app you can switch between metric units and US customary units.",
       },
       {
         q: "How much does Riov cost?",
@@ -251,6 +251,9 @@ const messages = {
   },
 };
 
-export type SiteMessages = typeof messages;
+export type SiteMessages = typeof messages & {
+  /** Optional locale-only notice. Unset locales render nothing. */
+  availabilityNote?: string;
+};
 
 export default messages;

@@ -246,7 +246,7 @@ const messages = {
       },
       {
         q: "Jaké jazyky a jednotky Riov podporuje?",
-        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině a řečtině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině ani řečtině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
+        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině, řečtině a ruštině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině, řečtině ani ruštině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
       },
       {
         q: "Kolik Riov stojí?",
