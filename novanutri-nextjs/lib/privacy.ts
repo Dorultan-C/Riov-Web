@@ -31,6 +31,11 @@ export function privacyAlternates(): Record<string, string> {
     ro: `${SITE_ORIGIN}/privacy/ro`,
     da: `${SITE_ORIGIN}/privacy/da`,
     de: `${SITE_ORIGIN}/privacy/de`,
+    nl: `${SITE_ORIGIN}/privacy/nl`,
+    pl: `${SITE_ORIGIN}/privacy/pl`,
+    sv: `${SITE_ORIGIN}/privacy/sv`,
+    cs: `${SITE_ORIGIN}/privacy/cs`,
+    el: `${SITE_ORIGIN}/privacy/el`,
     "x-default": `${SITE_ORIGIN}/privacy`,
   };
 }

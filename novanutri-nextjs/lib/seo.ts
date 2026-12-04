@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { SiteMessages } from "@/content/site";
-import { APP_LANGS, htmlLangFor, LEGAL_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
+import { APP_LANGS, htmlLangFor, LEGAL_LANGS, PRIVACY_LANGS, SITE_LANGS, type SiteLang } from "@/lib/i18n/locales";
 import { SITE_ORIGIN } from "@/lib/privacy";
 
 export { SITE_ORIGIN };
@@ -156,9 +156,12 @@ export function publicPagePaths(): { path: string; priority: number }[] {
     { path: "/llms.txt", priority: 0.5 },
     { path: "/llms-full.txt", priority: 0.4 },
   ];
-  for (const lang of LEGAL_LANGS) {
+  for (const lang of PRIVACY_LANGS) {
     if (lang === "en") continue;
     pages.push({ path: `/privacy/${lang}`, priority: 0.3 });
+  }
+  for (const lang of LEGAL_LANGS) {
+    if (lang === "en") continue;
     pages.push({ path: `/terms/${lang}`, priority: 0.3 });
   }
   return pages;
