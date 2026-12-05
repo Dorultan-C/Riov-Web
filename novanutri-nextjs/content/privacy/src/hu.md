@@ -67,7 +67,7 @@ Az allergiáira, intoleranciáira, nem kedvelt hozzávalóira, **étrendtípusá
   - **visszavonás és törlés:** egészségügyi és étrendi adatait töröljük (csak egy rövid nyilvántartást őrzünk meg arról, hogy ez megtörtént, egészségügyi adatok nélkül; lásd a 9. szakaszt); vagy
   - **visszavonás és az adatok szüneteltetése:** az adatokat megőrizzük, de semmilyen módon nem kezeljük őket, amíg ismét hozzá nem járul, vagy amíg a 9. szakasz fiókmegőrzési szabályai szerint nem töröljük őket.
 
-  A visszavonás nem teszi jogellenessé a korábbi adatkezelést.
+  A hozzájárulás visszavonása nem érinti a visszavonás előtti adatkezelés jogszerűségét.
 - **Új hozzájárulás.** Csak akkor kérjük ismét a hozzájárulását, ha ezen adatok kezelésének módja lényegesen megváltozik.
 - **Egyéb felhasználás.** Ezeket az adatokat nem használjuk reklámcélra vagy joghatással járó profilalkotásra, és soha nem adjuk el őket.
 - **MI-szolgáltatók.** Allergiáit, étrendjét, naplóját vagy fiókazonosságát nem küldjük el MI-szolgáltatóknak.
