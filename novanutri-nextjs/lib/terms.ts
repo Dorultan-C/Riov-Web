@@ -31,6 +31,10 @@ export function termsAlternates(): Record<string, string> {
     ro: `${SITE_ORIGIN}/terms/ro`,
     da: `${SITE_ORIGIN}/terms/da`,
     de: `${SITE_ORIGIN}/terms/de`,
+    "hu-HU": `${SITE_ORIGIN}/terms/hu`,
+    "bg-BG": `${SITE_ORIGIN}/terms/bg`,
+    "sk-SK": `${SITE_ORIGIN}/terms/sk`,
+    "fi-FI": `${SITE_ORIGIN}/terms/fi`,
     "x-default": `${SITE_ORIGIN}/terms`,
   };
 }

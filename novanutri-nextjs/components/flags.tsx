@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -135,6 +135,59 @@ function Greece() {
   );
 }
 
+function Hungary() {
+  return (
+    <Svg label="Hungary">
+      <rect width="60" height="13.334" fill="#CD2A3E" />
+      <rect y="13.333" width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="26.667" width="60" height="13.333" fill="#436F4D" />
+    </Svg>
+  );
+}
+
+function Bulgaria() {
+  return (
+    <Svg label="Bulgaria">
+      <rect width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="13.333" width="60" height="13.334" fill="#00966E" />
+      <rect y="26.667" width="60" height="13.333" fill="#D62612" />
+    </Svg>
+  );
+}
+
+function Slovakia() {
+  return (
+    <Svg label="Slovakia">
+      <rect width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="13.333" width="60" height="13.334" fill="#0B4EA2" />
+      <rect y="26.667" width="60" height="13.333" fill="#EE1C25" />
+      <path
+        d="M4.6 3.6 h14.2 v16.4 c0 6.2 -7.1 10.2 -7.1 10.2 s-7.1 -4 -7.1 -10.2 z"
+        fill="#EE1C25"
+        stroke="#FFFFFF"
+        strokeWidth="0.8"
+      />
+      <path
+        d="M5.8 22.4 c1.8 -2.4 3.6 -2.3 5 0.1 c1.2 -3 3.6 -3.2 5 0 c1.3 -2.3 3.4 -2.2 4.8 0.2 v3.4 c0 2.6 -2.8 4.6 -7.4 4.6 s-7.4 -2 -7.4 -4.6 z"
+        fill="#0B4EA2"
+      />
+      <rect x="10.85" y="6.6" width="1.9" height="14.2" fill="#FFFFFF" />
+      <rect x="8.15" y="8.9" width="7.3" height="1.6" fill="#FFFFFF" />
+      <rect x="6.9" y="12.2" width="9.8" height="1.7" fill="#FFFFFF" />
+    </Svg>
+  );
+}
+
+function Finland() {
+  return (
+    <Svg label="Finland">
+      <rect width="60" height="40" fill="#FFFFFF" />
+      <rect x="16" width="8" height="40" fill="#002F6C" />
+      <rect y="16" width="60" height="8" fill="#002F6C" />
+    </Svg>
+  );
+}
+
 function Sweden() {
   return (
     <Svg label="Sweden">
@@ -246,6 +299,10 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   se: Sweden,
   cz: Czechia,
   gr: Greece,
+  hu: Hungary,
+  bg: Bulgaria,
+  sk: Slovakia,
+  fi: Finland,
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,

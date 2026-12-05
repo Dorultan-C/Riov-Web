@@ -1,28 +1,32 @@
 /**
- * Marketing-site languages. Seventeen, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic.
+ * Marketing-site languages. Twenty-one, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
+ * Hungarian, Bulgarian, Slovak, Finnish, Russian, Chinese and Arabic.
  * Privacy covers every site language except Portuguese, Russian, Chinese and Arabic. Terms cover every site language except
  * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic: those use the English terms. The Riov app
- * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese or Arabic.
- * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά, Русский, 简体中文 and العربية last.
+ * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
+ * Hungarian, Bulgarian, Slovak, Finnish, Russian, Chinese or Arabic.
+ * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά,
+ * Magyar, Български, Slovenčina, Suomi, Русский, 简体中文 and العربية last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "ru", "zh", "ar"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "ru", "zh", "ar"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages with both a Privacy Policy and a Terms page. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
-export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de"] as const;
+/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak and Finnish are included. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
 /**
  * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
  * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian, Chinese and Arabic are not included.
+ * Hungarian, Bulgarian, Slovak and Finnish come from LEGAL_LANGS, so they have both pages.
  */
 export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
 
 export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German has legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
+/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak and Finnish have legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -74,6 +78,10 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "sv", htmlLang: "sv-SE", name: "Svenska", switcherLabel: "Språk" },
   { code: "cs", htmlLang: "cs-CZ", name: "Čeština", switcherLabel: "Jazyk" },
   { code: "el", htmlLang: "el-GR", name: "Ελληνικά", switcherLabel: "Γλώσσα" },
+  { code: "hu", htmlLang: "hu-HU", name: "Magyar", switcherLabel: "Nyelv" },
+  { code: "bg", htmlLang: "bg-BG", name: "Български", switcherLabel: "Език" },
+  { code: "sk", htmlLang: "sk-SK", name: "Slovenčina", switcherLabel: "Jazyk" },
+  { code: "fi", htmlLang: "fi-FI", name: "Suomi", switcherLabel: "Kieli" },
   { code: "ru", htmlLang: "ru", name: "Русский", switcherLabel: "Язык" },
   { code: "zh", htmlLang: "zh-Hans", name: "简体中文", switcherLabel: "语言" },
   { code: "ar", htmlLang: "ar", name: "العربية", switcherLabel: "اللغة", dir: "rtl" },
