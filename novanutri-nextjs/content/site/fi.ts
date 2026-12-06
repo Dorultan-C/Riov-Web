@@ -252,7 +252,7 @@ const messages = {
       },
       {
         q: "Mitä kieliä ja yksiköitä Riov tukee?",
-        a: `Tämä verkkosivusto on saatavilla suomeksi, englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi, tanskaksi, saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, venäjäksi, kiinaksi ja arabiaksi. Sovellus on saatavilla englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi ja tanskaksi, mutta ei vielä saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, suomeksi, venäjäksi, kiinaksi eikä arabiaksi. Sovelluksessa voit vaihtaa metristen yksiköiden ja yhdysvaltalaisten mittayksiköiden välillä. ${availabilityNote}`,
+        a: `Tämä verkkosivusto on saatavilla suomeksi, englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi, tanskaksi, saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, venäjäksi, kiinaksi ja arabiaksi. Sovellus on saatavilla englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi ja tanskaksi, mutta ei vielä saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, suomeksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, venäjäksi, kiinaksi eikä arabiaksi. Sovelluksessa voit vaihtaa metristen yksiköiden ja yhdysvaltalaisten mittayksiköiden välillä. ${availabilityNote}`,
       },
       {
         q: "Paljonko Riov maksaa?",

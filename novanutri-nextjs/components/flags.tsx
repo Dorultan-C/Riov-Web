@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -188,6 +188,94 @@ function Finland() {
   );
 }
 
+function Croatia() {
+  const raw = useId().replace(/:/g, "");
+  const clip = `hr-${raw}`;
+  const cells = [];
+  for (let row = 0; row < 5; row++) {
+    for (let col = 0; col < 5; col++) {
+      cells.push(
+        <rect
+          key={`${row}-${col}`}
+          x={23.15 + col * 2.74}
+          y={12.15 + row * 2.85}
+          width="2.74"
+          height="2.85"
+          fill={(row + col) % 2 === 0 ? "#FF0000" : "#FFFFFF"}
+        />,
+      );
+    }
+  }
+  return (
+    <Svg label="Croatia">
+      <rect width="60" height="13.334" fill="#FF0000" />
+      <rect y="13.333" width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="26.667" width="60" height="13.333" fill="#171796" />
+      <path d="M22.1 6.9 h2.4 v2.5 c0 1.05 -1.2 1.7 -1.2 1.7 s-1.2 -0.65 -1.2 -1.7 z" fill="#003DA5" />
+      <path d="M25.2 5.3 h2.4 v2.5 c0 1.05 -1.2 1.7 -1.2 1.7 s-1.2 -0.65 -1.2 -1.7 z" fill="#003DA5" />
+      <rect x="25.45" y="5.7" width="1.9" height="0.45" fill="#FFFFFF" />
+      <rect x="25.45" y="6.55" width="1.9" height="0.45" fill="#FF0000" />
+      <path d="M28.8 4.2 h2.4 v2.7 c0 1.15 -1.2 1.8 -1.2 1.8 s-1.2 -0.65 -1.2 -1.8 z" fill="#C8102E" />
+      <path d="M32.4 5.3 h2.4 v2.5 c0 1.05 -1.2 1.7 -1.2 1.7 s-1.2 -0.65 -1.2 -1.7 z" fill="#F7D117" />
+      <path d="M35.5 6.9 h2.4 v2.5 c0 1.05 -1.2 1.7 -1.2 1.7 s-1.2 -0.65 -1.2 -1.7 z" fill="#003DA5" />
+      <path d="M22.4 10.8 h15.2 v13.6 c0 5.4 -7.6 8.4 -7.6 8.4 s-7.6 -3 -7.6 -8.4 z" fill="#FFFFFF" stroke="#171796" strokeWidth="0.55" />
+      <defs>
+        <clipPath id={clip}>
+          <path d="M23.1 11.4 h13.8 v13 c0 4.9 -6.9 7.7 -6.9 7.7 s-6.9 -2.8 -6.9 -7.7 z" />
+        </clipPath>
+      </defs>
+      <g clipPath={`url(#${clip})`}>{cells}</g>
+    </Svg>
+  );
+}
+
+function star6(cx: number, cy: number, r: number) {
+  const pts: string[] = [];
+  for (let i = 0; i < 12; i++) {
+    const radius = i % 2 === 0 ? r : r * 0.45;
+    const a = -Math.PI / 2 + (i * Math.PI) / 6;
+    pts.push(`${(cx + radius * Math.cos(a)).toFixed(2)},${(cy + radius * Math.sin(a)).toFixed(2)}`);
+  }
+  return pts.join(" ");
+}
+
+function Slovenia() {
+  return (
+    <Svg label="Slovenia">
+      <rect width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="13.333" width="60" height="13.334" fill="#005DA4" />
+      <rect y="26.667" width="60" height="13.333" fill="#ED1C24" />
+      <path d="M2.2 1.6 h14 v14.2 c0 5.4 -7 8.2 -7 8.2 s-7 -2.8 -7 -8.2 z" fill="#005DA4" stroke="#FFFFFF" strokeWidth="0.55" />
+      <polygon points={star6(9.2, 4.15, 1.45)} fill="#FFDD00" />
+      <polygon points={star6(6.35, 6.55, 1.35)} fill="#FFDD00" />
+      <polygon points={star6(12.05, 6.55, 1.35)} fill="#FFDD00" />
+      <path d="M4.7 17.4 L7.5 11.6 L9.2 14.5 L11.4 9.6 L13.7 17.4 Z" fill="#FFFFFF" />
+      <path d="M4.5 18.15 q2.2 -1.15 4.4 0 t4.4 0" fill="none" stroke="#005DA4" strokeWidth="0.75" />
+      <path d="M4.5 19.55 q2.2 -1.15 4.4 0 t4.4 0" fill="none" stroke="#FFFFFF" strokeWidth="0.75" />
+    </Svg>
+  );
+}
+
+function Estonia() {
+  return (
+    <Svg label="Estonia">
+      <rect width="60" height="13.334" fill="#0072CE" />
+      <rect y="13.333" width="60" height="13.334" fill="#000000" />
+      <rect y="26.667" width="60" height="13.333" fill="#FFFFFF" />
+    </Svg>
+  );
+}
+
+function Latvia() {
+  return (
+    <Svg label="Latvia">
+      <rect width="60" height="16" fill="#9E3039" />
+      <rect y="16" width="60" height="8" fill="#FFFFFF" />
+      <rect y="24" width="60" height="16" fill="#9E3039" />
+    </Svg>
+  );
+}
+
 function Sweden() {
   return (
     <Svg label="Sweden">
@@ -303,6 +391,10 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   bg: Bulgaria,
   sk: Slovakia,
   fi: Finland,
+  hr: Croatia,
+  si: Slovenia,
+  ee: Estonia,
+  lv: Latvia,
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,
