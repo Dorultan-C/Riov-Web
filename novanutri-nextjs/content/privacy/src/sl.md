@@ -185,7 +185,7 @@ Imate pravico do:
 
 Za uveljavljanje pravice pišite na **[info@riov.app](mailto:info@riov.app)** ali uporabite nastavitve v aplikaciji. Odgovorili bomo v enem mesecu. Pri zapletenih zahtevah se ta rok lahko podaljša za dva meseca, o čemer vas bomo obvestili. Lahko vas prosimo, da potrdite svojo identiteto. Uveljavljanje pravic je brezplačno.
 
-**Pritožbe:** pritožbo lahko vložite pri španski agenciji za varstvo podatkov (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ali pri nadzornem organu v kraju, kjer živite ali delate.
+**Pritožbe:** pritožbo lahko vložite pri španski agenciji za varstvo podatkov (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ali pri nadzornem organu v kraju, kjer živite ali delate (v Sloveniji je to Informacijski pooblaščenec, www.ip-rs.si).
 
 ## 12. Najnižja starost
 

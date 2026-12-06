@@ -185,7 +185,7 @@ Jums ir tiesības:
 
 Lai izmantotu kādu no šīm tiesībām, rakstiet uz **[info@riov.app](mailto:info@riov.app)** vai izmantojiet lietotnes iestatījumus. Mēs atbildam viena mēneša laikā. Sarežģītu pieprasījumu gadījumā šo termiņu var pagarināt par diviem mēnešiem, par ko jūs informēsim. Mēs varam lūgt jūs apliecināt savu identitāti. Tiesību izmantošana ir bez maksas.
 
-**Sūdzības:** jūs varat iesniegt sūdzību Spānijas datu aizsardzības iestādē (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) vai savas dzīvesvietas vai darba vietas uzraudzības iestādē.
+**Sūdzības:** jūs varat iesniegt sūdzību Spānijas datu aizsardzības iestādē (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) vai savas dzīvesvietas vai darba vietas uzraudzības iestādē (Latvijā – Datu valsts inspekcijā, www.dvi.gov.lv).
 
 ## 12. Minimālais vecums
 

@@ -185,7 +185,7 @@ Teil on õigus:
 
 Õiguse kasutamiseks kirjutage aadressile **[info@riov.app](mailto:info@riov.app)** või kasutage rakenduse seadeid. Vastame ühe kuu jooksul. Keeruliste taotluste puhul võib seda tähtaega pikendada kahe kuu võrra, millest teile teatame. Võime paluda teil oma isikut tõendada. Õiguste kasutamine on tasuta.
 
-**Kaebused:** võite esitada kaebuse Hispaania andmekaitseametile (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) või oma elu- või töökoha järelevalveasutusele.
+**Kaebused:** võite esitada kaebuse Hispaania andmekaitseametile (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) või oma elu- või töökoha järelevalveasutusele (Eestis on selleks Andmekaitse Inspektsioon, www.aki.ee).
 
 ## 12. Vanuse alammäär
 
