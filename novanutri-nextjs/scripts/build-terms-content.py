@@ -13,9 +13,14 @@ META = {
   'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 1 decembrie 2026','version':'Versiunea 2.2','languageName':'Română','path':'ro'},
   'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 1. december 2026','version':'Version 2.2','languageName':'Dansk','path':'da'},
   'de': {'htmlLang':'de','title':'Allgemeine Geschäftsbedingungen','termsTitle':'Allgemeine Geschäftsbedingungen von Riov','lastUpdated':'Zuletzt aktualisiert: 1. Dezember 2026','version':'Version 2.2','languageName':'Deutsch','path':'de'},
+  'hu': {'htmlLang':'hu-HU','title':'Általános Szerződési Feltételek','termsTitle':'A Riov általános szerződési feltételei','lastUpdated':'Utolsó frissítés: 2026. december 1.','version':'Verzió: 2.2','languageName':'Magyar','path':'hu'},
+  'bg': {'htmlLang':'bg-BG','title':'Общи условия','termsTitle':'Общи условия на Riov','lastUpdated':'Последна актуализация: 1 декември 2026 г.','version':'Версия 2.2','languageName':'Български','path':'bg'},
+  'sk': {'htmlLang':'sk-SK','title':'Obchodné podmienky','termsTitle':'Obchodné podmienky Riov','lastUpdated':'Posledná aktualizácia: 1. decembra 2026','version':'Verzia 2.2','languageName':'Slovenčina','path':'sk'},
+  'fi': {'htmlLang':'fi-FI','title':'Käyttöehdot','termsTitle':'Riovin käyttöehdot','lastUpdated':'Päivitetty viimeksi 1. joulukuuta 2026','version':'Versio 2.2','languageName':'Suomi','path':'fi'},
 }
 SWITCHER = {
-  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache'
+  'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
+  'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -66,9 +71,13 @@ import it from './it';
 import ro from './ro';
 import da from './da';
 import de from './de';
+import hu from './hu';
+import bg from './bg';
+import sk from './sk';
+import fi from './fi';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];

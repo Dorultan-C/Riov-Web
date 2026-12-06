@@ -30,7 +30,7 @@ export async function generateMetadata({
     title: `${locale.title} | Riov`,
     description: locale.policyTitle,
     path: privacyHref(locale),
-    lang: locale.htmlLang,
+    lang: locale.lang,
     languages: privacyAlternates(),
   });
 }
