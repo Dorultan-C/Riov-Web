@@ -185,7 +185,7 @@ U hebt het recht om:
 
 Om een recht uit te oefenen, mailt u **[info@riov.app](mailto:info@riov.app)** of gebruikt u de instellingen in de app. Wij antwoorden binnen één maand. Deze termijn kan voor complexe verzoeken met twee maanden worden verlengd; in dat geval laten wij het u weten. Wij kunnen u vragen uw identiteit te verifiëren. Het uitoefenen van uw rechten is gratis.
 
-**Klachten:** u kunt een klacht indienen bij de Spaanse gegevensbeschermingsautoriteit (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) of bij de toezichthoudende autoriteit van de plaats waar u woont of werkt.
+**Klachten:** u kunt een klacht indienen bij de Spaanse gegevensbeschermingsautoriteit (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) of bij de toezichthoudende autoriteit van de plaats waar u woont of werkt (in Nederland is dat de Autoriteit Persoonsgegevens – AP, autoriteitpersoonsgegevens.nl; in België de Gegevensbeschermingsautoriteit – GBA, www.gegevensbeschermingsautoriteit.be).
 
 ## 12. Minimumleeftijd
 

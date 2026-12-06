@@ -185,7 +185,7 @@ A használati analitika (13. szakasz) nincs a fiókjához kapcsolva, ezért a fi
 
 Jogai gyakorlásához írjon az **[info@riov.app](mailto:info@riov.app)** címre, vagy használja az alkalmazáson belüli beállításokat. Egy hónapon belül válaszolunk. Összetett kérelmek esetén ez két hónappal meghosszabbítható; ebben az esetben tájékoztatjuk Önt. Kérhetjük személyazonossága igazolását. Jogai gyakorlása ingyenes.
 
-**Panaszok:** panaszt tehet a spanyol adatvédelmi hatóságnál (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es), vagy a lakóhelye vagy munkahelye szerinti felügyeleti hatóságnál.
+**Panaszok:** panaszt tehet a spanyol adatvédelmi hatóságnál (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es), vagy a lakóhelye vagy munkahelye szerinti felügyeleti hatóságnál (Magyarországon ez a Nemzeti Adatvédelmi és Információszabadság Hatóság – NAIH, www.naih.hu).
 
 ## 12. Korhatár
 

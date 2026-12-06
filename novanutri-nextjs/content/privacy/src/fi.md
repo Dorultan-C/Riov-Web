@@ -185,7 +185,7 @@ Sinulla on oikeus:
 
 Voit käyttää oikeuttasi lähettämällä sähköpostia osoitteeseen **[info@riov.app](mailto:info@riov.app)** tai sovelluksen asetusten kautta. Vastaamme kuukauden kuluessa. Monimutkaisissa pyynnöissä määräaikaa voidaan jatkaa kahdella kuukaudella, ja kerromme siitä sinulle. Voimme pyytää sinua todentamaan henkilöllisyytesi. Oikeuksiesi käyttäminen on maksutonta.
 
-**Valitukset:** voit tehdä valituksen Espanjan tietosuojaviranomaiselle (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) tai asuin- tai työpaikkasi valvontaviranomaiselle.
+**Valitukset:** voit tehdä valituksen Espanjan tietosuojaviranomaiselle (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) tai asuin- tai työpaikkasi valvontaviranomaiselle (Suomessa se on Tietosuojavaltuutetun toimisto, tietosuoja.fi).
 
 ## 12. Vähimmäisikä
 

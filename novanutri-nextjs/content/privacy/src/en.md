@@ -185,7 +185,7 @@ You have the right to:
 
 To exercise a right, email **[info@riov.app](mailto:info@riov.app)** or use the in-app settings. We will reply within one month. This can be extended by two months for complex requests, in which case we will tell you. We may ask you to verify your identity. Exercising your rights is free.
 
-**Complaints:** you can complain to the Spanish Data Protection Agency (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) or to the supervisory authority where you live or work.
+**Complaints:** you can complain to the Spanish Data Protection Agency (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) or to the supervisory authority where you live or work (the EU and EEA supervisory authorities are listed on the [European Data Protection Board members list](https://www.edpb.europa.eu/about-edpb/our-members_en)).
 
 ## 12. Minimum age
 
