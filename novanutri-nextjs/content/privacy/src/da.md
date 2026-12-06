@@ -185,7 +185,7 @@ Du har ret til:
 
 For at udøve en rettighed skal du skrive til **[info@riov.app](mailto:info@riov.app)** eller bruge indstillingerne i Appen. Vi svarer inden for en måned. Fristen kan forlænges med to måneder ved komplekse anmodninger, og i så fald giver vi dig besked. Vi kan bede dig bekræfte din identitet. Det er gratis at udøve dine rettigheder.
 
-**Klager:** du kan klage til den spanske databeskyttelsesmyndighed (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) eller til tilsynsmyndigheden der, hvor du bor eller arbejder.
+**Klager:** du kan klage til den spanske databeskyttelsesmyndighed (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) eller til tilsynsmyndigheden der, hvor du bor eller arbejder (i Danmark er det Datatilsynet, www.datatilsynet.dk).
 
 ## 12. Minimumsalder
 

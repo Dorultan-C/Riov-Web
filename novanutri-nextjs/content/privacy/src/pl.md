@@ -185,7 +185,7 @@ Przysługuje Państwu prawo do:
 
 Aby skorzystać z prawa, prosimy napisać na adres **[info@riov.app](mailto:info@riov.app)** lub skorzystać z ustawień w aplikacji. Odpowiemy w ciągu jednego miesiąca. Termin ten może zostać przedłużony o dwa miesiące w przypadku złożonych wniosków, o czym Państwa poinformujemy. Możemy poprosić o weryfikację tożsamości. Skorzystanie z Państwa praw jest bezpłatne.
 
-**Skargi:** mogą Państwo złożyć skargę do hiszpańskiego organu ochrony danych (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) lub do organu nadzorczego właściwego dla miejsca Państwa zamieszkania lub pracy.
+**Skargi:** mogą Państwo złożyć skargę do hiszpańskiego organu ochrony danych (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) lub do organu nadzorczego właściwego dla miejsca Państwa zamieszkania lub pracy (w Polsce jest to Prezes Urzędu Ochrony Danych Osobowych – Prezes UODO, uodo.gov.pl).
 
 ## 12. Minimalny wiek
 

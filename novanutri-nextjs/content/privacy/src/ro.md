@@ -185,7 +185,7 @@ Ai dreptul la:
 
 Pentru a-ți exercita un drept, scrie la **[info@riov.app](mailto:info@riov.app)** sau folosește setările din Aplicație. Îți vom răspunde în termen de o lună. Acest termen poate fi prelungit cu două luni pentru solicitări complexe, caz în care te vom informa. Este posibil să îți cerem să îți confirmi identitatea. Exercitarea drepturilor tale este gratuită.
 
-**Plângeri:** poți depune o plângere la autoritatea spaniolă pentru protecția datelor (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) sau la autoritatea de supraveghere din locul în care locuiești sau lucrezi.
+**Plângeri:** poți depune o plângere la autoritatea spaniolă pentru protecția datelor (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) sau la autoritatea de supraveghere din locul în care locuiești sau lucrezi (în România aceasta este Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP, www.dataprotection.ro).
 
 ## 12. Vârsta minimă
 

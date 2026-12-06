@@ -185,7 +185,7 @@ Du har rätt att:
 
 För att utöva en rättighet mejlar du **[info@riov.app](mailto:info@riov.app)** eller använder inställningarna i appen. Vi svarar inom en månad. Tiden kan förlängas med två månader för komplexa begäranden, och då meddelar vi dig. Vi kan be dig verifiera din identitet. Det är kostnadsfritt att utöva dina rättigheter.
 
-**Klagomål:** du kan lämna in ett klagomål till den spanska dataskyddsmyndigheten (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) eller till tillsynsmyndigheten där du bor eller arbetar.
+**Klagomål:** du kan lämna in ett klagomål till den spanska dataskyddsmyndigheten (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) eller till tillsynsmyndigheten där du bor eller arbetar (tillsynsmyndigheterna i EU- och EES-länderna, bland annat i Sverige och Finland, finns i [Europeiska dataskyddsstyrelsens medlemslista](https://www.edpb.europa.eu/about-edpb/our-members_sv)).
 
 ## 12. Lägsta ålder
 

@@ -185,7 +185,7 @@ Vous disposez des droits suivants :
 
 Pour exercer un droit, écrivez à **[info@riov.app](mailto:info@riov.app)** ou utilisez les paramètres de l'Application. Nous vous répondrons dans un délai d'un mois. Ce délai peut être prolongé de deux mois pour les demandes complexes ; dans ce cas, nous vous en informerons. Nous pouvons vous demander de vérifier votre identité. L'exercice de vos droits est gratuit.
 
-**Réclamations :** vous pouvez introduire une réclamation auprès de l'autorité espagnole de protection des données (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ou auprès de l'autorité de contrôle du lieu où vous vivez ou travaillez.
+**Réclamations :** vous pouvez introduire une réclamation auprès de l'autorité espagnole de protection des données (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ou auprès de l'autorité de contrôle du lieu où vous vivez ou travaillez (en France, la Commission nationale de l'informatique et des libertés – CNIL, www.cnil.fr ; en Belgique, l'Autorité de protection des données – APD, www.autoriteprotectiondonnees.be ; au Luxembourg, la Commission nationale pour la protection des données – CNPD, cnpd.public.lu).
 
 ## 12. Âge minimum
 

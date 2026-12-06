@@ -185,7 +185,7 @@ Sie haben das Recht auf:
 
 Um ein Recht auszuüben, senden Sie eine E-Mail an **[info@riov.app](mailto:info@riov.app)** oder nutzen Sie die Einstellungen in der App. Wir antworten innerhalb eines Monats. Diese Frist kann bei komplexen Anfragen um zwei Monate verlängert werden; in diesem Fall teilen wir Ihnen das mit. Wir können Sie bitten, Ihre Identität nachzuweisen. Die Ausübung Ihrer Rechte ist kostenlos.
 
-**Beschwerden:** Sie können sich bei der Spanischen Datenschutzbehörde (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) oder bei der Aufsichtsbehörde an Ihrem Wohn- oder Arbeitsort beschweren.
+**Beschwerden:** Sie können sich bei der Spanischen Datenschutzbehörde (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) oder bei der Aufsichtsbehörde an Ihrem Wohn- oder Arbeitsort beschweren (die Aufsichtsbehörden der EU- und EWR-Staaten, in Deutschland auch die der einzelnen Bundesländer, finden Sie in der [Mitgliederliste des Europäischen Datenschutzausschusses](https://www.edpb.europa.eu/about-edpb/our-members_de)).
 
 ## 12. Mindestalter
 

@@ -185,7 +185,7 @@ Máte tato práva:
 
 Chcete-li některé právo uplatnit, napište na **[info@riov.app](mailto:info@riov.app)** nebo použijte nastavení v aplikaci. Odpovíme do jednoho měsíce. Tuto lhůtu lze u složitých žádostí prodloužit o dva měsíce; v takovém případě vás budeme informovat. Můžeme vás požádat o ověření totožnosti. Uplatnění vašich práv je bezplatné.
 
-**Stížnosti:** stížnost můžete podat u španělského úřadu pro ochranu osobních údajů (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) nebo u dozorového úřadu v místě, kde žijete nebo pracujete.
+**Stížnosti:** stížnost můžete podat u španělského úřadu pro ochranu osobních údajů (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) nebo u dozorového úřadu v místě, kde žijete nebo pracujete (v České republice je to Úřad pro ochranu osobních údajů – ÚOOÚ, uoou.gov.cz).
 
 ## 12. Minimální věk
 
