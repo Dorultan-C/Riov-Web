@@ -67,7 +67,7 @@ Andmed teie allergiate, talumatuse, koostisosade, mis teile ei maitse, **toitumi
   - **tagasivõtmine ja kustutamine:** teie tervise- ja toitumisandmed kustutatakse (säilitame ainult lühikese kirje selle tegemise kohta, ilma terviseandmeteta; vt punkt 9); või
   - **tagasivõtmine andmete peatatuna säilitamisega:** andmed säilitatakse, kuid neid ei töödelda mingil viisil, kuni annate uuesti nõusoleku või need kustutatakse punktis 9 kirjeldatud konto säilitamise reeglite kohaselt.
 
-  Tagasivõtmine ei muuda varasemat töötlemist ebaseaduslikuks.
+  Nõusoleku tagasivõtmine ei mõjuta enne tagasivõtmist nõusoleku alusel toimunud töötlemise seaduslikkust.
 - **Uus nõusolek.** Küsime teie nõusolekut uuesti ainult siis, kui nende andmete töötlemise viis oluliselt muutub.
 - **Muud kasutusviisid.** Me ei kasuta neid andmeid reklaamiks ega õiguslike tagajärgedega profiilianalüüsiks ega müü neid kunagi.
 - **Tehisintellekti teenuse pakkujad.** Me ei saada teie allergiaid, toitumisviisi, päevikut ega konto identiteeti tehisintellekti teenuse pakkujatele.
@@ -85,12 +85,12 @@ Terviseandmete nõusoleku saate igal ajal anda, tagasi võtta või kustutada jao
 | Arvustuste, fotode ja esitatud retseptide avaldamine ning modereerimine | Leping, artikli 6 lõike 1 punkt b; õigustatud huvi hoida kogukond turvalise ja seaduslikuna, artikli 6 lõike 1 punkt f |
 | Teie piirkonna hinnangulised supermarketihinnad | Leping, artikli 6 lõike 1 punkt b |
 | Tõuketeavitused | Nõusolek teie seadme loataotluse kaudu, artikli 6 lõike 1 punkt a |
-| Teenusesõnumid (turvalisus, tingimuste muudatused, parooli lähtestamine) | Leping / juriidiline kohustus, artikli 6 lõike 1 punkt b/(c) |
+| Teenusesõnumid (turvalisus, tingimuste muudatused, parooli lähtestamine) | Leping / juriidiline kohustus, artikli 6 lõike 1 punkt b või c |
 | Tagasiside, tugi ja kontaktivorm | Õigustatud huvi teile vastata ja Teenuseid parandada, artikli 6 lõike 1 punkt f |
 | Veebisaidi ootenimekiri | Nõusolek, artikli 6 lõike 1 punkt a |
 | Kasutusanalüütika Rakenduses (Google Analytics for Firebase), et mõista, milliseid funktsioone kasutatakse, ja Rakendust parandada | Nõusolek, artikli 6 lõike 1 punkt a. Analüütikaidentifikaatori salvestamiseks teie seadmesse ja sealt lugemiseks on vaja ka teie nõusolekut vastavalt LSSI artikli 22.2 sätetele ja teie elukohas kehtivatele samaväärsetele reeglitele. See on välja lülitatud, kuni selle sisse lülitate, ja nõusoleku saate igal ajal tagasi võtta (punkt 13) |
 | Veebisaidi analüütika (Vercel Analytics, küpsisteta ja koondatud) | Õigustatud huvi, artikli 6 lõike 1 punkt f |
-| Uusi registreerumisi toovate kanalite loendamine (registreerumise allikas) | Õigustatud huvi, artikli 6 lõike 1 punkt f: mõista, milline reklaam toimib. Kasutatakse ainult koondarvude jaoks, mitte kunagi reklaamiks, ja seda ei jagata kellegagi. Vastuväite saate esitada aadressil info@riov.app |
+| Uusi registreerumisi toovate kanalite loendamine (registreerumise allikas) | Õigustatud huvi, artikli 6 lõike 1 punkt f: mõista, milline kampaania toimib. Kasutatakse ainult koondarvude jaoks, mitte kunagi reklaamiks, ja seda ei jagata kellegagi. Vastuväite saate esitada aadressil info@riov.app |
 | Rämpsposti ja kuritarvituste ennetamine (reCAPTCHA kontaktivormil) | Õigustatud huvi, artikli 6 lõike 1 punkt f |
 | Turvalisus, pettuste ennetamine, vigade diagnostika | Õigustatud huvi, artikli 6 lõike 1 punkt f |
 | Juriidiliste kohustuste täitmine ja õigusnõuete kaitsmine | Artikli 6 lõike 1 punkt c / artikli 6 lõike 1 punkt f |

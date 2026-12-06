@@ -67,7 +67,7 @@ Podaci o vašim alergijama, intolerancijama, sastojcima koje ne volite, **vrsti 
   - **povlačenje i brisanje:** vaši se podaci o zdravlju i prehrani brišu (zadržavamo samo kratak zapis da je to učinjeno, bez podataka o zdravlju; vidjeti odjeljak 9); ili
   - **povlačenje uz zadržavanje pauziranih podataka:** podaci se čuvaju, ali se ni na koji način ne obrađuju dok ponovno ne date privolu ili dok se ne izbrišu prema pravilima o zadržavanju računa iz odjeljka 9.
 
-  Povlačenje privole ne čini raniju obradu nezakonitom.
+  Povlačenje privole ne utječe na zakonitost obrade na temelju privole prije njezina povlačenja.
 - **Nova privola.** Ponovno ćemo tražiti vašu privolu samo ako se način na koji obrađujemo te podatke bitno promijeni.
 - **Ostale upotrebe.** Te podatke ne koristimo za oglašavanje ni za izradu profila s pravnim učincima i nikada ih ne prodajemo.
 - **Pružatelji AI usluga.** Vaše alergije, prehranu, dnevnik ni identitet računa ne šaljemo pružateljima AI usluga.
@@ -126,7 +126,7 @@ Ostali primatelji:
 
 ## 8. Međunarodni prijenosi
 
-Neki pružatelji imaju sjedište u Sjedinjenim Američkim Državama ili drugim zemljama izvan Europskoga gospodarskog prostora ili onamo pristupaju podacima. U tim se slučajevima prijenosi temelje na:
+Neki pružatelji imaju sjedište u Sjedinjenim Američkim Državama ili drugim zemljama izvan Europskoga gospodarskog prostora ili odande pristupaju podacima. U tim se slučajevima prijenosi temelje na:
 
 - okviru **EU–US Data Privacy Framework**, ako je pružatelj certificiran (čl. 45. GDPR-a), i/ili
 - **standardnim ugovornim klauzulama Europske komisije** (čl. 46. GDPR-a), uz dodatne zaštitne mjere prema potrebi.

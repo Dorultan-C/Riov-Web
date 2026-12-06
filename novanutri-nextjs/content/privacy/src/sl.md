@@ -67,7 +67,7 @@ Podatki o vaših alergijah, intolerancah, sestavinah, ki jih ne marate, **vrsti 
   - **preklic in izbris:** vaši podatki o zdravju in prehrani se izbrišejo (hranimo le kratek zapis, da je bilo to opravljeno, brez podatkov o zdravju; glejte razdelek 9); ali
   - **preklic z ohranitvijo zamrznjenih podatkov:** podatki se hranijo, vendar se nikakor ne obdelujejo, dokler znova ne privolite ali dokler niso izbrisani v skladu s pravili o hrambi računa iz razdelka 9.
 
-  Preklic ne pomeni, da je bila prejšnja obdelava nezakonita.
+  Preklic privolitve ne vpliva na zakonitost obdelave na podlagi privolitve pred njenim preklicem.
 - **Nova privolitev.** Vašo privolitev bomo znova zahtevali le, če se način obdelave teh podatkov bistveno spremeni.
 - **Druge uporabe.** Teh podatkov ne uporabljamo za oglaševanje ali za oblikovanje profilov s pravnimi učinki in jih nikoli ne prodajamo.
 - **Ponudniki UI.** Vaših alergij, prehrane, dnevnika ali identitete računa ne pošiljamo ponudnikom UI.

@@ -67,7 +67,7 @@ Dati par jūsu alerģijām, nepanesību, nevēlamajām sastāvdaļām, **uztura 
   - **atsaukt un dzēst:** jūsu veselības un uztura dati tiek dzēsti (mēs saglabājam tikai īsu ierakstu par to, ka tas ir izdarīts, bez veselības datiem; skatiet 9. sadaļu); vai
   - **atsaukt un saglabāt datus apturētus:** dati tiek saglabāti, taču netiek nekādi apstrādāti, līdz jūs atkal sniedzat piekrišanu vai tie tiek dzēsti saskaņā ar 9. sadaļā aprakstītajiem kontu glabāšanas noteikumiem.
 
-  Atsaukšana nepadara agrāku apstrādi nelikumīgu.
+  Piekrišanas atsaukums neietekmē apstrādes likumību, kas pamatojas uz piekrišanu pirms atsaukuma.
 - **Atkārtota piekrišana.** Mēs atkārtoti lūgsim jūsu piekrišanu tikai tad, ja būtiski mainīsies veids, kā šie dati tiek apstrādāti.
 - **Cits izmantojums.** Mēs neizmantojam šos datus reklāmai vai profilēšanai ar juridiskām sekām un nekad tos nepārdodam.
 - **MI pakalpojumu sniedzēji.** Mēs nesūtām jūsu alerģijas, uztura veidu, dienasgrāmatu vai konta identitāti MI pakalpojumu sniedzējiem.
@@ -85,15 +85,15 @@ Veselības datu piekrišanu varat jebkurā laikā sniegt, atsaukt vai dzēst sad
 | Atsauksmju, fotoattēlu un iesniegto recepšu publicēšana un moderēšana | Līgums, 6. panta 1. punkta b) apakšpunkts; leģitīmās intereses uzturēt drošu un likumīgu kopienu, 6. panta 1. punkta f) apakšpunkts |
 | Aptuvenās lielveikalu cenas jūsu reģionā | Līgums, 6. panta 1. punkta b) apakšpunkts |
 | Uznirstošie paziņojumi | Piekrišana, izmantojot jūsu ierīces atļaujas pieprasījumu, 6. panta 1. punkta a) apakšpunkts |
-| Pakalpojuma ziņojumi (drošība, noteikumu izmaiņas, paroles atiestatīšana) | Līgums / juridisks pienākums, 6. panta 1. punkta b)/(c) apakšpunkts |
+| Pakalpojuma ziņojumi (drošība, noteikumu izmaiņas, paroles atiestatīšana) | Līgums / juridisks pienākums, 6. panta 1. punkta b) vai c) apakšpunkts |
 | Atsauksmes, atbalsts un saziņas veidlapa | Leģitīmās intereses jums atbildēt un uzlabot Pakalpojumus, 6. panta 1. punkta f) apakšpunkts |
 | Tīmekļa vietnes gaidīšanas saraksts | Piekrišana, 6. panta 1. punkta a) apakšpunkts |
 | Lietojuma analītika Lietotnē (Google Analytics for Firebase), lai saprastu, kuras funkcijas tiek izmantotas, un uzlabotu Lietotni | Piekrišana, 6. panta 1. punkta a) apakšpunkts. Lai analītikas identifikatoru saglabātu jūsu ierīcē un nolasītu no tās, nepieciešama arī jūsu piekrišana saskaņā ar LSSI 22.2. pantu un līdzvērtīgiem noteikumiem, kas piemērojami jūsu dzīvesvietā. Tā ir izslēgta, līdz jūs to ieslēdzat, un piekrišanu varat atsaukt jebkurā laikā (13. sadaļa) |
 | Tīmekļa vietnes analītika (Vercel Analytics, bez sīkdatnēm un apkopota) | Leģitīmās intereses, 6. panta 1. punkta f) apakšpunkts |
-| Kanālu, kas piesaista jaunas reģistrācijas, uzskaite (reģistrācijas avots) | Leģitīmās intereses, 6. panta 1. punkta f) apakšpunkts: saprast, kura reklāma darbojas. Izmanto tikai apkopotiem skaitļiem, nekad reklāmai, un netiek kopīgots ne ar vienu. Iebildumus varat izteikt, rakstot uz info@riov.app |
+| Kanālu, kas piesaista jaunas reģistrācijas, uzskaite (reģistrācijas avots) | Leģitīmās intereses, 6. panta 1. punkta f) apakšpunkts: saprast, kura kampaņa darbojas. Izmanto tikai apkopotiem skaitļiem, nekad reklāmai, un netiek kopīgots ne ar vienu. Iebildumus varat izteikt, rakstot uz info@riov.app |
 | Surogātpasta un ļaunprātīgas izmantošanas novēršana (reCAPTCHA saziņas veidlapā) | Leģitīmās intereses, 6. panta 1. punkta f) apakšpunkts |
 | Drošība, krāpšanas novēršana, kļūdu diagnostika | Leģitīmās intereses, 6. panta 1. punkta f) apakšpunkts |
-| Juridisko pienākumu izpilde un tiesisko prasījumu aizstāvēšana | 6. panta 1. punkta c) apakšpunkts / 6. panta 1. punkta f) apakšpunkts |
+| Juridisko pienākumu izpilde un likumīgu prasību aizstāvēšana | 6. panta 1. punkta c) apakšpunkts / 6. panta 1. punkta f) apakšpunkts |
 
 Ja balstāmies uz leģitīmajām interesēm, mēs tās esam izsvēruši attiecībā pret jūsu tiesībām, un jūs jebkurā laikā varat iebilst (11. sadaļa). Mēs nepieņemam par jums lēmumus, kas balstīti tikai uz automatizētu apstrādi un rada juridiskas vai līdzīgi būtiskas sekas. MI funkcijas tikai iesaka vai aplēš. Tās neko par jums neizlemj.
 
@@ -161,7 +161,7 @@ Attiecīgo aizsardzības pasākumu kopiju varat pieprasīt, rakstot uz [info@rio
 - jūsu saglabātos failus, tostarp skenera attēlus, atsauksmju fotoattēlus un atsauksmju pielikumus (Cloud Storage)
 - jūsu pierakstīšanās ierakstu (Firebase Authentication)
 
-Vienīgie izņēmumi ir publicētās receptes (tiek saglabātas bez jūsu vārda), ieraksts par to, ka esam dzēsuši jūsu veselības datus (tiek glabāts 3 gadus, skatiet iepriekš esošo tabulu), iepriekš minētais rezerves kopiju periods un viss, kas mums jāglabā saskaņā ar likumu. Ja to prasa LOPDGDD (32. pants), šādi dati tiek bloķēti un glabāti tikai tādēļ, lai tie būtu pieejami tiesām un iestādēm, kamēr iespējami tiesiski prasījumi.
+Vienīgie izņēmumi ir publicētās receptes (tiek saglabātas bez jūsu vārda), ieraksts par to, ka esam dzēsuši jūsu veselības datus (tiek glabāts 3 gadus, skatiet iepriekš esošo tabulu), iepriekš minētais rezerves kopiju periods un viss, kas mums jāglabā saskaņā ar likumu. Ja to prasa LOPDGDD (32. pants), šādi dati tiek bloķēti un glabāti tikai tādēļ, lai tie būtu pieejami tiesām un iestādēm, kamēr iespējamas likumīgas prasības.
 
 Lietojuma analītika (13. sadaļa) nav saistīta ar jūsu kontu, tādēļ konta dzēšana to nenoņem; tā tiek automātiski dzēsta 2 mēnešu laikā.
 

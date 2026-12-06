@@ -113,7 +113,7 @@ Mēs jums piešķiram personisku, nenododamu, atsaucamu licenci izmantot Lietotn
 
 1. Nekas šajos Noteikumos neizslēdz un neierobežo mūsu atbildību par:
    - nāvi vai miesas bojājumiem, kas radušies mūsu nolaidības dēļ
-   - krāpšanu, nodomu vai rupju nolaidību (*dolo o culpa grave*)
+   - viltu, ļaunu nolūku vai rupju neuzmanību (*dolo o culpa grave*)
    - atbildību saskaņā ar patērētāju tiesību aizsardzības aktiem, tostarp Spānijas Patērētāju likumu (Karaliskais leģislatīvais dekrēts 1/2007), vai jebko citu, ko saskaņā ar likumu nevar ierobežot
 2. Citos gadījumos mēs atbildam tikai par paredzamiem zaudējumiem, kas radušies, mums pārkāpjot šos Noteikumus.
 3. Tā kā Pakalpojumi pašlaik ir bezmaksas, tiktāl, ciktāl to atļauj likums, mēs neatbildam par:

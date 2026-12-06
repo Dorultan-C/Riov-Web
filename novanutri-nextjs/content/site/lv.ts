@@ -148,7 +148,7 @@ const messages = {
     headlineLead: "Iekļaujiet savus produktus ",
     headlineHighlight: "plānā.",
     pitch:
-      "Zīmoli var popularizēt savus produktus, kas saistīti ar Riov sastāvdaļām. Piemēram, vietējs desu zīmols parādās izveidotajā ēdienkartē vispārīgas „desas” vietā. Sponsorētas sastāvdaļas tiek parādītas lietotāju iepirkumu sarakstos ar saiti uz produktu. Katra sponsorēta prece ir marķēta kā „Sponsorēts” vai „Reklāma”. Zīmoliem tiek iekasēta fiksēta maksa 0,01 € par katru preces parādīšanās reizi, kam pieskaita piemērojamo PVN, un klikšķi uz saites netiek ne skaitīti, ne iekasēti. Sazinieties ar mums, izmantojot saziņas veidlapu.",
+      "Zīmoli var popularizēt savus produktus, kas saistīti ar Riov sastāvdaļām. Piemēram, vietējs desu zīmols parādās izveidotajā ēdienkartē vispārīgas „desas” vietā. Sponsorētas sastāvdaļas tiek parādītas lietotāju iepirkumu sarakstos ar saiti uz produktu. Katra sponsorēta prece ir skaidri marķēta kā „Reklāma”. Zīmoliem tiek iekasēta fiksēta maksa 0,01 € par katru preces parādīšanās reizi, kam pieskaita piemērojamo PVN, un klikšķi uz saites netiek ne skaitīti, ne iekasēti. Sazinieties ar mums, izmantojot saziņas veidlapu.",
     cta: "Kļūt par partneri",
   },
   contact: {
@@ -231,7 +231,7 @@ const messages = {
       },
       {
         q: "Kurām valstīm Riov ir cenas?",
-        a: "Izmaksas ir aplēses, kuru pamatā ir cenas lielveikalu plauktos Eiropā un Amerikas Savienotajās Valstīs, un tās var mainīties vai veikalā atšķirties. Riov ir pašam savas veikalu cenas 27 Eiropas Savienības valstīm un Apvienotajai Karalistei: Austrija, Beļģija, Bulgārija, Horvātija, Kipra, Čehija, Dānija, Igaunija, Somija, Francija, Vācija, Grieķija, Ungārija, Īrija, Itālija, Latvija, Lietuva, Luksemburga, Malta, Nīderlande, Polija, Portugāle, Rumānija, Slovākija, Slovēnija, Spānija, Zviedrija un Apvienotā Karaliste. Iekļautas ir arī Amerikas Savienotās Valstis, tostarp visi 50 štati. Ja produktam nav vietējās lielveikala cenas, Riov parāda marķētu aplēsi, kuras pamatā ir Spānijas cenas.",
+        a: "Izmaksas ir aplēses, kuru pamatā ir cenas lielveikalu plauktos Eiropā un Amerikas Savienotajās Valstīs, un tās var mainīties vai veikalā atšķirties. Riov atbalsta 27 Eiropas Savienības valstis un Apvienoto Karalisti, ar pašam savām veikalu cenām tur, kur tās ir pieejamas: Austrija, Beļģija, Bulgārija, Horvātija, Kipra, Čehija, Dānija, Igaunija, Somija, Francija, Vācija, Grieķija, Ungārija, Īrija, Itālija, Latvija, Lietuva, Luksemburga, Malta, Nīderlande, Polija, Portugāle, Rumānija, Slovākija, Slovēnija, Spānija, Zviedrija un Apvienotā Karaliste. Iekļautas ir arī Amerikas Savienotās Valstis, tostarp visi 50 štati. Ja produktam nav vietējās lielveikala cenas, Riov parāda marķētu aplēsi, kuras pamatā ir Spānijas cenas.",
       },
       {
         q: "Vai Riov var ieplānot maltītes visam mēnesim?",

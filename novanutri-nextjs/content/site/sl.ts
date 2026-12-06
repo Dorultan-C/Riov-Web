@@ -148,7 +148,7 @@ const messages = {
     headlineLead: "Vključite svoje izdelke ",
     headlineHighlight: "v načrt.",
     pitch:
-      "Blagovne znamke lahko promovirajo svoje izdelke, povezane s sestavinami v Riovu. Lokalna blagovna znamka klobas se na primer pojavi v ustvarjenem načrtu obrokov namesto splošne „klobase“. Sponzorirane sestavine se prikažejo na nakupovalnih seznamih uporabnikov s povezavo do izdelka. Vsak sponzorirani artikel je označen z „Sponzorirano“ ali „Oglas“. Blagovnim znamkam se zaračuna pavšalnih 0,01 € na prikaz na artikel, z veljavnim DDV, kliki na povezavo pa se ne štejejo in ne zaračunavajo. Pišite nam prek kontaktnega obrazca.",
+      "Blagovne znamke lahko promovirajo svoje izdelke, povezane s sestavinami v Riovu. Lokalna blagovna znamka klobas se na primer pojavi v ustvarjenem načrtu obrokov namesto splošne „klobase“. Sponzorirane sestavine se prikažejo na nakupovalnih seznamih uporabnikov s povezavo do izdelka. Vsak sponzorirani artikel je jasno označen z oznako „Oglas“. Blagovnim znamkam se zaračuna pavšalnih 0,01 € na prikaz na artikel, z veljavnim DDV, kliki na povezavo pa se ne štejejo in ne zaračunavajo. Pišite nam prek kontaktnega obrazca.",
     cta: "Postanite partner",
   },
   contact: {
@@ -231,7 +231,7 @@ const messages = {
       },
       {
         q: "Za katere države ima Riov cene?",
-        a: "Stroški so ocene na podlagi cen s polic supermarketov v Evropi in Združenih državah ter se lahko spremenijo ali se v trgovini razlikujejo. Riov ima lastne cene trgovin za 27 držav Evropske unije in Združeno kraljestvo: Avstrija, Belgija, Bolgarija, Hrvaška, Ciper, Češka, Danska, Estonija, Finska, Francija, Nemčija, Grčija, Madžarska, Irska, Italija, Latvija, Litva, Luksemburg, Malta, Nizozemska, Poljska, Portugalska, Romunija, Slovaška, Slovenija, Španija, Švedska in Združeno kraljestvo. Vključene so tudi Združene države z vsemi 50 zveznimi državami. Kadar izdelek nima lokalne cene iz supermarketa, Riov prikaže označeno oceno na podlagi španskih cen.",
+        a: "Stroški so ocene na podlagi cen s polic supermarketov v Evropi in Združenih državah ter se lahko spremenijo ali se v trgovini razlikujejo. Riov podpira 27 držav Evropske unije in Združeno kraljestvo, z lastnimi cenami trgovin tam, kjer so na voljo: Avstrija, Belgija, Bolgarija, Hrvaška, Ciper, Češka, Danska, Estonija, Finska, Francija, Nemčija, Grčija, Madžarska, Irska, Italija, Latvija, Litva, Luksemburg, Malta, Nizozemska, Poljska, Portugalska, Romunija, Slovaška, Slovenija, Španija, Švedska in Združeno kraljestvo. Vključene so tudi Združene države z vsemi 50 zveznimi državami. Kadar izdelek nima lokalne cene iz supermarketa, Riov prikaže označeno oceno na podlagi španskih cen.",
       },
       {
         q: "Ali lahko Riov načrtuje obroke za cel mesec?",

@@ -113,7 +113,7 @@ Podeljujemo vam osebno, neprenosljivo in preklicno licenco za uporabo Aplikacije
 
 1. Nič v teh Pogojih ne izključuje ali omejuje naše odgovornosti za:
    - smrt ali telesno poškodbo, ki jo povzroči naša malomarnost
-   - goljufijo, naklep ali hudo malomarnost (*dolo o culpa grave*)
+   - prevaro, naklep ali hudo malomarnost (*dolo o culpa grave*)
    - odgovornost na podlagi predpisov o varstvu potrošnikov, vključno s španskim zakonom o potrošnikih (kraljevi zakonodajni odlok 1/2007), ali karkoli drugega, česar po zakonu ni mogoče omejiti
 2. Sicer odgovarjamo le za predvidljivo škodo, ki jo povzroči naša kršitev teh Pogojev.
 3. Ker so Storitve trenutno brezplačne, in v obsegu, ki ga dovoljuje zakon, ne odgovarjamo za:

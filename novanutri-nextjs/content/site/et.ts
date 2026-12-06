@@ -148,7 +148,7 @@ const messages = {
     headlineLead: "Viige oma tooted ",
     headlineHighlight: "toitumiskavasse.",
     pitch:
-      "Brändid saavad reklaamida oma tooteid, mis on seotud Riovi koostisosadega. Näiteks kohalik vorstibränd ilmub loodud toitumiskavas üldise „vorsti“ asemel. Sponsoreeritud koostisosad kuvatakse kasutajate ostunimekirjades koos tootelingiga. Iga sponsoreeritud toode on märgistatud kui „Sponsoreeritud“ või „Reklaam“. Brändidelt võetakse kindlasummalist tasu 0,01 € iga toote iga kuvamise eest, millele lisandub kohaldatav käibemaks, ning lingiklikke ei loendata ega nende eest tasu ei võeta. Võtke meiega ühendust kontaktivormi kaudu.",
+      "Brändid saavad reklaamida oma tooteid, mis on seotud Riovi koostisosadega. Näiteks kohalik vorstibränd ilmub loodud toitumiskavas üldise „vorsti“ asemel. Sponsoreeritud koostisosad kuvatakse kasutajate ostunimekirjades koos tootelingiga. Iga sponsoreeritud toode on selgelt märgistatud sõnaga „Reklaam“. Brändidelt võetakse kindlasummalist tasu 0,01 € iga toote iga kuvamise eest, millele lisandub kohaldatav käibemaks, ning lingiklikke ei loendata ega nende eest tasu ei võeta. Võtke meiega ühendust kontaktivormi kaudu.",
     cta: "Hakake partneriks",
   },
   contact: {
@@ -231,7 +231,7 @@ const messages = {
       },
       {
         q: "Milliste riikide kohta on Riovil hinnad?",
-        a: "Kulud on hinnangud Euroopa ja Ameerika Ühendriikide supermarketite riiulihindade põhjal ning need võivad muutuda või kaupluses erineda. Riovil on oma kauplusehinnad Euroopa Liidu 27 riigi ja Ühendkuningriigi kohta: Austria, Belgia, Bulgaaria, Horvaatia, Küpros, Tšehhi, Taani, Eesti, Soome, Prantsusmaa, Saksamaa, Kreeka, Ungari, Iirimaa, Itaalia, Läti, Leedu, Luksemburg, Malta, Madalmaad, Poola, Portugal, Rumeenia, Slovakkia, Sloveenia, Hispaania, Rootsi ja Ühendkuningriik. Kaasatud on ka Ameerika Ühendriigid koos kõigi 50 osariigiga. Kui tootel puudub kohalik supermarketihind, näitab Riov märgistatud hinnangut, mis põhineb Hispaania hindadel.",
+        a: "Kulud on hinnangud Euroopa ja Ameerika Ühendriikide supermarketite riiulihindade põhjal ning need võivad muutuda või kaupluses erineda. Riov toetab Euroopa Liidu 27 riiki ja Ühendkuningriiki ning tal on oma kauplusehinnad seal, kus need on saadaval: Austria, Belgia, Bulgaaria, Horvaatia, Küpros, Tšehhi, Taani, Eesti, Soome, Prantsusmaa, Saksamaa, Kreeka, Ungari, Iirimaa, Itaalia, Läti, Leedu, Luksemburg, Malta, Madalmaad, Poola, Portugal, Rumeenia, Slovakkia, Sloveenia, Hispaania, Rootsi ja Ühendkuningriik. Kaasatud on ka Ameerika Ühendriigid koos kõigi 50 osariigiga. Kui tootel puudub kohalik supermarketihind, näitab Riov märgistatud hinnangut, mis põhineb Hispaania hindadel.",
       },
       {
         q: "Kas Riov saab planeerida toidukorrad terveks kuuks?",

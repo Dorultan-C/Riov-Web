@@ -148,7 +148,7 @@ const messages = {
     headlineLead: "Stavite svoje proizvode ",
     headlineHighlight: "u plan.",
     pitch:
-      "Brendovi mogu promovirati svoje proizvode povezane sa sastojcima u Riovu. Lokalni brend kobasica, na primjer, pojavljuje se u izrađenom planu obroka umjesto generičke „kobasice”. Sponzorirani sastojci prikazuju se na korisnikovim popisima za kupnju s poveznicom na proizvod. Svaki sponzorirani artikl označen je kao „Sponzorirano” ili „Oglas”. Brendovima se naplaćuje paušalno 0,01 € po prikazu po artiklu, uz primjenjivi PDV, a klikovi na poveznicu ne broje se i ne naplaćuju. Javite nam se putem kontaktnog obrasca.",
+      "Brendovi mogu promovirati svoje proizvode povezane sa sastojcima u Riovu. Lokalni brend kobasica, na primjer, pojavljuje se u izrađenom planu obroka umjesto generičke „kobasice”. Sponzorirani sastojci prikazuju se na korisnikovim popisima za kupnju s poveznicom na proizvod. Svaki sponzorirani artikl jasno je označen kao „Oglas”. Brendovima se naplaćuje paušalno 0,01 € po prikazu po artiklu, uz primjenjivi PDV, a klikovi na poveznicu ne broje se i ne naplaćuju. Javite nam se putem kontaktnog obrasca.",
     cta: "Postanite partner",
   },
   contact: {
@@ -231,7 +231,7 @@ const messages = {
       },
       {
         q: "Za koje zemlje Riov ima cijene?",
-        a: "Troškovi su procjene na temelju cijena na policama supermarketa u Europi i Sjedinjenim Američkim Državama te se mogu promijeniti ili razlikovati u trgovini. Riov ima vlastite cijene trgovina za 27 zemalja Europske unije i Ujedinjenu Kraljevinu: Austrija, Belgija, Bugarska, Hrvatska, Cipar, Češka, Danska, Estonija, Finska, Francuska, Njemačka, Grčka, Mađarska, Irska, Italija, Latvija, Litva, Luksemburg, Malta, Nizozemska, Poljska, Portugal, Rumunjska, Slovačka, Slovenija, Španjolska, Švedska i Ujedinjena Kraljevina. Uključene su i Sjedinjene Američke Države, sa svih 50 saveznih država. Kada proizvod nema lokalnu cijenu iz supermarketa, Riov prikazuje označenu procjenu na temelju španjolskih cijena.",
+        a: "Troškovi su procjene na temelju cijena na policama supermarketa u Europi i Sjedinjenim Američkim Državama te se mogu promijeniti ili razlikovati u trgovini. Riov podržava 27 zemalja Europske unije i Ujedinjenu Kraljevinu, s vlastitim cijenama trgovina ondje gdje su dostupne: Austrija, Belgija, Bugarska, Hrvatska, Cipar, Češka, Danska, Estonija, Finska, Francuska, Njemačka, Grčka, Mađarska, Irska, Italija, Latvija, Litva, Luksemburg, Malta, Nizozemska, Poljska, Portugal, Rumunjska, Slovačka, Slovenija, Španjolska, Švedska i Ujedinjena Kraljevina. Uključene su i Sjedinjene Američke Države, sa svih 50 saveznih država. Kada proizvod nema lokalnu cijenu iz supermarketa, Riov prikazuje označenu procjenu na temelju španjolskih cijena.",
       },
       {
         q: "Može li Riov isplanirati obroke za cijeli mjesec?",
