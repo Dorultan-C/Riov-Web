@@ -251,7 +251,7 @@ const messages = {
       },
       {
         q: "Milyen nyelveket és mértékegységeket támogat a Riov?",
-        a: `Ez a weboldal magyar, angol, spanyol, katalán, francia, olasz, román, dán, német, portugál, holland, lengyel, svéd, cseh, görög, bolgár, szlovák, finn, orosz, kínai és arab nyelven érhető el. Az alkalmazás angol, spanyol, katalán, francia, olasz, román és dán nyelven érhető el, német, portugál, holland, lengyel, svéd, cseh, görög, magyar, bolgár, szlovák, finn, orosz, kínai és arab nyelven pedig még nem. Az alkalmazásban válthat a metrikus és az amerikai mértékegységek között. ${availabilityNote}`,
+        a: `Ez a weboldal magyar, angol, spanyol, katalán, francia, olasz, román, dán, német, portugál, holland, lengyel, svéd, cseh, görög, bolgár, szlovák, finn, horvát, szlovén, észt, lett, orosz, kínai és arab nyelven érhető el. Az alkalmazás angol, spanyol, katalán, francia, olasz, román és dán nyelven érhető el, német, portugál, holland, lengyel, svéd, cseh, görög, magyar, bolgár, szlovák, finn, horvát, szlovén, észt, lett, orosz, kínai és arab nyelven pedig még nem. Az alkalmazásban válthat a metrikus és az amerikai mértékegységek között. ${availabilityNote}`,
       },
       {
         q: "Mennyibe kerül a Riov?",

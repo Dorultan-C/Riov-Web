@@ -40,6 +40,10 @@ export function privacyAlternates(): Record<string, string> {
     "bg-BG": `${SITE_ORIGIN}/privacy/bg`,
     "sk-SK": `${SITE_ORIGIN}/privacy/sk`,
     "fi-FI": `${SITE_ORIGIN}/privacy/fi`,
+    "hr-HR": `${SITE_ORIGIN}/privacy/hr`,
+    "sl-SI": `${SITE_ORIGIN}/privacy/sl`,
+    "et-EE": `${SITE_ORIGIN}/privacy/et`,
+    "lv-LV": `${SITE_ORIGIN}/privacy/lv`,
     "x-default": `${SITE_ORIGIN}/privacy`,
   };
 }

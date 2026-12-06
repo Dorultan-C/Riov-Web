@@ -35,6 +35,10 @@ export function termsAlternates(): Record<string, string> {
     "bg-BG": `${SITE_ORIGIN}/terms/bg`,
     "sk-SK": `${SITE_ORIGIN}/terms/sk`,
     "fi-FI": `${SITE_ORIGIN}/terms/fi`,
+    "hr-HR": `${SITE_ORIGIN}/terms/hr`,
+    "sl-SI": `${SITE_ORIGIN}/terms/sl`,
+    "et-EE": `${SITE_ORIGIN}/terms/et`,
+    "lv-LV": `${SITE_ORIGIN}/terms/lv`,
     "x-default": `${SITE_ORIGIN}/terms`,
   };
 }

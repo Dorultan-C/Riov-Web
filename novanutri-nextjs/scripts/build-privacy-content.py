@@ -21,11 +21,16 @@ META = {
   'bg': {'htmlLang':'bg-BG','title':'Политика за поверителност','policyTitle':'Политика за поверителност на Riov','lastUpdated':'Последна актуализация: 18 ноември 2026 г.','version':'Версия 2.5','languageName':'Български','path':'bg'},
   'sk': {'htmlLang':'sk-SK','title':'Zásady ochrany osobných údajov','policyTitle':'Zásady ochrany osobných údajov Riov','lastUpdated':'Posledná aktualizácia: 18. novembra 2026','version':'Verzia 2.5','languageName':'Slovenčina','path':'sk'},
   'fi': {'htmlLang':'fi-FI','title':'Tietosuojaseloste','policyTitle':'Riovin tietosuojaseloste','lastUpdated':'Päivitetty viimeksi 18. marraskuuta 2026','version':'Versio 2.5','languageName':'Suomi','path':'fi'},
+  'hr': {'htmlLang':'hr-HR','title':'Politika privatnosti','policyTitle':'Politika privatnosti Riova','lastUpdated':'Posljednje ažuriranje: 18. studenoga 2026.','version':'Verzija 2.5','languageName':'Hrvatski','path':'hr'},
+  'sl': {'htmlLang':'sl-SI','title':'Politika zasebnosti','policyTitle':'Politika zasebnosti Riov','lastUpdated':'Zadnja posodobitev: 18. novembra 2026','version':'Različica 2.5','languageName':'Slovenščina','path':'sl'},
+  'et': {'htmlLang':'et-EE','title':'Privaatsuspoliitika','policyTitle':'Riovi privaatsuspoliitika','lastUpdated':'Viimati uuendatud: 18. november 2026','version':'Versioon 2.5','languageName':'Eesti','path':'et'},
+  'lv': {'htmlLang':'lv-LV','title':'Privātuma politika','policyTitle':'Riov privātuma politika','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 18. novembrī','version':'Versija 2.5','languageName':'Latviešu','path':'lv'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'nl':'Taal','pl':'Język','sv':'Språk','cs':'Jazyk','el':'Γλώσσα',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
+  'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
 }
 
 def md_to_html(md: str) -> str:
@@ -83,9 +88,13 @@ import hu from './hu';
 import bg from './bg';
 import sk from './sk';
 import fi from './fi';
+import hr from './hr';
+import sl from './sl';
+import et from './et';
+import lv from './lv';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];
