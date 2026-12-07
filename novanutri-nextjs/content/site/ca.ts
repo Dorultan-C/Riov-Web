@@ -173,6 +173,7 @@ const messages = {
     rights: "Tots els drets reservats.",
     terms: "Termes i condicions",
     privacy: "Política de privadesa",
+    consumerHealth: "Política de privadesa de dades de salut del consumidor (en anglès)",
     license: "Llicència",
   },
   license: {
@@ -242,7 +243,7 @@ const messages = {
       },
       {
         q: "Quines llengües i unitats admet Riov?",
-        a: "Aquest web és en anglès, espanyol, català, francès, italià, romanès, danès, alemany, portuguès, neerlandès, polonès, suec, txec, grec, hongarès, búlgar, eslovac, finès, croat, eslovè, estonià, letó, lituà, maltès, noruec (bokmål), islandès, turc, albanès, serbi, bosnià, macedoni, rus, xinès i àrab. L'app és en anglès, espanyol, català, francès, italià, romanès i danès, i encara no és en alemany, en portuguès, en neerlandès, en polonès, en suec, en txec, en grec, en hongarès, en búlgar, en eslovac, en finès, en croat, en eslovè, en estonià, en letó, en lituà, en maltès, en noruec (bokmål), en islandès, en turc, en albanès, en serbi, en bosnià, en macedoni, en rus, en xinès ni en àrab. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
+        a: "Aquest web és en anglès, espanyol, català, francès, italià, romanès, danès, alemany, portuguès, neerlandès, polonès, suec, txec, grec, hongarès, búlgar, eslovac, finès, croat, eslovè, estonià, letó, lituà, maltès, espanyol (Estats Units), noruec (bokmål), islandès, turc, albanès, serbi, bosnià, macedoni, rus, xinès i àrab. L'app és en anglès, espanyol, català, francès, italià, romanès i danès, i encara no és en alemany, en portuguès, en neerlandès, en polonès, en suec, en txec, en grec, en hongarès, en búlgar, en eslovac, en finès, en croat, en eslovè, en estonià, en letó, en lituà, en maltès, en espanyol (Estats Units), en noruec (bokmål), en islandès, en turc, en albanès, en serbi, en bosnià, en macedoni, en rus, en xinès ni en àrab. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
       },
       {
         q: "Quant costa Riov?",

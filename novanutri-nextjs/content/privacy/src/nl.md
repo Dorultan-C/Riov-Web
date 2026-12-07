@@ -1,6 +1,6 @@
 # Privacyverklaring van Riov
 
-**Laatst bijgewerkt: 18 november 2026** · Versie 2.5
+**Laatst bijgewerkt: 7 december 2026** · Versie 2.6
 
 Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
 
@@ -80,7 +80,7 @@ U kunt uw toestemming voor gezondheidsgegevens op elk moment geven, intrekken of
 |---|---|
 | Uw account aanmaken en beheren (inclusief gast en inloggen met Google) en de kernfuncties leveren: catalogus, kookmodus, planner, Mand, PDF-export, favorieten | Uitvoering van een overeenkomst, art. 6 lid 1, onder b |
 | Filteren op allergieën, ingrediënten die u niet lekker vindt en dieet; voedingsdagboek; loggen vanuit de kookmodus; resultaten van de scanner of van snel toevoegen opslaan | Uitdrukkelijke toestemming, art. 6 lid 1, onder a + art. 9 lid 2, onder a |
-| AI-voedingsscanner (afbeeldingen worden ter analyse naar OpenAI gestuurd) | Toestemming, art. 6 lid 1, onder a, gevraagd vóór het eerste gebruik. Het opslaan van de resultaten in uw dagboek vereist ook de toestemming voor gezondheidsgegevens uit sectie 4 |
+| AI-voedingsscanner (de foto en een eventuele hint met de naam van het voedingsmiddel die u typt, worden ter analyse naar OpenAI gestuurd) | Toestemming, art. 6 lid 1, onder a, gevraagd vóór het eerste gebruik. Het opslaan van de resultaten in uw dagboek vereist ook de toestemming voor gezondheidsgegevens uit sectie 4 |
 | AI-vertaling van recepten en aankondigingen | Gerechtvaardigd belang bij het aanbieden van inhoud in meerdere talen, art. 6 lid 1, onder f. Het gaat alleen om receptteksten, niet om persoonsgegevens |
 | Beoordelingen, foto’s en ingezonden recepten publiceren en modereren | Overeenkomst, art. 6 lid 1, onder b; gerechtvaardigd belang bij het veilig en wettig houden van de community, art. 6 lid 1, onder f |
 | Prijsschattingen van supermarkten voor uw regio | Overeenkomst, art. 6 lid 1, onder b |
@@ -145,7 +145,7 @@ U kunt een kopie van de relevante waarborgen opvragen via [info@riov.app](mailto
 | Aantekeningen dat wij uw gezondheidsgegevens hebben verwijderd (account-ID, datum, wat is verwijderd; geen gezondheidsgegevens) | 3 jaar vanaf de verwijdering, om aan te tonen dat wij uw verzoek hebben uitgevoerd |
 | Gastaccounts | Verwijderd na 12 maanden inactiviteit |
 | Inactieve geregistreerde accounts | Na 23 maanden inactiviteit sturen wij een waarschuwingsmail. Het account wordt na 24 maanden verwijderd, en nooit minder dan 30 dagen na de waarschuwing. Opnieuw inloggen annuleert de verwijdering. Beheerdersaccounts zijn uitgezonderd, evenals geregistreerde accounts zonder e-mailadres, omdat die niet kunnen worden gewaarschuwd |
-| Scannerafbeeldingen | Opgeslagen in uw account en daarmee verwijderd |
+| Scannerafbeeldingen | Alleen in uw account opgeslagen als u het resultaat in uw dagboek opslaat, en dan verwijderd met die invoer of met uw account. Als u scant zonder op te slaan, bewaart Riov de foto niet. |
 | Beoordelingen en foto’s bij beoordelingen | Verwijderd wanneer u ze verwijdert of uw account verwijdert |
 | Ingezonden recepten | Recepten in afwachting (niet gepubliceerd) worden met uw account verwijderd. Gepubliceerde recepten blijven bewaard zodat de catalogus en de plannen van andere gebruikers blijven werken, maar uw naam wordt verwijderd |
 | Feedback in de app en bijlagen | Verwijderd met uw account |
@@ -189,7 +189,7 @@ Om een recht uit te oefenen, mailt u **[info@riov.app](mailto:info@riov.app)** o
 
 ## 12. Minimumleeftijd
 
-De wettelijke minimumleeftijd voor het gebruik van Riov is **14** (art. 7 LOPDGDD). Als u buiten Spanje woont en uw land een hogere leeftijd voor digitale toestemming hanteert (bijvoorbeeld 15 in Frankrijk of 16 in Roemenië), geldt die leeftijd. Onder die leeftijd verwerken wij uw gegevens alleen met toestemming van een ouder of voogd. Om overal één regel toe te passen, vragen wij bij het aanmaken van een account elke gebruiker te bevestigen dat hij **minstens 16 jaar oud is, of toestemming van een ouder of voogd heeft**. Wij verzamelen niet bewust gegevens van kinderen onder de toepasselijke leeftijd zonder die toestemming. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens. Ouders of voogden kunnen contact opnemen via [info@riov.app](mailto:info@riov.app).
+De wettelijke minimumleeftijd voor het gebruik van Riov is **14** (art. 7 LOPDGDD). Als u buiten Spanje woont en uw land een hogere leeftijd voor digitale toestemming hanteert (bijvoorbeeld 15 in Frankrijk of 16 in Roemenië), geldt die leeftijd. Onder die leeftijd verwerken wij uw gegevens alleen met toestemming van een ouder of voogd. Om overal één regel toe te passen, vragen wij bij het aanmaken van een account elke gebruiker te bevestigen dat hij **minstens 16 jaar oud is, of toestemming van een ouder of voogd heeft**. Wij verzamelen niet bewust gegevens van kinderen onder de toepasselijke leeftijd zonder die toestemming. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens. Ouders of voogden kunnen contact opnemen via [info@riov.app](mailto:info@riov.app). Niemand jonger dan 13 jaar mag Riov gebruiken, ook niet met toestemming van een ouder of voogd. Wij verzamelen niet bewust persoonsgegevens van kinderen jonger dan 13 jaar. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens.
 
 ## 13. Website, cookies en vergelijkbare technologieën
 

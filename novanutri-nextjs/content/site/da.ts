@@ -173,6 +173,7 @@ const messages = {
     rights: "Alle rettigheder forbeholdes.",
     terms: "Vilkår og betingelser",
     privacy: "Privatlivspolitik",
+    consumerHealth: "Privatlivspolitik for forbrugerens helbredsdata (på engelsk)",
     license: "Licens",
   },
   license: {
@@ -242,7 +243,7 @@ const messages = {
       },
       {
         q: "Hvilke sprog og enheder understøtter Riov?",
-        a: "Dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk, græsk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, lettisk, litauisk, maltesisk, norsk (bokmål), islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk og arabisk. Appen findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk, og er endnu ikke tilgængelig på tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk, græsk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, lettisk, litauisk, maltesisk, norsk (bokmål), islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk eller arabisk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
+        a: "Dette website findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk, græsk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, lettisk, litauisk, maltesisk, spansk (USA), norsk (bokmål), islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk og arabisk. Appen findes på engelsk, spansk, catalansk, fransk, italiensk, rumænsk og dansk, og er endnu ikke tilgængelig på tysk, portugisisk, nederlandsk, polsk, svensk, tjekkisk, græsk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, lettisk, litauisk, maltesisk, spansk (USA), norsk (bokmål), islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk eller arabisk. I appen kan du skifte mellem metriske enheder og amerikanske enheder.",
       },
       {
         q: "Hvad koster Riov?",

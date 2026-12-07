@@ -1,6 +1,6 @@
 # Termini u Kondizzjonijiet ta' Riov
 
-**L-aħħar aġġornament: 1 ta' Diċembru 2026** · Verżjoni 2.2
+**L-aħħar aġġornament: 7 ta' Diċembru 2026** · Verżjoni 2.3
 
 ## 1. Min aħna
 
@@ -21,7 +21,7 @@ Id-data personali tiegħek tiġi ttrattata skont il-**Politika tal-Privatezza** 
 
 ## 3. Eliġibbiltà
 
-L-età minima legali biex tuża Riov hija **14-il sena**, jew l-età ogħla ta' kunsens diġitali fil-pajjiż tiegħek jekk tgħix barra mill-Ispanja (pereżempju 15 fi Franza jew 16 fir-Rumanija). Taħt dik l-età, tista' tuża s-Servizzi biss bil-kunsens ta' ġenitur jew gwardjan. Biex tapplika regola sempliċi waħda kullimkien, Riov juża **16-il sena** bħala limitu uniformi: meta tirreġistra tikkonferma li għandek mill-inqas 16-il sena, jew li l-ġenitur jew il-gwardjan tiegħek ta l-kunsens biex tuża s-Servizzi. Jekk għandek inqas minn 18-il sena, tikkonferma li ġenitur jew gwardjan jaqbel li tuża s-Servizzi. Is-Servizzi huma għal użu personali u mhux kummerċjali.
+L-età minima legali biex tuża Riov hija **14-il sena**, jew l-età ogħla ta' kunsens diġitali fil-pajjiż tiegħek jekk tgħix barra mill-Ispanja (pereżempju 15 fi Franza jew 16 fir-Rumanija). Taħt dik l-età, tista' tuża s-Servizzi biss bil-kunsens ta' ġenitur jew gwardjan. Biex tapplika regola sempliċi waħda kullimkien, Riov juża **16-il sena** bħala limitu uniformi: meta tirreġistra tikkonferma li għandek mill-inqas 16-il sena, jew li l-ġenitur jew il-gwardjan tiegħek ta l-kunsens biex tuża s-Servizzi. Jekk għandek inqas minn 18-il sena, tikkonferma li ġenitur jew gwardjan jaqbel li tuża s-Servizzi. Is-Servizzi huma għal użu personali u mhux kummerċjali. L-ebda persuna taħt **13-il sena** ma tista' tuża s-Servizzi, anki bil-kunsens ta' ġenitur jew gwardjan.
 
 ## 4. Kontijiet u aċċess bħala mistieden
 

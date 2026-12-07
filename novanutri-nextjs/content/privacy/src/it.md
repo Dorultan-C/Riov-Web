@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Riov
 
-**Ultimo aggiornamento: 18 novembre 2026** · Versione 2.5
+**Ultimo aggiornamento: 7 dicembre 2026** · Versione 2.6
 
 La presente Informativa sulla privacy spiega come vengono trattati i tuoi dati personali quando utilizzi l'app mobile Riov (l'"App") e il sito web www.riov.app (il "Sito"), insieme i "Servizi". È redatta in conformità al Regolamento generale sulla protezione dei dati dell'UE (Regolamento (UE) 2016/679, "GDPR") e alla Legge organica spagnola 3/2018 sulla protezione dei dati personali e la garanzia dei diritti digitali ("LOPDGDD").
 
@@ -80,7 +80,7 @@ Puoi prestare, revocare o cancellare il tuo consenso relativo ai dati sanitari i
 |---|---|
 | Creazione e gestione del tuo account (inclusi l'account ospite e l'accesso con Google) e fornitura delle funzioni principali: catalogo, Modalità Cottura, pianificatore, Carrello, esportazione in PDF, preferiti | Esecuzione di un contratto, art. 6, par. 1, lett. b) |
 | Filtri per allergie, ingredienti non graditi e dieta; diario nutrizionale; registrazione dalla Modalità Cottura; salvataggio dei risultati dello scanner o dell'aggiunta rapida | Consenso esplicito, art. 6, par. 1, lett. a) + art. 9, par. 2, lett. a) |
-| Scanner di alimenti con IA (immagini inviate a OpenAI per l'analisi) | Consenso, art. 6, par. 1, lett. a), richiesto prima del primo utilizzo. Il salvataggio dei risultati nel tuo diario richiede inoltre il consenso sui dati sanitari della sezione 4 |
+| Scanner di alimenti con IA (la foto e l'eventuale suggerimento sul nome dell'alimento che digiti, inviati a OpenAI per l'analisi) | Consenso, art. 6, par. 1, lett. a), richiesto prima del primo utilizzo. Il salvataggio dei risultati nel tuo diario richiede inoltre il consenso sui dati sanitari della sezione 4 |
 | Traduzione con IA di ricette e annunci | Legittimo interesse a offrire contenuti in più lingue, art. 6, par. 1, lett. f). Riguarda solo il testo delle ricette, non dati personali |
 | Pubblicazione e moderazione di recensioni, foto e ricette inviate | Contratto, art. 6, par. 1, lett. b); legittimo interesse a mantenere la community sicura e conforme alla legge, art. 6, par. 1, lett. f) |
 | Stime dei prezzi dei supermercati per la tua zona | Contratto, art. 6, par. 1, lett. b) |
@@ -145,7 +145,7 @@ Puoi chiedere una copia delle garanzie pertinenti scrivendo a [info@riov.app](ma
 | Registri che attestano la cancellazione dei tuoi dati sanitari (ID dell'account, data, cosa è stato cancellato; nessun dato sanitario) | 3 anni dalla cancellazione, per dimostrare che abbiamo dato seguito alla tua richiesta |
 | Account ospite | Eliminati dopo 12 mesi di inattività |
 | Account registrati inattivi | Dopo 23 mesi di inattività inviamo un'e-mail di avviso. L'account viene eliminato a 24 mesi, e mai prima di 30 giorni dall'avviso. Accedere di nuovo annulla l'eliminazione. Sono esclusi gli account amministratore, così come gli account registrati senza indirizzo e-mail, perché non è possibile avvisarli |
-| Immagini dello scanner | Conservate nel tuo account ed eliminate insieme a esso |
+| Immagini dello scanner | Conservate nel tuo account solo se salvi il risultato nel tuo diario, ed eliminate poi insieme a quella voce o al tuo account. Se scansioni senza salvare, Riov non conserva la foto. |
 | Recensioni e foto delle recensioni | Eliminate quando le cancelli o elimini il tuo account |
 | Ricette inviate | Le ricette in attesa (non pubblicate) vengono eliminate con il tuo account. Le ricette pubblicate vengono conservate affinché il catalogo e i piani degli altri utenti continuino a funzionare, ma il tuo nome viene rimosso |
 | Feedback inviato dall'App e allegati | Eliminati con il tuo account |
@@ -189,7 +189,7 @@ Per esercitare un diritto, scrivi a **[info@riov.app](mailto:info@riov.app)** o 
 
 ## 12. Età minima
 
-L'età minima legale per utilizzare Riov è di **14 anni** (art. 7 LOPDGDD). Se vivi fuori dalla Spagna e il tuo paese fissa un'età del consenso digitale più alta (ad esempio 15 anni in Francia o 16 in Romania), si applica tale età. Al di sotto di tale età, trattiamo i tuoi dati solo con il consenso di un genitore o tutore. Per applicare un'unica regola ovunque, al momento della registrazione chiediamo a ogni utente di confermare di avere **almeno 16 anni oppure il consenso di un genitore o tutore**. Non raccogliamo consapevolmente dati di minori al di sotto dell'età applicabile senza tale consenso. Se veniamo a sapere di averlo fatto, li cancelleremo. Genitori o tutori possono scrivere a [info@riov.app](mailto:info@riov.app).
+L'età minima legale per utilizzare Riov è di **14 anni** (art. 7 LOPDGDD). Se vivi fuori dalla Spagna e il tuo paese fissa un'età del consenso digitale più alta (ad esempio 15 anni in Francia o 16 in Romania), si applica tale età. Al di sotto di tale età, trattiamo i tuoi dati solo con il consenso di un genitore o tutore. Per applicare un'unica regola ovunque, al momento della registrazione chiediamo a ogni utente di confermare di avere **almeno 16 anni oppure il consenso di un genitore o tutore**. Non raccogliamo consapevolmente dati di minori al di sotto dell'età applicabile senza tale consenso. Se veniamo a sapere di averlo fatto, li cancelleremo. Genitori o tutori possono scrivere a [info@riov.app](mailto:info@riov.app). Nessuno di età inferiore a 13 anni può usare Riov, nemmeno con il consenso di un genitore o tutore. Non raccogliamo consapevolmente dati personali di minori di 13 anni. Se veniamo a sapere di averlo fatto, li cancelleremo.
 
 ## 13. Sito, cookie e tecnologie simili
 

@@ -1,6 +1,6 @@
 # Termes i condicions de Riov
 
-**Darrera actualització: 1 de desembre de 2026** · Versió 2.2
+**Darrera actualització: 7 de desembre de 2026** · Versió 2.3
 
 ## 1. Qui som
 
@@ -21,7 +21,7 @@ Les teves dades personals es tracten d'acord amb la nostra **Política de privad
 
 ## 3. Requisits per utilitzar els Serveis
 
-L'edat mínima legal per utilitzar Riov és de **14 anys**, o l'edat de consentiment digital superior del teu país si vius fora d'Espanya (per exemple, 15 anys a França o 16 a Romania). Per sota d'aquesta edat, només pots fer servir els Serveis amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla senzilla a tot arreu, Riov fa servir els **16 anys** com a llindar uniforme: en registrar-te, confirmes que tens com a mínim 16 anys o que el teu pare, mare o tutor ha donat el seu consentiment perquè utilitzis els Serveis. Si tens menys de 18 anys, confirmes que el teu pare, mare o tutor està d'acord que utilitzis els Serveis. Els Serveis són per a ús personal i no comercial.
+L'edat mínima legal per utilitzar Riov és de **14 anys**, o l'edat de consentiment digital superior del teu país si vius fora d'Espanya (per exemple, 15 anys a França o 16 a Romania). Per sota d'aquesta edat, només pots fer servir els Serveis amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla senzilla a tot arreu, Riov fa servir els **16 anys** com a llindar uniforme: en registrar-te, confirmes que tens com a mínim 16 anys o que el teu pare, mare o tutor ha donat el seu consentiment perquè utilitzis els Serveis. Si tens menys de 18 anys, confirmes que el teu pare, mare o tutor està d'acord que utilitzis els Serveis. Els Serveis són per a ús personal i no comercial. Ningú menor de **13** anys pot utilitzar els Serveis, ni tan sols amb el consentiment del seu pare, mare o tutor.
 
 ## 4. Comptes i accés com a convidat
 

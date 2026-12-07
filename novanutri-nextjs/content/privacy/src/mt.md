@@ -1,6 +1,6 @@
 # Politika tal-Privatezza ta' Riov
 
-**L-aħħar aġġornament: 18 ta' Novembru 2026** · Verżjoni 2.5
+**L-aħħar aġġornament: 7 ta' Diċembru 2026** · Verżjoni 2.6
 
 Din il-Politika tal-Privatezza tispjega kif tiġi pproċessata d-data personali tiegħek meta tuża l-app mobbli Riov (l-"App") u s-sit web www.riov.app (is-"Sit web"), flimkien "is-Servizzi". Hija miktuba biex tissodisfa r-Regolament Ġenerali dwar il-Protezzjoni tad-Data tal-UE (ir-Regolament (UE) 2016/679, "GDPR") u l-Liġi Organika 3/2018 tal-Ispanja dwar il-Protezzjoni tad-Data Personali u l-Garanzija tad-Drittijiet Diġitali ("LOPDGDD").
 
@@ -80,7 +80,7 @@ Tista' tagħti, tirtira jew tħassar il-kunsens tiegħek dwar id-data tas-saħħ
 |---|---|
 | Il-ħolqien u t-tmexxija tal-kont tiegħek (inkluż mistieden u sign-in bi Google) u l-forniment tal-karatteristiċi ewlenin: katalgu, mod tat-tisjir, ippjanar, Basket, esportazzjoni bħala PDF, favoriti | Eżekuzzjoni ta' kuntratt, Art. 6(1)(b) |
 | Iffiltrar skont l-allerġiji, dak li ma togħġbokx u d-dieta; djarju tan-nutrizzjoni; reġistrazzjoni mill-mod tat-tisjir; ħżin tar-riżultati tal-iskaner jew tad-dħul rapidu | Kunsens espliċitu, Art. 6(1)(a) + Art. 9(2)(a) |
-| Skaner tal-ikel bl-IA (immaġini mibgħuta lil OpenAI għall-analiżi) | Kunsens, Art. 6(1)(a), mitlub qabel l-ewwel użu. Il-ħżin tar-riżultati fid-djarju tiegħek jeħtieġ ukoll il-kunsens dwar id-data tas-saħħa fit-taqsima 4 |
+| Skaner tal-ikel bl-IA (ir-ritratt u kwalunkwe suġġeriment dwar isem l-ikel li tikteb, mibgħutin lil OpenAI għall-analiżi) | Kunsens, Art. 6(1)(a), mitlub qabel l-ewwel użu. Il-ħżin tar-riżultati fid-djarju tiegħek jeħtieġ ukoll il-kunsens dwar id-data tas-saħħa fit-taqsima 4 |
 | Traduzzjoni bl-IA tar-riċetti u tal-avviżi | Interess leġittimu li noffru kontenut f'bosta lingwi, Art. 6(1)(f). Dan jinvolvi biss test tar-riċetti, mhux data personali |
 | Pubblikazzjoni ta' reviżjonijiet, ritratti u riċetti sottomessi, u l-moderazzjoni tagħhom | Kuntratt, Art. 6(1)(b); interess leġittimu li nżommu l-komunità sikura u skont il-liġi, Art. 6(1)(f) |
 | Stimi tal-prezzijiet tas-supermarkits għar-reġjun tiegħek | Kuntratt, Art. 6(1)(b) |
@@ -145,7 +145,7 @@ Tista' titlob kopja tas-salvagwardji rilevanti fuq [info@riov.app](mailto:info@r
 | Rekords li ħassarna d-data tiegħek dwar is-saħħa (ID tal-kont, data, x'inħassar; l-ebda data dwar is-saħħa) | 3 snin mit-tħassir, biex nuru li onorajna t-talba tiegħek |
 | Kontijiet ta' mistieden | Jitħassru wara 12-il xahar ta' inattività |
 | Kontijiet reġistrati inattivi | Wara 23 xahar ta' inattività nibagħtu email ta' twissija. Il-kont jitħassar fl-24 xahar, u qatt inqas minn 30 jum wara t-twissija. Jekk terġa' tidħol, it-tħassir jiġi kkanċellat. Il-kontijiet tal-amministraturi huma eżenti, kif ukoll il-kontijiet reġistrati mingħajr indirizz tal-email għax ma jistgħux jiġu mwissija |
-| Immaġini tal-iskaner | Maħżunin fil-kont tiegħek u jitħassru miegħu |
+| Immaġini tal-iskaner | Maħżunin fil-kont tiegħek biss jekk tħażen ir-riżultat fid-djarju tiegħek, u mbagħad jitħassru flimkien ma' dik id-daħla jew mal-kont tiegħek. Jekk tiskennja mingħajr ma tħażen, Riov ma jżommx ir-ritratt. |
 | Reviżjonijiet u ritratti tar-reviżjonijiet | Jitħassru meta tħassarhom int jew tħassar il-kont tiegħek |
 | Riċetti sottomessi | Ir-riċetti pendenti (mhux ippubblikati) jitħassru mal-kont tiegħek. Ir-riċetti ppubblikati jinżammu biex il-katalgu u l-pjanijiet ta' utenti oħra jibqgħu jaħdmu, iżda ismek jitneħħa |
 | Feedback fl-App u twaħħil | Jitħassru mal-kont tiegħek |
@@ -189,7 +189,7 @@ Biex teżerċita dritt, ibgħat email lil **[info@riov.app](mailto:info@riov.app
 
 ## 12. Età minima
 
-L-età minima legali biex tuża Riov hija **14-il sena** (l-artikolu 7 tal-LOPDGDD). Jekk tgħix barra mill-Ispanja u pajjiżek jistabbilixxi età ogħla ta' kunsens diġitali (pereżempju 15 fi Franza jew 16 fir-Rumanija), tapplika dik l-età. Taħt dik l-età, nipproċessaw id-data tiegħek biss bil-kunsens ta' ġenitur jew gwardjan. Biex napplikaw regola waħda kullimkien, meta jirreġistra nitolbu lil kull utent jikkonferma li għandu **mill-inqas 16-il sena, jew li għandu l-kunsens tal-ġenitur jew tal-gwardjan tiegħu**. Ma niġbrux xjentement data minn tfal taħt l-età applikabbli mingħajr dak il-kunsens. Jekk insiru nafu li għamilna dan, inħassruha. Il-ġenituri jew il-gwardjani jistgħu jikkuntattjaw [info@riov.app](mailto:info@riov.app).
+L-età minima legali biex tuża Riov hija **14-il sena** (l-artikolu 7 tal-LOPDGDD). Jekk tgħix barra mill-Ispanja u pajjiżek jistabbilixxi età ogħla ta' kunsens diġitali (pereżempju 15 fi Franza jew 16 fir-Rumanija), tapplika dik l-età. Taħt dik l-età, nipproċessaw id-data tiegħek biss bil-kunsens ta' ġenitur jew gwardjan. Biex napplikaw regola waħda kullimkien, meta jirreġistra nitolbu lil kull utent jikkonferma li għandu **mill-inqas 16-il sena, jew li għandu l-kunsens tal-ġenitur jew tal-gwardjan tiegħu**. Ma niġbrux xjentement data minn tfal taħt l-età applikabbli mingħajr dak il-kunsens. Jekk insiru nafu li għamilna dan, inħassruha. Il-ġenituri jew il-gwardjani jistgħu jikkuntattjaw [info@riov.app](mailto:info@riov.app). L-ebda persuna taħt it-13-il sena ma tista' tuża Riov, anki bil-kunsens ta' ġenitur jew gwardjan. Ma niġbrux xjentement data personali minn tfal taħt it-13-il sena. Jekk insiru nafu li għamilna dan, inħassruha.
 
 ## 13. Sit web, cookies u teknoloġiji simili
 

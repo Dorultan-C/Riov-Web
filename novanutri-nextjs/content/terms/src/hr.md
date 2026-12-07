@@ -1,6 +1,6 @@
 # Uvjeti korištenja Riova
 
-**Posljednje ažuriranje: 1. prosinca 2026.** · Verzija 2.2
+**Posljednje ažuriranje: 7. prosinca 2026.** · Verzija 2.3
 
 ## 1. Tko smo mi
 
@@ -21,7 +21,7 @@ Vašim se osobnim podacima postupa u skladu s našom zasebnom **Politikom privat
 
 ## 3. Uvjeti za korištenje
 
-Zakonska minimalna dob za korištenje Riova je **14** godina ili viša dob digitalne privole u vašoj zemlji ako živite izvan Španjolske (na primjer 15 u Francuskoj ili 16 u Rumunjskoj). Ispod te dobi Usluge smijete koristiti samo uz privolu roditelja ili skrbnika. Kako bi se svugdje primjenjivalo jedno jednostavno pravilo, Riov kao jedinstveni prag primjenjuje dob od **16** godina: pri registraciji potvrđujete da imate najmanje 16 godina ili da je vaš roditelj ili skrbnik dao privolu da koristite Usluge. Ako ste mlađi od 18 godina, potvrđujete da se roditelj ili skrbnik slaže s time da koristite Usluge. Usluge su namijenjene osobnoj, nekomercijalnoj upotrebi.
+Zakonska minimalna dob za korištenje Riova je **14** godina ili viša dob digitalne privole u vašoj zemlji ako živite izvan Španjolske (na primjer 15 u Francuskoj ili 16 u Rumunjskoj). Ispod te dobi Usluge smijete koristiti samo uz privolu roditelja ili skrbnika. Kako bi se svugdje primjenjivalo jedno jednostavno pravilo, Riov kao jedinstveni prag primjenjuje dob od **16** godina: pri registraciji potvrđujete da imate najmanje 16 godina ili da je vaš roditelj ili skrbnik dao privolu da koristite Usluge. Ako ste mlađi od 18 godina, potvrđujete da se roditelj ili skrbnik slaže s time da koristite Usluge. Usluge su namijenjene osobnoj, nekomercijalnoj upotrebi. Nitko mlađi od **13** godina ne smije koristiti Usluge, čak ni uz privolu roditelja ili skrbnika.
 
 ## 4. Računi i pristup za goste
 

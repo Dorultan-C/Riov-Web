@@ -156,6 +156,7 @@ const messages = {
     rights: "Tüm hakları saklıdır.",
     terms: "Şartlar ve Koşullar",
     privacy: "Gizlilik politikası",
+    consumerHealth: "Tüketici sağlık verileri gizlilik politikası (İngilizce)",
     license: "Lisans",
   },
   license: {
@@ -219,7 +220,7 @@ const messages = {
       },
       {
         q: "Riov hangi dilleri ve birimleri destekliyor?",
-        a: `Bu web sitesi Türkçe, İngilizce, İspanyolca, Katalanca, Fransızca, İtalyanca, Romence, Danca, Almanca, Portekizce, Felemenkçe, Lehçe, İsveççe, Çekçe, Yunanca, Macarca, Bulgarca, Slovakça, Fince, Hırvatça, Slovence, Estonca, Letonca, Litvanca, Maltaca, Norveççe (Bokmål), İzlandaca, Arnavutça, Sırpça, Boşnakça, Makedonca, Rusça, Çince ve Arapça dillerinde kullanılabilir. Uygulama İngilizce, İspanyolca, Katalanca, Fransızca, İtalyanca, Romence ve Danca dillerinde kullanılabilir; Almanca, Portekizce, Felemenkçe, Lehçe, İsveççe, Çekçe, Yunanca, Macarca, Bulgarca, Slovakça, Fince, Hırvatça, Slovence, Estonca, Letonca, Litvanca, Maltaca, Norveççe (Bokmål), İzlandaca, Türkçe, Arnavutça, Sırpça, Boşnakça, Makedonca, Rusça, Çince veya Arapça dillerinde henüz kullanılamaz. Uygulamada metrik birimler ile ABD geleneksel birimleri arasında geçiş yapabilirsiniz. ${availabilityNote}`,
+        a: `Bu web sitesi Türkçe, İngilizce, İspanyolca, Katalanca, Fransızca, İtalyanca, Romence, Danca, Almanca, Portekizce, Felemenkçe, Lehçe, İsveççe, Çekçe, Yunanca, Macarca, Bulgarca, Slovakça, Fince, Hırvatça, Slovence, Estonca, Letonca, Litvanca, Maltaca, İspanyolca (ABD), Norveççe (Bokmål), İzlandaca, Arnavutça, Sırpça, Boşnakça, Makedonca, Rusça, Çince ve Arapça dillerinde kullanılabilir. Uygulama İngilizce, İspanyolca, Katalanca, Fransızca, İtalyanca, Romence ve Danca dillerinde kullanılabilir; Almanca, Portekizce, Felemenkçe, Lehçe, İsveççe, Çekçe, Yunanca, Macarca, Bulgarca, Slovakça, Fince, Hırvatça, Slovence, Estonca, Letonca, Litvanca, Maltaca, İspanyolca (ABD), Norveççe (Bokmål), İzlandaca, Türkçe, Arnavutça, Sırpça, Boşnakça, Makedonca, Rusça, Çince veya Arapça dillerinde henüz kullanılamaz. Uygulamada metrik birimler ile ABD geleneksel birimleri arasında geçiş yapabilirsiniz. ${availabilityNote}`,
       },
       {
         q: "Riov’un fiyatı ne kadar?",

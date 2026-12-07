@@ -173,6 +173,7 @@ const messages = {
     rights: "Alle Rechte vorbehalten.",
     terms: "Allgemeine Geschäftsbedingungen",
     privacy: "Datenschutzerklärung",
+    consumerHealth: "Datenschutzerklärung für Verbraucher-Gesundheitsdaten (auf Englisch)",
     license: "Lizenz",
   },
   license: {
@@ -244,7 +245,7 @@ const messages = {
       },
       {
         q: "Welche Sprachen und Einheiten unterstützt Riov?",
-        a: "Diese Website ist auf Deutsch sowie auf Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch, Dänisch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch, Ungarisch, Bulgarisch, Slowakisch, Finnisch, Kroatisch, Slowenisch, Estnisch, Lettisch, Litauisch, Maltesisch, Norwegisch (Bokmål), Isländisch, Türkisch, Albanisch, Serbisch, Bosnisch, Mazedonisch, Russisch, Chinesisch und Arabisch verfügbar. Die App ist derzeit in sieben Sprachen verfügbar (Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch und Dänisch) und noch nicht auf Deutsch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch, Ungarisch, Bulgarisch, Slowakisch, Finnisch, Kroatisch, Slowenisch, Estnisch, Lettisch, Litauisch, Maltesisch, Norwegisch (Bokmål), Isländisch, Türkisch, Albanisch, Serbisch, Bosnisch, Mazedonisch, Russisch, Chinesisch oder Arabisch. In der App kannst du zwischen metrischen Einheiten und US-amerikanischen Maßeinheiten wechseln.",
+        a: "Diese Website ist auf Deutsch sowie auf Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch, Dänisch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch, Ungarisch, Bulgarisch, Slowakisch, Finnisch, Kroatisch, Slowenisch, Estnisch, Lettisch, Litauisch, Maltesisch, Spanisch (USA), Norwegisch (Bokmål), Isländisch, Türkisch, Albanisch, Serbisch, Bosnisch, Mazedonisch, Russisch, Chinesisch und Arabisch verfügbar. Die App ist derzeit in sieben Sprachen verfügbar (Englisch, Spanisch, Katalanisch, Französisch, Italienisch, Rumänisch und Dänisch) und noch nicht auf Deutsch, Portugiesisch, Niederländisch, Polnisch, Schwedisch, Tschechisch, Griechisch, Ungarisch, Bulgarisch, Slowakisch, Finnisch, Kroatisch, Slowenisch, Estnisch, Lettisch, Litauisch, Maltesisch, Spanisch (USA), Norwegisch (Bokmål), Isländisch, Türkisch, Albanisch, Serbisch, Bosnisch, Mazedonisch, Russisch, Chinesisch oder Arabisch. In der App kannst du zwischen metrischen Einheiten und US-amerikanischen Maßeinheiten wechseln.",
       },
       {
         q: "Was kostet Riov?",

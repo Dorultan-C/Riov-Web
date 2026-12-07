@@ -1,6 +1,6 @@
 # Riovin tietosuojaseloste
 
-**Päivitetty viimeksi 18. marraskuuta 2026** · Versio 2.5
+**Päivitetty viimeksi 7. joulukuuta 2026** · Versio 2.6
 
 Tässä tietosuojaselosteessa kerrotaan, miten henkilötietojasi käsitellään, kun käytät Riov-mobiilisovellusta (”Sovellus”) ja verkkosivustoa www.riov.app (”Verkkosivusto”), yhdessä ”Palvelut”. Se on laadittu täyttämään EU:n yleisen tietosuoja-asetuksen (asetus (EU) 2016/679, ”GDPR”) ja Espanjan henkilötietojen suojasta ja digitaalisten oikeuksien takaamisesta annetun orgaanisen lain 3/2018 (”LOPDGDD”) vaatimukset.
 
@@ -80,7 +80,7 @@ Voit antaa, peruuttaa tai poistaa terveystietoja koskevan suostumuksesi milloin 
 |---|---|
 | Tilisi luominen ja ylläpito (myös vierastili ja Google-kirjautuminen) sekä perusominaisuuksien tarjoaminen: luettelo, kokkaustila, suunnittelija, Ostoskori, PDF-vienti, suosikit | Sopimuksen täytäntöönpano, 6 art. 1 kohdan b alakohta |
 | Suodatus allergioiden, ei-mieluisten raaka-aineiden ja ruokavalion mukaan; ravintopäiväkirja; kirjaukset kokkaustilassa; skannerin tai pikalisäyksen tulosten tallentaminen | Nimenomainen suostumus, 6 art. 1 kohdan a alakohta + 9 art. 2 kohdan a alakohta |
-| Tekoälyruokaskanneri (kuvat lähetetään OpenAI:lle analysoitaviksi) | Suostumus, 6 art. 1 kohdan a alakohta, jota pyydetään ennen ensimmäistä käyttöä. Tulosten tallentaminen päiväkirjaan edellyttää myös kohdan 4 mukaista terveystietoja koskevaa suostumusta |
+| Tekoälyruokaskanneri (valokuva ja mahdollinen kirjoittamasi vihje ruoan nimestä lähetetään OpenAI:lle analysoitaviksi) | Suostumus, 6 art. 1 kohdan a alakohta, jota pyydetään ennen ensimmäistä käyttöä. Tulosten tallentaminen päiväkirjaan edellyttää myös kohdan 4 mukaista terveystietoja koskevaa suostumusta |
 | Reseptien ja ilmoitusten tekoälykäännös | Oikeutettu etu tarjota sisältöä useilla kielillä, 6 art. 1 kohdan f alakohta. Tämä koskee vain reseptien tekstiä, ei henkilötietoja |
 | Arvostelujen, kuvien ja lähetettyjen reseptien julkaiseminen ja moderointi | Sopimus, 6 art. 1 kohdan b alakohta; oikeutettu etu pitää yhteisö turvallisena ja lainmukaisena, 6 art. 1 kohdan f alakohta |
 | Alueesi supermarkettien hinta-arviot | Sopimus, 6 art. 1 kohdan b alakohta |
@@ -145,7 +145,7 @@ Voit pyytää kopion asiaankuuluvista suojatoimista osoitteesta [info@riov.app](
 | Merkinnät siitä, että poistimme terveystietosi (tilin tunniste, päivämäärä, mitä poistettiin; ei terveystietoja) | 3 vuotta poistosta, jotta voimme osoittaa noudattaneemme pyyntöäsi |
 | Vierastilit | Poistetaan 12 kuukauden käyttämättömyyden jälkeen |
 | Käyttämättömät rekisteröidyt tilit | 23 kuukauden käyttämättömyyden jälkeen lähetämme varoitussähköpostin. Tili poistetaan 24 kuukauden kohdalla, ei kuitenkaan koskaan aiemmin kuin 30 päivää varoituksen jälkeen. Uudelleen kirjautuminen peruu poiston. Ylläpitäjätilit ovat poikkeus, samoin rekisteröidyt tilit, joilla ei ole sähköpostiosoitetta, koska niitä ei voi varoittaa |
-| Skannerikuvat | Tallennetaan tilillesi ja poistetaan sen mukana |
+| Skannerikuvat | Tallennetaan tilillesi vain, jos tallennat tuloksen päiväkirjaasi, ja poistetaan sitten kyseisen merkinnän tai tilisi mukana. Jos skannaat tallentamatta, Riov ei säilytä valokuvaa. |
 | Arvostelut ja arvostelukuvat | Poistetaan, kun poistat ne tai tilisi |
 | Lähetetyt reseptit | Odottavat (julkaisemattomat) reseptit poistetaan tilisi mukana. Julkaistut reseptit säilytetään, jotta luettelo ja muiden käyttäjien suunnitelmat toimivat edelleen, mutta nimesi poistetaan |
 | Sovelluksen sisäinen palaute ja liitteet | Poistetaan tilisi mukana |
@@ -189,7 +189,7 @@ Voit käyttää oikeuttasi lähettämällä sähköpostia osoitteeseen **[info@r
 
 ## 12. Vähimmäisikä
 
-Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta (LOPDGDD:n 7 artikla). Jos asut Espanjan ulkopuolella ja maassasi digitaalisen suostumuksen ikäraja on korkeampi (esimerkiksi 15 Ranskassa tai 16 Romaniassa), sovelletaan tätä ikärajaa. Tämän ikärajan alittavien käyttäjien tietoja käsittelemme vain vanhemman tai huoltajan suostumuksella. Jotta sama sääntö pätisi kaikkialla, pyydämme rekisteröitymisen yhteydessä jokaista käyttäjää vahvistamaan, että hän on **vähintään 16-vuotias tai että hänellä on vanhemman tai huoltajan suostumus**. Emme tietoisesti kerää tietoja sovellettavan ikärajan alittavilta lapsilta ilman tätä suostumusta. Jos saamme tietää, että näin on tapahtunut, poistamme tiedot. Vanhemmat tai huoltajat voivat ottaa yhteyttä osoitteeseen [info@riov.app](mailto:info@riov.app).
+Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta (LOPDGDD:n 7 artikla). Jos asut Espanjan ulkopuolella ja maassasi digitaalisen suostumuksen ikäraja on korkeampi (esimerkiksi 15 Ranskassa tai 16 Romaniassa), sovelletaan tätä ikärajaa. Tämän ikärajan alittavien käyttäjien tietoja käsittelemme vain vanhemman tai huoltajan suostumuksella. Jotta sama sääntö pätisi kaikkialla, pyydämme rekisteröitymisen yhteydessä jokaista käyttäjää vahvistamaan, että hän on **vähintään 16-vuotias tai että hänellä on vanhemman tai huoltajan suostumus**. Emme tietoisesti kerää tietoja sovellettavan ikärajan alittavilta lapsilta ilman tätä suostumusta. Jos saamme tietää, että näin on tapahtunut, poistamme tiedot. Vanhemmat tai huoltajat voivat ottaa yhteyttä osoitteeseen [info@riov.app](mailto:info@riov.app). Alle 13-vuotiaat eivät saa käyttää Rioviä, vaikka vanhempi tai huoltaja antaisi suostumuksensa. Emme tietoisesti kerää henkilötietoja alle 13-vuotiailta lapsilta. Jos saamme tietää, että näin on tapahtunut, poistamme tiedot.
 
 ## 13. Verkkosivusto, evästeet ja vastaavat tekniikat
 

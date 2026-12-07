@@ -1,6 +1,6 @@
 # Riov Gizlilik Politikası
 
-**Son güncelleme: 18 Kasım 2026** · Sürüm 2.5
+**Son güncelleme: 7 Aralık 2026** · Sürüm 2.6
 
 Bu Gizlilik Politikası, Riov mobil uygulamasını (“Uygulama”) ve www.riov.app web sitesini (“Web Sitesi”), birlikte “Hizmetler”, kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. AB Genel Veri Koruma Tüzüğü (Tüzük (AB) 2016/679, “GDPR”) ile İspanya’nın Kişisel Verilerin Korunması ve Dijital Hakların Güvencesi hakkındaki 3/2018 sayılı Organik Kanunu (“LOPDGDD”) karşılanacak şekilde hazırlanmıştır.
 
@@ -80,7 +80,7 @@ Sağlık verisi onayınızı istediğiniz zaman Menu › Health data & privacy b
 |---|---|
 | Hesabınızı (misafir ve Google ile oturum açma dâhil) oluşturmak ve işletmek ve temel özellikleri sunmak: katalog, pişirme modu, planlayıcı, Sepet, PDF dışa aktarma, favoriler | Sözleşmenin ifası, madde 6(1)(b) |
 | Alerji, sevmediğiniz şeyler ve beslenme filtreleme; beslenme günlüğü; pişirme modu kaydı; tarayıcı veya hızlı ekleme sonuçlarını kaydetme | Açık rıza, madde 6(1)(a) + madde 9(2)(a) |
-| Yapay zekâ yemek tarayıcı (görüntüler analiz için OpenAI’a gönderilir) | Onay, madde 6(1)(a), ilk kullanımdan önce istenir. Sonuçları günlüğünüze kaydetmek ayrıca bölüm 4’teki sağlık verisi onayını gerektirir |
+| Yapay zekâ yemek tarayıcı (fotoğraf ve varsa yazdığınız yemek adı ipucu analiz için OpenAI’a gönderilir) | Onay, madde 6(1)(a), ilk kullanımdan önce istenir. Sonuçları günlüğünüze kaydetmek ayrıca bölüm 4’teki sağlık verisi onayını gerektirir |
 | Tariflerin ve duyuruların yapay zekâ ile çevirisi | İçeriği birkaç dilde sunmaya ilişkin meşru menfaat, madde 6(1)(f). Bu yalnızca tarif metnini kapsar, kişisel verileri değil |
 | Yorumları, fotoğrafları ve gönderilen tarifleri yayımlamak ve moderasyonunu yapmak | Sözleşme, madde 6(1)(b); topluluğu güvenli ve yasal tutmaya ilişkin meşru menfaat, madde 6(1)(f) |
 | Bölgeniz için süpermarket fiyat tahminleri | Sözleşme, madde 6(1)(b) |
@@ -145,7 +145,7 @@ Bazı sağlayıcılar Amerika Birleşik Devletleri’nde veya Avrupa Ekonomik Al
 | Sağlık verilerinizi sildiğimize dair kayıtlar (hesap kimliği, tarih, neyin silindiği; sağlık verisi yok) | Talebinizi yerine getirdiğimizi göstermek için silmeden itibaren 3 yıl |
 | Misafir hesapları | 12 aylık hareketsizlikten sonra silinir |
 | Hareketsiz kayıtlı hesaplar | 23 aylık hareketsizlikten sonra bir uyarı e-postası göndeririz. Hesap 24. ayda silinir ve uyarıdan en az 30 gün önce asla silinmez. Tekrar oturum açmak silmeyi iptal eder. Yönetici hesapları ve uyarılamadıkları için e-posta adresi olmayan kayıtlı hesaplar muaftır |
-| Tarayıcı görüntüleri | Hesabınızda saklanır ve onunla birlikte silinir |
+| Tarayıcı görüntüleri | Yalnızca sonucu günlüğünüze kaydederseniz hesabınızda saklanır ve o kayıtla ya da hesabınızla birlikte silinir. Kaydetmeden tararsanız Riov fotoğrafı saklamaz. |
 | Yorumlar ve yorum fotoğrafları | Bunları veya hesabınızı sildiğinizde silinir |
 | Gönderilen tarifler | Bekleyen (yayımlanmamış) tarifler hesabınızla birlikte silinir. Yayımlanan tarifler, katalog ve diğer kullanıcıların planları çalışmaya devam etsin diye saklanır, ancak adınız kaldırılır |
 | Uygulama içi geri bildirim ve ekler | Hesabınızla birlikte silinir |
@@ -189,7 +189,7 @@ Bir hakkı kullanmak için **[info@riov.app](mailto:info@riov.app)** adresine e-
 
 ## 12. Asgari yaş
 
-Riov’u kullanmak için yasal asgari yaş **14**’tür (LOPDGDD madde 7). İspanya dışında yaşıyorsanız ve ülkeniz daha yüksek bir dijital rıza yaşı belirliyorsa (örneğin Fransa’da 15 veya Romanya’da 16), o yaş geçerlidir. O yaşın altında verilerinizi yalnızca ebeveyn veya vasinin onayıyla işleriz. Her yerde tek bir kural uygulamak için kayıt sırasında her kullanıcıdan **en az 16 yaşında olduğunu veya ebeveyninin ya da vasisinin onayına sahip olduğunu** doğrulamasını isteriz. Geçerli yaşın altındaki çocuklardan bu onay olmadan bilerek veri toplamayız. Topladığımızı öğrenirsek sileriz. Ebeveynler veya vasiler [info@riov.app](mailto:info@riov.app) adresiyle iletişime geçebilir.
+Riov’u kullanmak için yasal asgari yaş **14**’tür (LOPDGDD madde 7). İspanya dışında yaşıyorsanız ve ülkeniz daha yüksek bir dijital rıza yaşı belirliyorsa (örneğin Fransa’da 15 veya Romanya’da 16), o yaş geçerlidir. O yaşın altında verilerinizi yalnızca ebeveyn veya vasinin onayıyla işleriz. Her yerde tek bir kural uygulamak için kayıt sırasında her kullanıcıdan **en az 16 yaşında olduğunu veya ebeveyninin ya da vasisinin onayına sahip olduğunu** doğrulamasını isteriz. Geçerli yaşın altındaki çocuklardan bu onay olmadan bilerek veri toplamayız. Topladığımızı öğrenirsek sileriz. Ebeveynler veya vasiler [info@riov.app](mailto:info@riov.app) adresiyle iletişime geçebilir. 13 yaşın altındaki hiç kimse, ebeveyn veya vasi onayıyla bile Riov’u kullanamaz. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız. Topladığımızı öğrenirsek sileriz.
 
 ## 13. Web Sitesi, çerezler ve benzeri teknolojiler
 

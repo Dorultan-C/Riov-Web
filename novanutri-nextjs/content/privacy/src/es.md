@@ -1,8 +1,10 @@
 # Política de privacidad de Riov
 
-**Última actualización: 18 de noviembre de 2026** · Versión 2.5
+**Última actualización: 7 de diciembre de 2026** · Versión 2.6
 
 Esta Política de privacidad explica cómo se tratan tus datos personales cuando utilizas la aplicación móvil Riov (la "App") y el sitio web www.riov.app (el "Sitio web"), conjuntamente los "Servicios". Está redactada para cumplir el Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679, "RGPD") y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales ("LOPDGDD").
+
+Si resides en Estados Unidos, la sección 17 y nuestra [Política de privacidad de datos de salud del consumidor](/consumer-health-data/es) también se aplican a ti.
 
 Esta Política es independiente de nuestros Términos y Condiciones. Aceptar los Términos no significa que consientas ningún tratamiento que requiera consentimiento. Cuando necesitamos tu consentimiento, te lo pedimos por separado.
 
@@ -71,6 +73,7 @@ Los datos sobre tus alergias, intolerancias, ingredientes que no te gustan, **ti
 - **Nuevo consentimiento.** Solo volveremos a pedirte el consentimiento si cambia de forma sustancial la manera en que tratamos estos datos.
 - **Otros usos.** No utilizamos estos datos con fines publicitarios ni para elaborar perfiles con efectos jurídicos, y nunca los vendemos.
 - **Proveedores de IA.** No enviamos tus alergias, tu dieta, tu diario ni tu identidad de cuenta a proveedores de IA.
+- **Residentes en EE. UU.:** estos datos también son "datos de salud del consumidor" según algunas leyes estatales de EE. UU. Consulta la sección 17 y nuestra [Política de privacidad de datos de salud del consumidor](/consumer-health-data/es).
 
 Puedes dar, retirar o borrar tu consentimiento sobre los datos de salud en cualquier momento en Menú › Datos de salud y privacidad.
 
@@ -80,7 +83,7 @@ Puedes dar, retirar o borrar tu consentimiento sobre los datos de salud en cualq
 |---|---|
 | Crear y gestionar tu cuenta (incluidas la cuenta de invitado y el inicio de sesión con Google) y prestar las funciones principales: catálogo, Modo de Cocción, planificador, Cesta, exportación a PDF, favoritos | Ejecución de un contrato, art. 6.1.b) |
 | Filtrado por alergias, ingredientes que no te gustan y dieta; diario nutricional; registro desde el Modo de Cocción; guardar resultados del escáner o del registro rápido | Consentimiento explícito, art. 6.1.a) + art. 9.2.a) |
-| Escáner de alimentos con IA (imágenes enviadas a OpenAI para su análisis) | Consentimiento, art. 6.1.a), solicitado antes del primer uso. Guardar los resultados en tu diario requiere además el consentimiento sobre datos de salud de la sección 4 |
+| Escáner de alimentos con IA (la foto y cualquier pista con el nombre del alimento que escribas se envían a OpenAI para su análisis) | Consentimiento, art. 6.1.a), solicitado antes del primer uso. Guardar los resultados en tu diario requiere además el consentimiento sobre datos de salud de la sección 4 |
 | Traducción con IA de recetas y anuncios | Interés legítimo en ofrecer contenido en varios idiomas, art. 6.1.f). Solo afecta al texto de las recetas, no a datos personales |
 | Publicación de reseñas, fotos y recetas enviadas, y su moderación | Contrato, art. 6.1.b); interés legítimo en mantener una comunidad segura y conforme a la ley, art. 6.1.f) |
 | Estimación de precios de supermercado para tu región | Contrato, art. 6.1.b) |
@@ -145,7 +148,7 @@ Puedes solicitar una copia de las garantías correspondientes en [info@riov.app]
 | Registros que acreditan que hemos eliminado tus datos de salud (ID de la cuenta, fecha, qué se eliminó; sin datos de salud) | 3 años desde la eliminación, para demostrar que atendimos tu solicitud |
 | Cuentas de invitado | Se eliminan tras 12 meses de inactividad |
 | Cuentas registradas inactivas | Tras 23 meses de inactividad enviamos un correo de aviso. La cuenta se elimina a los 24 meses, y nunca antes de 30 días después del aviso. Volver a iniciar sesión cancela la eliminación. Quedan exentas las cuentas de administrador, así como las cuentas registradas sin dirección de correo electrónico, porque no se les puede avisar |
-| Imágenes del escáner | Se almacenan en tu cuenta y se eliminan con ella |
+| Imágenes del escáner | Se almacenan en tu cuenta solo si guardas el resultado en tu diario, y entonces se eliminan con esa entrada o con tu cuenta. Si escaneas sin guardar, Riov no conserva la foto. |
 | Reseñas y fotos de reseñas | Se eliminan cuando las borras o cuando eliminas tu cuenta |
 | Recetas enviadas | Las recetas pendientes (no publicadas) se eliminan con tu cuenta. Las recetas publicadas se conservan para que el catálogo y los planes de otros usuarios sigan funcionando, pero se elimina tu nombre |
 | Comentarios enviados desde la App y archivos adjuntos | Se eliminan con tu cuenta |
@@ -189,7 +192,7 @@ Para ejercer un derecho, escribe a **[info@riov.app](mailto:info@riov.app)** o u
 
 ## 12. Edad mínima
 
-La edad mínima legal para usar Riov es de **14 años** (art. 7 LOPDGDD). Si vives fuera de España y tu país establece una edad de consentimiento digital superior (por ejemplo, 15 años en Francia o 16 en Rumanía), se aplica esa edad. Por debajo de esa edad, solo tratamos tus datos con el consentimiento de tu padre, madre o tutor. Para aplicar una única regla en todas partes, al registrarse pedimos a todos los usuarios que confirmen que tienen **al menos 16 años o que cuentan con el consentimiento de su padre, madre o tutor**. No recogemos a sabiendas datos de menores de la edad aplicable sin ese consentimiento. Si descubrimos que lo hemos hecho, los eliminaremos. Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app).
+La edad mínima legal para usar Riov es de **14 años** (art. 7 LOPDGDD). Si vives fuera de España y tu país establece una edad de consentimiento digital superior (por ejemplo, 15 años en Francia o 16 en Rumanía), se aplica esa edad. Por debajo de esa edad, solo tratamos tus datos con el consentimiento de tu padre, madre o tutor. Para aplicar una única regla en todas partes, al registrarse pedimos a todos los usuarios que confirmen que tienen **al menos 16 años o que cuentan con el consentimiento de su padre, madre o tutor**. No recogemos a sabiendas datos de menores de la edad aplicable sin ese consentimiento. Si descubrimos que lo hemos hecho, los eliminaremos. Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app). Nadie menor de 13 años puede usar Riov, ni siquiera con el consentimiento de su padre, madre o tutor (véase la sección 17). No recogemos a sabiendas datos personales de menores de 13 años. Si descubrimos que lo hemos hecho, los eliminaremos.
 
 ## 13. Sitio web, cookies y tecnologías similares
 
@@ -212,6 +215,36 @@ Podemos actualizar esta Política, por ejemplo, cuando constituyamos una socieda
 ## 16. Contacto
 
 Cristian Dorultan, que opera como Riov, España · **[info@riov.app](mailto:info@riov.app)**
+
+## 17. Información adicional para residentes en EE. UU.
+
+Esta sección se aplica si resides en Estados Unidos. Se suma al resto de esta Política, que también se aplica a ti. Algunas leyes de EE. UU. usan el término "información personal"; en esta Política significa lo mismo que "datos personales".
+
+**17.1 Qué recogemos, para qué y quién lo recibe.** Las categorías de datos personales que recogemos y su origen se enumeran en la sección 3, y para qué los usamos, en la sección 5. No vendemos tus datos personales. Solo los comunicamos a los proveedores de servicios enumerados en la sección 7, que los tratan por nuestra cuenta y únicamente siguiendo nuestras instrucciones, y a los demás destinatarios enumerados allí. Tus datos de salud y alimentación (sección 4) son "datos de salud del consumidor" y "datos sensibles" según algunas leyes estatales de EE. UU., entre ellas las de Washington, Nevada y Connecticut. Solo los recogemos con tu consentimiento, y nuestra [Política de privacidad de datos de salud del consumidor](/consumer-health-data/es) explica cómo los tratamos.
+
+**17.2 Sin venta y sin publicidad dirigida.** No vendemos tus datos personales. No los compartimos para publicidad conductual entre contextos y no los tratamos para publicidad dirigida. En el futuro podríamos incluir, en los planes de comidas o en las listas de la compra que generamos, ingredientes patrocinados por una marca; esos artículos llevarán la etiqueta "Patrocinado". Se elegirán a partir de la receta y del ingrediente, no a partir de tus datos de salud y alimentación ni de tu actividad en apps o sitios web de otras empresas. Las marcas solo recibirán recuentos globales de cuántas veces apareció su artículo, nunca datos sobre ti. No ofrecemos incentivos económicos a cambio de datos personales.
+
+**17.3 Entrenamiento de IA.** No usamos, recogemos ni vendemos tus datos personales para entrenar modelos de lenguaje de gran tamaño. Como se explica en la sección 7, OpenAI no usa los datos enviados a través de su API para entrenar sus modelos.
+
+**17.4 Tus derechos.** Según el estado en el que vivas, puedes tener derecho a:
+
+- confirmar si tratamos tus datos personales y acceder a ellos, incluidas las inferencias que extraigamos de ellos
+- corregir los datos personales inexactos
+- eliminar tus datos personales
+- obtener una copia de tus datos personales en un formato portátil
+- retirar tu consentimiento en cualquier momento
+- negarte a la venta de tus datos personales, a la publicidad dirigida y a la elaboración de perfiles que produzca efectos jurídicos o similarmente significativos (no hacemos nada de esto)
+- obtener una lista de los terceros a los que hemos vendido tus datos personales (no los vendemos)
+
+Para ejercer estos derechos, usa **Menú › Datos de salud y privacidad** o "Eliminar cuenta" en Ajustes, o escribe a [info@riov.app](mailto:info@riov.app). Una persona que autorices también puede presentar una solicitud en tu nombre; podemos pedirte una prueba de la autorización. Te responderemos en los plazos de la sección 11 y, en cualquier caso, en un máximo de 45 días. Es posible que primero tengamos que verificar tu identidad. Ejercer tus derechos es gratuito y no te trataremos de forma diferente por hacerlo.
+
+**17.5 Apelaciones.** Si rechazamos tu solicitud, puedes apelar respondiendo a nuestra decisión o escribiendo a [info@riov.app](mailto:info@riov.app) con el asunto "Privacy appeal". Te comunicaremos por escrito qué hemos decidido y por qué en un plazo de 45 días. Si rechazamos tu apelación, puedes presentar una queja ante el fiscal general (Attorney General) de tu estado. Te daremos el enlace cuando te respondamos.
+
+**17.6 Do Not Track y otros tipos de rastreo.** Riov no te rastrea a lo largo del tiempo ni entre sitios web o apps de terceros, y la App no usa identificadores publicitarios (sección 13). Por eso no cambiamos la forma en que recogemos datos cuando tu navegador o dispositivo envía una señal "Do Not Track" ("no rastrear") o similar. Ninguna otra empresa recoge, a través de la App, datos personales sobre tu actividad a lo largo del tiempo y entre diferentes sitios web o apps. En el Sitio web, Google reCAPTCHA en el formulario de contacto recoge datos del dispositivo y de la interacción para detectar bots, conforme a la política de privacidad de Google (sección 13). Google Analytics for Firebase solo se usa si lo activas, actúa como nuestro encargado del tratamiento y tiene desactivados el uso compartido de datos con Google, las señales de Google y las funciones de publicidad (sección 7).
+
+**17.7 Menores.** Riov no está dirigido a menores de 13 años, y nadie menor de 13 años puede usarlo, ni siquiera con el consentimiento de su padre, madre o tutor. No recogemos a sabiendas datos personales de menores de 13 años. Si descubrimos que lo hemos hecho, los eliminaremos. Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app).
+
+**17.8 Cambios y contacto.** Te informaremos de los cambios sustanciales en la App o por correo electrónico antes de que entren en vigor (sección 15), y volveremos a pedirte tu consentimiento cuando la ley lo exija. La fecha que aparece al principio de esta Política indica cuándo se actualizó por última vez. Puedes contactarnos en [info@riov.app](mailto:info@riov.app) (sección 16).
 
 ## Idioma de esta Política
 

@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "is" | "tr" | "al" | "rs" | "ba" | "mk" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "is" | "tr" | "al" | "rs" | "ba" | "mk" | "ru" | "cn" | "arabic" | "us";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -485,6 +485,34 @@ function NorthMacedonia() {
   );
 }
 
+/** United States: 13 stripes and a simplified star field in the canton. */
+function UnitedStates() {
+  const stripe = 40 / 13;
+  const stars: Array<[number, number]> = [];
+  for (let row = 0; row < 4; row++) {
+    for (let col = 0; col < 5; col++) {
+      stars.push([2.6 + col * 4.2, 2.2 + row * 4.5]);
+    }
+  }
+  return (
+    <svg viewBox="0 0 60 40" role="img" aria-label="United States" focusable="false">
+      {Array.from({ length: 13 }, (_, index) => (
+        <rect
+          key={index}
+          y={index * stripe}
+          width="60"
+          height={stripe}
+          fill={index % 2 === 0 ? "#B22234" : "#FFFFFF"}
+        />
+      ))}
+      <rect width="24" height={7 * stripe} fill="#3C3B6E" />
+      {stars.map(([cx, cy], index) => (
+        <polygon key={index} points={starPoints(cx, cy, 1.05, -Math.PI / 2)} fill="#FFFFFF" />
+      ))}
+    </svg>
+  );
+}
+
 // Arabic is not one country's language: a neutral language tile, not a national flag (FlagId "arabic", like "catalonia").
 function ArabicLanguage() {
   return (
@@ -530,6 +558,7 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,
+  us: UnitedStates,
 };
 
 export function Flag({ id }: { id: FlagId }) {

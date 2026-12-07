@@ -175,6 +175,7 @@ const messages = {
     rights: "Všechna práva vyhrazena.",
     terms: "Obchodní podmínky (v angličtině)",
     privacy: "Zásady ochrany osobních údajů",
+    consumerHealth: "Zásady ochrany zdravotních údajů spotřebitelů (v angličtině)",
     license: "Licence",
   },
   license: {
@@ -246,7 +247,7 @@ const messages = {
       },
       {
         q: "Jaké jazyky a jednotky Riov podporuje?",
-        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, litevštině, maltštině, norštině (bokmål), islandštině, turečtině, albánčině, srbštině, bosenštině, makedonštině, ruštině, čínštině a arabštině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, litevštině, maltštině, norštině (bokmål), islandštině, turečtině, albánčině, srbštině, bosenštině, makedonštině, ruštině, čínštině ani arabštině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
+        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, litevštině, maltštině, španělštině (USA), norštině (bokmål), islandštině, turečtině, albánčině, srbštině, bosenštině, makedonštině, ruštině, čínštině a arabštině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, litevštině, maltštině, španělštině (USA), norštině (bokmål), islandštině, turečtině, albánčině, srbštině, bosenštině, makedonštině, ruštině, čínštině ani arabštině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
       },
       {
         q: "Kolik Riov stojí?",

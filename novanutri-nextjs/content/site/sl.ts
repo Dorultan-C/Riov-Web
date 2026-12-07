@@ -180,6 +180,7 @@ const messages = {
     rights: "Vse pravice pridržane.",
     terms: "Pogoji uporabe",
     privacy: "Politika zasebnosti",
+    consumerHealth: "Politika zasebnosti glede zdravstvenih podatkov potrošnikov (v angleščini)",
     license: "Licenca",
   },
   license: {
@@ -251,7 +252,7 @@ const messages = {
       },
       {
         q: "Katere jezike in enote podpira Riov?",
-        a: `To spletno mesto je na voljo v slovenščini, angleščini, španščini, katalonščini, francoščini, italijanščini, romunščini, danščini, nemščini, portugalščini, nizozemščini, poljščini, švedščini, češčini, grščini, madžarščini, bolgarščini, slovaščini, finščini, hrvaščini, estonščini, latvijščini, litovščini, malteščini, norveščini (bokmål), islandščini, turščini, albanščini, srbščini, bosanščini, makedonščini, ruščini, kitajščini in arabščini. Aplikacija je na voljo v angleščini, španščini, katalonščini, francoščini, italijanščini, romunščini in danščini, še ni pa na voljo v nemščini, portugalščini, nizozemščini, poljščini, švedščini, češčini, grščini, madžarščini, bolgarščini, slovaščini, finščini, hrvaščini, slovenščini, estonščini, latvijščini, litovščini, malteščini, norveščini (bokmål), islandščini, turščini, albanščini, srbščini, bosanščini, makedonščini, ruščini, kitajščini ali arabščini. V aplikaciji lahko preklapljate med metričnimi enotami in ameriškimi merskimi enotami. ${availabilityNote}`,
+        a: `To spletno mesto je na voljo v slovenščini, angleščini, španščini, katalonščini, francoščini, italijanščini, romunščini, danščini, nemščini, portugalščini, nizozemščini, poljščini, švedščini, češčini, grščini, madžarščini, bolgarščini, slovaščini, finščini, hrvaščini, estonščini, latvijščini, litovščini, malteščini, španščini (ZDA), norveščini (bokmål), islandščini, turščini, albanščini, srbščini, bosanščini, makedonščini, ruščini, kitajščini in arabščini. Aplikacija je na voljo v angleščini, španščini, katalonščini, francoščini, italijanščini, romunščini in danščini, še ni pa na voljo v nemščini, portugalščini, nizozemščini, poljščini, švedščini, češčini, grščini, madžarščini, bolgarščini, slovaščini, finščini, hrvaščini, slovenščini, estonščini, latvijščini, litovščini, malteščini, španščini (ZDA), norveščini (bokmål), islandščini, turščini, albanščini, srbščini, bosanščini, makedonščini, ruščini, kitajščini ali arabščini. V aplikaciji lahko preklapljate med metričnimi enotami in ameriškimi merskimi enotami. ${availabilityNote}`,
       },
       {
         q: "Koliko stane Riov?",

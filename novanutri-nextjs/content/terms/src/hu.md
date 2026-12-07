@@ -1,6 +1,6 @@
 # A Riov általános szerződési feltételei
 
-**Utolsó frissítés: 2026. december 1.** · Verzió: 2.2
+**Utolsó frissítés: 2026. december 7.** · Verzió: 2.3
 
 ## 1. Kik vagyunk
 
@@ -21,7 +21,7 @@ Személyes adatait külön **Adatvédelmi tájékoztatónk** szerint kezeljük. 
 
 ## 3. Jogosultság
 
-A Riov használatának törvényes alsó korhatára **14** év, vagy ha Ön Spanyolországon kívül él, az Ön országában érvényes magasabb digitális beleegyezési korhatár (például Franciaországban 15, Romániában 16 év). E korhatár alatt a Szolgáltatásokat csak szülő vagy gondviselő hozzájárulásával használhatja. Hogy mindenhol egyetlen egyszerű szabályt alkalmazzon, a Riov egységesen **16** éves korhatárt használ: a regisztrációkor Ön megerősíti, hogy legalább 16 éves, vagy hogy szülője vagy gondviselője hozzájárult ahhoz, hogy a Szolgáltatásokat használja. Ha Ön 18 évesnél fiatalabb, megerősíti, hogy szülője vagy gondviselője egyetért azzal, hogy a Szolgáltatásokat használja. A Szolgáltatások személyes, nem kereskedelmi használatra szolgálnak.
+A Riov használatának törvényes alsó korhatára **14** év, vagy ha Ön Spanyolországon kívül él, az Ön országában érvényes magasabb digitális beleegyezési korhatár (például Franciaországban 15, Romániában 16 év). E korhatár alatt a Szolgáltatásokat csak szülő vagy gondviselő hozzájárulásával használhatja. Hogy mindenhol egyetlen egyszerű szabályt alkalmazzon, a Riov egységesen **16** éves korhatárt használ: a regisztrációkor Ön megerősíti, hogy legalább 16 éves, vagy hogy szülője vagy gondviselője hozzájárult ahhoz, hogy a Szolgáltatásokat használja. Ha Ön 18 évesnél fiatalabb, megerősíti, hogy szülője vagy gondviselője egyetért azzal, hogy a Szolgáltatásokat használja. A Szolgáltatások személyes, nem kereskedelmi használatra szolgálnak. **13** éves kor alatt senki sem használhatja a Szolgáltatásokat, még szülő vagy gondviselő hozzájárulásával sem.
 
 ## 4. Fiókok és vendéghozzáférés
 

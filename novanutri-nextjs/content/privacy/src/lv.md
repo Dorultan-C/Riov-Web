@@ -1,6 +1,6 @@
 # Riov privātuma politika
 
-**Pēdējo reizi atjaunināts: 2026. gada 18. novembrī** · Versija 2.5
+**Pēdējo reizi atjaunināts: 2026. gada 7. decembrī** · Versija 2.6
 
 Šajā privātuma politikā ir izskaidrots, kā tiek apstrādāti jūsu personas dati, kad izmantojat mobilo lietotni Riov (“Lietotne”) un tīmekļa vietni www.riov.app (“Tīmekļa vietne”), kopā “Pakalpojumi”. Tā ir sagatavota saskaņā ar ES Vispārīgo datu aizsardzības regulu (Regula (ES) 2016/679, “GDPR”) un Spānijas Organisko likumu 3/2018 par personas datu aizsardzību un digitālo tiesību garantēšanu (“LOPDGDD”).
 
@@ -80,7 +80,7 @@ Veselības datu piekrišanu varat jebkurā laikā sniegt, atsaukt vai dzēst sad
 |---|---|
 | Jūsu konta izveide un pārvaldība (tostarp viesa konts un pierakstīšanās ar Google) un pamatfunkciju nodrošināšana: katalogs, gatavošanas režīms, plānotājs, Grozs, PDF eksports, izlase | Līguma izpilde, 6. panta 1. punkta b) apakšpunkts |
 | Filtrēšana pēc alerģijām, nevēlamajām sastāvdaļām un uztura veida; uztura dienasgrāmata; reģistrēšana gatavošanas režīmā; skenera vai ātrās pievienošanas rezultātu saglabāšana | Nepārprotama piekrišana, 6. panta 1. punkta a) apakšpunkts + 9. panta 2. punkta a) apakšpunkts |
-| MI pārtikas skeneris (attēli tiek nosūtīti analīzei uz OpenAI) | Piekrišana, 6. panta 1. punkta a) apakšpunkts, ko lūdzam pirms pirmās lietošanas reizes. Lai rezultātus saglabātu dienasgrāmatā, nepieciešama arī 4. sadaļā aprakstītā veselības datu piekrišana |
+| MI pārtikas skeneris (fotoattēls un jūsu ievadīta iespējamā norāde par ēdiena nosaukumu tiek nosūtīti analīzei uz OpenAI) | Piekrišana, 6. panta 1. punkta a) apakšpunkts, ko lūdzam pirms pirmās lietošanas reizes. Lai rezultātus saglabātu dienasgrāmatā, nepieciešama arī 4. sadaļā aprakstītā veselības datu piekrišana |
 | Recepšu un paziņojumu tulkošana ar MI | Leģitīmās intereses nodrošināt saturu vairākās valodās, 6. panta 1. punkta f) apakšpunkts. Attiecas tikai uz recepšu tekstu, nevis uz personas datiem |
 | Atsauksmju, fotoattēlu un iesniegto recepšu publicēšana un moderēšana | Līgums, 6. panta 1. punkta b) apakšpunkts; leģitīmās intereses uzturēt drošu un likumīgu kopienu, 6. panta 1. punkta f) apakšpunkts |
 | Aptuvenās lielveikalu cenas jūsu reģionā | Līgums, 6. panta 1. punkta b) apakšpunkts |
@@ -145,7 +145,7 @@ Attiecīgo aizsardzības pasākumu kopiju varat pieprasīt, rakstot uz [info@rio
 | Ieraksti par to, ka esam dzēsuši jūsu veselības datus (konta ID, datums, kas tika dzēsts; bez veselības datiem) | 3 gadi no dzēšanas, lai pierādītu, ka jūsu pieprasījums ir izpildīts |
 | Viesa konti | Tiek dzēsti pēc 12 mēnešu neaktivitātes |
 | Neaktīvi reģistrēti konti | Pēc 23 mēnešu neaktivitātes mēs nosūtām brīdinājuma e-pastu. Konts tiek dzēsts pēc 24 mēnešiem, bet nekad ātrāk kā 30 dienas pēc brīdinājuma. Atkārtota pierakstīšanās dzēšanu atceļ. Izņēmums ir administratoru konti, kā arī reģistrēti konti bez e-pasta adreses, jo tos nevar brīdināt |
-| Skenera attēli | Tiek saglabāti jūsu kontā un dzēsti kopā ar to |
+| Skenera attēli | Fotoattēls tiek saglabāts jūsu kontā tikai tad, ja rezultātu saglabājat dienasgrāmatā, un tad tiek dzēsts kopā ar šo ierakstu vai ar jūsu kontu. Ja skenējat, nesaglabājot, Riov fotoattēlu neglabā. |
 | Atsauksmes un atsauksmju fotoattēli | Tiek dzēsti, kad jūs tos vai savu kontu dzēšat |
 | Iesniegtās receptes | Gaidošās (nepublicētās) receptes tiek dzēstas kopā ar jūsu kontu. Publicētās receptes tiek saglabātas, lai katalogs un citu lietotāju ēdienkartes turpinātu darboties, taču jūsu vārds tiek noņemts |
 | Atsauksmes lietotnē un pielikumi | Tiek dzēsti kopā ar jūsu kontu |
@@ -189,7 +189,7 @@ Lai izmantotu kādu no šīm tiesībām, rakstiet uz **[info@riov.app](mailto:in
 
 ## 12. Minimālais vecums
 
-Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi (LOPDGDD 7. pants). Ja dzīvojat ārpus Spānijas un jūsu valstī ir noteikts augstāks digitālās piekrišanas vecums (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā), piemēro šo vecumu. Par jaunākām personām mēs datus apstrādājam tikai ar vecāka vai aizbildņa piekrišanu. Lai visur būtu viens noteikums, reģistrējoties mēs lūdzam katru lietotāju apstiprināt, ka viņam ir **vismaz 16 gadi vai ir vecāka vai aizbildņa piekrišana**. Mēs apzināti nevācam datus par bērniem, kas ir jaunāki par piemērojamo vecumu, bez šādas piekrišanas. Ja uzzināsim, ka esam to darījuši, mēs tos dzēsīsim. Vecāki vai aizbildņi var rakstīt uz [info@riov.app](mailto:info@riov.app).
+Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi (LOPDGDD 7. pants). Ja dzīvojat ārpus Spānijas un jūsu valstī ir noteikts augstāks digitālās piekrišanas vecums (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā), piemēro šo vecumu. Par jaunākām personām mēs datus apstrādājam tikai ar vecāka vai aizbildņa piekrišanu. Lai visur būtu viens noteikums, reģistrējoties mēs lūdzam katru lietotāju apstiprināt, ka viņam ir **vismaz 16 gadi vai ir vecāka vai aizbildņa piekrišana**. Mēs apzināti nevācam datus par bērniem, kas ir jaunāki par piemērojamo vecumu, bez šādas piekrišanas. Ja uzzināsim, ka esam to darījuši, mēs tos dzēsīsim. Vecāki vai aizbildņi var rakstīt uz [info@riov.app](mailto:info@riov.app). Neviens, kas jaunāks par 13 gadiem, nedrīkst izmantot Riov, pat ar vecāka vai aizbildņa piekrišanu. Mēs apzināti nevācam personas datus par bērniem, kas jaunāki par 13 gadiem. Ja uzzināsim, ka esam to darījuši, mēs tos dzēsīsim.
 
 ## 13. Tīmekļa vietne, sīkdatnes un līdzīgas tehnoloģijas
 

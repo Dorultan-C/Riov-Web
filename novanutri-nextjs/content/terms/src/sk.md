@@ -1,6 +1,6 @@
 # Obchodné podmienky Riov
 
-**Posledná aktualizácia: 1. decembra 2026** · Verzia 2.2
+**Posledná aktualizácia: 7. decembra 2026** · Verzia 2.3
 
 ## 1. Kto sme
 
@@ -21,7 +21,7 @@ S vašimi osobnými údajmi sa zaobchádza podľa našich samostatných **Zásad
 
 ## 3. Oprávnenosť
 
-Zákonný minimálny vek na používanie Riov je **14** rokov, alebo vyšší vek digitálneho súhlasu vo vašej krajine, ak žijete mimo Španielska (napríklad 15 vo Francúzsku alebo 16 v Rumunsku). Pod touto vekovou hranicou môžete Služby používať iba so súhlasom rodiča alebo zákonného zástupcu. Aby sa všade uplatňovalo jedno jednoduché pravidlo, Riov používa jednotnú hranicu **16** rokov: pri registrácii potvrdzujete, že máte aspoň 16 rokov alebo že váš rodič či zákonný zástupca súhlasil s tým, aby ste Služby používali. Ak máte menej ako 18 rokov, potvrdzujete, že rodič alebo zákonný zástupca súhlasí s tým, aby ste Služby používali. Služby sú určené na osobné, nekomerčné použitie.
+Zákonný minimálny vek na používanie Riov je **14** rokov, alebo vyšší vek digitálneho súhlasu vo vašej krajine, ak žijete mimo Španielska (napríklad 15 vo Francúzsku alebo 16 v Rumunsku). Pod touto vekovou hranicou môžete Služby používať iba so súhlasom rodiča alebo zákonného zástupcu. Aby sa všade uplatňovalo jedno jednoduché pravidlo, Riov používa jednotnú hranicu **16** rokov: pri registrácii potvrdzujete, že máte aspoň 16 rokov alebo že váš rodič či zákonný zástupca súhlasil s tým, aby ste Služby používali. Ak máte menej ako 18 rokov, potvrdzujete, že rodič alebo zákonný zástupca súhlasí s tým, aby ste Služby používali. Služby sú určené na osobné, nekomerčné použitie. Nikto mladší ako **13** rokov nesmie Služby používať, ani so súhlasom rodiča či zákonného zástupcu.
 
 ## 4. Účty a prístup hosťa
 

@@ -1,6 +1,6 @@
 # Politique de confidentialité de Riov
 
-**Dernière mise à jour : 18 novembre 2026** · Version 2.5
+**Dernière mise à jour : 7 décembre 2026** · Version 2.6
 
 La présente Politique de confidentialité explique comment vos données à caractère personnel sont traitées lorsque vous utilisez l'application mobile Riov (l'« Application ») et le site web www.riov.app (le « Site »), ensemble les « Services ». Elle est rédigée conformément au Règlement général sur la protection des données de l'UE (Règlement (UE) 2016/679, « RGPD ») et à la loi organique espagnole 3/2018 relative à la protection des données à caractère personnel et à la garantie des droits numériques (« LOPDGDD »).
 
@@ -80,7 +80,7 @@ Vous pouvez donner, retirer ou supprimer votre consentement concernant les donn�
 |---|---|
 | Création et gestion de votre compte (y compris le compte invité et la connexion avec Google) et fourniture des fonctionnalités principales : catalogue, Mode Cuisson, planificateur, Panier, export PDF, favoris | Exécution d'un contrat, art. 6, par. 1, point b) |
 | Filtrage par allergies, ingrédients non aimés et régime ; journal nutritionnel ; enregistrement en Mode Cuisson ; enregistrement des résultats du scanner ou de l'ajout rapide | Consentement explicite, art. 6, par. 1, point a) + art. 9, par. 2, point a) |
-| Scanner d'aliments par IA (images envoyées à OpenAI pour analyse) | Consentement, art. 6, par. 1, point a), demandé avant la première utilisation. L'enregistrement des résultats dans votre journal nécessite en outre le consentement relatif aux données de santé de la section 4 |
+| Scanner d'aliments par IA (la photo et l'éventuel indice sur le nom de l'aliment que vous saisissez, envoyés à OpenAI pour analyse) | Consentement, art. 6, par. 1, point a), demandé avant la première utilisation. L'enregistrement des résultats dans votre journal nécessite en outre le consentement relatif aux données de santé de la section 4 |
 | Traduction par IA des recettes et des annonces | Intérêt légitime à proposer du contenu en plusieurs langues, art. 6, par. 1, point f). Cela ne concerne que le texte des recettes, pas des données personnelles |
 | Publication et modération des avis, photos et recettes soumises | Contrat, art. 6, par. 1, point b) ; intérêt légitime à maintenir une communauté sûre et respectueuse de la loi, art. 6, par. 1, point f) |
 | Estimations des prix en supermarché pour votre région | Contrat, art. 6, par. 1, point b) |
@@ -145,7 +145,7 @@ Vous pouvez demander une copie des garanties applicables à [info@riov.app](mail
 | Enregistrements attestant que nous avons supprimé vos données de santé (identifiant du compte, date, ce qui a été supprimé ; aucune donnée de santé) | 3 ans à compter de la suppression, pour démontrer que nous avons donné suite à votre demande |
 | Comptes invités | Supprimés après 12 mois d'inactivité |
 | Comptes enregistrés inactifs | Après 23 mois d'inactivité, nous envoyons un e-mail d'avertissement. Le compte est supprimé à 24 mois, et jamais moins de 30 jours après l'avertissement. Se reconnecter annule la suppression. Les comptes administrateurs sont exemptés, de même que les comptes enregistrés sans adresse e-mail, car ils ne peuvent pas être avertis |
-| Images du scanner | Stockées dans votre compte et supprimées avec celui-ci |
+| Images du scanner | Stockées dans votre compte uniquement si vous enregistrez le résultat dans votre journal, puis supprimées avec cette entrée ou avec votre compte. Si vous scannez sans enregistrer, Riov ne conserve pas la photo. |
 | Avis et photos d'avis | Supprimés lorsque vous les supprimez ou supprimez votre compte |
 | Recettes soumises | Les recettes en attente (non publiées) sont supprimées avec votre compte. Les recettes publiées sont conservées afin que le catalogue et les plans des autres utilisateurs continuent de fonctionner, mais votre nom est retiré |
 | Commentaires envoyés depuis l'Application et pièces jointes | Supprimés avec votre compte |
@@ -189,7 +189,7 @@ Pour exercer un droit, écrivez à **[info@riov.app](mailto:info@riov.app)** ou 
 
 ## 12. Âge minimum
 
-L'âge minimum légal pour utiliser Riov est de **14 ans** (art. 7 de la LOPDGDD). Si vous vivez hors d'Espagne et que votre pays fixe un âge du consentement numérique plus élevé (par exemple 15 ans en France ou 16 ans en Roumanie), c'est cet âge qui s'applique. En dessous de cet âge, nous ne traitons vos données qu'avec le consentement d'un parent ou d'un tuteur. Afin d'appliquer une règle unique partout, nous demandons à chaque utilisateur, lors de l'inscription, de confirmer qu'il a **au moins 16 ans ou qu'il dispose du consentement de son parent ou tuteur**. Nous ne collectons pas sciemment de données concernant des enfants n'ayant pas l'âge applicable sans ce consentement. Si nous apprenons que cela s'est produit, nous les supprimerons. Les parents ou tuteurs peuvent écrire à [info@riov.app](mailto:info@riov.app).
+L'âge minimum légal pour utiliser Riov est de **14 ans** (art. 7 de la LOPDGDD). Si vous vivez hors d'Espagne et que votre pays fixe un âge du consentement numérique plus élevé (par exemple 15 ans en France ou 16 ans en Roumanie), c'est cet âge qui s'applique. En dessous de cet âge, nous ne traitons vos données qu'avec le consentement d'un parent ou d'un tuteur. Afin d'appliquer une règle unique partout, nous demandons à chaque utilisateur, lors de l'inscription, de confirmer qu'il a **au moins 16 ans ou qu'il dispose du consentement de son parent ou tuteur**. Nous ne collectons pas sciemment de données concernant des enfants n'ayant pas l'âge applicable sans ce consentement. Si nous apprenons que cela s'est produit, nous les supprimerons. Les parents ou tuteurs peuvent écrire à [info@riov.app](mailto:info@riov.app). Personne de moins de 13 ans ne peut utiliser Riov, même avec le consentement d'un parent ou tuteur. Nous ne collectons pas sciemment de données personnelles concernant des enfants de moins de 13 ans. Si nous apprenons que cela s'est produit, nous les supprimerons.
 
 ## 13. Site, cookies et technologies similaires
 

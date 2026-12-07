@@ -1,6 +1,6 @@
 # Riovi kasutustingimused
 
-**Viimati uuendatud: 1. detsember 2026** · Versioon 2.2
+**Viimati uuendatud: 7. detsember 2026** · Versioon 2.3
 
 ## 1. Kes me oleme
 
@@ -21,7 +21,7 @@ Teie isikuandmeid käsitletakse meie eraldi **Privaatsuspoliitika** kohaselt. Ne
 
 ## 3. Kasutamise tingimused
 
-Riovi kasutamise seaduslik alammäär on **14** aastat või teie riigis kehtiv kõrgem digitaalse nõusoleku vanus, kui elate väljaspool Hispaaniat (näiteks 15 Prantsusmaal või 16 Rumeenias). Sellest noorem võib Teenuseid kasutada ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks lihtne reegel, kasutab Riov ühtse piirina vanust **16** aastat: registreerumisel kinnitate, et olete vähemalt 16-aastane või et teie vanem või eestkostja on andnud nõusoleku Teenuste kasutamiseks. Kui olete alla 18-aastane, kinnitate, et vanem või eestkostja on nõus, et kasutate Teenuseid. Teenused on mõeldud isiklikuks, mitteäriliseks kasutamiseks.
+Riovi kasutamise seaduslik alammäär on **14** aastat või teie riigis kehtiv kõrgem digitaalse nõusoleku vanus, kui elate väljaspool Hispaaniat (näiteks 15 Prantsusmaal või 16 Rumeenias). Sellest noorem võib Teenuseid kasutada ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks lihtne reegel, kasutab Riov ühtse piirina vanust **16** aastat: registreerumisel kinnitate, et olete vähemalt 16-aastane või et teie vanem või eestkostja on andnud nõusoleku Teenuste kasutamiseks. Kui olete alla 18-aastane, kinnitate, et vanem või eestkostja on nõus, et kasutate Teenuseid. Teenused on mõeldud isiklikuks, mitteäriliseks kasutamiseks. Keegi alla **13**-aastane ei tohi Teenuseid kasutada, isegi mitte vanema või eestkostja nõusolekul.
 
 ## 4. Kontod ja külalisjuurdepääs
 

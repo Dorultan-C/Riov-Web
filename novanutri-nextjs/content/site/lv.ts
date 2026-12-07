@@ -180,6 +180,7 @@ const messages = {
     rights: "Visas tiesības aizsargātas.",
     terms: "Lietošanas noteikumi",
     privacy: "Privātuma politika",
+    consumerHealth: "Patērētāju veselības datu privātuma politika (angļu valodā)",
     license: "Licence",
   },
   license: {
@@ -251,7 +252,7 @@ const messages = {
       },
       {
         q: "Kādas valodas un mērvienības atbalsta Riov?",
-        a: `Šī vietne ir pieejama latviešu, angļu, spāņu, katalāņu, franču, itāļu, rumāņu, dāņu, vācu, portugāļu, nīderlandiešu, poļu, zviedru, čehu, grieķu, ungāru, bulgāru, slovāku, somu, horvātu, slovēņu, igauņu, lietuviešu, maltiešu, norvēģu (bokmål), islandiešu, turku, albāņu, serbu, bosniešu, maķedoniešu, krievu, ķīniešu un arābu valodā. Lietotne ir pieejama angļu, spāņu, katalāņu, franču, itāļu, rumāņu un dāņu valodā, bet vēl nav pieejama vācu, portugāļu, nīderlandiešu, poļu, zviedru, čehu, grieķu, ungāru, bulgāru, slovāku, somu, horvātu, slovēņu, igauņu, latviešu, lietuviešu, maltiešu, norvēģu (bokmål), islandiešu, turku, albāņu, serbu, bosniešu, maķedoniešu, krievu, ķīniešu vai arābu valodā. Lietotnē varat pārslēgties starp metriskajām mērvienībām un ASV mērvienībām. ${availabilityNote}`,
+        a: `Šī vietne ir pieejama latviešu, angļu, spāņu, katalāņu, franču, itāļu, rumāņu, dāņu, vācu, portugāļu, nīderlandiešu, poļu, zviedru, čehu, grieķu, ungāru, bulgāru, slovāku, somu, horvātu, slovēņu, igauņu, lietuviešu, maltiešu, spāņu (ASV), norvēģu (bokmål), islandiešu, turku, albāņu, serbu, bosniešu, maķedoniešu, krievu, ķīniešu un arābu valodā. Lietotne ir pieejama angļu, spāņu, katalāņu, franču, itāļu, rumāņu un dāņu valodā, bet vēl nav pieejama vācu, portugāļu, nīderlandiešu, poļu, zviedru, čehu, grieķu, ungāru, bulgāru, slovāku, somu, horvātu, slovēņu, igauņu, latviešu, lietuviešu, maltiešu, spāņu (ASV), norvēģu (bokmål), islandiešu, turku, albāņu, serbu, bosniešu, maķedoniešu, krievu, ķīniešu vai arābu valodā. Lietotnē varat pārslēgties starp metriskajām mērvienībām un ASV mērvienībām. ${availabilityNote}`,
       },
       {
         q: "Cik maksā Riov?",

@@ -1,6 +1,6 @@
 # Riov naudojimo sąlygos
 
-**Paskutinį kartą atnaujinta: 2026 m. gruodžio 1 d.** · Versija 2.2
+**Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.** · Versija 2.3
 
 ## 1. Kas mes esame
 
@@ -21,7 +21,7 @@ Jūsų asmens duomenys tvarkomi pagal atskirą mūsų **Privatumo politiką**. �
 
 ## 3. Teisė naudotis
 
-Mažiausias teisėtas amžius naudotis Riov yra **14 metų**, o jei gyvenate ne Ispanijoje, – aukštesnis skaitmeninio sutikimo amžius jūsų šalyje (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje). Jaunesni asmenys Paslaugomis gali naudotis tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena paprasta taisyklė, Riov taiko vienodą **16 metų** ribą: registruodamiesi patvirtinate, kad jums yra bent 16 metų arba kad jūsų tėvai ar globėjas sutiko, jog naudotumėtės Paslaugomis. Jei jums nėra 18 metų, patvirtinate, kad tėvai ar globėjas sutinka, jog naudotumėtės Paslaugomis. Paslaugos skirtos asmeniniam, nekomerciniam naudojimui.
+Mažiausias teisėtas amžius naudotis Riov yra **14 metų**, o jei gyvenate ne Ispanijoje, – aukštesnis skaitmeninio sutikimo amžius jūsų šalyje (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje). Jaunesni asmenys Paslaugomis gali naudotis tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena paprasta taisyklė, Riov taiko vienodą **16 metų** ribą: registruodamiesi patvirtinate, kad jums yra bent 16 metų arba kad jūsų tėvai ar globėjas sutiko, jog naudotumėtės Paslaugomis. Jei jums nėra 18 metų, patvirtinate, kad tėvai ar globėjas sutinka, jog naudotumėtės Paslaugomis. Paslaugos skirtos asmeniniam, nekomerciniam naudojimui. Niekas, jaunesnis nei **13** metų, negali naudotis Paslaugomis, net turėdamas tėvų ar globėjo sutikimą.
 
 ## 4. Paskyros ir svečio prieiga
 

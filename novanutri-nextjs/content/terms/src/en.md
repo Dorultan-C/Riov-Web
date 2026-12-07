@@ -1,6 +1,6 @@
 # Riov Terms and Conditions
 
-**Last updated: 1 December 2026** · Version 2.2
+**Last updated: 7 December 2026** · Version 2.3
 
 ## 1. Who we are
 
@@ -21,7 +21,7 @@ Your personal data is handled under our separate **Privacy Policy**. Accepting t
 
 ## 3. Eligibility
 
-The legal minimum age to use Riov is **14**, or the higher age of digital consent in your country if you live outside Spain (for example 15 in France or 16 in Romania). Below that age, you may use the Services only with the consent of a parent or guardian. To apply one simple rule everywhere, Riov uses **16** as a uniform threshold: at sign-up you confirm that you are at least 16 years old, or that your parent or guardian has consented to you using the Services. If you are under 18, you confirm that a parent or guardian agrees to you using the Services. The Services are for personal, non-commercial use.
+The legal minimum age to use Riov is **14**, or the higher age of digital consent in your country if you live outside Spain (for example 15 in France or 16 in Romania). Below that age, you may use the Services only with the consent of a parent or guardian. To apply one simple rule everywhere, Riov uses **16** as a uniform threshold: at sign-up you confirm that you are at least 16 years old, or that your parent or guardian has consented to you using the Services. If you are under 18, you confirm that a parent or guardian agrees to you using the Services. The Services are for personal, non-commercial use. Nobody under **13** may use the Services, even with a parent's or guardian's consent.
 
 ## 4. Accounts and guest access
 
@@ -151,6 +151,7 @@ We may change these Terms for legitimate reasons, such as new features, legal ch
 - You can also use consumer arbitration or the dispute resolution bodies in your country.
 - **Complaints:** please send any complaint first to [info@riov.app](mailto:info@riov.app). We aim to reply within 30 days. If you are not satisfied with our reply, you can contact the consumer protection authority in your country free of charge, or bring proceedings in the courts of your place of residence.
 - **Consumers in the United Kingdom:** you keep the protection of the mandatory consumer laws of the part of the UK where you live, including your rights under the Consumer Rights Act 2015, and you can bring claims in the courts of your part of the UK (England and Wales, Scotland or Northern Ireland). The references in these Terms to the EU Digital Services Act and to EU consumer dispute resolution do not apply to UK consumers.
+- **Consumers in the United States:** nothing in these Terms limits any right you have under the laws of your state that cannot be waived by contract. Where such a law does not allow us to exclude or limit liability as set out in section 12, our liability is excluded or limited only to the extent that law allows. The references in these Terms to the EU Digital Services Act and to EU consumer dispute resolution do not apply to you.
 
 ## 17. General
 

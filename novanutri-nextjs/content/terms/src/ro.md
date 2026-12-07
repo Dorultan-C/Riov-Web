@@ -1,6 +1,6 @@
 # Termenii și condițiile Riov
 
-**Ultima actualizare: 1 decembrie 2026** · Versiunea 2.2
+**Ultima actualizare: 7 decembrie 2026** · Versiunea 2.3
 
 ## 1. Cine suntem
 
@@ -21,7 +21,7 @@ Datele tale cu caracter personal sunt prelucrate conform **Politicii noastre de 
 
 ## 3. Condiții de eligibilitate
 
-Vârsta minimă legală pentru a folosi Riov este de **14 ani** sau vârsta mai mare a consimțământului digital din țara ta, dacă locuiești în afara Spaniei (de exemplu 15 ani în Franța sau 16 ani în România). Sub această vârstă, poți folosi Serviciile numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă simplă peste tot, Riov folosește vârsta de **16 ani** ca prag uniform: la înregistrare confirmi că ai cel puțin 16 ani sau că părintele ori tutorele tău și-a dat consimțământul ca tu să folosești Serviciile. Dacă ai sub 18 ani, confirmi că un părinte sau tutore este de acord să utilizezi Serviciile. Serviciile sunt destinate uzului personal, necomercial.
+Vârsta minimă legală pentru a folosi Riov este de **14 ani** sau vârsta mai mare a consimțământului digital din țara ta, dacă locuiești în afara Spaniei (de exemplu 15 ani în Franța sau 16 ani în România). Sub această vârstă, poți folosi Serviciile numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă simplă peste tot, Riov folosește vârsta de **16 ani** ca prag uniform: la înregistrare confirmi că ai cel puțin 16 ani sau că părintele ori tutorele tău și-a dat consimțământul ca tu să folosești Serviciile. Dacă ai sub 18 ani, confirmi că un părinte sau tutore este de acord să utilizezi Serviciile. Serviciile sunt destinate uzului personal, necomercial. Nimeni sub **13** ani nu poate folosi Serviciile, nici măcar cu consimțământul unui părinte sau tutore.
 
 ## 4. Conturi și acces ca vizitator
 

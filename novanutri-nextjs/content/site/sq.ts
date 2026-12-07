@@ -156,6 +156,7 @@ const messages = {
     rights: "Të gjitha të drejtat e rezervuara.",
     terms: "Kushtet dhe Termat",
     privacy: "Politika e privatësisë",
+    consumerHealth: "Politika e privatësisë për të dhënat shëndetësore të konsumatorit (në anglisht)",
     license: "Licenca",
   },
   license: {
@@ -219,7 +220,7 @@ const messages = {
       },
       {
         q: "Cilat gjuhë dhe njësi mbështet Riov?",
-        a: `Kjo faqe interneti është e disponueshme në shqip, serbisht, boshnjakisht, maqedonisht, anglisht, spanjisht, katalonisht, frëngjisht, italisht, rumanisht, danisht, gjermanisht, portugalisht, holandisht, polonisht, suedisht, çekisht, greqisht, hungarisht, bullgarisht, sllovakisht, finlandisht, kroatisht, sllovenisht, estonisht, letonisht, lituanisht, maltisht, norvegjisht (bokmål), islandisht, turqisht, rusisht, kinezisht dhe arabisht. Aplikacioni është i disponueshëm në anglisht, spanjisht, katalonisht, frëngjisht, italisht, rumanisht dhe danisht, dhe ende nuk është i disponueshëm në gjermanisht, portugalisht, holandisht, polonisht, suedisht, çekisht, greqisht, hungarisht, bullgarisht, sllovakisht, finlandisht, kroatisht, sllovenisht, estonisht, letonisht, lituanisht, maltisht, norvegjisht (bokmål), islandisht, turqisht, shqip, serbisht, boshnjakisht, maqedonisht, rusisht, kinezisht ose arabisht. Në aplikacion mund të kaloni mes njësive metrike dhe njësive zakonore amerikane. ${availabilityNote}`,
+        a: `Kjo faqe interneti është e disponueshme në shqip, serbisht, boshnjakisht, maqedonisht, anglisht, spanjisht, katalonisht, frëngjisht, italisht, rumanisht, danisht, gjermanisht, portugalisht, holandisht, polonisht, suedisht, çekisht, greqisht, hungarisht, bullgarisht, sllovakisht, finlandisht, kroatisht, sllovenisht, estonisht, letonisht, lituanisht, maltisht, spanjisht (SHBA), norvegjisht (bokmål), islandisht, turqisht, rusisht, kinezisht dhe arabisht. Aplikacioni është i disponueshëm në anglisht, spanjisht, katalonisht, frëngjisht, italisht, rumanisht dhe danisht, dhe ende nuk është i disponueshëm në gjermanisht, portugalisht, holandisht, polonisht, suedisht, çekisht, greqisht, hungarisht, bullgarisht, sllovakisht, finlandisht, kroatisht, sllovenisht, estonisht, letonisht, lituanisht, maltisht, spanjisht (SHBA), norvegjisht (bokmål), islandisht, turqisht, shqip, serbisht, boshnjakisht, maqedonisht, rusisht, kinezisht ose arabisht. Në aplikacion mund të kaloni mes njësive metrike dhe njësive zakonore amerikane. ${availabilityNote}`,
       },
       {
         q: "Sa kushton Riov?",

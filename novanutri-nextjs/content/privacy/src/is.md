@@ -1,6 +1,6 @@
 # Persónuverndarstefna Riov
 
-**Síðast uppfært: 18. nóvember 2026** · Útgáfa 2.5
+**Síðast uppfært: 7. desember 2026** · Útgáfa 2.6
 
 Þessi persónuverndarstefna útskýrir hvernig persónuupplýsingar þínar eru unnar þegar þú notar farsímaappið Riov („appið“) og vefsíðuna www.riov.app („vefsíðan“), saman nefnd „þjónustan“. Hún er samin til að uppfylla almennu persónuverndarreglugerð ESB (reglugerð (ESB) 2016/679, „GDPR“) og spænsku lífrænu lögin 3/2018 um vernd persónuupplýsinga og tryggingu stafrænna réttinda („LOPDGDD“).
 
@@ -80,7 +80,7 @@ Gögn um ofnæmi þitt, óþol, hráefni sem þér líkar illa við, **tegund ma
 |---|---|
 | Stofnun og rekstur aðgangs þíns (þ.m.t. gesta og innskráning með Google) og veiting kjarnaeiginleika: safn, eldunarhamur, skipuleggjari, karfa, PDF-útflutningur, eftirlæti | Efndir samnings, b-liður 1. mgr. 6. gr. |
 | Síun eftir ofnæmi, því sem þér líkar illa við og mataræði; næringardagbók; skráning úr eldunarham; vistun niðurstaðna úr skannanum eða hraðskráningu | Afdráttarlaust samþykki, a-liður 1. mgr. 6. gr. + a-liður 2. mgr. 9. gr. |
-| Gervigreindarmatarskanni (myndir sendar til OpenAI til greiningar) | Samþykki, a-liður 1. mgr. 6. gr., beðið um fyrir fyrstu notkun. Vistun niðurstaðna í dagbókina þína krefst einnig samþykkis fyrir heilsufarsgögnum í kafla 4 |
+| Gervigreindarmatarskanni (myndin og hugsanleg ábending um nafn matarins sem þú skrifar eru sendar til OpenAI til greiningar) | Samþykki, a-liður 1. mgr. 6. gr., beðið um fyrir fyrstu notkun. Vistun niðurstaðna í dagbókina þína krefst einnig samþykkis fyrir heilsufarsgögnum í kafla 4 |
 | Gervigreindarþýðing uppskrifta og tilkynninga | Lögmætir hagsmunir af því að bjóða efni á nokkrum tungumálum, f-liður 1. mgr. 6. gr. Þetta varðar aðeins uppskriftatexta, ekki persónuupplýsingar |
 | Birting umsagna, mynda og innsendra uppskrifta og umsjón með þeim | Samningur, b-liður 1. mgr. 6. gr.; lögmætir hagsmunir af því að halda samfélaginu öruggu og löglegu, f-liður 1. mgr. 6. gr. |
 | Áætlað verð í matvöruverslunum fyrir þitt svæði | Samningur, b-liður 1. mgr. 6. gr. |
@@ -145,7 +145,7 @@ Sumir veitendur eru staðsettir í, eða hafa aðgang að gögnum frá, Bandarí
 | Skráningar um að við höfum eytt heilsufarsgögnum þínum (auðkenni aðgangs, dagsetning, hverju var eytt; engin heilsufarsgögn) | 3 ár frá eyðingu, til að sýna að við urðum við beiðni þinni |
 | Gestaaðgangar | Eytt eftir 12 mánaða óvirkni |
 | Óvirkir skráðir aðgangar | Eftir 23 mánaða óvirkni sendum við viðvörun í tölvupósti. Aðgangnum er eytt eftir 24 mánuði og aldrei fyrr en 30 dögum eftir viðvörunina. Ef þú skráir þig inn aftur er hætt við eyðinguna. Stjórnandaaðgangar eru undanþegnir, og sömuleiðis skráðir aðgangar án netfangs því ekki er hægt að vara þá við |
-| Skannamyndir | Vistaðar í aðgangi þínum og eytt með honum |
+| Skannamyndir | Vistaðar í aðgangi þínum aðeins ef þú vistar niðurstöðuna í dagbókina þína, og er þeim þá eytt með þeirri færslu eða með aðgangi þínum. Ef þú skannar án þess að vista geymir Riov ekki myndina. |
 | Umsagnir og myndir með umsögnum | Eytt þegar þú eyðir þeim eða aðgangi þínum |
 | Innsendar uppskriftir | Uppskriftum í bið (óbirtum) er eytt með aðgangi þínum. Birtar uppskriftir eru geymdar svo safnið og áætlanir annarra notenda haldi áfram að virka, en nafn þitt er fjarlægt |
 | Ábendingar og viðhengi í appinu | Eytt með aðgangi þínum |
@@ -189,7 +189,7 @@ Til að nýta rétt sendu tölvupóst á **[info@riov.app](mailto:info@riov.app)
 
 ## 12. Lágmarksaldur
 
-Lagalegur lágmarksaldur til að nota Riov er **14** (7. gr. LOPDGDD). Ef þú býrð utan Spánar og land þitt setur hærri aldur fyrir stafrænt samþykki (til dæmis 15 í Frakklandi eða 16 í Rúmeníu) gildir sá aldur. Undir þeim aldri vinnum við gögn þín aðeins með samþykki foreldris eða forráðamanns. Til að beita einni reglu alls staðar biðjum við alla notendur við skráningu að staðfesta að þeir séu **að minnsta kosti 16 ára, eða hafi samþykki foreldris eða forráðamanns**. Við söfnum ekki vísvitandi gögnum frá börnum undir viðeigandi aldri án slíks samþykkis. Ef við komumst að því að við höfum gert það eyðum við þeim. Foreldrar eða forráðamenn geta haft samband á [info@riov.app](mailto:info@riov.app).
+Lagalegur lágmarksaldur til að nota Riov er **14** (7. gr. LOPDGDD). Ef þú býrð utan Spánar og land þitt setur hærri aldur fyrir stafrænt samþykki (til dæmis 15 í Frakklandi eða 16 í Rúmeníu) gildir sá aldur. Undir þeim aldri vinnum við gögn þín aðeins með samþykki foreldris eða forráðamanns. Til að beita einni reglu alls staðar biðjum við alla notendur við skráningu að staðfesta að þeir séu **að minnsta kosti 16 ára, eða hafi samþykki foreldris eða forráðamanns**. Við söfnum ekki vísvitandi gögnum frá börnum undir viðeigandi aldri án slíks samþykkis. Ef við komumst að því að við höfum gert það eyðum við þeim. Foreldrar eða forráðamenn geta haft samband á [info@riov.app](mailto:info@riov.app). Enginn yngri en 13 ára má nota Riov, jafnvel ekki með samþykki foreldris eða forráðamanns. Við söfnum ekki vísvitandi persónuupplýsingum frá börnum yngri en 13 ára. Ef við komumst að því að við höfum gert það eyðum við þeim.
 
 ## 13. Vefsíða, vafrakökur og áþekk tækni
 

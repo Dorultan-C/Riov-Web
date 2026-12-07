@@ -1,6 +1,6 @@
 # A Riov adatvédelmi tájékoztatója
 
-**Utolsó frissítés: 2026. november 18.** · Verzió: 2.5
+**Utolsó frissítés: 2026. december 7.** · Verzió: 2.6
 
 Ez az adatvédelmi tájékoztató elmagyarázza, hogyan kezeljük az Ön személyes adatait, amikor a Riov mobilalkalmazást (az „Alkalmazás”) és a www.riov.app weboldalt (a „Weboldal”, együtt: a „Szolgáltatások”) használja. A tájékoztató az uniós általános adatvédelmi rendelet (az (EU) 2016/679 rendelet, „GDPR”) és a személyes adatok védelméről és a digitális jogok biztosításáról szóló 3/2018. számú spanyol sarkalatos törvény („LOPDGDD”) követelményeinek megfelelően készült.
 
@@ -80,7 +80,7 @@ Egészségügyi adatokra vonatkozó hozzájárulását bármikor megadhatja, vis
 |---|---|
 | Fiókjának létrehozása és működtetése (beleértve a vendégfiókot és a Google-bejelentkezést) és az alapfunkciók biztosítása: katalógus, főzési mód, tervező, Kosár, PDF-export, kedvencek | Szerződés teljesítése, 6. cikk (1) bekezdés b) pont |
 | Szűrés allergiák, nem kedvelt hozzávalók és étrend szerint; táplálkozási napló; rögzítés főzési módban; szkenner- vagy gyors hozzáadási eredmények mentése | Kifejezett hozzájárulás, 6. cikk (1) bekezdés a) pont + 9. cikk (2) bekezdés a) pont |
-| MI-ételszkenner (a képeket elemzésre az OpenAI-nak küldjük) | Hozzájárulás, 6. cikk (1) bekezdés a) pont, amelyet az első használat előtt kérünk. Az eredmények naplóba mentéséhez a 4. szakasz szerinti, egészségügyi adatokra vonatkozó hozzájárulás is szükséges |
+| MI-ételszkenner (a fotót és az Ön által esetleg beírt ételnév-tippet elemzésre az OpenAI-nak küldjük) | Hozzájárulás, 6. cikk (1) bekezdés a) pont, amelyet az első használat előtt kérünk. Az eredmények naplóba mentéséhez a 4. szakasz szerinti, egészségügyi adatokra vonatkozó hozzájárulás is szükséges |
 | Receptek és közlemények MI-fordítása | Jogos érdek a tartalom több nyelven való kínálásához, 6. cikk (1) bekezdés f) pont. Ez csak a receptek szövegét érinti, személyes adatokat nem |
 | Vélemények, fotók és beküldött receptek közzététele és moderálása | Szerződés, 6. cikk (1) bekezdés b) pont; jogos érdek a közösség biztonságának és jogszerűségének megőrzéséhez, 6. cikk (1) bekezdés f) pont |
 | Szupermarketár-becslések az Ön régiójára | Szerződés, 6. cikk (1) bekezdés b) pont |
@@ -145,7 +145,7 @@ A vonatkozó garanciák másolatát az [info@riov.app](mailto:info@riov.app) cí
 | Nyilvántartás arról, hogy töröltük az egészségügyi adatait (fiókazonosító, dátum, mi került törlésre; egészségügyi adatok nélkül) | A törléstől számított 3 évig, annak igazolására, hogy teljesítettük a kérelmét |
 | Vendégfiókok | 12 hónapnyi inaktivitás után töröljük |
 | Inaktív regisztrált fiókok | 23 hónapnyi inaktivitás után figyelmeztető e-mailt küldünk. A fiókot 24 hónap után töröljük, de soha nem a figyelmeztetéstől számított 30 napon belül. Az újbóli bejelentkezés megszakítja a törlést. Az adminisztrátori fiókok kivételt képeznek, csakúgy, mint az e-mail-cím nélküli regisztrált fiókok, mert őket nem lehet figyelmeztetni |
-| Szkennerképek | A fiókjában tároljuk, és azzal együtt töröljük |
+| Szkennerképek | Csak akkor tároljuk a fiókjában, ha az eredményt elmenti a naplójába, és ekkor az adott bejegyzéssel vagy a fiókjával együtt töröljük. Ha mentés nélkül szkennel, a Riov nem őrzi meg a fotót. |
 | Vélemények és véleményfotók | Akkor töröljük, amikor Ön törli őket vagy a fiókját |
 | Beküldött receptek | A függőben lévő (közzé nem tett) recepteket a fiókjával együtt töröljük. A közzétett recepteket megőrizzük, hogy a katalógus és más felhasználók tervei továbbra is működjenek, de az Ön nevét eltávolítjuk |
 | Alkalmazáson belüli visszajelzések és csatolmányok | A fiókjával együtt töröljük |
@@ -189,7 +189,7 @@ Jogai gyakorlásához írjon az **[info@riov.app](mailto:info@riov.app)** címre
 
 ## 12. Korhatár
 
-A Riov használatának törvényes alsó korhatára **14** év (LOPDGDD 7. cikk). Ha Ön Spanyolországon kívül él, és az Ön országa magasabb digitális beleegyezési korhatárt határoz meg (például Franciaországban 15, Romániában 16 év), akkor az a korhatár alkalmazandó. E korhatár alatt adatait csak szülő vagy gondviselő hozzájárulásával kezeljük. Hogy mindenhol egyetlen szabályt alkalmazzunk, a regisztrációkor minden felhasználótól kérjük annak megerősítését, hogy **legalább 16 éves, vagy rendelkezik szülője vagy gondviselője hozzájárulásával**. Nem gyűjtünk tudatosan adatokat az alkalmazandó korhatár alatti gyermekektől e hozzájárulás nélkül. Ha tudomásunkra jut, hogy ez mégis megtörtént, az adatokat töröljük. Szülők vagy gondviselők az [info@riov.app](mailto:info@riov.app) címen vehetik fel velünk a kapcsolatot.
+A Riov használatának törvényes alsó korhatára **14** év (LOPDGDD 7. cikk). Ha Ön Spanyolországon kívül él, és az Ön országa magasabb digitális beleegyezési korhatárt határoz meg (például Franciaországban 15, Romániában 16 év), akkor az a korhatár alkalmazandó. E korhatár alatt adatait csak szülő vagy gondviselő hozzájárulásával kezeljük. Hogy mindenhol egyetlen szabályt alkalmazzunk, a regisztrációkor minden felhasználótól kérjük annak megerősítését, hogy **legalább 16 éves, vagy rendelkezik szülője vagy gondviselője hozzájárulásával**. Nem gyűjtünk tudatosan adatokat az alkalmazandó korhatár alatti gyermekektől e hozzájárulás nélkül. Ha tudomásunkra jut, hogy ez mégis megtörtént, az adatokat töröljük. Szülők vagy gondviselők az [info@riov.app](mailto:info@riov.app) címen vehetik fel velünk a kapcsolatot. Senki sem használhatja a Riovot 13 éves kora alatt, még szülő vagy gondviselő hozzájárulásával sem. Nem gyűjtünk tudatosan személyes adatokat 13 év alatti gyermekektől. Ha tudomásunkra jut, hogy ez mégis megtörtént, az adatokat töröljük.
 
 ## 13. Weboldal, sütik és hasonló technológiák
 

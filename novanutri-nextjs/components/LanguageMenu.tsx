@@ -31,6 +31,7 @@ const LANG_UI: Record<SiteLang, { short: string; englishName: string; flag: Flag
   lv: { short: "LV", englishName: "Latvian", flag: "lv" },
   lt: { short: "LT", englishName: "Lithuanian", flag: "lt" },
   mt: { short: "MT", englishName: "Maltese", flag: "mt" },
+  "es-us": { short: "ES-US", englishName: "Spanish (US)", flag: "us" },
   nb: { short: "NB", englishName: "Norwegian Bokmål", flag: "no" },
   is: { short: "IS", englishName: "Icelandic", flag: "is" },
   tr: { short: "TR", englishName: "Turkish", flag: "tr" },

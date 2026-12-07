@@ -1,6 +1,6 @@
 # Termini e condizioni di Riov
 
-**Ultimo aggiornamento: 1 dicembre 2026** · Versione 2.2
+**Ultimo aggiornamento: 7 dicembre 2026** · Versione 2.3
 
 ## 1. Chi siamo
 
@@ -21,7 +21,7 @@ I tuoi dati personali sono trattati secondo la nostra **Informativa sulla privac
 
 ## 3. Requisiti
 
-L'età minima legale per utilizzare Riov è di **14 anni**, oppure l'età del consenso digitale più alta prevista nel tuo Paese se vivi fuori dalla Spagna (ad esempio 15 anni in Francia o 16 in Romania). Al di sotto di tale età, puoi usare i Servizi solo con il consenso di un genitore o tutore. Per applicare un'unica regola semplice ovunque, Riov adotta **16 anni** come soglia uniforme: al momento della registrazione confermi di avere almeno 16 anni o che un genitore o tutore ha acconsentito al tuo utilizzo dei Servizi. Se hai meno di 18 anni, confermi che un genitore o tutore è d'accordo con il tuo utilizzo dei Servizi. I Servizi sono destinati a un uso personale e non commerciale.
+L'età minima legale per utilizzare Riov è di **14 anni**, oppure l'età del consenso digitale più alta prevista nel tuo Paese se vivi fuori dalla Spagna (ad esempio 15 anni in Francia o 16 in Romania). Al di sotto di tale età, puoi usare i Servizi solo con il consenso di un genitore o tutore. Per applicare un'unica regola semplice ovunque, Riov adotta **16 anni** come soglia uniforme: al momento della registrazione confermi di avere almeno 16 anni o che un genitore o tutore ha acconsentito al tuo utilizzo dei Servizi. Se hai meno di 18 anni, confermi che un genitore o tutore è d'accordo con il tuo utilizzo dei Servizi. I Servizi sono destinati a un uso personale e non commerciale. Nessuno di età inferiore a **13** anni può usare i Servizi, nemmeno con il consenso di un genitore o tutore.
 
 ## 4. Account e accesso come ospite
 

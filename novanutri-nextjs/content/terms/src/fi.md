@@ -1,6 +1,6 @@
 # Riovin käyttöehdot
 
-**Päivitetty viimeksi 1. joulukuuta 2026** · Versio 2.2
+**Päivitetty viimeksi 7. joulukuuta 2026** · Versio 2.3
 
 ## 1. Keitä olemme
 
@@ -21,7 +21,7 @@ Henkilötietojasi käsitellään erillisen **Tietosuojaselosteemme** mukaisesti.
 
 ## 3. Kelpoisuus
 
-Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta tai maasi korkeampi digitaalisen suostumuksen ikäraja, jos asut Espanjan ulkopuolella (esimerkiksi 15 Ranskassa tai 16 Romaniassa). Tämän ikärajan alittavana voit käyttää Palveluja vain vanhemman tai huoltajan suostumuksella. Jotta yksi yksinkertainen sääntö pätisi kaikkialla, Riov käyttää yhtenäisenä rajana **16** vuotta: rekisteröityessäsi vahvistat olevasi vähintään 16-vuotias tai että vanhempasi tai huoltajasi on antanut suostumuksensa siihen, että käytät Palveluja. Jos olet alle 18-vuotias, vahvistat, että vanhempasi tai huoltajasi hyväksyy Palvelujen käyttösi. Palvelut on tarkoitettu henkilökohtaiseen, ei-kaupalliseen käyttöön.
+Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta tai maasi korkeampi digitaalisen suostumuksen ikäraja, jos asut Espanjan ulkopuolella (esimerkiksi 15 Ranskassa tai 16 Romaniassa). Tämän ikärajan alittavana voit käyttää Palveluja vain vanhemman tai huoltajan suostumuksella. Jotta yksi yksinkertainen sääntö pätisi kaikkialla, Riov käyttää yhtenäisenä rajana **16** vuotta: rekisteröityessäsi vahvistat olevasi vähintään 16-vuotias tai että vanhempasi tai huoltajasi on antanut suostumuksensa siihen, että käytät Palveluja. Jos olet alle 18-vuotias, vahvistat, että vanhempasi tai huoltajasi hyväksyy Palvelujen käyttösi. Palvelut on tarkoitettu henkilökohtaiseen, ei-kaupalliseen käyttöön. Alle **13**-vuotiaat eivät saa käyttää Palveluja, vaikka vanhempi tai huoltaja antaisi suostumuksensa.
 
 ## 4. Tilit ja vieraskäyttö
 

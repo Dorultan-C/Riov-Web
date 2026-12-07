@@ -1,6 +1,6 @@
 # Politica de confidențialitate Riov
 
-**Ultima actualizare: 18 noiembrie 2026** · Versiunea 2.5
+**Ultima actualizare: 7 decembrie 2026** · Versiunea 2.6
 
 Prezenta Politică de confidențialitate explică modul în care sunt prelucrate datele tale cu caracter personal atunci când utilizezi aplicația mobilă Riov („Aplicația”) și site-ul www.riov.app („Site-ul”), denumite împreună „Serviciile”. Aceasta este redactată în conformitate cu Regulamentul general privind protecția datelor al UE (Regulamentul (UE) 2016/679, „GDPR”) și cu Legea organică spaniolă 3/2018 privind protecția datelor cu caracter personal și garantarea drepturilor digitale („LOPDGDD”).
 
@@ -80,7 +80,7 @@ Datele despre alergiile, intoleranțele, ingredientele care nu îți plac, **tip
 |---|---|
 | Crearea și administrarea contului tău (inclusiv contul de vizitator și conectarea cu Google) și furnizarea funcțiilor principale: catalog, modul „Mod de Gătire”, planificator, Coș, export PDF, favorite | Executarea unui contract, art. 6 alin. (1) lit. (b) |
 | Filtrarea după alergii, ingrediente nedorite și dietă; jurnal nutrițional; înregistrarea din modul „Mod de Gătire”; salvarea rezultatelor din scaner sau din adăugarea rapidă | Consimțământ explicit, art. 6 alin. (1) lit. (a) + art. 9 alin. (2) lit. (a) |
-| Scaner de alimente cu IA (imagini trimise către OpenAI pentru analiză) | Consimțământ, art. 6 alin. (1) lit. (a), solicitat înainte de prima utilizare. Salvarea rezultatelor în jurnal necesită și consimțământul privind datele de sănătate din secțiunea 4 |
+| Scaner de alimente cu IA (fotografia și eventualul indiciu cu numele alimentului pe care îl scrii, trimise către OpenAI pentru analiză) | Consimțământ, art. 6 alin. (1) lit. (a), solicitat înainte de prima utilizare. Salvarea rezultatelor în jurnal necesită și consimțământul privind datele de sănătate din secțiunea 4 |
 | Traducerea cu IA a rețetelor și a anunțurilor | Interes legitim de a oferi conținut în mai multe limbi, art. 6 alin. (1) lit. (f). Implică doar textul rețetelor, nu date cu caracter personal |
 | Publicarea și moderarea recenziilor, fotografiilor și rețetelor trimise | Contract, art. 6 alin. (1) lit. (b); interes legitim de a menține comunitatea sigură și conformă cu legea, art. 6 alin. (1) lit. (f) |
 | Estimări ale prețurilor din supermarketuri pentru regiunea ta | Contract, art. 6 alin. (1) lit. (b) |
@@ -145,7 +145,7 @@ Poți solicita o copie a garanțiilor relevante la [info@riov.app](mailto:info@r
 | Evidența faptului că am șters datele tale privind sănătatea (ID-ul contului, data, ce s-a șters; fără date privind sănătatea) | 3 ani de la ștergere, pentru a dovedi că am dat curs cererii tale |
 | Conturi de vizitator | Șterse după 12 luni de inactivitate |
 | Conturi înregistrate inactive | După 23 de luni de inactivitate trimitem un e-mail de avertizare. Contul este șters la 24 de luni și niciodată mai devreme de 30 de zile de la avertizare. Reconectarea anulează ștergerea. Sunt exceptate conturile de administrator, precum și conturile înregistrate fără adresă de e-mail, deoarece acestea nu pot fi avertizate |
-| Imagini din scaner | Stocate în contul tău și șterse odată cu acesta |
+| Imagini din scaner | Stocate în contul tău doar dacă salvezi rezultatul în jurnal, apoi șterse odată cu acea intrare sau cu contul tău. Dacă scanezi fără să salvezi, Riov nu păstrează fotografia. |
 | Recenzii și fotografii din recenzii | Șterse când le ștergi tu sau când îți ștergi contul |
 | Rețete trimise | Rețetele în așteptare (nepublicate) sunt șterse odată cu contul tău. Rețetele publicate sunt păstrate pentru ca catalogul și planurile altor utilizatori să funcționeze în continuare, dar numele tău este eliminat |
 | Feedback trimis din Aplicație și atașamente | Șterse odată cu contul tău |
@@ -189,7 +189,7 @@ Pentru a-ți exercita un drept, scrie la **[info@riov.app](mailto:info@riov.app)
 
 ## 12. Vârsta minimă
 
-Vârsta minimă legală pentru a folosi Riov este de **14 ani** (art. 7 LOPDGDD). Dacă locuiești în afara Spaniei și țara ta stabilește o vârstă mai mare pentru consimțământul digital (de exemplu 15 ani în Franța sau 16 ani în România), se aplică acea vârstă. Sub această vârstă, îți prelucrăm datele numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă peste tot, la înregistrare îi rugăm pe toți utilizatorii să confirme că au **cel puțin 16 ani sau că au consimțământul părintelui ori al tutorelui**. Nu colectăm cu bună știință date de la copii sub vârsta aplicabilă fără acest consimțământ. Dacă aflăm că am făcut acest lucru, le vom șterge. Părinții sau tutorii ne pot contacta la [info@riov.app](mailto:info@riov.app).
+Vârsta minimă legală pentru a folosi Riov este de **14 ani** (art. 7 LOPDGDD). Dacă locuiești în afara Spaniei și țara ta stabilește o vârstă mai mare pentru consimțământul digital (de exemplu 15 ani în Franța sau 16 ani în România), se aplică acea vârstă. Sub această vârstă, îți prelucrăm datele numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă peste tot, la înregistrare îi rugăm pe toți utilizatorii să confirme că au **cel puțin 16 ani sau că au consimțământul părintelui ori al tutorelui**. Nu colectăm cu bună știință date de la copii sub vârsta aplicabilă fără acest consimțământ. Dacă aflăm că am făcut acest lucru, le vom șterge. Părinții sau tutorii ne pot contacta la [info@riov.app](mailto:info@riov.app). Nimeni sub 13 ani nu poate folosi Riov, nici măcar cu consimțământul unui părinte sau tutore. Nu colectăm cu bună știință date personale de la copii sub 13 ani. Dacă aflăm că am făcut acest lucru, le vom șterge.
 
 ## 13. Site, cookie-uri și tehnologii similare
 

@@ -180,6 +180,7 @@ const messages = {
     rights: "Id-drittijiet kollha riżervati.",
     terms: "Termini u Kondizzjonijiet",
     privacy: "Politika tal-Privatezza",
+    consumerHealth: "Politika tal-Privatezza dwar id-Data tas-Saħħa tal-Konsumatur (bl-Ingliż)",
     license: "Liċenzja",
   },
   license: {
@@ -251,7 +252,7 @@ const messages = {
       },
       {
         q: "Liema lingwi u unitajiet jappoġġja Riov?",
-        a: `Dan is-sit web huwa disponibbli bil-Malti, bl-Ingliż, bl-Ispanjol, bil-Kattalan, bil-Franċiż, bit-Taljan, bir-Rumen, bid-Daniż, bil-Ġermaniż, bil-Portugiż, bl-Olandiż, bil-Pollakk, bl-Isvediż, biċ-Ċek, bil-Grieg, bl-Ungeriż, bil-Bulgaru, bis-Slovakk, bil-Finlandiż, bil-Kroat, bis-Sloven, bl-Estonjan, bil-Latvjan, bil-Litwan, bin-Norveġiż (Bokmål), bl-Islandiż, bit-Tork, bl-Albaniż, bis-Serb, bil-Bosnijak, bil-Maċedonjan, bir-Russu, biċ-Ċiniż u bl-Għarbi. L-app hija disponibbli bl-Ingliż, bl-Ispanjol, bil-Kattalan, bil-Franċiż, bit-Taljan, bir-Rumen u bid-Daniż, u għadha mhix disponibbli bil-Ġermaniż, bil-Portugiż, bl-Olandiż, bil-Pollakk, bl-Isvediż, biċ-Ċek, bil-Grieg, bl-Ungeriż, bil-Bulgaru, bis-Slovakk, bil-Finlandiż, bil-Kroat, bis-Sloven, bl-Estonjan, bil-Latvjan, bil-Litwan, bil-Malti, bin-Norveġiż (Bokmål), bl-Islandiż, bit-Tork, bl-Albaniż, bis-Serb, bil-Bosnijak, bil-Maċedonjan, bir-Russu, biċ-Ċiniż jew bl-Għarbi. Fl-app tista' taqleb bejn unitajiet metriċi u unitajiet konvenzjonali tal-Istati Uniti. ${availabilityNote}`,
+        a: `Dan is-sit web huwa disponibbli bil-Malti, bl-Ispanjol (Stati Uniti), bl-Ingliż, bl-Ispanjol, bil-Kattalan, bil-Franċiż, bit-Taljan, bir-Rumen, bid-Daniż, bil-Ġermaniż, bil-Portugiż, bl-Olandiż, bil-Pollakk, bl-Isvediż, biċ-Ċek, bil-Grieg, bl-Ungeriż, bil-Bulgaru, bis-Slovakk, bil-Finlandiż, bil-Kroat, bis-Sloven, bl-Estonjan, bil-Latvjan, bil-Litwan, bin-Norveġiż (Bokmål), bl-Islandiż, bit-Tork, bl-Albaniż, bis-Serb, bil-Bosnijak, bil-Maċedonjan, bir-Russu, biċ-Ċiniż u bl-Għarbi. L-app hija disponibbli bl-Ingliż, bl-Ispanjol, bil-Kattalan, bil-Franċiż, bit-Taljan, bir-Rumen u bid-Daniż, u għadha mhix disponibbli bil-Ġermaniż, bil-Portugiż, bl-Olandiż, bil-Pollakk, bl-Isvediż, biċ-Ċek, bil-Grieg, bl-Ungeriż, bil-Bulgaru, bis-Slovakk, bil-Finlandiż, bil-Kroat, bis-Sloven, bl-Estonjan, bil-Latvjan, bil-Litwan, bil-Malti, bl-Ispanjol (Stati Uniti), bin-Norveġiż (Bokmål), bl-Islandiż, bit-Tork, bl-Albaniż, bis-Serb, bil-Bosnijak, bil-Maċedonjan, bir-Russu, biċ-Ċiniż jew bl-Għarbi. Fl-app tista' taqleb bejn unitajiet metriċi u unitajiet konvenzjonali tal-Istati Uniti. ${availabilityNote}`,
       },
       {
         q: "Kemm jiswa Riov?",
