@@ -23,6 +23,9 @@ import et from "./et";
 import lv from "./lv";
 import lt from "./lt";
 import mt from "./mt";
+import nb from "./nb";
+import tr from "./tr";
+import sq from "./sq";
 import ru from "./ru";
 import zh from "./zh";
 import ar from "./ar";
@@ -36,7 +39,7 @@ export type { SiteMessages };
  * The header selector and the saved language apply without further wiring
  * on any route rendered through `AppShell`.
  */
-const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da, de, pt, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, ru, zh, ar };
+const MESSAGES: Record<SiteLang, SiteMessages> = { en, es, ca, fr, it, ro, da, de, pt, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, nb, tr, sq, ru, zh, ar };
 
 export function getSiteMessages(lang: SiteLang): SiteMessages {
   return MESSAGES[lang];

@@ -40,6 +40,9 @@ export function termsAlternates(): Record<string, string> {
     "et-EE": `${SITE_ORIGIN}/terms/et`,
     "lv-LV": `${SITE_ORIGIN}/terms/lv`,
     "lt-LT": `${SITE_ORIGIN}/terms/lt`,
+    "nb-NO": `${SITE_ORIGIN}/terms/nb`,
+    "tr-TR": `${SITE_ORIGIN}/terms/tr`,
+    "sq-AL": `${SITE_ORIGIN}/terms/sq`,
     "x-default": `${SITE_ORIGIN}/terms`,
   };
 }

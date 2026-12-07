@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Ce limbi și unități acceptă Riov?",
-        a: "Acest site este în engleză, spaniolă, catalană, franceză, italiană, română, daneză, germană, portugheză, neerlandeză, poloneză, suedeză, cehă, greacă, maghiară, bulgară, slovacă, finlandeză, croată, slovenă, estonă, letonă, lituaniană, malteză, rusă, chineză și arabă. Aplicația este în engleză, spaniolă, catalană, franceză, italiană, română și daneză, și nu este încă disponibilă în germană, în portugheză, în neerlandeză, în poloneză, în suedeză, în cehă, în greacă, în maghiară, în bulgară, în slovacă, în finlandeză, în croată, în slovenă, în estonă, în letonă, în lituaniană, în malteză, în rusă, în chineză sau în arabă. În aplicație poți folosi unități metrice sau unități din sistemul american.",
+        a: "Acest site este în engleză, spaniolă, catalană, franceză, italiană, română, daneză, germană, portugheză, neerlandeză, poloneză, suedeză, cehă, greacă, maghiară, bulgară, slovacă, finlandeză, croată, slovenă, estonă, letonă, lituaniană, malteză, norvegiană (bokmål), turcă, albaneză, rusă, chineză și arabă. Aplicația este în engleză, spaniolă, catalană, franceză, italiană, română și daneză, și nu este încă disponibilă în germană, în portugheză, în neerlandeză, în poloneză, în suedeză, în cehă, în greacă, în maghiară, în bulgară, în slovacă, în finlandeză, în croată, în slovenă, în estonă, în letonă, în lituaniană, în malteză, în norvegiană (bokmål), în turcă, în albaneză, în rusă, în chineză sau în arabă. În aplicație poți folosi unități metrice sau unități din sistemul american.",
       },
       {
         q: "Cât costă Riov?",

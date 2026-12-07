@@ -46,6 +46,9 @@ export function privacyAlternates(): Record<string, string> {
     "lv-LV": `${SITE_ORIGIN}/privacy/lv`,
     "lt-LT": `${SITE_ORIGIN}/privacy/lt`,
     "mt-MT": `${SITE_ORIGIN}/privacy/mt`,
+    "nb-NO": `${SITE_ORIGIN}/privacy/nb`,
+    "tr-TR": `${SITE_ORIGIN}/privacy/tr`,
+    "sq-AL": `${SITE_ORIGIN}/privacy/sq`,
     "x-default": `${SITE_ORIGIN}/privacy`,
   };
 }
