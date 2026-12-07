@@ -20,9 +20,12 @@ import hr from './hr';
 import sl from './sl';
 import et from './et';
 import lv from './lv';
+import nb from './nb';
+import tr from './tr';
+import sq from './sq';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, nb, tr, sq };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'nb', 'tr', 'sq'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];

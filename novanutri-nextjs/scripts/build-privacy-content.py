@@ -25,12 +25,16 @@ META = {
   'sl': {'htmlLang':'sl-SI','title':'Politika zasebnosti','policyTitle':'Politika zasebnosti Riov','lastUpdated':'Zadnja posodobitev: 18. novembra 2026','version':'Različica 2.5','languageName':'Slovenščina','path':'sl'},
   'et': {'htmlLang':'et-EE','title':'Privaatsuspoliitika','policyTitle':'Riovi privaatsuspoliitika','lastUpdated':'Viimati uuendatud: 18. november 2026','version':'Versioon 2.5','languageName':'Eesti','path':'et'},
   'lv': {'htmlLang':'lv-LV','title':'Privātuma politika','policyTitle':'Riov privātuma politika','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 18. novembrī','version':'Versija 2.5','languageName':'Latviešu','path':'lv'},
+  'nb': {'htmlLang':'nb-NO','title':'Personvernerklæring','policyTitle':'Riovs personvernerklæring','lastUpdated':'Sist oppdatert: 18. november 2026','version':'Versjon 2.5','languageName':'Norsk bokmål','path':'nb'},
+  'tr': {'htmlLang':'tr-TR','title':'Gizlilik Politikası','policyTitle':'Riov Gizlilik Politikası','lastUpdated':'Son güncelleme: 18 Kasım 2026','version':'Sürüm 2.5','languageName':'Türkçe','path':'tr'},
+  'sq': {'htmlLang':'sq-AL','title':'Politika e Privatësisë','policyTitle':'Politika e Privatësisë e Riov','lastUpdated':'Përditësuar së fundi: 18 nëntor 2026','version':'Versioni 2.5','languageName':'Shqip','path':'sq'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'nl':'Taal','pl':'Język','sv':'Språk','cs':'Jazyk','el':'Γλώσσα',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
+  'nb':'Språk','tr':'Dil','sq':'Gjuha',
 }
 
 def md_to_html(md: str) -> str:
@@ -92,9 +96,12 @@ import hr from './hr';
 import sl from './sl';
 import et from './et';
 import lv from './lv';
+import nb from './nb';
+import tr from './tr';
+import sq from './sq';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, nb, tr, sq };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'nb', 'tr', 'sq'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];

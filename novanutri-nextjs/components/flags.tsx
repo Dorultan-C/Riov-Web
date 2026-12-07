@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "no" | "tr" | "al" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -362,6 +362,44 @@ function China() {
   );
 }
 
+function Norway() {
+  // Nordic cross offset to the hoist. Proportions 6:1:2:1:12 wide and 6:1:2:1:6 high.
+  return (
+    <Svg label="Norway">
+      <rect width="60" height="40" fill="#BA0C2F" />
+      <rect x="16.364" width="10.909" height="40" fill="#FFFFFF" />
+      <rect y="15" width="60" height="10" fill="#FFFFFF" />
+      <rect x="19.091" width="5.455" height="40" fill="#00205B" />
+      <rect y="17.5" width="60" height="5" fill="#00205B" />
+    </Svg>
+  );
+}
+
+function Turkey() {
+  return (
+    <Svg label="Turkey">
+      <rect width="60" height="40" fill="#E30A17" />
+      <circle cx="21.25" cy="20" r="10" fill="#FFFFFF" />
+      <circle cx="23.75" cy="20" r="8" fill="#E30A17" />
+      <polygon points={starPoints(28.6, 20, 3.8, -Math.PI / 2)} fill="#FFFFFF" />
+    </Svg>
+  );
+}
+
+function Albania() {
+  return (
+    <Svg label="Albania">
+      <rect width="60" height="40" fill="#E41E20" />
+      <g fill="#000000">
+        <path d="M28.6 16.8C22 13.2 14 12.6 7 16.2 11.2 17.2 15.8 16.6 19.2 17.6 13.2 19.8 9 24.4 8.4 29.4 14 24.8 19.6 21.6 24.2 19.6 23.2 23.8 23.8 28.4 25.8 33L30 28.8 34.2 33C36.2 28.4 36.8 23.8 35.8 19.6 40.4 21.6 46 24.8 51.6 29.4 51 24.4 46.8 19.8 40.8 17.6 44.2 16.6 48.8 17.2 53 16.2 46 12.6 38 13.2 31.4 16.8Z" />
+        <path d="M27.4 15.4C25.4 11.2 21 9.2 17.2 10.6 15.2 11.4 15 13.2 16.8 14.2L13.2 14.6 17.2 15.8C20.2 16.6 24 16.8 27.6 15.6Z" />
+        <path d="M32.6 15.4C34.6 11.2 39 9.2 42.8 10.6 44.8 11.4 45 13.2 43.2 14.2L46.8 14.6 42.8 15.8C39.8 16.6 36 16.8 32.4 15.6Z" />
+        <path d="M25.8 29.4 22.6 36.6 27.2 31.4 30 37.4 32.8 31.4 37.4 36.6 34.2 29.4Z" />
+      </g>
+    </Svg>
+  );
+}
+
 // Arabic is not one country's language: a neutral language tile, not a national flag (FlagId "arabic", like "catalonia").
 function ArabicLanguage() {
   return (
@@ -395,6 +433,9 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   si: Slovenia,
   ee: Estonia,
   lv: Latvia,
+  no: Norway,
+  tr: Turkey,
+  al: Albania,
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,

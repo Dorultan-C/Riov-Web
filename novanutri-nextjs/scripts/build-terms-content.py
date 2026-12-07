@@ -21,11 +21,15 @@ META = {
   'sl': {'htmlLang':'sl-SI','title':'Pogoji uporabe','termsTitle':'Pogoji uporabe Riov','lastUpdated':'Zadnja posodobitev: 1. decembra 2026','version':'Različica 2.2','languageName':'Slovenščina','path':'sl'},
   'et': {'htmlLang':'et-EE','title':'Kasutustingimused','termsTitle':'Riovi kasutustingimused','lastUpdated':'Viimati uuendatud: 1. detsember 2026','version':'Versioon 2.2','languageName':'Eesti','path':'et'},
   'lv': {'htmlLang':'lv-LV','title':'Lietošanas noteikumi','termsTitle':'Riov lietošanas noteikumi','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 1. decembrī','version':'Versija 2.2','languageName':'Latviešu','path':'lv'},
+  'nb': {'htmlLang':'nb-NO','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Sist oppdatert: 1. desember 2026','version':'Versjon 2.2','languageName':'Norsk bokmål','path':'nb'},
+  'tr': {'htmlLang':'tr-TR','title':'Şartlar ve Koşullar','termsTitle':'Riov Şartlar ve Koşulları','lastUpdated':'Son güncelleme: 1 Aralık 2026','version':'Sürüm 2.2','languageName':'Türkçe','path':'tr'},
+  'sq': {'htmlLang':'sq-AL','title':'Kushtet dhe Termat','termsTitle':'Kushtet dhe Termat e Riov','lastUpdated':'Përditësuar së fundi: 1 dhjetor 2026','version':'Versioni 2.2','languageName':'Shqip','path':'sq'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
+  'nb':'Språk','tr':'Dil','sq':'Gjuha',
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -84,9 +88,12 @@ import hr from './hr';
 import sl from './sl';
 import et from './et';
 import lv from './lv';
+import nb from './nb';
+import tr from './tr';
+import sq from './sq';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, nb, tr, sq };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'nb', 'tr', 'sq'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];

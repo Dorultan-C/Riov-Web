@@ -246,7 +246,7 @@ const messages = {
       },
       {
         q: "Jaké jazyky a jednotky Riov podporuje?",
-        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, ruštině, čínštině a arabštině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, ruštině, čínštině ani arabštině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
+        a: "Tento web je k dispozici v češtině, angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině, dánštině, němčině, portugalštině, nizozemštině, polštině, švédštině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, norštině (bokmål), turečtině, albánčině, ruštině, čínštině a arabštině. Aplikace je k dispozici v angličtině, španělštině, katalánštině, francouzštině, italštině, rumunštině a dánštině a zatím není k dispozici v němčině, portugalštině, nizozemštině, polštině, švédštině, češtině, řečtině, maďarštině, bulharštině, slovenštině, finštině, chorvatštině, slovinštině, estonštině, lotyštině, norštině (bokmål), turečtině, albánčině, ruštině, čínštině ani arabštině. V aplikaci můžeš přepínat mezi metrickými jednotkami a americkými měrnými jednotkami.",
       },
       {
         q: "Kolik Riov stojí?",
