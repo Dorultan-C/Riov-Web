@@ -251,7 +251,7 @@ const messages = {
       },
       {
         q: "Milliseid keeli ja mõõtühikuid Riov toetab?",
-        a: `See veebisait on saadaval eesti, inglise, hispaania, katalaani, prantsuse, itaalia, rumeenia, taani, saksa, portugali, hollandi, poola, rootsi, tšehhi, kreeka, ungari, bulgaria, slovaki, soome, horvaadi, sloveeni, läti, norra (bokmål), türgi, albaania, vene, hiina ja araabia keeles. Rakendus on saadaval inglise, hispaania, katalaani, prantsuse, itaalia, rumeenia ja taani keeles ning see ei ole veel saadaval saksa, portugali, hollandi, poola, rootsi, tšehhi, kreeka, ungari, bulgaria, slovaki, soome, horvaadi, sloveeni, eesti, läti, norra (bokmål), türgi, albaania, vene, hiina ega araabia keeles. Rakenduses saate valida meetermõõdustiku ühikute ja USA mõõtühikute vahel. ${availabilityNote}`,
+        a: `See veebisait on saadaval eesti, inglise, hispaania, katalaani, prantsuse, itaalia, rumeenia, taani, saksa, portugali, hollandi, poola, rootsi, tšehhi, kreeka, ungari, bulgaria, slovaki, soome, horvaadi, sloveeni, läti, leedu, malta, norra (bokmål), türgi, albaania, vene, hiina ja araabia keeles. Rakendus on saadaval inglise, hispaania, katalaani, prantsuse, itaalia, rumeenia ja taani keeles ning see ei ole veel saadaval saksa, portugali, hollandi, poola, rootsi, tšehhi, kreeka, ungari, bulgaria, slovaki, soome, horvaadi, sloveeni, eesti, läti, leedu, malta, norra (bokmål), türgi, albaania, vene, hiina ega araabia keeles. Rakenduses saate valida meetermõõdustiku ühikute ja USA mõõtühikute vahel. ${availabilityNote}`,
       },
       {
         q: "Kui palju Riov maksab?",

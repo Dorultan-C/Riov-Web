@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "no" | "tr" | "al" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "tr" | "al" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -276,6 +276,33 @@ function Latvia() {
   );
 }
 
+function Lithuania() {
+  return (
+    <Svg label="Lithuania">
+      <rect width="60" height="13.334" fill="#FDB913" />
+      <rect y="13.333" width="60" height="13.334" fill="#006A44" />
+      <rect y="26.667" width="60" height="13.333" fill="#C1272D" />
+    </Svg>
+  );
+}
+
+function Malta() {
+  return (
+    <Svg label="Malta">
+      <rect width="30" height="40" fill="#FFFFFF" />
+      <rect x="30" width="30" height="40" fill="#CF142B" />
+      <path
+        d="M6.6 1.4 L13.4 1.4 L11.35 6.2 L12.6 5.6 L17.8 5.4 L17.8 12.6 L12.6 12.4 L11.35 11.8 L13.4 16.8 L6.6 16.8 L8.65 11.8 L7.4 12.4 L2.2 12.6 L2.2 5.4 L7.4 5.6 L8.65 6.2 Z"
+        fill="#D0D0D0"
+        stroke="#3F3F3F"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <circle cx="10" cy="9" r="1.45" fill="none" stroke="#3F3F3F" strokeWidth="0.9" />
+    </Svg>
+  );
+}
+
 function Sweden() {
   return (
     <Svg label="Sweden">
@@ -433,6 +460,8 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   si: Slovenia,
   ee: Estonia,
   lv: Latvia,
+  lt: Lithuania,
+  mt: Malta,
   no: Norway,
   tr: Turkey,
   al: Albania,
