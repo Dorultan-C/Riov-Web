@@ -54,6 +54,8 @@ export function privacyAlternates(): Record<string, string> {
     "sr-Cyrl-RS": `${SITE_ORIGIN}/privacy/sr`,
     "bs-BA": `${SITE_ORIGIN}/privacy/bs`,
     "mk-MK": `${SITE_ORIGIN}/privacy/mk`,
+    "uk-UA": `${SITE_ORIGIN}/privacy/uk`,
+    "hi-IN": `${SITE_ORIGIN}/privacy/hi`,
     "x-default": `${SITE_ORIGIN}/privacy`,
   };
 }

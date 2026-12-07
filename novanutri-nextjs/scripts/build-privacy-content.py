@@ -35,6 +35,8 @@ META = {
   'sr': {'htmlLang':'sr-Cyrl-RS','title':'Политика приватности','policyTitle':'Политика приватности Riov-а','lastUpdated':'Последње ажурирање: 7. децембра 2026.','version':'Верзија 2.6','languageName':'Српски','path':'sr'},
   'bs': {'htmlLang':'bs-BA','title':'Politika privatnosti','policyTitle':'Politika privatnosti Riova','lastUpdated':'Posljednje ažuriranje: 7. decembra 2026.','version':'Verzija 2.6','languageName':'Bosanski','path':'bs'},
   'mk': {'htmlLang':'mk-MK','title':'Политика за приватност','policyTitle':'Политика за приватност на Riov','lastUpdated':'Последно ажурирање: 7 декември 2026','version':'Верзија 2.6','languageName':'Македонски','path':'mk'},
+  'uk': {'htmlLang':'uk-UA','title':'Політика конфіденційності','policyTitle':'Політика конфіденційності Riov','lastUpdated':'Останнє оновлення: 7 грудня 2026','version':'Версія 2.6','languageName':'Українська','path':'uk'},
+  'hi': {'htmlLang':'hi-IN','title':'गोपनीयता नीति','policyTitle':'Riov गोपनीयता नीति','lastUpdated':'अंतिम अपडेट: 7 दिसंबर 2026','version':'संस्करण 2.6','languageName':'हिन्दी','path':'hi'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
@@ -43,7 +45,7 @@ SWITCHER = {
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
   'lt':'Kalba','mt':'Lingwa','es-us':'Idioma',
   'nb':'Språk','is':'Tungumál','tr':'Dil','sq':'Gjuha',
-  'sr':'Језик','bs':'Jezik','mk':'Јазик',
+  'sr':'Језик','bs':'Jezik','mk':'Јазик','uk':'Мова','hi':'भाषा',
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -116,9 +118,11 @@ import sq from './sq';
 import sr from './sr';
 import bs from './bs';
 import mk from './mk';
+import uk from './uk';
+import hi from './hi';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, 'es-us': esUs, nb, is: isIS, tr, sq, sr, bs, mk };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'es-us', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, 'es-us': esUs, nb, is: isIS, tr, sq, sr, bs, mk, uk, hi };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'es-us', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk', 'uk', 'hi'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];
