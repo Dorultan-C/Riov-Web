@@ -29,6 +29,8 @@ const LANG_UI: Record<SiteLang, { short: string; englishName: string; flag: Flag
   sl: { short: "SL", englishName: "Slovenian", flag: "si" },
   et: { short: "ET", englishName: "Estonian", flag: "ee" },
   lv: { short: "LV", englishName: "Latvian", flag: "lv" },
+  lt: { short: "LT", englishName: "Lithuanian", flag: "lt" },
+  mt: { short: "MT", englishName: "Maltese", flag: "mt" },
   ru: { short: "RU", englishName: "Russian", flag: "ru" },
   zh: { short: "ZH", englishName: "Chinese (Simplified)", flag: "cn" },
   ar: { short: "AR", englishName: "Arabic", flag: "arabic" },

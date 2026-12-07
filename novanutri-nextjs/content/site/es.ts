@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "¿Qué idiomas y unidades admite Riov?",
-        a: "Esta web está en inglés, español, catalán, francés, italiano, rumano, danés, alemán, portugués, neerlandés, polaco, sueco, checo, griego, húngaro, búlgaro, eslovaco, finés, croata, esloveno, estonio, letón, ruso, chino y árabe. La app está en inglés, español, catalán, francés, italiano, rumano y danés, y todavía no está en alemán, en portugués, en neerlandés, en polaco, en sueco, en checo, en griego, en húngaro, en búlgaro, en eslovaco, en finés, en croata, en esloveno, en estonio, en letón, en ruso, en chino ni en árabe. En la app puedes usar unidades métricas o del sistema estadounidense.",
+        a: "Esta web está en inglés, español, catalán, francés, italiano, rumano, danés, alemán, portugués, neerlandés, polaco, sueco, checo, griego, húngaro, búlgaro, eslovaco, finés, croata, esloveno, estonio, letón, lituano, maltés, ruso, chino y árabe. La app está en inglés, español, catalán, francés, italiano, rumano y danés, y todavía no está en alemán, en portugués, en neerlandés, en polaco, en sueco, en checo, en griego, en húngaro, en búlgaro, en eslovaco, en finés, en croata, en esloveno, en estonio, en letón, en lituano, en maltés, en ruso, en chino ni en árabe. En la app puedes usar unidades métricas o del sistema estadounidense.",
       },
       {
         q: "¿Cuánto cuesta Riov?",

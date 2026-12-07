@@ -1,32 +1,32 @@
 /**
- * Marketing-site languages. Twenty-five, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Russian, Chinese and Arabic.
+ * Marketing-site languages. Twenty-seven, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Russian, Chinese and Arabic.
  * Privacy covers every site language except Portuguese, Russian, Chinese and Arabic. Terms cover every site language except
- * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic: those use the English terms. The Riov app
+ * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Maltese, Russian, Chinese and Arabic: those use the English terms. The Riov app
  * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Russian, Chinese or Arabic.
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Russian, Chinese or Arabic.
  * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά,
- * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Русский, 简体中文 and العربية last.
+ * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Lietuvių, Malti, Русский, 简体中文 and العربية last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "ru", "zh", "ar"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "ru", "zh", "ar"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian and Latvian are included. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
-export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv"] as const;
+/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian and Lithuanian are included. Maltese is privacy-only. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
 /**
- * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
+ * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech, Greek and Maltese are privacy-only:
  * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian, Chinese and Arabic are not included.
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian and Latvian come from LEGAL_LANGS, so they have both pages.
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian and Lithuanian come from LEGAL_LANGS, so they have both pages.
  */
-export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
+export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el", "mt"] as const;
 
 export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian and Latvian have legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
+/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian and Lithuanian have both legal pages but no app locale. Maltese has a privacy page only. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -86,6 +86,8 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "sl", htmlLang: "sl-SI", name: "Slovenščina", switcherLabel: "Jezik" },
   { code: "et", htmlLang: "et-EE", name: "Eesti", switcherLabel: "Keel" },
   { code: "lv", htmlLang: "lv-LV", name: "Latviešu", switcherLabel: "Valoda" },
+  { code: "lt", htmlLang: "lt-LT", name: "Lietuvių", switcherLabel: "Kalba" },
+  { code: "mt", htmlLang: "mt-MT", name: "Malti", switcherLabel: "Lingwa" },
   { code: "ru", htmlLang: "ru", name: "Русский", switcherLabel: "Язык" },
   { code: "zh", htmlLang: "zh-Hans", name: "简体中文", switcherLabel: "语言" },
   { code: "ar", htmlLang: "ar", name: "العربية", switcherLabel: "اللغة", dir: "rtl" },

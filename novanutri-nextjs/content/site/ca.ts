@@ -242,7 +242,7 @@ const messages = {
       },
       {
         q: "Quines llengües i unitats admet Riov?",
-        a: "Aquest web és en anglès, espanyol, català, francès, italià, romanès, danès, alemany, portuguès, neerlandès, polonès, suec, txec, grec, hongarès, búlgar, eslovac, finès, croat, eslovè, estonià, letó, rus, xinès i àrab. L'app és en anglès, espanyol, català, francès, italià, romanès i danès, i encara no és en alemany, en portuguès, en neerlandès, en polonès, en suec, en txec, en grec, en hongarès, en búlgar, en eslovac, en finès, en croat, en eslovè, en estonià, en letó, en rus, en xinès ni en àrab. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
+        a: "Aquest web és en anglès, espanyol, català, francès, italià, romanès, danès, alemany, portuguès, neerlandès, polonès, suec, txec, grec, hongarès, búlgar, eslovac, finès, croat, eslovè, estonià, letó, lituà, maltès, rus, xinès i àrab. L'app és en anglès, espanyol, català, francès, italià, romanès i danès, i encara no és en alemany, en portuguès, en neerlandès, en polonès, en suec, en txec, en grec, en hongarès, en búlgar, en eslovac, en finès, en croat, en eslovè, en estonià, en letó, en lituà, en maltès, en rus, en xinès ni en àrab. A l'app pots fer servir unitats mètriques o del sistema dels Estats Units.",
       },
       {
         q: "Quant costa Riov?",
