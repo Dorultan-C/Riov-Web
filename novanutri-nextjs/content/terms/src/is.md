@@ -1,6 +1,6 @@
 # Skilmálar og skilyrði Riov
 
-**Síðast uppfært: 1. desember 2026** · Útgáfa 2.2
+**Síðast uppfært: 7. desember 2026** · Útgáfa 2.3
 
 ## 1. Hverjir við erum
 
@@ -21,7 +21,7 @@ Persónuupplýsingar þínar eru meðhöndlaðar samkvæmt aðskilinni **persón
 
 ## 3. Hæfisskilyrði
 
-Lagalegur lágmarksaldur til að nota Riov er **14**, eða hærri aldur fyrir stafrænt samþykki í landi þínu ef þú býrð utan Spánar (til dæmis 15 í Frakklandi eða 16 í Rúmeníu). Undir þeim aldri mátt þú nota þjónustuna aðeins með samþykki foreldris eða forráðamanns. Til að beita einni einfaldri reglu alls staðar notar Riov **16** sem samræmd mörk: við skráningu staðfestir þú að þú sért að minnsta kosti 16 ára, eða að foreldri þitt eða forráðamaður hafi samþykkt að þú notir þjónustuna. Ef þú ert yngri en 18 ára staðfestir þú að foreldri eða forráðamaður samþykki að þú notir þjónustuna. Þjónustan er til persónulegra nota, ekki í atvinnuskyni.
+Lagalegur lágmarksaldur til að nota Riov er **14**, eða hærri aldur fyrir stafrænt samþykki í landi þínu ef þú býrð utan Spánar (til dæmis 15 í Frakklandi eða 16 í Rúmeníu). Undir þeim aldri mátt þú nota þjónustuna aðeins með samþykki foreldris eða forráðamanns. Til að beita einni einfaldri reglu alls staðar notar Riov **16** sem samræmd mörk: við skráningu staðfestir þú að þú sért að minnsta kosti 16 ára, eða að foreldri þitt eða forráðamaður hafi samþykkt að þú notir þjónustuna. Ef þú ert yngri en 18 ára staðfestir þú að foreldri eða forráðamaður samþykki að þú notir þjónustuna. Þjónustan er til persónulegra nota, ekki í atvinnuskyni. Enginn yngri en **13** ára má nota þjónustuna, jafnvel ekki með samþykki foreldris eða forráðamanns.
 
 ## 4. Aðgangar og gestaaðgangur
 

@@ -1,6 +1,6 @@
 # Riov Şartlar ve Koşulları
 
-**Son güncelleme: 1 Aralık 2026** · Sürüm 2.2
+**Son güncelleme: 7 Aralık 2026** · Sürüm 2.3
 
 ## 1. Biz kimiz
 
@@ -21,7 +21,7 @@ Kişisel verileriniz, ayrı **Gizlilik Politikamız** uyarınca işlenir. Bu Şa
 
 ## 3. Uygunluk
 
-Riov’u kullanmak için yasal asgari yaş **14**’tür; İspanya dışında yaşıyorsanız ülkenizdeki dijital rıza için daha yüksek yaş geçerlidir (örneğin Fransa’da 15 veya Romanya’da 16). Bu yaşın altında Hizmetleri yalnızca ebeveyn veya vasi onayıyla kullanabilirsiniz. Her yerde tek bir basit kural uygulamak için Riov ortak bir eşik olarak **16** yaşını kullanır: kayıt sırasında en az 16 yaşında olduğunuzu ya da ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını doğrularsınız. 18 yaşın altındaysanız ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını teyit edersiniz. Hizmetler kişisel kullanım içindir, ticari amaçlı değildir.
+Riov’u kullanmak için yasal asgari yaş **14**’tür; İspanya dışında yaşıyorsanız ülkenizdeki dijital rıza için daha yüksek yaş geçerlidir (örneğin Fransa’da 15 veya Romanya’da 16). Bu yaşın altında Hizmetleri yalnızca ebeveyn veya vasi onayıyla kullanabilirsiniz. Her yerde tek bir basit kural uygulamak için Riov ortak bir eşik olarak **16** yaşını kullanır: kayıt sırasında en az 16 yaşında olduğunuzu ya da ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını doğrularsınız. 18 yaşın altındaysanız ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını teyit edersiniz. Hizmetler kişisel kullanım içindir, ticari amaçlı değildir. **13** yaşın altındaki hiç kimse, ebeveyn veya vasi onayıyla bile Hizmetleri kullanamaz.
 
 ## 4. Hesaplar ve misafir erişimi
 

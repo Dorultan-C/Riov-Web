@@ -1,35 +1,35 @@
 /**
- * Marketing-site languages. Thirty-four, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
+ * Marketing-site languages. Thirty-five, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
  * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese,
- * Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian, Russian, Chinese and Arabic.
+ * Spanish (US), Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian, Russian, Chinese and Arabic.
  * Privacy covers every site language except Portuguese, Russian, Chinese and Arabic. Terms cover every site language except
  * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic: those use the English terms. The Riov app
  * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian,
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Spanish (US), Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian,
  * Russian, Chinese or Arabic.
  * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά,
- * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Lietuvių, Malti, Norsk bokmål, Íslenska, Türkçe, Shqip, Српски, Bosanski, Македонски,
+ * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Lietuvių, Malti, Español (EE. UU.), Norsk bokmål, Íslenska, Türkçe, Shqip, Српски, Bosanski, Македонски,
  * Русский, 简体中文 and العربية last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "nb", "is", "tr", "sq", "sr", "bs", "mk", "ru", "zh", "ar"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "es-us", "nb", "is", "tr", "sq", "sr", "bs", "mk", "ru", "zh", "ar"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian are included. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
-export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "nb", "is", "tr", "sq", "sr", "bs", "mk"] as const;
+/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Spanish (US), Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian are included. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "es-us", "nb", "is", "tr", "sq", "sr", "bs", "mk"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
 /**
  * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
  * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian, Chinese and Arabic are not included.
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian come from LEGAL_LANGS, so they have both pages.
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Spanish (US), Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian come from LEGAL_LANGS, so they have both pages.
  */
 export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
 
 export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian have both legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
+/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Spanish (US), Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian have both legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -91,6 +91,7 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "lv", htmlLang: "lv-LV", name: "Latviešu", switcherLabel: "Valoda" },
   { code: "lt", htmlLang: "lt-LT", name: "Lietuvių", switcherLabel: "Kalba" },
   { code: "mt", htmlLang: "mt-MT", name: "Malti", switcherLabel: "Lingwa" },
+  { code: "es-us", htmlLang: "es-US", name: "Español (EE. UU.)", switcherLabel: "Idioma" },
   { code: "nb", htmlLang: "nb-NO", name: "Norsk bokmål", switcherLabel: "Språk" },
   { code: "is", htmlLang: "is-IS", name: "Íslenska", switcherLabel: "Tungumál" },
   { code: "tr", htmlLang: "tr-TR", name: "Türkçe", switcherLabel: "Dil" },
@@ -135,13 +136,30 @@ export function termsPath(lang: SiteLang): string {
   return `/terms/${lang}`;
 }
 
-const LEGAL_ROOTS = ["privacy", "terms"] as const;
+/** Consumer Health Data Privacy Policy. English, Spanish (Spain) and US Spanish only. */
+export const CONSUMER_HEALTH_LANGS = ["en", "es", "es-us"] as const;
+
+export type ConsumerHealthLang = (typeof CONSUMER_HEALTH_LANGS)[number];
+
+export function isConsumerHealthLang(lang: SiteLang): lang is ConsumerHealthLang {
+  return (CONSUMER_HEALTH_LANGS as readonly string[]).includes(lang);
+}
+
+/** English page for every site language that has no Consumer Health Data translation. */
+export function consumerHealthPath(lang: SiteLang): string {
+  if (lang === "es") return "/consumer-health-data/es";
+  if (lang === "es-us") return "/consumer-health-data/es-us";
+  return "/consumer-health-data";
+}
+
+const LEGAL_ROOTS = ["privacy", "terms", "consumer-health-data"] as const;
 
 /**
- * When the visitor is on a privacy or terms URL, the header selector
+ * When the visitor is on a privacy, terms or consumer-health-data URL, the header selector
  * navigates to that same document in the newly chosen language.
  * A site language without a privacy page goes to the English policy.
  * A site language without a terms page stays on the current URL.
+ * A site language without a Consumer Health Data page goes to the English page.
  * Returns null on every other page (the copy re-renders in place).
  */
 export function localizedLegalPath(pathname: string, lang: SiteLang): string | null {
@@ -157,6 +175,8 @@ export function localizedLegalPath(pathname: string, lang: SiteLang): string | n
     if (root === "privacy") {
       // No privacy page in this language: the English policy.
       if (!isPrivacyLang(lang)) return "/privacy";
+    } else if (root === "consumer-health-data") {
+      return consumerHealthPath(lang);
     } else if (!isLegalLang(lang)) {
       // A site language without terms stays on the current URL.
       return path;
@@ -166,7 +186,7 @@ export function localizedLegalPath(pathname: string, lang: SiteLang): string | n
   return null;
 }
 
-/** Language of the legal document at this URL, if it is a privacy or terms page. */
+/** Language of the legal document at this URL. `<html lang>` follows the document. */
 export function documentLangFromPath(pathname: string): string | null {
   const path = normalizePath(pathname);
   for (const root of LEGAL_ROOTS) {
@@ -175,7 +195,12 @@ export function documentLangFromPath(pathname: string): string | null {
     if (!path.startsWith(prefix)) continue;
     const segment = path.slice(prefix.length);
     if (!isSiteLang(segment)) return null;
-    const available = root === "privacy" ? isPrivacyLang(segment) : isLegalLang(segment);
+    const available =
+      root === "privacy"
+        ? isPrivacyLang(segment)
+        : root === "consumer-health-data"
+          ? isConsumerHealthLang(segment)
+          : isLegalLang(segment);
     if (!available) return null;
     return htmlLangFor(segment);
   }

@@ -1,6 +1,6 @@
 # Politika privatnosti Riova
 
-**Posljednje ažuriranje: 18. studenoga 2026.** · Verzija 2.5
+**Posljednje ažuriranje: 7. prosinca 2026.** · Verzija 2.6
 
 Ova Politika privatnosti objašnjava kako se obrađuju vaši osobni podaci kada koristite mobilnu aplikaciju Riov („Aplikacija”) i web-stranicu www.riov.app („Web-stranica”), zajedno „Usluge”. Sastavljena je kako bi bila u skladu s Općom uredbom EU-a o zaštiti podataka (Uredba (EU) 2016/679, „GDPR”) i španjolskim Organskim zakonom 3/2018 o zaštiti osobnih podataka i jamstvu digitalnih prava („LOPDGDD”).
 
@@ -80,7 +80,7 @@ Privolu za podatke o zdravlju možete dati, povući ili izbrisati u bilo kojem t
 |---|---|
 | Izrada i vođenje vašeg računa (uključujući račun gosta i prijavu putem Googlea) i pružanje osnovnih značajki: katalog, način kuhanja, planer, Košarica, izvoz u PDF, favoriti | Izvršavanje ugovora, čl. 6. st. 1. točka (b) |
 | Filtriranje prema alergijama, sastojcima koje ne volite i prehrani; prehrambeni dnevnik; bilježenje iz načina kuhanja; spremanje rezultata skenera ili brzog dodavanja | Izričita privola, čl. 6. st. 1. točka (a) + čl. 9. st. 2. točka (a) |
-| AI skener hrane (slike se šalju OpenAI-ju na analizu) | Privola, čl. 6. st. 1. točka (a), koja se traži prije prve upotrebe. Za spremanje rezultata u dnevnik potrebna je i privola za podatke o zdravlju iz odjeljka 4 |
+| AI skener hrane (fotografija i eventualna napomena o nazivu hrane koju upišete šalju se OpenAI-ju na analizu) | Privola, čl. 6. st. 1. točka (a), koja se traži prije prve upotrebe. Za spremanje rezultata u dnevnik potrebna je i privola za podatke o zdravlju iz odjeljka 4 |
 | Prijevod recepata i obavijesti pomoću AI-ja | Legitimni interes za nuđenje sadržaja na više jezika, čl. 6. st. 1. točka (f). Obuhvaća samo tekst recepata, ne osobne podatke |
 | Objava recenzija, fotografija i poslanih recepata te njihovo moderiranje | Ugovor, čl. 6. st. 1. točka (b); legitimni interes za održavanje sigurne i zakonite zajednice, čl. 6. st. 1. točka (f) |
 | Procjene cijena u supermarketima za vašu regiju | Ugovor, čl. 6. st. 1. točka (b) |
@@ -145,7 +145,7 @@ Presliku relevantnih zaštitnih mjera možete zatražiti na [info@riov.app](mail
 | Zapisi o tome da smo izbrisali vaše podatke o zdravlju (ID računa, datum, što je izbrisano; bez podataka o zdravlju) | 3 godine od brisanja, kako bismo dokazali da smo ispunili vaš zahtjev |
 | Računi gosta | Brišu se nakon 12 mjeseci neaktivnosti |
 | Neaktivni registrirani računi | Nakon 23 mjeseca neaktivnosti šaljemo upozorenje e-poštom. Račun se briše nakon 24 mjeseca, a nikada ranije od 30 dana nakon upozorenja. Ponovna prijava poništava brisanje. Izuzeti su administratorski računi, kao i registrirani računi bez adrese e-pošte jer ih nije moguće upozoriti |
-| Slike iz skenera | Pohranjuju se na vašem računu i brišu se zajedno s njim |
+| Slike iz skenera | Pohranjuju se na vašem računu samo ako rezultat spremite u dnevnik, a tada se brišu zajedno s tim unosom ili s vašim računom. Ako skenirate bez spremanja, Riov ne zadržava fotografiju. |
 | Recenzije i fotografije uz recenzije | Brišu se kada ih izbrišete vi ili kada izbrišete račun |
 | Poslani recepti | Recepti na čekanju (neobjavljeni) brišu se zajedno s vašim računom. Objavljeni recepti zadržavaju se kako bi katalog i planovi drugih korisnika i dalje funkcionirali, ali vaše se ime uklanja |
 | Povratne informacije u aplikaciji i privici | Brišu se zajedno s vašim računom |
@@ -189,7 +189,7 @@ Kako biste ostvarili neko pravo, pošaljite e-poruku na **[info@riov.app](mailto
 
 ## 12. Minimalna dob
 
-Zakonska minimalna dob za korištenje Riova je **14** godina (čl. 7. LOPDGDD-a). Ako živite izvan Španjolske, a vaša zemlja propisuje višu dob digitalne privole (na primjer 15 u Francuskoj ili 16 u Rumunjskoj), primjenjuje se ta dob. Ispod te dobi vaše podatke obrađujemo samo uz privolu roditelja ili skrbnika. Kako bi se svugdje primjenjivalo jedno pravilo, pri registraciji tražimo od svakog korisnika da potvrdi da ima **najmanje 16 godina ili privolu roditelja ili skrbnika**. Ne prikupljamo svjesno podatke djece mlađe od primjenjive dobi bez te privole. Ako saznamo da smo to učinili, izbrisat ćemo ih. Roditelji ili skrbnici mogu se obratiti na [info@riov.app](mailto:info@riov.app).
+Zakonska minimalna dob za korištenje Riova je **14** godina (čl. 7. LOPDGDD-a). Ako živite izvan Španjolske, a vaša zemlja propisuje višu dob digitalne privole (na primjer 15 u Francuskoj ili 16 u Rumunjskoj), primjenjuje se ta dob. Ispod te dobi vaše podatke obrađujemo samo uz privolu roditelja ili skrbnika. Kako bi se svugdje primjenjivalo jedno pravilo, pri registraciji tražimo od svakog korisnika da potvrdi da ima **najmanje 16 godina ili privolu roditelja ili skrbnika**. Ne prikupljamo svjesno podatke djece mlađe od primjenjive dobi bez te privole. Ako saznamo da smo to učinili, izbrisat ćemo ih. Roditelji ili skrbnici mogu se obratiti na [info@riov.app](mailto:info@riov.app). Nitko mlađi od 13 godina ne smije koristiti Riov, čak ni uz privolu roditelja ili skrbnika. Ne prikupljamo svjesno osobne podatke djece mlađe od 13 godina. Ako saznamo da smo to učinili, izbrisat ćemo ih.
 
 ## 13. Web-stranica, kolačići i slične tehnologije
 

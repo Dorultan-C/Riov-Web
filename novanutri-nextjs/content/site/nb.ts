@@ -156,6 +156,7 @@ const messages = {
     rights: "Alle rettigheter forbeholdt.",
     terms: "Vilkår og betingelser",
     privacy: "Personvernerklæring",
+    consumerHealth: "Personvernerklæring for forbrukerhelsedata (på engelsk)",
     license: "Lisens",
   },
   license: {
@@ -219,7 +220,7 @@ const messages = {
       },
       {
         q: "Hvilke språk og enheter støtter Riov?",
-        a: `Dette nettstedet er tilgjengelig på norsk, islandsk, engelsk, spansk, katalansk, fransk, italiensk, rumensk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk, tsjekkisk, gresk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, latvisk, litauisk, maltesisk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk og arabisk. Appen er tilgjengelig på engelsk, spansk, katalansk, fransk, italiensk, rumensk og dansk, og er ennå ikke tilgjengelig på tysk, portugisisk, nederlandsk, polsk, svensk, tsjekkisk, gresk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, latvisk, litauisk, maltesisk, norsk, islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk eller arabisk. I appen kan du bytte mellom metriske enheter og amerikanske enheter. ${availabilityNote}`,
+        a: `Dette nettstedet er tilgjengelig på norsk, islandsk, engelsk, spansk, katalansk, fransk, italiensk, rumensk, dansk, tysk, portugisisk, nederlandsk, polsk, svensk, tsjekkisk, gresk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, latvisk, litauisk, maltesisk, spansk (USA), tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk og arabisk. Appen er tilgjengelig på engelsk, spansk, katalansk, fransk, italiensk, rumensk og dansk, og er ennå ikke tilgjengelig på tysk, portugisisk, nederlandsk, polsk, svensk, tsjekkisk, gresk, ungarsk, bulgarsk, slovakisk, finsk, kroatisk, slovensk, estisk, latvisk, litauisk, maltesisk, spansk (USA), norsk, islandsk, tyrkisk, albansk, serbisk, bosnisk, makedonsk, russisk, kinesisk eller arabisk. I appen kan du bytte mellom metriske enheter og amerikanske enheter. ${availabilityNote}`,
       },
       {
         q: "Hvor mye koster Riov?",

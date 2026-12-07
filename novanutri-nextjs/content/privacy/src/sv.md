@@ -1,6 +1,6 @@
 # Riovs integritetspolicy
 
-**Senast uppdaterad: 18 november 2026** · Version 2.5
+**Senast uppdaterad: 7 december 2026** · Version 2.6
 
 Den här integritetspolicyn förklarar hur dina personuppgifter behandlas när du använder mobilappen Riov (”Appen”) och webbplatsen www.riov.app (”Webbplatsen”), tillsammans ”Tjänsterna”. Den är utformad för att uppfylla EU:s dataskyddsförordning (förordning (EU) 2016/679, ”GDPR”) och Spaniens organiska lag 3/2018 om skydd av personuppgifter och garanti för digitala rättigheter (”LOPDGDD”).
 
@@ -80,7 +80,7 @@ Du kan lämna, återkalla eller radera ditt samtycke till hälsodata när som he
 |---|---|
 | Skapa och driva ditt konto (inklusive gäst- och Google-inloggning) och tillhandahålla kärnfunktionerna: katalog, tillagningsläge, planerare, Varukorg, PDF-export, favoriter | Fullgörande av avtal, art. 6.1 b |
 | Filtrering efter allergier, ogillade ingredienser och kost; näringsdagbok; loggning från tillagningsläget; sparande av resultat från skannern eller snabbtillägg | Uttryckligt samtycke, art. 6.1 a + art. 9.2 a |
-| AI-matskanner (bilder skickas till OpenAI för analys) | Samtycke, art. 6.1 a, som begärs före första användningen. Att spara resultaten i din dagbok kräver också samtycket till hälsodata i avsnitt 4 |
+| AI-matskanner (fotot och eventuella tips med matens namn som du skriver in skickas till OpenAI för analys) | Samtycke, art. 6.1 a, som begärs före första användningen. Att spara resultaten i din dagbok kräver också samtycket till hälsodata i avsnitt 4 |
 | AI-översättning av recept och meddelanden | Berättigat intresse av att erbjuda innehåll på flera språk, art. 6.1 f. Detta gäller endast receptext, inte personuppgifter |
 | Publicering av recensioner, foton och inskickade recept samt moderering av dem | Avtal, art. 6.1 b; berättigat intresse av att hålla communityn säker och laglig, art. 6.1 f |
 | Prisuppskattningar för stormarknader i din region | Avtal, art. 6.1 b |
@@ -145,7 +145,7 @@ Du kan be om en kopia av de aktuella skyddsåtgärderna på [info@riov.app](mail
 | Noteringar om att vi raderat dina hälsodata (konto-ID, datum, vad som raderades; inga hälsodata) | 3 år från raderingen, för att visa att vi uppfyllde din begäran |
 | Gästkonton | Raderas efter 12 månaders inaktivitet |
 | Inaktiva registrerade konton | Efter 23 månaders inaktivitet skickar vi ett varningsmejl. Kontot raderas efter 24 månader, och aldrig tidigare än 30 dagar efter varningen. Om du loggar in igen avbryts raderingen. Administratörskonton är undantagna, liksom registrerade konton utan e-postadress eftersom de inte kan varnas |
-| Skannerbilder | Lagras i ditt konto och raderas tillsammans med det |
+| Skannerbilder | Lagras i ditt konto endast om du sparar resultatet i din dagbok, och raderas då tillsammans med den posten eller med ditt konto. Om du skannar utan att spara behåller Riov inte fotot. |
 | Recensioner och recensionsfoton | Raderas när du raderar dem eller ditt konto |
 | Inskickade recept | Väntande (opublicerade) recept raderas med ditt konto. Publicerade recept sparas så att katalogen och andra användares planer fortsätter fungera, men ditt namn tas bort |
 | Feedback i appen och bilagor | Raderas med ditt konto |
@@ -189,7 +189,7 @@ För att utöva en rättighet mejlar du **[info@riov.app](mailto:info@riov.app)*
 
 ## 12. Lägsta ålder
 
-Den lagliga lägsta åldern för att använda Riov är **14** år (art. 7 LOPDGDD). Om du bor utanför Spanien och ditt land har en högre ålder för digitalt samtycke (till exempel 15 i Frankrike eller 16 i Rumänien) gäller den åldern. Under den åldern behandlar vi dina uppgifter endast med samtycke från en förälder eller vårdnadshavare. För att tillämpa en och samma regel överallt ber vi vid registreringen varje användare bekräfta att de är **minst 16 år, eller har en förälders eller vårdnadshavares samtycke**. Vi samlar inte medvetet in uppgifter från barn under tillämplig ålder utan sådant samtycke. Om vi får veta att vi har gjort det raderar vi uppgifterna. Föräldrar eller vårdnadshavare kan kontakta [info@riov.app](mailto:info@riov.app).
+Den lagliga lägsta åldern för att använda Riov är **14** år (art. 7 LOPDGDD). Om du bor utanför Spanien och ditt land har en högre ålder för digitalt samtycke (till exempel 15 i Frankrike eller 16 i Rumänien) gäller den åldern. Under den åldern behandlar vi dina uppgifter endast med samtycke från en förälder eller vårdnadshavare. För att tillämpa en och samma regel överallt ber vi vid registreringen varje användare bekräfta att de är **minst 16 år, eller har en förälders eller vårdnadshavares samtycke**. Vi samlar inte medvetet in uppgifter från barn under tillämplig ålder utan sådant samtycke. Om vi får veta att vi har gjort det raderar vi uppgifterna. Föräldrar eller vårdnadshavare kan kontakta [info@riov.app](mailto:info@riov.app). Ingen under 13 år får använda Riov, inte ens med en förälders eller vårdnadshavares samtycke. Vi samlar inte medvetet in personuppgifter från barn under 13 år. Om vi får veta att vi har gjort det raderar vi uppgifterna.
 
 ## 13. Webbplats, cookies och liknande tekniker
 

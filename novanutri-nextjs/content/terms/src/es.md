@@ -1,6 +1,6 @@
 # Términos y Condiciones de Riov
 
-**Última actualización: 1 de diciembre de 2026** · Versión 2.2
+**Última actualización: 7 de diciembre de 2026** · Versión 2.3
 
 ## 1. Quiénes somos
 
@@ -21,7 +21,7 @@ Tus datos personales se tratan conforme a nuestra **Política de privacidad**, q
 
 ## 3. Requisitos para usar los Servicios
 
-La edad mínima legal para usar Riov es de **14 años**, o la edad de consentimiento digital superior de tu país si vives fuera de España (por ejemplo, 15 años en Francia o 16 en Rumanía). Por debajo de esa edad, solo puedes usar los Servicios con el consentimiento de tu padre, madre o tutor. Para aplicar una única regla sencilla en todas partes, Riov utiliza los **16 años** como umbral uniforme: al registrarte, confirmas que tienes al menos 16 años o que tu padre, madre o tutor ha dado su consentimiento para que utilices los Servicios. Si eres menor de 18 años, confirmas que tu padre, madre o tutor está de acuerdo con que utilices los Servicios. Los Servicios son para uso personal y no comercial.
+La edad mínima legal para usar Riov es de **14 años**, o la edad de consentimiento digital superior de tu país si vives fuera de España (por ejemplo, 15 años en Francia o 16 en Rumanía). Por debajo de esa edad, solo puedes usar los Servicios con el consentimiento de tu padre, madre o tutor. Para aplicar una única regla sencilla en todas partes, Riov utiliza los **16 años** como umbral uniforme: al registrarte, confirmas que tienes al menos 16 años o que tu padre, madre o tutor ha dado su consentimiento para que utilices los Servicios. Si eres menor de 18 años, confirmas que tu padre, madre o tutor está de acuerdo con que utilices los Servicios. Los Servicios son para uso personal y no comercial. Nadie menor de **13** años puede usar los Servicios, ni siquiera con el consentimiento de su padre, madre o tutor.
 
 ## 4. Cuentas y acceso como invitado
 
@@ -151,6 +151,7 @@ Podemos modificar estos Términos por motivos legítimos, como nuevas funciones,
 - También puedes acudir al arbitraje de consumo o a las entidades de resolución de litigios de tu país.
 - **Reclamaciones:** envía primero cualquier reclamación a [info@riov.app](mailto:info@riov.app). Procuramos responder en un plazo de 30 días. Si no estás satisfecho con nuestra respuesta, puedes dirigirte gratuitamente a la autoridad de protección de los consumidores de tu país o ejercitar acciones ante los tribunales de tu lugar de residencia.
 - **Consumidores en el Reino Unido:** conservas la protección de las normas imperativas de consumo de la parte del Reino Unido en la que vives, incluidos tus derechos conforme a la Consumer Rights Act 2015, y puedes presentar reclamaciones ante los tribunales de tu parte del Reino Unido (Inglaterra y Gales, Escocia o Irlanda del Norte). Las referencias de estos Términos al Reglamento de Servicios Digitales de la UE y a la resolución de litigios de consumo de la UE no se aplican a los consumidores del Reino Unido.
+- **Consumidores en Estados Unidos:** nada de lo dispuesto en estos Términos limita los derechos que tengas conforme a las leyes de tu estado que no puedan excluirse por contrato. Cuando una ley de ese tipo no permita que excluyamos o limitemos la responsabilidad según lo establecido en la sección 12, nuestra responsabilidad se excluye o se limita solo en la medida en que esa ley lo permita. Las referencias de estos Términos al Reglamento de Servicios Digitales de la UE y a la resolución de litigios de consumo de la UE no se te aplican.
 
 ## 17. Disposiciones generales
 

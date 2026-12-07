@@ -1,6 +1,6 @@
 # Politika e Privatësisë e Riov
 
-**Përditësuar së fundi: 18 nëntor 2026** · Versioni 2.5
+**Përditësuar së fundi: 7 dhjetor 2026** · Versioni 2.6
 
 Kjo Politikë Privatësie shpjegon se si përpunohen të dhënat tuaja personale kur përdorni aplikacionin celular Riov (“Aplikacioni”) dhe faqen e internetit www.riov.app (“Faqja”), së bashku “Shërbimet”. Është hartuar për të përmbushur Rregulloren e përgjithshme të BE-së për mbrojtjen e të dhënave (Rregullorja (BE) 2016/679, “GDPR”) dhe Ligjin Organik spanjoll 3/2018 për mbrojtjen e të dhënave personale dhe garantimin e të drejtave dixhitale (“LOPDGDD”).
 
@@ -80,7 +80,7 @@ Pëlqimin për të dhënat shëndetësore mund ta jepni, ta tërhiqni ose t’i 
 |---|---|
 | Krijimi dhe administrimi i llogarisë suaj (përfshirë mysafirin dhe hyrjen me Google) dhe ofrimi i veçorive kryesore: katalogu, modaliteti i gatimit, planifikuesi, Shporta, eksporti në PDF, të preferuarat | Zbatimi i kontratës, neni 6(1)(b) |
 | Filtrimi sipas alergjive, gjërave që nuk ju pëlqejnë dhe dietës; ditari i ushqyerjes; regjistrimi i modalitetit të gatimit; ruajtja e rezultateve të skanerit ose të shtimit të shpejtë | Pëlqim i shprehur qartë, neni 6(1)(a) + neni 9(2)(a) |
-| Skaneri i ushqimit me IA (imazhet i dërgohen OpenAI për analizë) | Pëlqim, neni 6(1)(a), kërkohet përpara përdorimit të parë. Ruajtja e rezultateve në ditarin tuaj kërkon veç kësaj pëlqimin për të dhënat shëndetësore të seksionit 4 |
+| Skaneri i ushqimit me IA (fotoja dhe çdo sugjerim me emrin e ushqimit që shkruani i dërgohen OpenAI për analizë) | Pëlqim, neni 6(1)(a), kërkohet përpara përdorimit të parë. Ruajtja e rezultateve në ditarin tuaj kërkon veç kësaj pëlqimin për të dhënat shëndetësore të seksionit 4 |
 | Përkthimi me IA i recetave dhe njoftimeve | Interes legjitim për ofrimin e përmbajtjes në disa gjuhë, neni 6(1)(f). Kjo përfshin vetëm tekstin e recetave, jo të dhëna personale |
 | Publikimi dhe moderimi i komenteve, fotove dhe recetave të dërguara | Kontrata, neni 6(1)(b); interes legjitim për ta mbajtur komunitetin të sigurt dhe të ligjshëm, neni 6(1)(f) |
 | Vlerësimet e çmimeve të supermarketit për rajonin tuaj | Kontrata, neni 6(1)(b) |
@@ -145,7 +145,7 @@ Mund të kërkoni një kopje të garancive përkatëse te [info@riov.app](mailto
 | Shënimet se kemi fshirë të dhënat tuaja shëndetësore (ID e llogarisë, data, çfarë u fshi; pa të dhëna shëndetësore) | 3 vjet nga fshirja, për të dëshmuar se e kemi përmbushur kërkesën tuaj |
 | Llogaritë e mysafirit | Fshihen pas 12 muajsh pasiviteti |
 | Llogaritë e regjistruara joaktive | Dërgojmë një e-mail paralajmërues pas 23 muajsh pasiviteti. Llogaria fshihet në muajin e 24-të dhe nuk fshihet kurrë më parë se 30 ditë pas paralajmërimit. Hyrja sërish e anulon fshirjen. Llogaritë e administratorëve dhe llogaritë e regjistruara pa adresë e-mail, që nuk mund të paralajmërohen, përjashtohen |
-| Imazhet e skanerit | Ruhen në llogarinë tuaj dhe fshihen bashkë me të |
+| Imazhet e skanerit | Ruhen në llogarinë tuaj vetëm nëse e ruani rezultatin në ditarin tuaj, dhe pastaj fshihen bashkë me atë hyrje ose me llogarinë tuaj. Nëse skanoni pa ruajtur, Riov nuk e mban foton. |
 | Komentet dhe fotot e komenteve | Fshihen kur i fshini ato ose llogarinë tuaj |
 | Recetat e dërguara | Recetat në pritje (të papublikuara) fshihen bashkë me llogarinë tuaj. Recetat e publikuara ruhen që katalogu dhe planet e përdoruesve të tjerë të vazhdojnë të funksionojnë, por emri juaj hiqet |
 | Komentet brenda Aplikacionit dhe bashkëngjitjet | Fshihen bashkë me llogarinë tuaj |
@@ -189,7 +189,7 @@ Për ushtrimin e një të drejte, dërgoni e-mail te **[info@riov.app](mailto:in
 
 ## 12. Mosha minimale
 
-Mosha minimale ligjore për të përdorur Riov është **14** vjeç (neni 7 i LOPDGDD). Nëse jetoni jashtë Spanjës dhe shteti juaj cakton një moshë më të lartë për pëlqimin dixhital (për shembull 15 në Francë ose 16 në Rumani), zbatohet ajo moshë. Nën atë moshë i përpunojmë të dhënat tuaja vetëm me pëlqimin e prindit ose kujdestarit. Për të zbatuar një rregull të vetëm kudo, gjatë regjistrimit i kërkojmë çdo përdoruesi të konfirmojë se është **të paktën 16 vjeç ose se ka pëlqimin e prindit ose kujdestarit**. Nuk mbledhim me dijeni të dhëna nga fëmijë nën moshën e zbatueshme pa këtë pëlqim. Nëse mësojmë se kemi mbledhur, i fshijmë. Prindërit ose kujdestarët mund të kontaktojnë te [info@riov.app](mailto:info@riov.app).
+Mosha minimale ligjore për të përdorur Riov është **14** vjeç (neni 7 i LOPDGDD). Nëse jetoni jashtë Spanjës dhe shteti juaj cakton një moshë më të lartë për pëlqimin dixhital (për shembull 15 në Francë ose 16 në Rumani), zbatohet ajo moshë. Nën atë moshë i përpunojmë të dhënat tuaja vetëm me pëlqimin e prindit ose kujdestarit. Për të zbatuar një rregull të vetëm kudo, gjatë regjistrimit i kërkojmë çdo përdoruesi të konfirmojë se është **të paktën 16 vjeç ose se ka pëlqimin e prindit ose kujdestarit**. Nuk mbledhim me dijeni të dhëna nga fëmijë nën moshën e zbatueshme pa këtë pëlqim. Nëse mësojmë se kemi mbledhur, i fshijmë. Prindërit ose kujdestarët mund të kontaktojnë te [info@riov.app](mailto:info@riov.app). Askush nën 13 vjeç nuk lejohet ta përdorë Riov, madje as me pëlqimin e prindit ose kujdestarit. Nuk mbledhim me dijeni të dhëna personale nga fëmijë nën 13 vjeç. Nëse mësojmë se i kemi mbledhur, i fshijmë.
 
 ## 13. Faqja, cookie dhe teknologji të ngjashme
 

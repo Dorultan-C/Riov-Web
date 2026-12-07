@@ -181,6 +181,7 @@ const messages = {
     rights: "Kaikki oikeudet pidätetään.",
     terms: "Käyttöehdot",
     privacy: "Tietosuojaseloste",
+    consumerHealth: "Kuluttajan terveystietojen tietosuojaseloste (englanniksi)",
     license: "Lisenssi",
   },
   license: {
@@ -252,7 +253,7 @@ const messages = {
       },
       {
         q: "Mitä kieliä ja yksiköitä Riov tukee?",
-        a: `Tämä verkkosivusto on saatavilla suomeksi, englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi, tanskaksi, saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, liettuaksi, maltaksi, norjaksi (bokmål), islanniksi, turkiksi, albaniaksi, serbiaksi, bosniaksi, makedoniaksi, venäjäksi, kiinaksi ja arabiaksi. Sovellus on saatavilla englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi ja tanskaksi, mutta ei vielä saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, suomeksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, liettuaksi, maltaksi, norjaksi (bokmål), islanniksi, turkiksi, albaniaksi, serbiaksi, bosniaksi, makedoniaksi, venäjäksi, kiinaksi eikä arabiaksi. Sovelluksessa voit vaihtaa metristen yksiköiden ja yhdysvaltalaisten mittayksiköiden välillä. ${availabilityNote}`,
+        a: `Tämä verkkosivusto on saatavilla suomeksi, englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi, tanskaksi, saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, liettuaksi, maltaksi, espanjaksi (Yhdysvallat), norjaksi (bokmål), islanniksi, turkiksi, albaniaksi, serbiaksi, bosniaksi, makedoniaksi, venäjäksi, kiinaksi ja arabiaksi. Sovellus on saatavilla englanniksi, espanjaksi, katalaaniksi, ranskaksi, italiaksi, romaniaksi ja tanskaksi, mutta ei vielä saksaksi, portugaliksi, hollanniksi, puolaksi, ruotsiksi, tšekiksi, kreikaksi, unkariksi, bulgariaksi, slovakiksi, suomeksi, kroatiaksi, sloveniaksi, viroksi, latviaksi, liettuaksi, maltaksi, espanjaksi (Yhdysvallat), norjaksi (bokmål), islanniksi, turkiksi, albaniaksi, serbiaksi, bosniaksi, makedoniaksi, venäjäksi, kiinaksi eikä arabiaksi. Sovelluksessa voit vaihtaa metristen yksiköiden ja yhdysvaltalaisten mittayksiköiden välillä. ${availabilityNote}`,
       },
       {
         q: "Paljonko Riov maksaa?",

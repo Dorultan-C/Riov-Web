@@ -1,6 +1,6 @@
 # Riov lietošanas noteikumi
 
-**Pēdējo reizi atjaunināts: 2026. gada 1. decembrī** · Versija 2.2
+**Pēdējo reizi atjaunināts: 2026. gada 7. decembrī** · Versija 2.3
 
 ## 1. Kas mēs esam
 
@@ -21,7 +21,7 @@ Jūsu personas dati tiek apstrādāti saskaņā ar mūsu atsevišķo **Privātum
 
 ## 3. Atbilstība prasībām
 
-Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi vai augstāks digitālās piekrišanas vecums jūsu valstī, ja dzīvojat ārpus Spānijas (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā). Ja esat jaunāks, Pakalpojumus drīkstat izmantot tikai ar vecāka vai aizbildņa piekrišanu. Lai visur piemērotu vienu vienkāršu noteikumu, Riov izmanto vienotu vecuma slieksni — **16** gadi: reģistrējoties jūs apstiprināt, ka jums ir vismaz 16 gadi vai ka jūsu vecāks vai aizbildnis ir piekritis, ka izmantojat Pakalpojumus. Ja jums vēl nav 18 gadu, jūs apstiprināt, ka vecāks vai aizbildnis piekrīt, ka izmantojat Pakalpojumus. Pakalpojumi ir paredzēti personiskai, nekomerciālai lietošanai.
+Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi vai augstāks digitālās piekrišanas vecums jūsu valstī, ja dzīvojat ārpus Spānijas (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā). Ja esat jaunāks, Pakalpojumus drīkstat izmantot tikai ar vecāka vai aizbildņa piekrišanu. Lai visur piemērotu vienu vienkāršu noteikumu, Riov izmanto vienotu vecuma slieksni — **16** gadi: reģistrējoties jūs apstiprināt, ka jums ir vismaz 16 gadi vai ka jūsu vecāks vai aizbildnis ir piekritis, ka izmantojat Pakalpojumus. Ja jums vēl nav 18 gadu, jūs apstiprināt, ka vecāks vai aizbildnis piekrīt, ka izmantojat Pakalpojumus. Pakalpojumi ir paredzēti personiskai, nekomerciālai lietošanai. Neviens, kas jaunāks par **13** gadiem, nedrīkst izmantot Pakalpojumus, pat ar vecāka vai aizbildņa piekrišanu.
 
 ## 4. Konti un viesa piekļuve
 

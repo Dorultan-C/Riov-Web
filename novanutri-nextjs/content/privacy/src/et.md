@@ -1,6 +1,6 @@
 # Riovi privaatsuspoliitika
 
-**Viimati uuendatud: 18. november 2026** · Versioon 2.5
+**Viimati uuendatud: 7. detsember 2026** · Versioon 2.6
 
 Käesolev privaatsuspoliitika selgitab, kuidas teie isikuandmeid töödeldakse, kui kasutate mobiilirakendust Riov („Rakendus“) ja veebisaiti www.riov.app („Veebisait“), koos „Teenused“. See on koostatud vastavalt ELi isikuandmete kaitse üldmäärusele (määrus (EL) 2016/679, „GDPR“) ja Hispaania isikuandmete kaitse ja digitaalsete õiguste tagamise orgaanilisele seadusele 3/2018 („LOPDGDD“).
 
@@ -80,7 +80,7 @@ Terviseandmete nõusoleku saate igal ajal anda, tagasi võtta või kustutada jao
 |---|---|
 | Teie konto loomine ja haldamine (sealhulgas külaliskonto ja Google'i kaudu sisselogimine) ning põhifunktsioonide pakkumine: kataloog, toiduvalmistamise režiim, planeerija, Ostukorv, PDF-eksport, lemmikud | Lepingu täitmine, artikli 6 lõike 1 punkt b |
 | Allergiate, mittemeeldivate koostisosade ja toitumisviisi järgi filtreerimine; toidupäevik; toiduvalmistamise režiimi logimine; skanneri või kiirlisamise tulemuste salvestamine | Selgesõnaline nõusolek, artikli 6 lõike 1 punkt a + artikli 9 lõike 2 punkt a |
-| Tehisintellektiga toiduskanner (pildid saadetakse analüüsimiseks OpenAI-le) | Nõusolek, artikli 6 lõike 1 punkt a, mida küsitakse enne esimest kasutamist. Tulemuste salvestamiseks päevikusse on vaja ka punktis 4 kirjeldatud terviseandmete nõusolekut |
+| Tehisintellektiga toiduskanner (foto ja teie sisestatud võimalik toidunime vihje saadetakse analüüsimiseks OpenAI-le) | Nõusolek, artikli 6 lõike 1 punkt a, mida küsitakse enne esimest kasutamist. Tulemuste salvestamiseks päevikusse on vaja ka punktis 4 kirjeldatud terviseandmete nõusolekut |
 | Retseptide ja teadaannete tõlkimine tehisintellekti abil | Õigustatud huvi pakkuda sisu mitmes keeles, artikli 6 lõike 1 punkt f. Hõlmab ainult retseptide teksti, mitte isikuandmeid |
 | Arvustuste, fotode ja esitatud retseptide avaldamine ning modereerimine | Leping, artikli 6 lõike 1 punkt b; õigustatud huvi hoida kogukond turvalise ja seaduslikuna, artikli 6 lõike 1 punkt f |
 | Teie piirkonna hinnangulised supermarketihinnad | Leping, artikli 6 lõike 1 punkt b |
@@ -145,7 +145,7 @@ Asjakohaste kaitsemeetmete koopiat saate küsida aadressil [info@riov.app](mailt
 | Kirjed selle kohta, et kustutasime teie terviseandmed (konto ID, kuupäev, mida kustutati; terviseandmeteta) | 3 aastat alates kustutamisest, et tõendada teie taotluse täitmist |
 | Külaliskontod | Kustutatakse pärast 12-kuulist tegevusetust |
 | Mitteaktiivsed registreeritud kontod | Pärast 23-kuulist tegevusetust saadame hoiatava e-kirja. Konto kustutatakse 24 kuu möödumisel, kuid mitte kunagi varem kui 30 päeva pärast hoiatust. Uuesti sisselogimine tühistab kustutamise. Erand on administraatorikontod ja ka registreeritud kontod, millel puudub e-posti aadress, sest neid ei saa hoiatada |
-| Skanneri pildid | Salvestatakse teie kontole ja kustutatakse koos sellega |
+| Skanneri pildid | Salvestatakse teie kontole ainult siis, kui salvestate tulemuse oma päevikusse, ja kustutatakse siis koos selle kirjega või teie kontoga. Kui skannite ilma salvestamata, Riov fotot ei säilita. |
 | Arvustused ja arvustuste fotod | Kustutatakse, kui te need või oma konto kustutate |
 | Esitatud retseptid | Ootel (avaldamata) retseptid kustutatakse koos teie kontoga. Avaldatud retseptid säilitatakse, et kataloog ja teiste kasutajate kavad töötaksid edasi, kuid teie nimi eemaldatakse |
 | Rakendusesisene tagasiside ja manused | Kustutatakse koos teie kontoga |
@@ -189,7 +189,7 @@ Teil on õigus:
 
 ## 12. Vanuse alammäär
 
-Riovi kasutamise seaduslik alammäär on **14** aastat (LOPDGDD artikkel 7). Kui elate väljaspool Hispaaniat ja teie riik on kehtestanud kõrgema digitaalse nõusoleku vanuse (näiteks 15 Prantsusmaal või 16 Rumeenias), kehtib see vanus. Sellest noorema isiku andmeid töötleme ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks reegel, palume registreerumisel igal kasutajal kinnitada, et ta on **vähemalt 16-aastane või tal on vanema või eestkostja nõusolek**. Me ei kogu teadlikult andmeid kohaldatavast vanusest nooremate laste kohta ilma selle nõusolekuta. Kui saame teada, et oleme seda teinud, kustutame need. Vanemad või eestkostjad saavad kirjutada aadressile [info@riov.app](mailto:info@riov.app).
+Riovi kasutamise seaduslik alammäär on **14** aastat (LOPDGDD artikkel 7). Kui elate väljaspool Hispaaniat ja teie riik on kehtestanud kõrgema digitaalse nõusoleku vanuse (näiteks 15 Prantsusmaal või 16 Rumeenias), kehtib see vanus. Sellest noorema isiku andmeid töötleme ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks reegel, palume registreerumisel igal kasutajal kinnitada, et ta on **vähemalt 16-aastane või tal on vanema või eestkostja nõusolek**. Me ei kogu teadlikult andmeid kohaldatavast vanusest nooremate laste kohta ilma selle nõusolekuta. Kui saame teada, et oleme seda teinud, kustutame need. Vanemad või eestkostjad saavad kirjutada aadressile [info@riov.app](mailto:info@riov.app). Keegi alla 13-aastane ei tohi Riovi kasutada, isegi mitte vanema või eestkostja nõusolekul. Me ei kogu teadlikult isikuandmeid alla 13-aastaste laste kohta. Kui saame teada, et oleme seda teinud, kustutame need.
 
 ## 13. Veebisait, küpsised ja sarnased tehnoloogiad
 

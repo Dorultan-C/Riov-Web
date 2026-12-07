@@ -1,6 +1,6 @@
 # Riov privatumo politika
 
-**Paskutinį kartą atnaujinta: 2026 m. lapkričio 18 d.** · Versija 2.5
+**Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.** · Versija 2.6
 
 Ši Privatumo politika paaiškina, kaip tvarkomi jūsų asmens duomenys, kai naudojatės mobiliąja programėle Riov („Programėlė“) ir svetaine www.riov.app („Svetainė“), kartu vadinamomis „Paslaugomis“. Ji parengta laikantis ES Bendrojo duomenų apsaugos reglamento (Reglamentas (ES) 2016/679, „GDPR“) ir Ispanijos Organinio įstatymo 3/2018 dėl asmens duomenų apsaugos ir skaitmeninių teisių garantijų („LOPDGDD“).
 
@@ -80,7 +80,7 @@ Sveikatos duomenų sutikimą bet kada galite duoti, atšaukti ar ištrinti skilt
 |---|---|
 | Jūsų paskyros (įskaitant svečio ir prisijungimą per „Google“) kūrimas ir valdymas bei pagrindinių funkcijų teikimas: katalogas, gaminimo režimas, planuoklis, Krepšelis, eksportas į PDF, mėgstamiausi | Sutarties vykdymas, 6 straipsnio 1 dalies b punktas |
 | Filtravimas pagal alergijas, nemėgstamus produktus ir mitybą; mitybos dienoraštis; įrašai gaminimo režime; skenerio ar greito pridėjimo rezultatų išsaugojimas | Aiškus sutikimas, 6 straipsnio 1 dalies a punktas + 9 straipsnio 2 dalies a punktas |
-| DI maisto skeneris (vaizdai siunčiami analizei OpenAI) | Sutikimas, 6 straipsnio 1 dalies a punktas, prašoma prieš pirmą naudojimą. Rezultatų išsaugojimui dienoraštyje taip pat reikalingas 4 skyriuje nurodytas sveikatos duomenų sutikimas |
+| DI maisto skeneris (nuotrauka ir jūsų įvesta galima užuomina apie maisto pavadinimą siunčiamos analizei OpenAI) | Sutikimas, 6 straipsnio 1 dalies a punktas, prašoma prieš pirmą naudojimą. Rezultatų išsaugojimui dienoraštyje taip pat reikalingas 4 skyriuje nurodytas sveikatos duomenų sutikimas |
 | Receptų ir pranešimų vertimas DI pagalba | Teisėtas interesas siūlyti turinį keliomis kalbomis, 6 straipsnio 1 dalies f punktas. Tai apima tik receptų tekstą, o ne asmens duomenis |
 | Atsiliepimų, nuotraukų ir pateiktų receptų skelbimas ir jų moderavimas | Sutartis, 6 straipsnio 1 dalies b punktas; teisėtas interesas išlaikyti bendruomenę saugią ir teisėtą, 6 straipsnio 1 dalies f punktas |
 | Prekybos centrų kainų įverčiai jūsų regionui | Sutartis, 6 straipsnio 1 dalies b punktas |
@@ -145,7 +145,7 @@ Susijusių apsaugos priemonių kopijos galite paprašyti adresu [info@riov.app](
 | Įrašai apie sveikatos duomenų ištrynimą (paskyros ID, data, kas ištrinta; be sveikatos duomenų) | 3 metai nuo ištrynimo, kad būtų galima parodyti, jog įvykdėme jūsų prašymą |
 | Svečio paskyros | Ištrinamos po 12 mėnesių neaktyvumo |
 | Neaktyvios registruotos paskyros | Po 23 mėnesių neaktyvumo siunčiame įspėjamąjį el. laišką. Paskyra ištrinama po 24 mėnesių ir niekada anksčiau nei po 30 dienų nuo įspėjimo. Vėl prisijungus ištrynimas atšaukiamas. Administratorių paskyroms ir registruotoms paskyroms be el. pašto adreso (nes jų negalima įspėti) tai netaikoma |
-| Skenerio vaizdai | Saugomi jūsų paskyroje ir ištrinami kartu su ja |
+| Skenerio vaizdai | Saugoma jūsų paskyroje tik tuo atveju, jei rezultatą išsaugote dienoraštyje, ir tada ištrinama kartu su tuo įrašu arba su paskyra. Jei skenuojate neišsaugodami, Riov nuotraukos nesaugo. |
 | Atsiliepimai ir atsiliepimų nuotraukos | Ištrinami, kai juos ištrinate arba ištrinate paskyrą |
 | Pateikti receptai | Laukiantys (nepaskelbti) receptai ištrinami kartu su jūsų paskyra. Paskelbti receptai paliekami, kad katalogas ir kitų naudotojų planai ir toliau veiktų, tačiau jūsų vardas pašalinamas |
 | Atsiliepimai Programėlėje ir priedai | Ištrinami kartu su jūsų paskyra |
@@ -189,7 +189,7 @@ Norėdami pasinaudoti teise, rašykite adresu **[info@riov.app](mailto:info@riov
 
 ## 12. Mažiausias amžius
 
-Mažiausias teisėtas amžius naudotis Riov yra **14 metų** (LOPDGDD 7 straipsnis). Jei gyvenate ne Ispanijoje ir jūsų šalyje nustatytas aukštesnis skaitmeninio sutikimo amžius (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje), taikomas tas amžius. Jaunesnių asmenų duomenis tvarkome tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena taisyklė, registruodamiesi prašome kiekvieno naudotojo patvirtinti, kad jam **yra bent 16 metų arba jis turi tėvų ar globėjo sutikimą**. Sąmoningai nerenkame duomenų iš vaikų, jaunesnių už taikomą amžių, be tokio sutikimo. Jei sužinosime, kad tai padarėme, juos ištrinsime. Tėvai ar globėjai gali susisiekti adresu [info@riov.app](mailto:info@riov.app).
+Mažiausias teisėtas amžius naudotis Riov yra **14 metų** (LOPDGDD 7 straipsnis). Jei gyvenate ne Ispanijoje ir jūsų šalyje nustatytas aukštesnis skaitmeninio sutikimo amžius (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje), taikomas tas amžius. Jaunesnių asmenų duomenis tvarkome tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena taisyklė, registruodamiesi prašome kiekvieno naudotojo patvirtinti, kad jam **yra bent 16 metų arba jis turi tėvų ar globėjo sutikimą**. Sąmoningai nerenkame duomenų iš vaikų, jaunesnių už taikomą amžių, be tokio sutikimo. Jei sužinosime, kad tai padarėme, juos ištrinsime. Tėvai ar globėjai gali susisiekti adresu [info@riov.app](mailto:info@riov.app). Niekas, jaunesnis nei 13 metų, negali naudotis Riov, net turėdamas tėvų ar globėjo sutikimą. Sąmoningai nerenkame asmens duomenų iš vaikų, jaunesnių nei 13 metų. Jei sužinosime, kad tai padarėme, juos ištrinsime.
 
 ## 13. Svetainė, slapukai ir panašios technologijos
 

@@ -1,6 +1,6 @@
 # Kushtet dhe Termat e Riov
 
-**Përditësuar së fundi: 1 dhjetor 2026** · Versioni 2.2
+**Përditësuar së fundi: 7 dhjetor 2026** · Versioni 2.3
 
 ## 1. Kush jemi
 
@@ -21,7 +21,7 @@ Të dhënat tuaja personale përpunohen sipas **Politikës sonë të Privatësis
 
 ## 3. Përshtatshmëria
 
-Mosha minimale ligjore për të përdorur Riov është **14** vjeç, ose mosha më e lartë për pëlqimin dixhital në shtetin tuaj nëse jetoni jashtë Spanjës (për shembull 15 në Francë ose 16 në Rumani). Nën atë moshë mund t’i përdorni Shërbimet vetëm me pëlqimin e prindit ose kujdestarit. Për të zbatuar një rregull të vetëm e të thjeshtë kudo, Riov përdor **16** si prag të përbashkët: gjatë regjistrimit konfirmoni se jeni të paktën 16 vjeç ose se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Nëse jeni nën 18 vjeç, konfirmoni se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Shërbimet janë për përdorim personal, jo për qëllime tregtare.
+Mosha minimale ligjore për të përdorur Riov është **14** vjeç, ose mosha më e lartë për pëlqimin dixhital në shtetin tuaj nëse jetoni jashtë Spanjës (për shembull 15 në Francë ose 16 në Rumani). Nën atë moshë mund t’i përdorni Shërbimet vetëm me pëlqimin e prindit ose kujdestarit. Për të zbatuar një rregull të vetëm e të thjeshtë kudo, Riov përdor **16** si prag të përbashkët: gjatë regjistrimit konfirmoni se jeni të paktën 16 vjeç ose se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Nëse jeni nën 18 vjeç, konfirmoni se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Shërbimet janë për përdorim personal, jo për qëllime tregtare. Askush nën **13** vjeç nuk lejohet t’i përdorë Shërbimet, madje as me pëlqimin e prindit ose kujdestarit.
 
 ## 4. Llogaritë dhe qasja si mysafir
 

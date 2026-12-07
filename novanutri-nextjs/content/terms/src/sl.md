@@ -1,6 +1,6 @@
 # Pogoji uporabe Riov
 
-**Zadnja posodobitev: 1. decembra 2026** · Različica 2.2
+**Zadnja posodobitev: 7. decembra 2026** · Različica 2.3
 
 ## 1. Kdo smo
 
@@ -21,7 +21,7 @@ Z vašimi osebnimi podatki ravnamo v skladu z našo ločeno **Politiko zasebnost
 
 ## 3. Pogoji za uporabo
 
-Zakonsko določena najnižja starost za uporabo Riova je **14** let ali višja starost za digitalno privolitev v vaši državi, če živite zunaj Španije (na primer 15 v Franciji ali 16 v Romuniji). Pod to starostjo lahko Storitve uporabljate le s privolitvijo starša ali skrbnika. Da bi povsod veljalo eno preprosto pravilo, Riov kot enoten prag uporablja starost **16** let: ob registraciji potrdite, da ste stari najmanj 16 let ali da je vaš starš ali skrbnik privolil v vašo uporabo Storitev. Če ste mlajši od 18 let, potrdite, da se starš ali skrbnik strinja z vašo uporabo Storitev. Storitve so namenjene osebni, nekomercialni uporabi.
+Zakonsko določena najnižja starost za uporabo Riova je **14** let ali višja starost za digitalno privolitev v vaši državi, če živite zunaj Španije (na primer 15 v Franciji ali 16 v Romuniji). Pod to starostjo lahko Storitve uporabljate le s privolitvijo starša ali skrbnika. Da bi povsod veljalo eno preprosto pravilo, Riov kot enoten prag uporablja starost **16** let: ob registraciji potrdite, da ste stari najmanj 16 let ali da je vaš starš ali skrbnik privolil v vašo uporabo Storitev. Če ste mlajši od 18 let, potrdite, da se starš ali skrbnik strinja z vašo uporabo Storitev. Storitve so namenjene osebni, nekomercialni uporabi. Nihče, mlajši od **13** let, ne sme uporabljati Storitev, niti s privolitvijo starša ali skrbnika.
 
 ## 4. Računi in dostop za goste
 

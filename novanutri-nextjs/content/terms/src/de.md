@@ -1,6 +1,6 @@
 # Allgemeine Geschäftsbedingungen von Riov
 
-**Zuletzt aktualisiert: 1. Dezember 2026** · Version 2.2
+**Zuletzt aktualisiert: 7. Dezember 2026** · Version 2.3
 
 ## 1. Wer wir sind
 
@@ -21,7 +21,7 @@ Ihre personenbezogenen Daten werden gemäß unserer gesonderten **Datenschutzerk
 
 ## 3. Nutzungsvoraussetzungen
 
-Das gesetzliche Mindestalter für die Nutzung von Riov beträgt **14** Jahre, oder das höhere digitale Einwilligungsalter Ihres Landes, wenn Sie außerhalb Spaniens leben (zum Beispiel 15 in Frankreich oder 16 in Rumänien). Unterhalb dieses Alters dürfen Sie die Dienste nur mit der Einwilligung eines Elternteils oder Erziehungsberechtigten nutzen. Um überall eine einzige, einfache Regel anzuwenden, verwendet Riov **16** Jahre als einheitliche Altersgrenze: Bei der Registrierung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind oder dass ein Elternteil oder Erziehungsberechtigter in Ihre Nutzung der Dienste eingewilligt hat. Wenn Sie unter 18 Jahre alt sind, bestätigen Sie, dass ein Elternteil oder Erziehungsberechtigter mit Ihrer Nutzung der Dienste einverstanden ist. Die Dienste sind für die persönliche, nicht gewerbliche Nutzung bestimmt.
+Das gesetzliche Mindestalter für die Nutzung von Riov beträgt **14** Jahre, oder das höhere digitale Einwilligungsalter Ihres Landes, wenn Sie außerhalb Spaniens leben (zum Beispiel 15 in Frankreich oder 16 in Rumänien). Unterhalb dieses Alters dürfen Sie die Dienste nur mit der Einwilligung eines Elternteils oder Erziehungsberechtigten nutzen. Um überall eine einzige, einfache Regel anzuwenden, verwendet Riov **16** Jahre als einheitliche Altersgrenze: Bei der Registrierung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind oder dass ein Elternteil oder Erziehungsberechtigter in Ihre Nutzung der Dienste eingewilligt hat. Wenn Sie unter 18 Jahre alt sind, bestätigen Sie, dass ein Elternteil oder Erziehungsberechtigter mit Ihrer Nutzung der Dienste einverstanden ist. Die Dienste sind für die persönliche, nicht gewerbliche Nutzung bestimmt. Niemand unter **13** Jahren darf die Dienste nutzen, auch nicht mit Einwilligung eines Elternteils oder Erziehungsberechtigten.
 
 ## 4. Konten und Gastzugang
 

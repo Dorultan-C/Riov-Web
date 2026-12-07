@@ -1,8 +1,10 @@
 # Riov Privacy Policy
 
-**Last updated: 18 November 2026** · Version 2.5
+**Last updated: 7 December 2026** · Version 2.6
 
 This Privacy Policy explains how your personal data is processed when you use the Riov mobile app (the "App") and the website www.riov.app (the "Website"), together the "Services". It is written to meet the EU General Data Protection Regulation (Regulation (EU) 2016/679, "GDPR") and Spain's Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights ("LOPDGDD").
+
+If you live in the United States, section 17 and our [Consumer Health Data Privacy Policy](/consumer-health-data) also apply to you.
 
 This Policy is separate from our Terms and Conditions. Accepting the Terms does not mean you consent to any processing that needs consent. Where we need your consent, we ask for it separately.
 
@@ -71,6 +73,7 @@ Data about your allergies, intolerances, disliked ingredients, **diet type** (fo
 - **New consent.** We will ask for your consent again only if the way we process this data changes materially.
 - **Other uses.** We do not use this data for advertising or for profiling with legal effects, and we never sell it.
 - **AI providers.** We do not send your allergies, diet, diary or account identity to AI providers.
+- **US residents:** this data is also "consumer health data" under some US state laws. See section 17 and our [Consumer Health Data Privacy Policy](/consumer-health-data).
 
 You can give, withdraw or delete your health data consent at any time in Menu › Health data & privacy.
 
@@ -80,7 +83,7 @@ You can give, withdraw or delete your health data consent at any time in Menu �
 |---|---|
 | Creating and running your account (including guest and Google sign-in) and providing the core features: catalogue, cooking mode, planner, Basket, PDF export, favourites | Performance of a contract, Art. 6(1)(b) |
 | Allergy, dislike and diet filtering; nutrition diary; cooking-mode logging; saving scanner or quick-add results | Explicit consent, Art. 6(1)(a) + Art. 9(2)(a) |
-| AI food scanner (images sent to OpenAI for analysis) | Consent, Art. 6(1)(a), asked before first use. Saving the results to your diary also requires the health-data consent in section 4 |
+| AI food scanner (the photo, and any food-name hint you type, sent to OpenAI for analysis) | Consent, Art. 6(1)(a), asked before first use. Saving the results to your diary also requires the health-data consent in section 4 |
 | AI translation of recipes and announcements | Legitimate interest in offering content in several languages, Art. 6(1)(f). This involves recipe text only, not personal data |
 | Publishing reviews, photos and submitted recipes, and moderating them | Contract, Art. 6(1)(b); legitimate interest in keeping the community safe and lawful, Art. 6(1)(f) |
 | Supermarket price estimates for your region | Contract, Art. 6(1)(b) |
@@ -145,7 +148,7 @@ You can ask for a copy of the relevant safeguards at [info@riov.app](mailto:info
 | Records that we deleted your health data (account ID, date, what was deleted; no health data) | 3 years from the deletion, to show we honoured your request |
 | Guest accounts | Deleted after 12 months of inactivity |
 | Inactive registered accounts | After 23 months of inactivity we send a warning email. The account is deleted at 24 months, and never less than 30 days after the warning. Signing back in cancels the deletion. Administrator accounts are exempt, and so are registered accounts without an email address because they cannot be warned |
-| Scanner images | Stored in your account and deleted with it |
+| Scanner images | Stored in your account only if you save the result to your diary, and then deleted with that entry or with your account. If you scan without saving, Riov does not keep the photo. |
 | Reviews and review photos | Deleted when you delete them or your account |
 | Submitted recipes | Pending (unpublished) recipes are deleted with your account. Published recipes are kept so the catalogue and other users' plans keep working, but your name is removed |
 | In-app feedback and attachments | Deleted with your account |
@@ -189,7 +192,7 @@ To exercise a right, email **[info@riov.app](mailto:info@riov.app)** or use the 
 
 ## 12. Minimum age
 
-The legal minimum age to use Riov is **14** (art. 7 LOPDGDD). If you live outside Spain and your country sets a higher age of digital consent (for example 15 in France or 16 in Romania), that age applies. Below that age, we process your data only with the consent of a parent or guardian. To apply one rule everywhere, at sign-up we ask every user to confirm that they are **at least 16 years old, or have their parent or guardian's consent**. We do not knowingly collect data from children below the applicable age without that consent. If we learn that we have, we will delete it. Parents or guardians can contact [info@riov.app](mailto:info@riov.app).
+The legal minimum age to use Riov is **14** (art. 7 LOPDGDD). If you live outside Spain and your country sets a higher age of digital consent (for example 15 in France or 16 in Romania), that age applies. Below that age, we process your data only with the consent of a parent or guardian. To apply one rule everywhere, at sign-up we ask every user to confirm that they are **at least 16 years old, or have their parent or guardian's consent**. We do not knowingly collect data from children below the applicable age without that consent. If we learn that we have, we will delete it. Parents or guardians can contact [info@riov.app](mailto:info@riov.app). Nobody under 13 may use Riov, even with a parent's or guardian's consent (see section 17). We do not knowingly collect personal data from children under 13. If we learn that we have, we will delete it.
 
 ## 13. Website, cookies and similar technologies
 
@@ -212,3 +215,33 @@ We may update this Policy, for example when we incorporate a company or add feat
 ## 16. Contact
 
 Cristian Dorultan, operating as Riov, Spain · **[info@riov.app](mailto:info@riov.app)**
+
+## 17. Additional information for US residents
+
+This section applies if you live in the United States. It adds to the rest of this Policy, which also applies to you. Some US laws use the term "personal information"; in this Policy it means the same as "personal data".
+
+**17.1 What we collect, why, and who receives it.** The categories of personal data we collect and where they come from are listed in section 3, and why we use them in section 5. We do not sell your personal data. We disclose it only to the service providers listed in section 7, which process it on our behalf and only on our instructions, and to the other recipients listed there. Your health and diet data (section 4) is "consumer health data" and "sensitive data" under some US state laws, including those of Washington, Nevada and Connecticut. We collect it only with your consent, and our [Consumer Health Data Privacy Policy](/consumer-health-data) explains how we handle it.
+
+**17.2 No sale, no targeted advertising.** We do not sell your personal data. We do not share it for cross-context behavioral advertising, and we do not process it for targeted advertising. We may in future include ingredients in generated meal plans or shopping lists that are sponsored by a brand; those items will be labeled "Sponsored". They will be chosen from the recipe and the ingredient, not from your health and diet data or from your activity on other companies' apps or websites. Brands will receive only overall counts of how often their item appeared, never data about you. We do not offer financial incentives in exchange for personal data.
+
+**17.3 AI training.** We do not use, collect or sell your personal data to train large language models. As explained in section 7, OpenAI does not use data sent through its API to train its models.
+
+**17.4 Your rights.** Depending on the state where you live, you may have the right to:
+
+- confirm whether we process your personal data and access it, including any inferences we draw from it
+- correct inaccurate personal data
+- delete your personal data
+- get a copy of your personal data in a portable format
+- withdraw your consent at any time
+- opt out of the sale of your personal data, targeted advertising, and profiling that produces legal or similarly significant effects (we do none of these)
+- get a list of the third parties to which we have sold your personal data (we do not sell it)
+
+To use these rights, use **Menu › Health data & privacy** or "Delete Account" in Settings, or email [info@riov.app](mailto:info@riov.app). Someone you authorize can also make a request for you; we may ask for proof of authorization. We will reply within the times in section 11 and, in any case, within 45 days. We may need to verify your identity first. Using your rights is free, and we will not treat you differently for using them.
+
+**17.5 Appeals.** If we decline to act on your request, you can appeal by replying to our decision or by emailing [info@riov.app](mailto:info@riov.app) with the subject "Privacy appeal". We will tell you in writing what we decided and why within 45 days. If we deny your appeal, you can complain to your state Attorney General. We will give you the link when we reply.
+
+**17.6 Do Not Track and other tracking.** Riov does not track you over time and across third-party websites or apps, and the App does not use advertising identifiers (section 13). We therefore do not change how we collect data when your browser or device sends a "Do Not Track" or similar signal. No other company collects personal data about your activity over time and across different websites or apps through the App. On the Website, Google reCAPTCHA on the contact form collects device and interaction data to detect bots, under Google's own privacy policy (section 13). Google Analytics for Firebase is used only if you turn it on, acts as our processor, and has data sharing with Google, Google signals and advertising features turned off (section 7).
+
+**17.7 Children.** Riov is not directed to children under 13, and nobody under 13 may use it, even with a parent's or guardian's consent. We do not knowingly collect personal data from children under 13. If we learn that we have, we will delete it. Parents or guardians can contact [info@riov.app](mailto:info@riov.app).
+
+**17.8 Changes and contact.** We tell you about material changes in the App or by email before they take effect (section 15), and we ask for your consent again where the law requires it. The date at the top of this Policy shows when it was last updated. You can contact us at [info@riov.app](mailto:info@riov.app) (section 16).

@@ -41,6 +41,7 @@ export function termsAlternates(): Record<string, string> {
     "lv-LV": `${SITE_ORIGIN}/terms/lv`,
     "lt-LT": `${SITE_ORIGIN}/terms/lt`,
     "mt-MT": `${SITE_ORIGIN}/terms/mt`,
+    "es-US": `${SITE_ORIGIN}/terms/es-us`,
     "nb-NO": `${SITE_ORIGIN}/terms/nb`,
     "is-IS": `${SITE_ORIGIN}/terms/is`,
     "tr-TR": `${SITE_ORIGIN}/terms/tr`,

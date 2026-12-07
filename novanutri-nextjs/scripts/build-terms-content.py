@@ -5,37 +5,38 @@ import markdown, re, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / 'content' / 'terms' / 'src'
 META = {
-  'en': {'htmlLang':'en','title':'Terms and Conditions','termsTitle':'Riov Terms and Conditions','lastUpdated':'Last updated: 1 December 2026','version':'Version 2.2','languageName':'English','path':''},
-  'es': {'htmlLang':'es','title':'Términos y Condiciones','termsTitle':'Términos y Condiciones de Riov','lastUpdated':'Última actualización: 1 de diciembre de 2026','version':'Versión 2.2','languageName':'Español','path':'es'},
-  'ca': {'htmlLang':'ca','title':'Termes i condicions','termsTitle':'Termes i condicions de Riov','lastUpdated':"Darrera actualització: 1 de desembre de 2026",'version':'Versió 2.2','languageName':'Català','path':'ca'},
-  'fr': {'htmlLang':'fr','title':"Conditions générales d'utilisation",'termsTitle':"Conditions générales d'utilisation de Riov",'lastUpdated':'Dernière mise à jour : 1er décembre 2026','version':'Version 2.2','languageName':'Français','path':'fr'},
-  'it': {'htmlLang':'it','title':'Termini e condizioni','termsTitle':'Termini e condizioni di Riov','lastUpdated':'Ultimo aggiornamento: 1 dicembre 2026','version':'Versione 2.2','languageName':'Italiano','path':'it'},
-  'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 1 decembrie 2026','version':'Versiunea 2.2','languageName':'Română','path':'ro'},
-  'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 1. december 2026','version':'Version 2.2','languageName':'Dansk','path':'da'},
-  'de': {'htmlLang':'de','title':'Allgemeine Geschäftsbedingungen','termsTitle':'Allgemeine Geschäftsbedingungen von Riov','lastUpdated':'Zuletzt aktualisiert: 1. Dezember 2026','version':'Version 2.2','languageName':'Deutsch','path':'de'},
-  'hu': {'htmlLang':'hu-HU','title':'Általános Szerződési Feltételek','termsTitle':'A Riov általános szerződési feltételei','lastUpdated':'Utolsó frissítés: 2026. december 1.','version':'Verzió: 2.2','languageName':'Magyar','path':'hu'},
-  'bg': {'htmlLang':'bg-BG','title':'Общи условия','termsTitle':'Общи условия на Riov','lastUpdated':'Последна актуализация: 1 декември 2026 г.','version':'Версия 2.2','languageName':'Български','path':'bg'},
-  'sk': {'htmlLang':'sk-SK','title':'Obchodné podmienky','termsTitle':'Obchodné podmienky Riov','lastUpdated':'Posledná aktualizácia: 1. decembra 2026','version':'Verzia 2.2','languageName':'Slovenčina','path':'sk'},
-  'fi': {'htmlLang':'fi-FI','title':'Käyttöehdot','termsTitle':'Riovin käyttöehdot','lastUpdated':'Päivitetty viimeksi 1. joulukuuta 2026','version':'Versio 2.2','languageName':'Suomi','path':'fi'},
-  'hr': {'htmlLang':'hr-HR','title':'Uvjeti korištenja','termsTitle':'Uvjeti korištenja Riova','lastUpdated':'Posljednje ažuriranje: 1. prosinca 2026.','version':'Verzija 2.2','languageName':'Hrvatski','path':'hr'},
-  'sl': {'htmlLang':'sl-SI','title':'Pogoji uporabe','termsTitle':'Pogoji uporabe Riov','lastUpdated':'Zadnja posodobitev: 1. decembra 2026','version':'Različica 2.2','languageName':'Slovenščina','path':'sl'},
-  'et': {'htmlLang':'et-EE','title':'Kasutustingimused','termsTitle':'Riovi kasutustingimused','lastUpdated':'Viimati uuendatud: 1. detsember 2026','version':'Versioon 2.2','languageName':'Eesti','path':'et'},
-  'lv': {'htmlLang':'lv-LV','title':'Lietošanas noteikumi','termsTitle':'Riov lietošanas noteikumi','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 1. decembrī','version':'Versija 2.2','languageName':'Latviešu','path':'lv'},
-  'lt': {'htmlLang':'lt-LT','title':'Naudojimo sąlygos','termsTitle':'Riov naudojimo sąlygos','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. gruodžio 1 d.','version':'Versija 2.2','languageName':'Lietuvių','path':'lt'},
-  'mt': {'htmlLang':'mt-MT','title':'Termini u Kondizzjonijiet','termsTitle':"Termini u Kondizzjonijiet ta' Riov",'lastUpdated':"L-aħħar aġġornament: 1 ta' Diċembru 2026",'version':'Verżjoni 2.2','languageName':'Malti','path':'mt'},
-  'nb': {'htmlLang':'nb-NO','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Sist oppdatert: 1. desember 2026','version':'Versjon 2.2','languageName':'Norsk bokmål','path':'nb'},
-  'is': {'htmlLang':'is-IS','title':'Skilmálar og skilyrði','termsTitle':'Skilmálar og skilyrði Riov','lastUpdated':'Síðast uppfært: 1. desember 2026','version':'Útgáfa 2.2','languageName':'Íslenska','path':'is'},
-  'tr': {'htmlLang':'tr-TR','title':'Şartlar ve Koşullar','termsTitle':'Riov Şartlar ve Koşulları','lastUpdated':'Son güncelleme: 1 Aralık 2026','version':'Sürüm 2.2','languageName':'Türkçe','path':'tr'},
-  'sq': {'htmlLang':'sq-AL','title':'Kushtet dhe Termat','termsTitle':'Kushtet dhe Termat e Riov','lastUpdated':'Përditësuar së fundi: 1 dhjetor 2026','version':'Versioni 2.2','languageName':'Shqip','path':'sq'},
-  'sr': {'htmlLang':'sr-Cyrl-RS','title':'Услови коришћења','termsTitle':'Услови коришћења Riov-а','lastUpdated':'Последње ажурирање: 1. децембра 2026.','version':'Верзија 2.2','languageName':'Српски','path':'sr'},
-  'bs': {'htmlLang':'bs-BA','title':'Uslovi korištenja','termsTitle':'Uslovi korištenja Riova','lastUpdated':'Posljednje ažuriranje: 1. decembra 2026.','version':'Verzija 2.2','languageName':'Bosanski','path':'bs'},
-  'mk': {'htmlLang':'mk-MK','title':'Услови за користење','termsTitle':'Услови за користење на Riov','lastUpdated':'Последно ажурирање: 1 декември 2026','version':'Верзија 2.2','languageName':'Македонски','path':'mk'},
+  'en': {'htmlLang':'en','title':'Terms and Conditions','termsTitle':'Riov Terms and Conditions','lastUpdated':'Last updated: 7 December 2026','version':'Version 2.3','languageName':'English','path':''},
+  'es': {'htmlLang':'es','title':'Términos y Condiciones','termsTitle':'Términos y Condiciones de Riov','lastUpdated':'Última actualización: 7 de diciembre de 2026','version':'Versión 2.3','languageName':'Español','path':'es'},
+  'ca': {'htmlLang':'ca','title':'Termes i condicions','termsTitle':'Termes i condicions de Riov','lastUpdated':"Darrera actualització: 7 de desembre de 2026",'version':'Versió 2.3','languageName':'Català','path':'ca'},
+  'fr': {'htmlLang':'fr','title':"Conditions générales d'utilisation",'termsTitle':"Conditions générales d'utilisation de Riov",'lastUpdated':'Dernière mise à jour : 7 décembre 2026','version':'Version 2.3','languageName':'Français','path':'fr'},
+  'it': {'htmlLang':'it','title':'Termini e condizioni','termsTitle':'Termini e condizioni di Riov','lastUpdated':'Ultimo aggiornamento: 7 dicembre 2026','version':'Versione 2.3','languageName':'Italiano','path':'it'},
+  'ro': {'htmlLang':'ro','title':'Termeni și condiții','termsTitle':'Termenii și condițiile Riov','lastUpdated':'Ultima actualizare: 7 decembrie 2026','version':'Versiunea 2.3','languageName':'Română','path':'ro'},
+  'da': {'htmlLang':'da','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Senest opdateret: 7. december 2026','version':'Version 2.3','languageName':'Dansk','path':'da'},
+  'de': {'htmlLang':'de','title':'Allgemeine Geschäftsbedingungen','termsTitle':'Allgemeine Geschäftsbedingungen von Riov','lastUpdated':'Zuletzt aktualisiert: 7. Dezember 2026','version':'Version 2.3','languageName':'Deutsch','path':'de'},
+  'hu': {'htmlLang':'hu-HU','title':'Általános Szerződési Feltételek','termsTitle':'A Riov általános szerződési feltételei','lastUpdated':'Utolsó frissítés: 2026. december 7.','version':'Verzió: 2.3','languageName':'Magyar','path':'hu'},
+  'bg': {'htmlLang':'bg-BG','title':'Общи условия','termsTitle':'Общи условия на Riov','lastUpdated':'Последна актуализация: 7 декември 2026 г.','version':'Версия 2.3','languageName':'Български','path':'bg'},
+  'sk': {'htmlLang':'sk-SK','title':'Obchodné podmienky','termsTitle':'Obchodné podmienky Riov','lastUpdated':'Posledná aktualizácia: 7. decembra 2026','version':'Verzia 2.3','languageName':'Slovenčina','path':'sk'},
+  'fi': {'htmlLang':'fi-FI','title':'Käyttöehdot','termsTitle':'Riovin käyttöehdot','lastUpdated':'Päivitetty viimeksi 7. joulukuuta 2026','version':'Versio 2.3','languageName':'Suomi','path':'fi'},
+  'hr': {'htmlLang':'hr-HR','title':'Uvjeti korištenja','termsTitle':'Uvjeti korištenja Riova','lastUpdated':'Posljednje ažuriranje: 7. prosinca 2026.','version':'Verzija 2.3','languageName':'Hrvatski','path':'hr'},
+  'sl': {'htmlLang':'sl-SI','title':'Pogoji uporabe','termsTitle':'Pogoji uporabe Riov','lastUpdated':'Zadnja posodobitev: 7. decembra 2026','version':'Različica 2.3','languageName':'Slovenščina','path':'sl'},
+  'et': {'htmlLang':'et-EE','title':'Kasutustingimused','termsTitle':'Riovi kasutustingimused','lastUpdated':'Viimati uuendatud: 7. detsember 2026','version':'Versioon 2.3','languageName':'Eesti','path':'et'},
+  'lv': {'htmlLang':'lv-LV','title':'Lietošanas noteikumi','termsTitle':'Riov lietošanas noteikumi','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 7. decembrī','version':'Versija 2.3','languageName':'Latviešu','path':'lv'},
+  'lt': {'htmlLang':'lt-LT','title':'Naudojimo sąlygos','termsTitle':'Riov naudojimo sąlygos','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.','version':'Versija 2.3','languageName':'Lietuvių','path':'lt'},
+  'mt': {'htmlLang':'mt-MT','title':'Termini u Kondizzjonijiet','termsTitle':"Termini u Kondizzjonijiet ta' Riov",'lastUpdated':"L-aħħar aġġornament: 7 ta' Diċembru 2026",'version':'Verżjoni 2.3','languageName':'Malti','path':'mt'},
+  'es-us': {'htmlLang':'es-US','title':'Términos y Condiciones','termsTitle':'Términos y Condiciones de Riov','lastUpdated':'Última actualización: 7 de diciembre de 2026','version':'Versión 2.3','languageName':'Español (EE. UU.)','path':'es-us'},
+  'nb': {'htmlLang':'nb-NO','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Sist oppdatert: 7. desember 2026','version':'Versjon 2.3','languageName':'Norsk bokmål','path':'nb'},
+  'is': {'htmlLang':'is-IS','title':'Skilmálar og skilyrði','termsTitle':'Skilmálar og skilyrði Riov','lastUpdated':'Síðast uppfært: 7. desember 2026','version':'Útgáfa 2.3','languageName':'Íslenska','path':'is'},
+  'tr': {'htmlLang':'tr-TR','title':'Şartlar ve Koşullar','termsTitle':'Riov Şartlar ve Koşulları','lastUpdated':'Son güncelleme: 7 Aralık 2026','version':'Sürüm 2.3','languageName':'Türkçe','path':'tr'},
+  'sq': {'htmlLang':'sq-AL','title':'Kushtet dhe Termat','termsTitle':'Kushtet dhe Termat e Riov','lastUpdated':'Përditësuar së fundi: 7 dhjetor 2026','version':'Versioni 2.3','languageName':'Shqip','path':'sq'},
+  'sr': {'htmlLang':'sr-Cyrl-RS','title':'Услови коришћења','termsTitle':'Услови коришћења Riov-а','lastUpdated':'Последње ажурирање: 7. децембра 2026.','version':'Верзија 2.3','languageName':'Српски','path':'sr'},
+  'bs': {'htmlLang':'bs-BA','title':'Uslovi korištenja','termsTitle':'Uslovi korištenja Riova','lastUpdated':'Posljednje ažuriranje: 7. decembra 2026.','version':'Verzija 2.3','languageName':'Bosanski','path':'bs'},
+  'mk': {'htmlLang':'mk-MK','title':'Услови за користење','termsTitle':'Услови за користење на Riov','lastUpdated':'Последно ажурирање: 7 декември 2026','version':'Верзија 2.3','languageName':'Македонски','path':'mk'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
-  'lt':'Kalba','mt':'Lingwa',
+  'lt':'Kalba','mt':'Lingwa','es-us':'Idioma',
   'nb':'Språk','is':'Tungumál','tr':'Dil','sq':'Gjuha',
   'sr':'Језик','bs':'Jezik','mk':'Јазик',
 }
@@ -98,6 +99,7 @@ import et from './et';
 import lv from './lv';
 import lt from './lt';
 import mt from './mt';
+import esUs from './es-us';
 import nb from './nb';
 import isIS from './is';
 import tr from './tr';
@@ -106,8 +108,8 @@ import sr from './sr';
 import bs from './bs';
 import mk from './mk';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, nb, is: isIS, tr, sq, sr, bs, mk };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, 'es-us': esUs, nb, is: isIS, tr, sq, sr, bs, mk };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'es-us', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];

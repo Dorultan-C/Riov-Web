@@ -1,6 +1,6 @@
 # Zásady ochrany osobných údajov Riov
 
-**Posledná aktualizácia: 18. novembra 2026** · Verzia 2.5
+**Posledná aktualizácia: 7. decembra 2026** · Verzia 2.6
 
 Tieto zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú vaše osobné údaje, keď používate mobilnú aplikáciu Riov („Aplikácia“) a webovú stránku www.riov.app („Webová stránka“), spolu ďalej len „Služby“. Sú vypracované tak, aby spĺňali všeobecné nariadenie EÚ o ochrane údajov (nariadenie (EÚ) 2016/679, „GDPR“) a španielsky organický zákon č. 3/2018 o ochrane osobných údajov a záruke digitálnych práv („LOPDGDD“).
 
@@ -80,7 +80,7 @@ Súhlas so spracúvaním údajov o zdraví môžete kedykoľvek udeliť, odvola�
 |---|---|
 | Vytvorenie a správa vášho účtu (vrátane účtu hosťa a prihlásenia cez Google) a poskytovanie základných funkcií: katalóg, režim varenia, plánovač, Košík, export do PDF, obľúbené položky | Plnenie zmluvy, čl. 6 ods. 1 písm. b) |
 | Filtrovanie podľa alergií, nemilých surovín a stravy; nutričný denník; zaznamenávanie v režime varenia; ukladanie výsledkov zo skenera alebo rýchleho pridania | Výslovný súhlas, čl. 6 ods. 1 písm. a) + čl. 9 ods. 2 písm. a) |
-| AI skener jedla (obrázky sa posielajú na analýzu spoločnosti OpenAI) | Súhlas, čl. 6 ods. 1 písm. a), o ktorý žiadame pred prvým použitím. Uloženie výsledkov do denníka si vyžaduje aj súhlas so spracúvaním údajov o zdraví podľa časti 4 |
+| AI skener jedla (fotografia a prípadná nápoveda s názvom jedla, ktorú zadáte, sa posielajú na analýzu spoločnosti OpenAI) | Súhlas, čl. 6 ods. 1 písm. a), o ktorý žiadame pred prvým použitím. Uloženie výsledkov do denníka si vyžaduje aj súhlas so spracúvaním údajov o zdraví podľa časti 4 |
 | AI preklad receptov a oznámení | Oprávnený záujem na ponuke obsahu vo viacerých jazykoch, čl. 6 ods. 1 písm. f). Týka sa to iba textu receptov, nie osobných údajov |
 | Zverejňovanie recenzií, fotografií a odoslaných receptov a ich moderovanie | Zmluva, čl. 6 ods. 1 písm. b); oprávnený záujem na bezpečnosti a zákonnosti komunity, čl. 6 ods. 1 písm. f) |
 | Odhady cien zo supermarketov pre váš región | Zmluva, čl. 6 ods. 1 písm. b) |
@@ -145,7 +145,7 @@ Kópiu príslušných záruk si môžete vyžiadať na [info@riov.app](mailto:in
 | Záznamy o tom, že sme vymazali vaše údaje o zdraví (ID účtu, dátum, čo sa vymazalo; bez údajov o zdraví) | 3 roky od vymazania, aby sme preukázali, že sme vašej žiadosti vyhoveli |
 | Účty hostí | Vymažú sa po 12 mesiacoch nečinnosti |
 | Nečinné registrované účty | Po 23 mesiacoch nečinnosti pošleme varovný e-mail. Účet sa vymaže po 24 mesiacoch a nikdy nie skôr ako 30 dní po varovaní. Opätovné prihlásenie vymazanie zruší. Výnimku majú administrátorské účty a tiež registrované účty bez e-mailovej adresy, pretože ich nemožno varovať |
-| Obrázky zo skenera | Uložené vo vašom účte a vymažú sa spolu s ním |
+| Obrázky zo skenera | Uložené vo vašom účte len vtedy, ak výsledok uložíte do denníka, a potom sa vymažú spolu s týmto záznamom alebo s vaším účtom. Ak skenujete bez uloženia, Riov fotografiu neuchováva. |
 | Recenzie a fotografie k recenziám | Vymažú sa, keď ich vymažete vy alebo keď vymažete svoj účet |
 | Odoslané recepty | Čakajúce (nezverejnené) recepty sa vymažú spolu s vaším účtom. Zverejnené recepty sa uchovávajú, aby katalóg a plány ostatných používateľov naďalej fungovali, ale vaše meno sa odstráni |
 | Spätná väzba v aplikácii a prílohy | Vymažú sa spolu s vaším účtom |
@@ -189,7 +189,7 @@ Ak chcete uplatniť svoje právo, napíšte na **[info@riov.app](mailto:info@rio
 
 ## 12. Minimálny vek
 
-Zákonný minimálny vek na používanie Riov je **14** rokov (čl. 7 LOPDGDD). Ak žijete mimo Španielska a vaša krajina stanovuje vyšší vek digitálneho súhlasu (napríklad 15 vo Francúzsku alebo 16 v Rumunsku), platí tento vek. Pod touto vekovou hranicou spracúvame vaše údaje iba so súhlasom rodiča alebo zákonného zástupcu. Aby sme všade uplatňovali jedno pravidlo, pri registrácii žiadame každého používateľa, aby potvrdil, že **má aspoň 16 rokov alebo má súhlas rodiča či zákonného zástupcu**. Vedome nezhromažďujeme údaje od detí pod príslušnou vekovou hranicou bez tohto súhlasu. Ak zistíme, že sa to stalo, údaje vymažeme. Rodičia alebo zákonní zástupcovia nás môžu kontaktovať na [info@riov.app](mailto:info@riov.app).
+Zákonný minimálny vek na používanie Riov je **14** rokov (čl. 7 LOPDGDD). Ak žijete mimo Španielska a vaša krajina stanovuje vyšší vek digitálneho súhlasu (napríklad 15 vo Francúzsku alebo 16 v Rumunsku), platí tento vek. Pod touto vekovou hranicou spracúvame vaše údaje iba so súhlasom rodiča alebo zákonného zástupcu. Aby sme všade uplatňovali jedno pravidlo, pri registrácii žiadame každého používateľa, aby potvrdil, že **má aspoň 16 rokov alebo má súhlas rodiča či zákonného zástupcu**. Vedome nezhromažďujeme údaje od detí pod príslušnou vekovou hranicou bez tohto súhlasu. Ak zistíme, že sa to stalo, údaje vymažeme. Rodičia alebo zákonní zástupcovia nás môžu kontaktovať na [info@riov.app](mailto:info@riov.app). Nikto mladší ako 13 rokov nesmie Riov používať, ani so súhlasom rodiča či zákonného zástupcu. Vedome nezhromažďujeme osobné údaje od detí mladších ako 13 rokov. Ak zistíme, že sa to stalo, údaje vymažeme.
 
 ## 13. Webová stránka, súbory cookie a podobné technológie
 

@@ -180,6 +180,7 @@ const messages = {
     rights: "Minden jog fenntartva.",
     terms: "Általános Szerződési Feltételek",
     privacy: "Adatvédelmi tájékoztató",
+    consumerHealth: "Fogyasztói egészségügyi adatok adatvédelmi tájékoztatója (angolul)",
     license: "Licenc",
   },
   license: {
@@ -251,7 +252,7 @@ const messages = {
       },
       {
         q: "Milyen nyelveket és mértékegységeket támogat a Riov?",
-        a: `Ez a weboldal magyar, angol, spanyol, katalán, francia, olasz, román, dán, német, portugál, holland, lengyel, svéd, cseh, görög, bolgár, szlovák, finn, horvát, szlovén, észt, lett, litván, máltai, norvég (bokmål), izlandi, török, albán, szerb, bosnyák, macedón, orosz, kínai és arab nyelven érhető el. Az alkalmazás angol, spanyol, katalán, francia, olasz, román és dán nyelven érhető el, német, portugál, holland, lengyel, svéd, cseh, görög, magyar, bolgár, szlovák, finn, horvát, szlovén, észt, lett, litván, máltai, norvég (bokmål), izlandi, török, albán, szerb, bosnyák, macedón, orosz, kínai és arab nyelven pedig még nem. Az alkalmazásban válthat a metrikus és az amerikai mértékegységek között. ${availabilityNote}`,
+        a: `Ez a weboldal magyar, angol, spanyol, katalán, francia, olasz, román, dán, német, portugál, holland, lengyel, svéd, cseh, görög, bolgár, szlovák, finn, horvát, szlovén, észt, lett, litván, máltai, spanyol (USA), norvég (bokmål), izlandi, török, albán, szerb, bosnyák, macedón, orosz, kínai és arab nyelven érhető el. Az alkalmazás angol, spanyol, katalán, francia, olasz, román és dán nyelven érhető el, német, portugál, holland, lengyel, svéd, cseh, görög, magyar, bolgár, szlovák, finn, horvát, szlovén, észt, lett, litván, máltai, spanyol (USA), norvég (bokmål), izlandi, török, albán, szerb, bosnyák, macedón, orosz, kínai és arab nyelven pedig még nem. Az alkalmazásban válthat a metrikus és az amerikai mértékegységek között. ${availabilityNote}`,
       },
       {
         q: "Mennyibe kerül a Riov?",

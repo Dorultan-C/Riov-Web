@@ -1,6 +1,6 @@
 # Riovs vilkår og betingelser
 
-**Sist oppdatert: 1. desember 2026** · Versjon 2.2
+**Sist oppdatert: 7. desember 2026** · Versjon 2.3
 
 ## 1. Hvem vi er
 
@@ -21,7 +21,7 @@ Personopplysningene dine behandles i henhold til vår atskilte **personvernerkl�
 
 ## 3. Hvem kan bruke tjenestene
 
-Den lovlige minstealderen for å bruke Riov er **14**, eller den høyere aldersgrensen for digitalt samtykke i landet ditt hvis du bor utenfor Spania (for eksempel 15 i Frankrike eller 16 i Romania). Under den alderen kan du bare bruke tjenestene med samtykke fra en forelder eller verge. For å bruke én enkel regel overalt bruker Riov **16** som en felles grense: ved registrering bekrefter du at du er minst 16 år gammel, eller at en forelder eller verge har samtykket til at du bruker tjenestene. Hvis du er under 18, bekrefter du at en forelder eller verge samtykker til at du bruker tjenestene. Tjenestene er til personlig, ikke-kommersiell bruk.
+Den lovlige minstealderen for å bruke Riov er **14**, eller den høyere aldersgrensen for digitalt samtykke i landet ditt hvis du bor utenfor Spania (for eksempel 15 i Frankrike eller 16 i Romania). Under den alderen kan du bare bruke tjenestene med samtykke fra en forelder eller verge. For å bruke én enkel regel overalt bruker Riov **16** som en felles grense: ved registrering bekrefter du at du er minst 16 år gammel, eller at en forelder eller verge har samtykket til at du bruker tjenestene. Hvis du er under 18, bekrefter du at en forelder eller verge samtykker til at du bruker tjenestene. Tjenestene er til personlig, ikke-kommersiell bruk. Ingen under **13** år kan bruke tjenestene, heller ikke med samtykke fra en forelder eller verge.
 
 ## 4. Kontoer og gjestetilgang
 

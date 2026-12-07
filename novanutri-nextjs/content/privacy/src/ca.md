@@ -1,6 +1,6 @@
 # Política de privadesa de Riov
 
-**Darrera actualització: 18 de novembre de 2026** · Versió 2.5
+**Darrera actualització: 7 de desembre de 2026** · Versió 2.6
 
 Aquesta Política de privadesa explica com es tracten les teves dades personals quan utilitzes l'aplicació mòbil Riov (l'"App") i el lloc web www.riov.app (el "Lloc web"), conjuntament els "Serveis". Està redactada per complir el Reglament general de protecció de dades de la UE (Reglament (UE) 2016/679, "RGPD") i la Llei orgànica 3/2018, de protecció de dades personals i garantia dels drets digitals ("LOPDGDD").
 
@@ -80,7 +80,7 @@ Pots donar, retirar o esborrar el teu consentiment sobre les dades de salut en q
 |---|---|
 | Crear i gestionar el teu compte (inclosos el compte de convidat i l'inici de sessió amb Google) i prestar les funcions principals: catàleg, Mode de cocció, planificador, Cistella, exportació a PDF, preferits | Execució d'un contracte, art. 6.1.b) |
 | Filtratge per al·lèrgies, ingredients que no t'agraden i dieta; diari nutricional; registre des del Mode de cocció; desar resultats de l'escàner o del registre ràpid | Consentiment explícit, art. 6.1.a) + art. 9.2.a) |
-| Escàner d'aliments amb IA (imatges enviades a OpenAI per analitzar-les) | Consentiment, art. 6.1.a), sol·licitat abans del primer ús. Desar els resultats al teu diari requereix, a més, el consentiment sobre dades de salut de la secció 4 |
+| Escàner d'aliments amb IA (la foto i qualsevol pista amb el nom de l'aliment que escriguis, enviades a OpenAI per analitzar-les) | Consentiment, art. 6.1.a), sol·licitat abans del primer ús. Desar els resultats al teu diari requereix, a més, el consentiment sobre dades de salut de la secció 4 |
 | Traducció amb IA de receptes i avisos | Interès legítim a oferir contingut en diversos idiomes, art. 6.1.f). Només afecta el text de les receptes, no dades personals |
 | Publicació de ressenyes, fotos i receptes enviades, i la seva moderació | Contracte, art. 6.1.b); interès legítim a mantenir una comunitat segura i conforme a la llei, art. 6.1.f) |
 | Estimació de preus de supermercat per a la teva regió | Contracte, art. 6.1.b) |
@@ -145,7 +145,7 @@ Pots sol·licitar una còpia de les garanties corresponents a [info@riov.app](ma
 | Registres que demostren que hem eliminat les teves dades de salut (ID del compte, data, què s'ha eliminat; sense dades de salut) | 3 anys des de l'eliminació, per demostrar que hem atès la teva sol·licitud |
 | Comptes de convidat | S'eliminen després de 12 mesos d'inactivitat |
 | Comptes registrats inactius | Després de 23 mesos d'inactivitat enviem un correu d'avís. El compte s'elimina als 24 mesos, i mai abans de 30 dies després de l'avís. Tornar a iniciar la sessió cancel·la l'eliminació. En queden exempts els comptes d'administrador, així com els comptes registrats sense adreça de correu electrònic, perquè no se'ls pot avisar |
-| Imatges de l'escàner | S'emmagatzemen al teu compte i s'eliminen amb aquest |
+| Imatges de l'escàner | S'emmagatzemen al teu compte només si deses el resultat al teu diari, i llavors s'eliminen amb aquesta entrada o amb el teu compte. Si escanejes sense desar, Riov no conserva la foto. |
 | Ressenyes i fotos de ressenyes | S'eliminen quan les esborres o quan elimines el teu compte |
 | Receptes enviades | Les receptes pendents (no publicades) s'eliminen amb el teu compte. Les receptes publicades es conserven perquè el catàleg i els plans d'altres usuaris continuïn funcionant, però s'elimina el teu nom |
 | Comentaris enviats des de l'App i fitxers adjunts | S'eliminen amb el teu compte |
@@ -189,7 +189,7 @@ Per exercir un dret, escriu a **[info@riov.app](mailto:info@riov.app)** o fes se
 
 ## 12. Edat mínima
 
-L'edat mínima legal per utilitzar Riov és de **14 anys** (art. 7 LOPDGDD). Si vius fora d'Espanya i el teu país estableix una edat de consentiment digital superior (per exemple, 15 anys a França o 16 a Romania), s'aplica aquesta edat. Per sota d'aquesta edat, només tractem les teves dades amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla a tot arreu, en el registre demanem a tots els usuaris que confirmin que tenen **com a mínim 16 anys o que compten amb el consentiment del seu pare, mare o tutor**. No recollim conscientment dades de menors de l'edat aplicable sense aquest consentiment. Si descobrim que ho hem fet, les eliminarem. Els pares o tutors poden escriure a [info@riov.app](mailto:info@riov.app).
+L'edat mínima legal per utilitzar Riov és de **14 anys** (art. 7 LOPDGDD). Si vius fora d'Espanya i el teu país estableix una edat de consentiment digital superior (per exemple, 15 anys a França o 16 a Romania), s'aplica aquesta edat. Per sota d'aquesta edat, només tractem les teves dades amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla a tot arreu, en el registre demanem a tots els usuaris que confirmin que tenen **com a mínim 16 anys o que compten amb el consentiment del seu pare, mare o tutor**. No recollim conscientment dades de menors de l'edat aplicable sense aquest consentiment. Si descobrim que ho hem fet, les eliminarem. Els pares o tutors poden escriure a [info@riov.app](mailto:info@riov.app). Ningú menor de 13 anys pot utilitzar Riov, ni tan sols amb el consentiment del seu pare, mare o tutor. No recollim conscientment dades personals de menors de 13 anys. Si descobrim que ho hem fet, les eliminarem.
 
 ## 13. Lloc web, galetes i tecnologies similars
 

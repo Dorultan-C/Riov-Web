@@ -180,6 +180,7 @@ const messages = {
     rights: "Všetky práva vyhradené.",
     terms: "Obchodné podmienky",
     privacy: "Zásady ochrany osobných údajov",
+    consumerHealth: "Zásady ochrany zdravotných údajov spotrebiteľov (v angličtine)",
     license: "Licencia",
   },
   license: {
@@ -251,7 +252,7 @@ const messages = {
       },
       {
         q: "Aké jazyky a jednotky Riov podporuje?",
-        a: `Táto webová stránka je dostupná v slovenčine, angličtine, španielčine, katalánčine, francúzštine, taliančine, rumunčine, dánčine, nemčine, portugalčine, holandčine, poľštine, švédčine, češtine, gréčtine, maďarčine, bulharčine, fínčine, chorvátčine, slovinčine, estónčine, lotyštine, litovčine, maltčine, nórčine (bokmål), islandčine, turečtine, albánčine, srbčine, bosniančine, macedónčine, ruštine, čínštine a arabčine. Aplikácia je dostupná v angličtine, španielčine, katalánčine, francúzštine, taliančine, rumunčine a dánčine a zatiaľ nie je dostupná v nemčine, portugalčine, holandčine, poľštine, švédčine, češtine, gréčtine, maďarčine, bulharčine, slovenčine, fínčine, chorvátčine, slovinčine, estónčine, lotyštine, litovčine, maltčine, nórčine (bokmål), islandčine, turečtine, albánčine, srbčine, bosniančine, macedónčine, ruštine, čínštine ani arabčine. V aplikácii môžete prepínať medzi metrickými jednotkami a americkými mernými jednotkami. ${availabilityNote}`,
+        a: `Táto webová stránka je dostupná v slovenčine, angličtine, španielčine, katalánčine, francúzštine, taliančine, rumunčine, dánčine, nemčine, portugalčine, holandčine, poľštine, švédčine, češtine, gréčtine, maďarčine, bulharčine, fínčine, chorvátčine, slovinčine, estónčine, lotyštine, litovčine, maltčine, španielčine (USA), nórčine (bokmål), islandčine, turečtine, albánčine, srbčine, bosniančine, macedónčine, ruštine, čínštine a arabčine. Aplikácia je dostupná v angličtine, španielčine, katalánčine, francúzštine, taliančine, rumunčine a dánčine a zatiaľ nie je dostupná v nemčine, portugalčine, holandčine, poľštine, švédčine, češtine, gréčtine, maďarčine, bulharčine, slovenčine, fínčine, chorvátčine, slovinčine, estónčine, lotyštine, litovčine, maltčine, španielčine (USA), nórčine (bokmål), islandčine, turečtine, albánčine, srbčine, bosniančine, macedónčine, ruštine, čínštine ani arabčine. V aplikácii môžete prepínať medzi metrickými jednotkami a americkými mernými jednotkami. ${availabilityNote}`,
       },
       {
         q: "Koľko Riov stojí?",

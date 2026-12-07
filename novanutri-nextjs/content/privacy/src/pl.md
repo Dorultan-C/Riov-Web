@@ -1,6 +1,6 @@
 # Polityka prywatności Riov
 
-**Ostatnia aktualizacja: 18 listopada 2026 r.** · Wersja 2.5
+**Ostatnia aktualizacja: 7 grudnia 2026 r.** · Wersja 2.6
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są Państwa dane osobowe, gdy korzystają Państwo z mobilnej aplikacji Riov („Aplikacja”) oraz ze strony internetowej www.riov.app („Strona”), łącznie zwanych „Usługami”. Została sporządzona tak, aby spełniać wymogi unijnego ogólnego rozporządzenia o ochronie danych (rozporządzenie (UE) 2016/679, „RODO”) oraz hiszpańskiej ustawy organicznej 3/2018 o ochronie danych osobowych i gwarancji praw cyfrowych („LOPDGDD”).
 
@@ -80,7 +80,7 @@ W każdej chwili mogą Państwo wyrazić, cofnąć lub usunąć zgodę na przetw
 |---|---|
 | Tworzenie i prowadzenie Państwa konta (w tym konta gościa i logowania przez Google) oraz zapewnianie podstawowych funkcji: katalogu, trybu gotowania, planera, Koszyka, eksportu do PDF, ulubionych | Wykonanie umowy, art. 6 ust. 1 lit. b |
 | Filtrowanie według alergii, nielubianych składników i diety; dziennik żywieniowy; zapisywanie posiłków z trybu gotowania; zapisywanie wyników skanera lub szybkiego dodawania | Wyraźna zgoda, art. 6 ust. 1 lit. a + art. 9 ust. 2 lit. a |
-| Skaner żywności z AI (obrazy wysyłane do OpenAI w celu analizy) | Zgoda, art. 6 ust. 1 lit. a, o którą pytamy przed pierwszym użyciem. Zapisanie wyników w dzienniku wymaga także zgody na przetwarzanie danych dotyczących zdrowia z sekcji 4 |
+| Skaner żywności z AI (zdjęcie i ewentualna wpisana przez Państwa podpowiedź z nazwą produktu są wysyłane do OpenAI w celu analizy) | Zgoda, art. 6 ust. 1 lit. a, o którą pytamy przed pierwszym użyciem. Zapisanie wyników w dzienniku wymaga także zgody na przetwarzanie danych dotyczących zdrowia z sekcji 4 |
 | Tłumaczenie przepisów i ogłoszeń przez AI | Prawnie uzasadniony interes polegający na oferowaniu treści w kilku językach, art. 6 ust. 1 lit. f. Dotyczy to wyłącznie tekstu przepisów, a nie danych osobowych |
 | Publikowanie opinii, zdjęć i przesłanych przepisów oraz ich moderowanie | Umowa, art. 6 ust. 1 lit. b; prawnie uzasadniony interes polegający na dbaniu o bezpieczeństwo i zgodność z prawem społeczności, art. 6 ust. 1 lit. f |
 | Szacunkowe ceny w supermarketach dla Państwa regionu | Umowa, art. 6 ust. 1 lit. b |
@@ -145,7 +145,7 @@ Kopię odpowiednich zabezpieczeń mogą Państwo uzyskać, pisząc na adres [inf
 | Adnotacje o usunięciu Państwa danych dotyczących zdrowia (identyfikator konta, data, co usunięto; bez danych dotyczących zdrowia) | 3 lata od usunięcia, aby wykazać, że uwzględniliśmy Państwa żądanie |
 | Konta gości | Usuwane po 12 miesiącach braku aktywności |
 | Nieaktywne konta zarejestrowane | Po 23 miesiącach braku aktywności wysyłamy e-mail z ostrzeżeniem. Konto jest usuwane po 24 miesiącach, nigdy wcześniej niż 30 dni po ostrzeżeniu. Ponowne zalogowanie anuluje usunięcie. Konta administratorów są wyłączone z tej zasady, tak samo jak konta zarejestrowane bez adresu e-mail, ponieważ nie można ich ostrzec |
-| Obrazy ze skanera | Przechowywane na Państwa koncie i usuwane razem z nim |
+| Obrazy ze skanera | Przechowywane na Państwa koncie tylko wtedy, gdy zapiszą Państwo wynik w dzienniku, i usuwane wraz z tym wpisem lub z kontem. Jeśli Państwo zeskanują bez zapisywania, Riov nie przechowuje zdjęcia. |
 | Opinie i zdjęcia do opinii | Usuwane, gdy Państwo je usuną lub usuną konto |
 | Przesłane przepisy | Oczekujące (nieopublikowane) przepisy są usuwane razem z kontem. Opublikowane przepisy są zachowywane, aby katalog i plany innych użytkowników nadal działały, ale Państwa nazwa wyświetlana jest usuwana |
 | Opinie w aplikacji i załączniki | Usuwane razem z kontem |
@@ -189,7 +189,7 @@ Aby skorzystać z prawa, prosimy napisać na adres **[info@riov.app](mailto:info
 
 ## 12. Minimalny wiek
 
-Minimalny wiek prawny do korzystania z Riov wynosi **14** lat (art. 7 LOPDGDD). Jeśli mieszkają Państwo poza Hiszpanią, a Państwa kraj ustanawia wyższy wiek zgody w środowisku cyfrowym (na przykład 15 lat we Francji lub 16 lat w Rumunii), obowiązuje ten wiek. Poniżej tego wieku przetwarzamy Państwa dane wyłącznie za zgodą rodzica lub opiekuna prawnego. Aby stosować jedną zasadę wszędzie, przy rejestracji prosimy każdego użytkownika o potwierdzenie, że ma **co najmniej 16 lat lub zgodę rodzica albo opiekuna prawnego**. Nie zbieramy świadomie danych dzieci poniżej obowiązującego wieku bez takiej zgody. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane. Rodzice lub opiekunowie prawni mogą skontaktować się pod adresem [info@riov.app](mailto:info@riov.app).
+Minimalny wiek prawny do korzystania z Riov wynosi **14** lat (art. 7 LOPDGDD). Jeśli mieszkają Państwo poza Hiszpanią, a Państwa kraj ustanawia wyższy wiek zgody w środowisku cyfrowym (na przykład 15 lat we Francji lub 16 lat w Rumunii), obowiązuje ten wiek. Poniżej tego wieku przetwarzamy Państwa dane wyłącznie za zgodą rodzica lub opiekuna prawnego. Aby stosować jedną zasadę wszędzie, przy rejestracji prosimy każdego użytkownika o potwierdzenie, że ma **co najmniej 16 lat lub zgodę rodzica albo opiekuna prawnego**. Nie zbieramy świadomie danych dzieci poniżej obowiązującego wieku bez takiej zgody. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane. Rodzice lub opiekunowie prawni mogą skontaktować się pod adresem [info@riov.app](mailto:info@riov.app). Nikt poniżej 13. roku życia nie może korzystać z Riov, nawet za zgodą rodzica albo opiekuna prawnego. Nie zbieramy świadomie danych osobowych dzieci poniżej 13. roku życia. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane.
 
 ## 13. Strona, pliki cookie i podobne technologie
 
