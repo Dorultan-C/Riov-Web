@@ -251,7 +251,7 @@ const messages = {
       },
       {
         q: "Kokias kalbas ir matavimo vienetus palaiko Riov?",
-        a: `Ši svetainė prieinama lietuvių, anglų, ispanų, katalonų, prancūzų, italų, rumunų, danų, vokiečių, portugalų, olandų, lenkų, švedų, čekų, graikų, vengrų, bulgarų, slovakų, suomių, kroatų, slovėnų, estų, latvių, maltiečių, norvegų (bokmål), turkų, albanų, rusų, kinų ir arabų kalbomis. Programėlė prieinama anglų, ispanų, katalonų, prancūzų, italų, rumunų ir danų kalbomis, o vokiečių, portugalų, olandų, lenkų, švedų, čekų, graikų, vengrų, bulgarų, slovakų, suomių, kroatų, slovėnų, estų, latvių, lietuvių, maltiečių, norvegų (bokmål), turkų, albanų, rusų, kinų ir arabų kalbomis dar neprieinama. Programėlėje galite perjungti metrinius vienetus ir JAV įprastinius vienetus. ${availabilityNote}`,
+        a: `Ši svetainė prieinama lietuvių, anglų, ispanų, katalonų, prancūzų, italų, rumunų, danų, vokiečių, portugalų, olandų, lenkų, švedų, čekų, graikų, vengrų, bulgarų, slovakų, suomių, kroatų, slovėnų, estų, latvių, maltiečių, norvegų (bokmål), islandų, turkų, albanų, serbų, bosnių, makedonų, rusų, kinų ir arabų kalbomis. Programėlė prieinama anglų, ispanų, katalonų, prancūzų, italų, rumunų ir danų kalbomis, o vokiečių, portugalų, olandų, lenkų, švedų, čekų, graikų, vengrų, bulgarų, slovakų, suomių, kroatų, slovėnų, estų, latvių, lietuvių, maltiečių, norvegų (bokmål), islandų, turkų, albanų, serbų, bosnių, makedonų, rusų, kinų ir arabų kalbomis dar neprieinama. Programėlėje galite perjungti metrinius vienetus ir JAV įprastinius vienetus. ${availabilityNote}`,
       },
       {
         q: "Kiek kainuoja Riov?",

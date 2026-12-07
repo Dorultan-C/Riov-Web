@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "tr" | "al" | "ru" | "cn" | "arabic";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "is" | "tr" | "al" | "rs" | "ba" | "mk" | "ru" | "cn" | "arabic";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -427,6 +427,64 @@ function Albania() {
   );
 }
 
+function Iceland() {
+  // Nordic cross like Norway. Blue field, white-bordered red cross. Same 6:1:2:1:12 / 6:1:2:1:6 proportions.
+  return (
+    <Svg label="Iceland">
+      <rect width="60" height="40" fill="#02529C" />
+      <rect x="16.364" width="10.909" height="40" fill="#FFFFFF" />
+      <rect y="15" width="60" height="10" fill="#FFFFFF" />
+      <rect x="19.091" width="5.455" height="40" fill="#DC1E35" />
+      <rect y="17.5" width="60" height="5" fill="#DC1E35" />
+    </Svg>
+  );
+}
+
+function Serbia() {
+  // Horizontal tricolour with a simplified coat of arms, hoist-biased.
+  return (
+    <Svg label="Serbia">
+      <rect width="60" height="13.334" fill="#C6363C" />
+      <rect y="13.333" width="60" height="13.334" fill="#0C4076" />
+      <rect y="26.667" width="60" height="13.333" fill="#FFFFFF" />
+      <path d="M16 8.2 L28 8.2 L28 24.6 L22 28.8 L16 24.6 Z" fill="#C8A44E" />
+      <path d="M17.3 9.6 L26.7 9.6 L26.7 23.6 L22 27.2 L17.3 23.6 Z" fill="#C6363C" />
+      <path d="M20.5 12.2 h3 v2.2 h2.2 v3 h-2.2 v2.2 h-3 v-2.2 h-2.2 v-3 h2.2 z" fill="#FFFFFF" />
+    </Svg>
+  );
+}
+
+function Bosnia() {
+  // 3:2 stylized: blue field, yellow right triangle, white stars along the hypotenuse.
+  const hyp: [number, number][] = Array.from({ length: 9 }, (_, i) => {
+    const t = i / 8;
+    return [42 - t * 24, t * 40];
+  });
+  return (
+    <Svg label="Bosnia and Herzegovina">
+      <rect width="60" height="40" fill="#002395" />
+      <path d="M18 0 L42 0 L18 40 Z" fill="#FECB00" />
+      {hyp.map(([x, y], i) => (
+        <polygon key={i} points={starPoints(x, y, 2.2, -Math.PI / 2)} fill="#FFFFFF" />
+      ))}
+    </Svg>
+  );
+}
+
+function NorthMacedonia() {
+  return (
+    <Svg label="North Macedonia">
+      <rect width="60" height="40" fill="#D20000" />
+      <polygon
+        points="30,0 33.2,14.2 60,0 40.5,18 60,20 40.5,22 60,40 33.2,25.8 30,40 26.8,25.8 0,40 19.5,22 0,20 19.5,18 0,0 26.8,14.2"
+        fill="#FFE600"
+      />
+      <circle cx="30" cy="20" r="6.6" fill="#D20000" />
+      <circle cx="30" cy="20" r="5.5" fill="#FFE600" />
+    </Svg>
+  );
+}
+
 // Arabic is not one country's language: a neutral language tile, not a national flag (FlagId "arabic", like "catalonia").
 function ArabicLanguage() {
   return (
@@ -463,8 +521,12 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   lt: Lithuania,
   mt: Malta,
   no: Norway,
+  is: Iceland,
   tr: Turkey,
   al: Albania,
+  rs: Serbia,
+  ba: Bosnia,
+  mk: NorthMacedonia,
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,

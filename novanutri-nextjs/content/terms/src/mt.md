@@ -145,7 +145,7 @@ Nistgħu nbiddlu dawn it-Termini għal raġunijiet leġittimi, bħal karatterist
 
 ## 16. Liġi u tilwim
 
-- Dawn it-Termini huma rregolati mil-**liġi Spanjola**. Jekk int konsumatur li tgħix f'pajjiż ieħor tal-UE, żżomm ukoll il-protezzjoni tal-liġijiet obbligatorji ta' dak il-pajjiż.
+- Dawn it-Termini huma rregolati mil-**liġi Spanjola**. Jekk int konsumatur li tgħix f'pajjiż ieħor tal-UE jew taż-ŻEE, żżomm ukoll il-protezzjoni tal-liġijiet obbligatorji ta' dak il-pajjiż.
 - **Il-konsumaturi** jistgħu jressqu proċedimenti quddiem il-qrati tal-post fejn jgħixu, u jistgħu jiġu mħarrka hemm biss.
 - Qabel tmur il-qorti, jekk jogħġbok ikkuntattjana fuq [info@riov.app](mailto:info@riov.app) biex nippruvaw insolvu l-kwistjoni.
 - Tista' tuża wkoll l-arbitraġġ tal-konsumaturi jew il-korpi tas-soluzzjoni tat-tilwim fil-pajjiż tiegħek.

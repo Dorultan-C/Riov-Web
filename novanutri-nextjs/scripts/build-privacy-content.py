@@ -28,8 +28,12 @@ META = {
   'lt': {'htmlLang':'lt-LT','title':'Privatumo politika','policyTitle':'Riov privatumo politika','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. lapkričio 18 d.','version':'Versija 2.5','languageName':'Lietuvių','path':'lt'},
   'mt': {'htmlLang':'mt-MT','title':'Politika tal-Privatezza','policyTitle':"Politika tal-Privatezza ta' Riov",'lastUpdated':"L-aħħar aġġornament: 18 ta' Novembru 2026",'version':'Verżjoni 2.5','languageName':'Malti','path':'mt'},
   'nb': {'htmlLang':'nb-NO','title':'Personvernerklæring','policyTitle':'Riovs personvernerklæring','lastUpdated':'Sist oppdatert: 18. november 2026','version':'Versjon 2.5','languageName':'Norsk bokmål','path':'nb'},
+  'is': {'htmlLang':'is-IS','title':'Persónuverndarstefna','policyTitle':'Persónuverndarstefna Riov','lastUpdated':'Síðast uppfært: 18. nóvember 2026','version':'Útgáfa 2.5','languageName':'Íslenska','path':'is'},
   'tr': {'htmlLang':'tr-TR','title':'Gizlilik Politikası','policyTitle':'Riov Gizlilik Politikası','lastUpdated':'Son güncelleme: 18 Kasım 2026','version':'Sürüm 2.5','languageName':'Türkçe','path':'tr'},
   'sq': {'htmlLang':'sq-AL','title':'Politika e Privatësisë','policyTitle':'Politika e Privatësisë e Riov','lastUpdated':'Përditësuar së fundi: 18 nëntor 2026','version':'Versioni 2.5','languageName':'Shqip','path':'sq'},
+  'sr': {'htmlLang':'sr-Cyrl-RS','title':'Политика приватности','policyTitle':'Политика приватности Riov-а','lastUpdated':'Последње ажурирање: 18. новембра 2026.','version':'Верзија 2.5','languageName':'Српски','path':'sr'},
+  'bs': {'htmlLang':'bs-BA','title':'Politika privatnosti','policyTitle':'Politika privatnosti Riova','lastUpdated':'Posljednje ažuriranje: 18. novembra 2026.','version':'Verzija 2.5','languageName':'Bosanski','path':'bs'},
+  'mk': {'htmlLang':'mk-MK','title':'Политика за приватност','policyTitle':'Политика за приватност на Riov','lastUpdated':'Последно ажурирање: 18 ноември 2026','version':'Верзија 2.5','languageName':'Македонски','path':'mk'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
@@ -37,13 +41,15 @@ SWITCHER = {
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
   'lt':'Kalba','mt':'Lingwa',
-  'nb':'Språk','tr':'Dil','sq':'Gjuha',
+  'nb':'Språk','is':'Tungumál','tr':'Dil','sq':'Gjuha',
+  'sr':'Језик','bs':'Jezik','mk':'Јазик',
 }
 
-def md_to_html(md: str) -> str:
+def md_to_html(md: str, meta: dict) -> str:
     lines = md.split('\n')
-    # drop H1 (renderer supplies title) and the meta line
-    assert lines[0].startswith('# ')
+    # drop H1 (renderer supplies title) and the meta line; check both match META
+    assert lines[0] == f"# {meta['policyTitle']}", lines[0]
+    assert lines[2] == f"**{meta['lastUpdated']}** · {meta['version']}", lines[2]
     body = '\n'.join(lines[3:])
     body = re.sub(r'(?m)^  (?=\S)', '    ', body)
     body = re.sub(r'(?m)^(    [^ -].*)\n(- )', r'\1\n\n\2', body)
@@ -54,7 +60,7 @@ def md_to_html(md: str) -> str:
 index = []
 for lang, meta in META.items():
     md = (SRC / f'{lang}.md').read_text()
-    content = md_to_html(md)
+    content = md_to_html(md, meta)
     meta_html = f"<p><strong>{meta['lastUpdated']}</strong> · {meta['version']}</p>"
     obj = {
         'lang': lang,
@@ -102,11 +108,15 @@ import lv from './lv';
 import lt from './lt';
 import mt from './mt';
 import nb from './nb';
+import isIS from './is';
 import tr from './tr';
 import sq from './sq';
+import sr from './sr';
+import bs from './bs';
+import mk from './mk';
 
-export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, nb, tr, sq };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'nb', 'tr', 'sq'] as const;
+export const PRIVACY_LOCALES: Record<string, PrivacyLocale> = { en, es, ca, fr, it, ro, da, de, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, nb, is: isIS, tr, sq, sr, bs, mk };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getPrivacyLocale(lang: string): PrivacyLocale | undefined {
   return PRIVACY_LOCALES[lang];

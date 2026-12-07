@@ -22,16 +22,22 @@ META = {
   'et': {'htmlLang':'et-EE','title':'Kasutustingimused','termsTitle':'Riovi kasutustingimused','lastUpdated':'Viimati uuendatud: 1. detsember 2026','version':'Versioon 2.2','languageName':'Eesti','path':'et'},
   'lv': {'htmlLang':'lv-LV','title':'Lietošanas noteikumi','termsTitle':'Riov lietošanas noteikumi','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 1. decembrī','version':'Versija 2.2','languageName':'Latviešu','path':'lv'},
   'lt': {'htmlLang':'lt-LT','title':'Naudojimo sąlygos','termsTitle':'Riov naudojimo sąlygos','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. gruodžio 1 d.','version':'Versija 2.2','languageName':'Lietuvių','path':'lt'},
+  'mt': {'htmlLang':'mt-MT','title':'Termini u Kondizzjonijiet','termsTitle':"Termini u Kondizzjonijiet ta' Riov",'lastUpdated':"L-aħħar aġġornament: 1 ta' Diċembru 2026",'version':'Verżjoni 2.2','languageName':'Malti','path':'mt'},
   'nb': {'htmlLang':'nb-NO','title':'Vilkår og betingelser','termsTitle':'Riovs vilkår og betingelser','lastUpdated':'Sist oppdatert: 1. desember 2026','version':'Versjon 2.2','languageName':'Norsk bokmål','path':'nb'},
+  'is': {'htmlLang':'is-IS','title':'Skilmálar og skilyrði','termsTitle':'Skilmálar og skilyrði Riov','lastUpdated':'Síðast uppfært: 1. desember 2026','version':'Útgáfa 2.2','languageName':'Íslenska','path':'is'},
   'tr': {'htmlLang':'tr-TR','title':'Şartlar ve Koşullar','termsTitle':'Riov Şartlar ve Koşulları','lastUpdated':'Son güncelleme: 1 Aralık 2026','version':'Sürüm 2.2','languageName':'Türkçe','path':'tr'},
   'sq': {'htmlLang':'sq-AL','title':'Kushtet dhe Termat','termsTitle':'Kushtet dhe Termat e Riov','lastUpdated':'Përditësuar së fundi: 1 dhjetor 2026','version':'Versioni 2.2','languageName':'Shqip','path':'sq'},
+  'sr': {'htmlLang':'sr-Cyrl-RS','title':'Услови коришћења','termsTitle':'Услови коришћења Riov-а','lastUpdated':'Последње ажурирање: 1. децембра 2026.','version':'Верзија 2.2','languageName':'Српски','path':'sr'},
+  'bs': {'htmlLang':'bs-BA','title':'Uslovi korištenja','termsTitle':'Uslovi korištenja Riova','lastUpdated':'Posljednje ažuriranje: 1. decembra 2026.','version':'Verzija 2.2','languageName':'Bosanski','path':'bs'},
+  'mk': {'htmlLang':'mk-MK','title':'Услови за користење','termsTitle':'Услови за користење на Riov','lastUpdated':'Последно ажурирање: 1 декември 2026','version':'Верзија 2.2','languageName':'Македонски','path':'mk'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
-  'lt':'Kalba',
-  'nb':'Språk','tr':'Dil','sq':'Gjuha',
+  'lt':'Kalba','mt':'Lingwa',
+  'nb':'Språk','is':'Tungumál','tr':'Dil','sq':'Gjuha',
+  'sr':'Језик','bs':'Jezik','mk':'Јазик',
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -91,12 +97,17 @@ import sl from './sl';
 import et from './et';
 import lv from './lv';
 import lt from './lt';
+import mt from './mt';
 import nb from './nb';
+import isIS from './is';
 import tr from './tr';
 import sq from './sq';
+import sr from './sr';
+import bs from './bs';
+import mk from './mk';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt, nb, tr, sq };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'nb', 'tr', 'sq'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, nb, is: isIS, tr, sq, sr, bs, mk };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];

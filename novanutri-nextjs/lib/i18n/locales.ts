@@ -1,35 +1,35 @@
 /**
- * Marketing-site languages. Thirty, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
+ * Marketing-site languages. Thirty-four, including German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
  * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese,
- * Norwegian Bokmål, Turkish, Albanian, Russian, Chinese and Arabic.
+ * Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian, Russian, Chinese and Arabic.
  * Privacy covers every site language except Portuguese, Russian, Chinese and Arabic. Terms cover every site language except
- * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Maltese, Russian, Chinese and Arabic: those use the English terms. The Riov app
+ * Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic: those use the English terms. The Riov app
  * itself stays on APP_LANGS (seven): it is not available in German, Portuguese, Dutch, Polish, Swedish, Czech, Greek,
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Turkish, Albanian,
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian, Macedonian,
  * Russian, Chinese or Arabic.
  * Order matches the legal-page switchers, with Deutsch, Português, Nederlands, Polski, Svenska, Čeština, Ελληνικά,
- * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Lietuvių, Malti, Norsk bokmål, Türkçe, Shqip,
+ * Magyar, Български, Slovenčina, Suomi, Hrvatski, Slovenščina, Eesti, Latviešu, Lietuvių, Malti, Norsk bokmål, Íslenska, Türkçe, Shqip, Српски, Bosanski, Македонски,
  * Русский, 简体中文 and العربية last.
  */
-export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "nb", "tr", "sq", "ru", "zh", "ar"] as const;
+export const SITE_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "pt", "nl", "pl", "sv", "cs", "el", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "nb", "is", "tr", "sq", "sr", "bs", "mk", "ru", "zh", "ar"] as const;
 
 export type SiteLang = (typeof SITE_LANGS)[number];
 
-/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Norwegian Bokmål, Turkish and Albanian are included. Maltese is privacy-only. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
-export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "nb", "tr", "sq"] as const;
+/** Languages with both a Privacy Policy and a Terms page. Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian are included. Do not add privacy-only locales, Russian, Chinese or Arabic here. */
+export const LEGAL_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da", "de", "hu", "bg", "sk", "fi", "hr", "sl", "et", "lv", "lt", "mt", "nb", "is", "tr", "sq", "sr", "bs", "mk"] as const;
 
 export type LegalLang = (typeof LEGAL_LANGS)[number];
 
 /**
- * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech, Greek and Maltese are privacy-only:
+ * Languages with a Privacy Policy. Dutch, Polish, Swedish, Czech and Greek are privacy-only:
  * they are not in LEGAL_LANGS, so Terms stays on the English page. Russian, Chinese and Arabic are not included.
- * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Norwegian Bokmål, Turkish and Albanian come from LEGAL_LANGS, so they have both pages.
+ * Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian come from LEGAL_LANGS, so they have both pages.
  */
-export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el", "mt"] as const;
+export const PRIVACY_LANGS = [...LEGAL_LANGS, "nl", "pl", "sv", "cs", "el"] as const;
 
 export type PrivacyLang = (typeof PRIVACY_LANGS)[number];
 
-/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Norwegian Bokmål, Turkish and Albanian have both legal pages but no app locale. Maltese has a privacy page only. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
+/** Languages the Riov mobile app ships in. German, Hungarian, Bulgarian, Slovak, Finnish, Croatian, Slovenian, Estonian, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Icelandic, Turkish, Albanian, Serbian, Bosnian and Macedonian have both legal pages but no app locale. Portuguese, Dutch, Polish, Swedish, Czech, Greek, Russian, Chinese and Arabic have a site only. */
 export const APP_LANGS = ["en", "es", "ca", "fr", "it", "ro", "da"] as const;
 
 export function isLegalLang(lang: SiteLang): lang is LegalLang {
@@ -92,8 +92,12 @@ export const SITE_LOCALES: readonly SiteLocale[] = [
   { code: "lt", htmlLang: "lt-LT", name: "Lietuvių", switcherLabel: "Kalba" },
   { code: "mt", htmlLang: "mt-MT", name: "Malti", switcherLabel: "Lingwa" },
   { code: "nb", htmlLang: "nb-NO", name: "Norsk bokmål", switcherLabel: "Språk" },
+  { code: "is", htmlLang: "is-IS", name: "Íslenska", switcherLabel: "Tungumál" },
   { code: "tr", htmlLang: "tr-TR", name: "Türkçe", switcherLabel: "Dil" },
   { code: "sq", htmlLang: "sq-AL", name: "Shqip", switcherLabel: "Gjuha" },
+  { code: "sr", htmlLang: "sr-Cyrl-RS", name: "Српски", switcherLabel: "Језик" },
+  { code: "bs", htmlLang: "bs-BA", name: "Bosanski", switcherLabel: "Jezik" },
+  { code: "mk", htmlLang: "mk-MK", name: "Македонски", switcherLabel: "Јазик" },
   { code: "ru", htmlLang: "ru", name: "Русский", switcherLabel: "Язык" },
   { code: "zh", htmlLang: "zh-Hans", name: "简体中文", switcherLabel: "语言" },
   { code: "ar", htmlLang: "ar", name: "العربية", switcherLabel: "اللغة", dir: "rtl" },
