@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 
-export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "is" | "tr" | "al" | "rs" | "ba" | "mk" | "ru" | "cn" | "arabic" | "us";
+export type FlagId = "uk" | "es" | "catalonia" | "fr" | "it" | "ro" | "dk" | "de" | "pt" | "nl" | "pl" | "se" | "cz" | "gr" | "hu" | "bg" | "sk" | "fi" | "hr" | "si" | "ee" | "lv" | "lt" | "mt" | "no" | "is" | "tr" | "al" | "rs" | "ba" | "mk" | "ua" | "in" | "ru" | "cn" | "arabic" | "us";
 
 function Svg({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -513,6 +513,41 @@ function UnitedStates() {
   );
 }
 
+function Ukraine() {
+  // Equal horizontal bands, blue over yellow.
+  return (
+    <Svg label="Ukraine">
+      <rect width="60" height="20" fill="#0057B7" />
+      <rect y="20" width="60" height="20" fill="#FFD700" />
+    </Svg>
+  );
+}
+
+function India() {
+  // Horizontal saffron / white / green with a simplified navy chakra.
+  const spokes: string[] = [];
+  for (let i = 0; i < 12; i++) {
+    const a = (i * Math.PI) / 12;
+    const x1 = 30 + 4.4 * Math.cos(a);
+    const y1 = 20 + 4.4 * Math.sin(a);
+    const x2 = 30 - 4.4 * Math.cos(a);
+    const y2 = 20 - 4.4 * Math.sin(a);
+    spokes.push(`${x1.toFixed(2)},${y1.toFixed(2)} ${x2.toFixed(2)},${y2.toFixed(2)}`);
+  }
+  return (
+    <Svg label="India">
+      <rect width="60" height="13.334" fill="#FF9933" />
+      <rect y="13.333" width="60" height="13.334" fill="#FFFFFF" />
+      <rect y="26.667" width="60" height="13.333" fill="#138808" />
+      <circle cx="30" cy="20" r="5.1" fill="none" stroke="#000080" strokeWidth="0.85" />
+      <circle cx="30" cy="20" r="1.05" fill="#000080" />
+      {spokes.map((pts, i) => (
+        <polyline key={i} points={pts} fill="none" stroke="#000080" strokeWidth="0.45" />
+      ))}
+    </Svg>
+  );
+}
+
 // Arabic is not one country's language: a neutral language tile, not a national flag (FlagId "arabic", like "catalonia").
 function ArabicLanguage() {
   return (
@@ -555,6 +590,8 @@ const FLAGS: Record<FlagId, () => React.JSX.Element> = {
   rs: Serbia,
   ba: Bosnia,
   mk: NorthMacedonia,
+  ua: Ukraine,
+  in: India,
   ru: Russia,
   cn: China,
   arabic: ArabicLanguage,

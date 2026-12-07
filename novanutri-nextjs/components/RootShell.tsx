@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, Noto_Sans, Noto_Sans_Arabic } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Sans, Noto_Sans_Arabic, Noto_Sans_Devanagari } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { themeInitScript } from "@/lib/theme";
 import type { TextDir } from "@/lib/i18n/locales";
@@ -41,6 +41,17 @@ const notoArabic = Noto_Sans_Arabic({
   adjustFontFallback: false,
 });
 
+// Devanagari (Hindi) only. Same variable axis, not preloaded: a file is
+// fetched only when a Devanagari glyph is painted.
+const notoDevanagari = Noto_Sans_Devanagari({
+  variable: "--font-noto-devanagari",
+  subsets: ["devanagari"],
+  weight: "variable",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+});
+
 /** First family in a next/font list (`'Geist', 'Geist Fallback'`). */
 function primaryFamily(fontFamily: string): string {
   const comma = fontFamily.indexOf(",");
@@ -73,6 +84,7 @@ export default function RootShell({
     "--font-geist-sans": primaryFamily(geistSans.style.fontFamily),
     "--font-noto-sans": primaryFamily(notoSans.style.fontFamily),
     "--font-noto-arabic": primaryFamily(notoArabic.style.fontFamily),
+    "--font-noto-devanagari": primaryFamily(notoDevanagari.style.fontFamily),
     "--font-geist-fallback": metricFallback(geistSans.style.fontFamily) ?? "ui-sans-serif",
   } as React.CSSProperties;
 
@@ -81,7 +93,7 @@ export default function RootShell({
       lang={lang}
       dir={dir}
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${notoSans.variable} ${notoArabic.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${notoSans.variable} ${notoArabic.variable} ${notoDevanagari.variable} h-full antialiased`}
       style={fontFace}
     >
       <body className="min-h-full flex flex-col font-sans" suppressHydrationWarning>

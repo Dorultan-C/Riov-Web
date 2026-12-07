@@ -30,8 +30,11 @@
   --color-tertiary: #0e7490;
   --color-danger: #b91c1c;
   /* Geist (Latin and Cyrillic), Noto Sans (Greek), Noto Sans Arabic,
+     Noto Sans Devanagari (Hindi; unicode-range, only fetched when painted),
      system CJK for Simplified Chinese, then Geist's metric fallback (RootShell). */
-  --font-sans: var(--font-geist-sans), var(--font-noto-sans), var(--font-noto-arabic), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", var(--font-geist-fallback), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), var(--font-noto-sans), var(--font-noto-arabic), var(--font-noto-devanagari),
+    "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", "Devanagari Sangam MN",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", var(--font-geist-fallback), ui-sans-serif, system-ui, sans-serif;
 }
 
 html[data-theme="dark"] {
@@ -1439,5 +1442,11 @@ header.site-header .main-nav a {
 
 /* Unlayered: these beat Tailwind v4 @layer utilities. */
 html[lang|="ar"] * { letter-spacing: 0; } /* letter-spacing breaks Arabic joining */
+html[lang|="hi"] * { letter-spacing: 0; } /* tracking breaks Devanagari conjuncts and matras (also overrides .hero h1 / .wordmark) */
 html[lang|="ar"] .italic,
-html[lang|="zh"] .italic { font-style: normal; } /* no synthetic oblique on Arabic/Han */
+html[lang|="zh"] .italic,
+html[lang|="hi"] .italic { font-style: normal; } /* no synthetic oblique on Arabic/Han/Devanagari */
+html[lang|="hi"] .hero h1,
+html[lang|="hi"] h1,
+html[lang|="hi"] h2 { line-height: 1.3; } /* .hero h1 is 1.05: shirorekha and matras clip or collide */
+html[lang|="hi"] body { line-height: 1.7; } /* Devanagari needs about 10–15% more leading than Latin */

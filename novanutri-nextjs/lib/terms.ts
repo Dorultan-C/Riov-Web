@@ -49,6 +49,8 @@ export function termsAlternates(): Record<string, string> {
     "sr-Cyrl-RS": `${SITE_ORIGIN}/terms/sr`,
     "bs-BA": `${SITE_ORIGIN}/terms/bs`,
     "mk-MK": `${SITE_ORIGIN}/terms/mk`,
+    "uk-UA": `${SITE_ORIGIN}/terms/uk`,
+    "hi-IN": `${SITE_ORIGIN}/terms/hi`,
     "x-default": `${SITE_ORIGIN}/terms`,
   };
 }
