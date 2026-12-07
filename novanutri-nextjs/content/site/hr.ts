@@ -251,7 +251,7 @@ const messages = {
       },
       {
         q: "Koje jezike i mjerne jedinice Riov podržava?",
-        a: `Ova je web-stranica dostupna na hrvatskom, engleskom, španjolskom, katalonskom, francuskom, talijanskom, rumunjskom, danskom, njemačkom, portugalskom, nizozemskom, poljskom, švedskom, češkom, grčkom, mađarskom, bugarskom, slovačkom, finskom, slovenskom, estonskom, latvijskom, ruskom, kineskom i arapskom. Aplikacija je dostupna na engleskom, španjolskom, katalonskom, francuskom, talijanskom, rumunjskom i danskom, a još nije dostupna na njemačkom, portugalskom, nizozemskom, poljskom, švedskom, češkom, grčkom, mađarskom, bugarskom, slovačkom, finskom, hrvatskom, slovenskom, estonskom, latvijskom, ruskom, kineskom ni arapskom. U aplikaciji možete birati između metričkih jedinica i američkih mjernih jedinica. ${availabilityNote}`,
+        a: `Ova je web-stranica dostupna na hrvatskom, engleskom, španjolskom, katalonskom, francuskom, talijanskom, rumunjskom, danskom, njemačkom, portugalskom, nizozemskom, poljskom, švedskom, češkom, grčkom, mađarskom, bugarskom, slovačkom, finskom, slovenskom, estonskom, latvijskom, litavskom, malteškom, ruskom, kineskom i arapskom. Aplikacija je dostupna na engleskom, španjolskom, katalonskom, francuskom, talijanskom, rumunjskom i danskom, a još nije dostupna na njemačkom, portugalskom, nizozemskom, poljskom, švedskom, češkom, grčkom, mađarskom, bugarskom, slovačkom, finskom, hrvatskom, slovenskom, estonskom, latvijskom, litavskom, malteškom, ruskom, kineskom ni arapskom. U aplikaciji možete birati između metričkih jedinica i američkih mjernih jedinica. ${availabilityNote}`,
       },
       {
         q: "Koliko Riov košta?",

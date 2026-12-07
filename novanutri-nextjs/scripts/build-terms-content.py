@@ -21,11 +21,13 @@ META = {
   'sl': {'htmlLang':'sl-SI','title':'Pogoji uporabe','termsTitle':'Pogoji uporabe Riov','lastUpdated':'Zadnja posodobitev: 1. decembra 2026','version':'Različica 2.2','languageName':'Slovenščina','path':'sl'},
   'et': {'htmlLang':'et-EE','title':'Kasutustingimused','termsTitle':'Riovi kasutustingimused','lastUpdated':'Viimati uuendatud: 1. detsember 2026','version':'Versioon 2.2','languageName':'Eesti','path':'et'},
   'lv': {'htmlLang':'lv-LV','title':'Lietošanas noteikumi','termsTitle':'Riov lietošanas noteikumi','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 1. decembrī','version':'Versija 2.2','languageName':'Latviešu','path':'lv'},
+  'lt': {'htmlLang':'lt-LT','title':'Naudojimo sąlygos','termsTitle':'Riov naudojimo sąlygos','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. gruodžio 1 d.','version':'Versija 2.2','languageName':'Lietuvių','path':'lt'},
 }
 SWITCHER = {
   'en':'Language','es':'Idioma','ca':'Idioma','fr':'Langue','it':'Lingua','ro':'Limbă','da':'Sprog','de':'Sprache',
   'hu':'Nyelv','bg':'Език','sk':'Jazyk','fi':'Kieli',
   'hr':'Jezik','sl':'Jezik','et':'Keel','lv':'Valoda',
+  'lt':'Kalba',
 }
 
 def md_to_html(md: str, meta: dict) -> str:
@@ -84,9 +86,10 @@ import hr from './hr';
 import sl from './sl';
 import et from './et';
 import lv from './lv';
+import lt from './lt';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];
