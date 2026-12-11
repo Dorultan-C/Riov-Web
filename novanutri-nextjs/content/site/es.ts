@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Acepto que se cargue Google reCAPTCHA, que puede guardar o leer información en este dispositivo, para comprobar que el formulario no es spam.",
     captchaLoading: "reCAPTCHA todavía se está cargando. Inténtalo de nuevo en un momento.",
+    securityCheckLoading: "Cargando la comprobación de seguridad…",
+    securityCheckFailed: "No se ha podido cargar la comprobación de seguridad. Desactiva el bloqueador de anuncios o de scripts de este sitio, o vuelve a cargar la página, e inténtalo de nuevo.",
+    errorRecaptcha: "La comprobación de seguridad ha fallado. Vuelve a cargar la página e inténtalo de nuevo.",
+    errorRejected: "Esta solicitud ha sido rechazada. Vuelve a cargar la página e inténtalo de nuevo.",
+    errorRateLimit: "Has enviado demasiados mensajes. Inténtalo de nuevo más tarde.",
+    errorName: "Revisa el nombre e inténtalo de nuevo.",
+    errorEmail: "Revisa el correo electrónico e inténtalo de nuevo.",
+    errorMessage: "Revisa el mensaje e inténtalo de nuevo.",
+    errorInvalid: "Algunos datos no son válidos. Revisa el formulario e inténtalo de nuevo.",
+    errorUnavailable: "El formulario de contacto no está disponible temporalmente. Inténtalo de nuevo más tarde.",
+    errorOffline: "Parece que no tienes conexión. Comprueba tu conexión e inténtalo de nuevo.",
     error: "Algo ha salido mal. Inténtalo de nuevo.",
   },
   footer: {

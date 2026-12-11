@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Accepto que es carregui Google reCAPTCHA, que pot desar o llegir informació en aquest dispositiu, per comprovar que el formulari no és spam.",
     captchaLoading: "reCAPTCHA encara s'està carregant. Torna-ho a provar d'aquí a un moment.",
+    securityCheckLoading: "S'està carregant la comprovació de seguretat…",
+    securityCheckFailed: "No s'ha pogut carregar la comprovació de seguretat. Desactiva el bloquejador d'anuncis o de scripts d'aquest lloc, o torna a carregar la pàgina, i torna-ho a provar.",
+    errorRecaptcha: "La comprovació de seguretat ha fallat. Torna a carregar la pàgina i torna-ho a provar.",
+    errorRejected: "Aquesta sol·licitud s'ha rebutjat. Torna a carregar la pàgina i torna-ho a provar.",
+    errorRateLimit: "Has enviat massa missatges. Torna-ho a provar més tard.",
+    errorName: "Revisa el nom i torna-ho a provar.",
+    errorEmail: "Revisa l'adreça electrònica i torna-ho a provar.",
+    errorMessage: "Revisa el missatge i torna-ho a provar.",
+    errorInvalid: "Algunes dades no són vàlides. Revisa el formulari i torna-ho a provar.",
+    errorUnavailable: "El formulari de contacte no està disponible temporalment. Torna-ho a provar més tard.",
+    errorOffline: "Sembla que no tens connexió. Comprova la connexió i torna-ho a provar.",
     error: "Alguna cosa ha anat malament. Torna-ho a provar.",
   },
   footer: {

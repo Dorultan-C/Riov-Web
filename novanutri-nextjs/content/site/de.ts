@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Ich willige ein, dass Google reCAPTCHA geladen wird. Dabei können Informationen auf diesem Gerät gespeichert oder ausgelesen werden, damit das Formular auf Spam geprüft werden kann.",
     captchaLoading: "reCAPTCHA lädt noch. Bitte versuche es gleich noch einmal.",
+    securityCheckLoading: "Sicherheitsprüfung wird geladen…",
+    securityCheckFailed: "Die Sicherheitsprüfung konnte nicht geladen werden. Deaktiviere den Werbe- oder Skriptblocker für diese Website, oder lade die Seite neu, und versuche es erneut.",
+    errorRecaptcha: "Die Sicherheitsprüfung ist fehlgeschlagen. Lade die Seite neu und versuche es erneut.",
+    errorRejected: "Diese Anfrage wurde abgelehnt. Lade die Seite neu und versuche es erneut.",
+    errorRateLimit: "Du hast zu viele Nachrichten gesendet. Bitte versuche es später erneut.",
+    errorName: "Prüfe den Namen und versuche es erneut.",
+    errorEmail: "Prüfe die E-Mail-Adresse und versuche es erneut.",
+    errorMessage: "Prüfe die Nachricht und versuche es erneut.",
+    errorInvalid: "Einige Angaben sind ungültig. Prüfe das Formular und versuche es erneut.",
+    errorUnavailable: "Das Kontaktformular ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.",
+    errorOffline: "Du scheinst offline zu sein. Prüfe deine Verbindung und versuche es erneut.",
     error: "Etwas ist schiefgelaufen. Bitte versuche es noch einmal.",
   },
   footer: {

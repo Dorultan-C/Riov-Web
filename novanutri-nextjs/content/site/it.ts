@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Acconsento al caricamento di Google reCAPTCHA, che può memorizzare o leggere informazioni su questo dispositivo, per controllare che il modulo non sia spam.",
     captchaLoading: "reCAPTCHA è ancora in caricamento. Riprova tra un momento.",
+    securityCheckLoading: "Caricamento del controllo di sicurezza…",
+    securityCheckFailed: "Non è stato possibile caricare il controllo di sicurezza. Disattiva il blocco annunci o script per questo sito, oppure ricarica la pagina, e riprova.",
+    errorRecaptcha: "Il controllo di sicurezza non è riuscito. Ricarica la pagina e riprova.",
+    errorRejected: "Questa richiesta è stata rifiutata. Ricarica la pagina e riprova.",
+    errorRateLimit: "Hai inviato troppi messaggi. Riprova più tardi.",
+    errorName: "Controlla il nome e riprova.",
+    errorEmail: "Controlla l'indirizzo email e riprova.",
+    errorMessage: "Controlla il messaggio e riprova.",
+    errorInvalid: "Alcuni dati non sono validi. Controlla il modulo e riprova.",
+    errorUnavailable: "Il modulo di contatto è temporaneamente non disponibile. Riprova più tardi.",
+    errorOffline: "Sembra che tu sia offline. Controlla la connessione e riprova.",
     error: "Qualcosa è andato storto. Riprova.",
   },
   footer: {

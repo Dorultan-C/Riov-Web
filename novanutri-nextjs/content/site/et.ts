@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Nõustun Google reCAPTCHA laadimisega, mis võib selles seadmes teavet salvestada või lugeda, et seda vormi saaks rämpsposti suhtes kontrollida.",
     captchaLoading: "reCAPTCHA alles laaditakse. Proovige hetke pärast uuesti.",
+    securityCheckLoading: "Turvakontrolli laadimine…",
+    securityCheckFailed: "Turvakontrolli ei õnnestunud laadida. Lülitage selle saidi reklaami- või skriptiblokeerija välja või laadige leht uuesti ja proovige veel kord.",
+    errorRecaptcha: "Turvakontroll ebaõnnestus. Laadige leht uuesti ja proovige veel kord.",
+    errorRejected: "See päring lükati tagasi. Laadige leht uuesti ja proovige veel kord.",
+    errorRateLimit: "Olete saatnud liiga palju sõnumeid. Palun proovige hiljem uuesti.",
+    errorName: "Kontrollige nime ja proovige uuesti.",
+    errorEmail: "Kontrollige e-posti aadressi ja proovige uuesti.",
+    errorMessage: "Kontrollige sõnumit ja proovige uuesti.",
+    errorInvalid: "Mõned andmed ei ole kehtivad. Kontrollige vormi ja proovige uuesti.",
+    errorUnavailable: "Kontaktivorm on ajutiselt kättesaamatu. Palun proovige hiljem uuesti.",
+    errorOffline: "Näib, et olete võrguühenduseta. Kontrollige ühendust ja proovige uuesti.",
     error: "Midagi läks valesti. Proovige uuesti.",
   },
   footer: {

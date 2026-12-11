@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Naqbel li titgħabba Google reCAPTCHA, li tista' taħżen jew taqra informazzjoni fuq dan l-apparat, sabiex din il-formola tkun tista' tiġi ċċekkjata għall-ispam.",
     captchaLoading: "reCAPTCHA għadha qed titgħabba. Erġa' pprova f'mument.",
+    securityCheckLoading: "Qed titgħabba l-verifika tas-sigurtà…",
+    securityCheckFailed: "Il-verifika tas-sigurtà ma setgħetx titgħabba. Itfi l-imblukkar tar-reklami jew tal-iskripts għal dan is-sit, jew erġa' tella' l-paġna, u erġa' pprova.",
+    errorRecaptcha: "Il-verifika tas-sigurtà falliet. Erġa' tella' l-paġna u erġa' pprova.",
+    errorRejected: "Din it-talba ġiet miċħuda. Erġa' tella' l-paġna u erġa' pprova.",
+    errorRateLimit: "Bgħatt wisq messaġġi. Erġa' pprova aktar tard.",
+    errorName: "Iċċekkja l-isem u erġa' pprova.",
+    errorEmail: "Iċċekkja l-indirizz elettroniku u erġa' pprova.",
+    errorMessage: "Iċċekkja l-messaġġ u erġa' pprova.",
+    errorInvalid: "Xi dettalji mhumiex validi. Iċċekkja l-formola u erġa' pprova.",
+    errorUnavailable: "Il-formola ta' kuntatt mhix disponibbli għalissa. Erġa' pprova aktar tard.",
+    errorOffline: "Jidher li m'intix konness. Iċċekkja l-konnessjoni u erġa' pprova.",
     error: "Xi ħaġa marret ħażin. Erġa' pprova.",
   },
   footer: {

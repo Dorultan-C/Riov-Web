@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Pristajem na učitavanje usluge Google reCAPTCHA, koja može pohranjivati ili čitati podatke na ovom uređaju, kako bi se ovaj obrazac mogao provjeriti na neželjenu poštu.",
     captchaLoading: "reCAPTCHA se još učitava. Pokušajte ponovno za trenutak.",
+    securityCheckLoading: "Učitavanje sigurnosne provjere…",
+    securityCheckFailed: "Sigurnosna provjera nije se mogla učitati. Isključite blokiranje oglasa ili skripti za ovu stranicu ili ponovno učitajte stranicu i pokušajte opet.",
+    errorRecaptcha: "Sigurnosna provjera nije uspjela. Ponovno učitajte stranicu i pokušajte opet.",
+    errorRejected: "Ovaj zahtjev je odbijen. Ponovno učitajte stranicu i pokušajte opet.",
+    errorRateLimit: "Poslali ste previše poruka. Pokušajte ponovno kasnije.",
+    errorName: "Provjerite ime i pokušajte opet.",
+    errorEmail: "Provjerite adresu e-pošte i pokušajte opet.",
+    errorMessage: "Provjerite poruku i pokušajte opet.",
+    errorInvalid: "Neki podaci nisu valjani. Provjerite obrazac i pokušajte opet.",
+    errorUnavailable: "Obrazac za kontakt privremeno nije dostupan. Pokušajte ponovno kasnije.",
+    errorOffline: "Čini se da ste izvan mreže. Provjerite vezu i pokušajte opet.",
     error: "Nešto je pošlo po zlu. Pokušajte ponovno.",
   },
   footer: {

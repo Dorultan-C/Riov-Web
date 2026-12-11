@@ -87,9 +87,28 @@ export type ValidatedContactSubmission = {
   token: string;
 };
 
+/** Which part of a rejected body failed. The route maps this to a stable `code`. */
+export type ContactValidationField = "request" | "name" | "email" | "message" | "token";
+
 export type ContactValidationResult =
   | { ok: true; submission: ValidatedContactSubmission }
-  | { ok: false };
+  | { ok: false; field: ContactValidationField };
+
+/** Stable JSON `code` for a failed `validateContactSubmission`. Status stays 400. */
+export function contactErrorCodeForField(field: ContactValidationField): string {
+  switch (field) {
+    case "name":
+      return "invalid_name";
+    case "email":
+      return "invalid_email";
+    case "message":
+      return "invalid_message";
+    case "token":
+      return "invalid_token";
+    case "request":
+      return "invalid_request";
+  }
+}
 
 export type RecaptchaSiteverifyPayload = {
   success?: unknown;
@@ -220,22 +239,22 @@ export function isValidContactEmail(email: string): boolean {
 }
 
 export function validateContactSubmission(body: unknown): ContactValidationResult {
-  if (!body || typeof body !== "object" || Array.isArray(body)) return { ok: false };
+  if (!body || typeof body !== "object" || Array.isArray(body)) return { ok: false, field: "request" };
   const record = body as Record<string, unknown>;
   const { name: rawName, email: rawEmail, message: rawMessage, token } = record;
-  if (typeof rawName !== "string" || typeof rawEmail !== "string" || typeof rawMessage !== "string") {
-    return { ok: false };
-  }
+  if (typeof rawName !== "string") return { ok: false, field: "name" };
+  if (typeof rawEmail !== "string") return { ok: false, field: "email" };
+  if (typeof rawMessage !== "string") return { ok: false, field: "message" };
   if (typeof token !== "string" || token.length < 1 || token.length > CONTACT_TOKEN_MAX) {
-    return { ok: false };
+    return { ok: false, field: "token" };
   }
 
   const name = rawName.trim();
   const email = rawEmail.trim();
   const message = rawMessage.trim();
-  if (name.length < 1 || name.length > CONTACT_NAME_MAX) return { ok: false };
-  if (!isValidContactEmail(email)) return { ok: false };
-  if (message.length < 1 || message.length > CONTACT_MESSAGE_MAX) return { ok: false };
+  if (name.length < 1 || name.length > CONTACT_NAME_MAX) return { ok: false, field: "name" };
+  if (!isValidContactEmail(email)) return { ok: false, field: "email" };
+  if (message.length < 1 || message.length > CONTACT_MESSAGE_MAX) return { ok: false, field: "message" };
 
   return { ok: true, submission: { name, email, message, token } };
 }

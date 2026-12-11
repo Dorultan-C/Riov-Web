@@ -27,6 +27,7 @@ import {
   clientIpFromHeaders,
   contactCaptchaFailuresExceeded,
   contactEmailSubject,
+  contactErrorCodeForField,
   contactNotificationHtml,
   contactPrecheckLimited,
   contactRateLimitDocId,
@@ -285,6 +286,28 @@ check("message length 5001 fails", validateContactSubmission({ ...validBody, mes
 check("empty message fails", validateContactSubmission({ ...validBody, message: "" }).ok === false);
 check("missing token fails", validateContactSubmission({ name: "Ada", email: "ada@example.com", message: "Hi" }).ok === false);
 check("limits match the review", CONTACT_NAME_MAX === 100 && CONTACT_EMAIL_MAX === 254 && CONTACT_MESSAGE_MAX === 5000);
+
+function invalidField(body) {
+  const result = validateContactSubmission(body);
+  return result.ok ? "" : result.field;
+}
+check("non-object reports request", invalidField(null) === "request" && invalidField([]) === "request");
+check("bad name reports name", invalidField({ ...validBody, name: "   " }) === "name" && invalidField({ ...validBody, name: 1 }) === "name");
+check("bad email reports email", invalidField({ ...validBody, email: "ada@localhost" }) === "email");
+check("bad message reports message", invalidField({ ...validBody, message: "" }) === "message");
+check("bad token reports token", invalidField({ ...validBody, token: "" }) === "token" && invalidField({ name: "Ada", email: "ada@example.com", message: "Hi" }) === "token");
+check(
+  "the first invalid field is reported",
+  invalidField({ ...validBody, name: "", email: "nope" }) === "name",
+);
+check(
+  "field error codes stay stable",
+  contactErrorCodeForField("request") === "invalid_request" &&
+    contactErrorCodeForField("name") === "invalid_name" &&
+    contactErrorCodeForField("email") === "invalid_email" &&
+    contactErrorCodeForField("message") === "invalid_message" &&
+    contactErrorCodeForField("token") === "invalid_token",
+);
 
 check("empty honeypot is not filled", isHoneypotFilled("") === false && isHoneypotFilled("   ") === false);
 check("absent honeypot is not filled", isHoneypotFilled(undefined) === false && isHoneypotFilled(null) === false);
@@ -592,6 +615,38 @@ check(
   contactUi.includes(`"${CONTACT_HONEYPOT_FIELD}"`) && contactUi.includes('autoComplete="off"'),
 );
 check("form no longer posts a website honeypot", !contactUi.includes('"website"') && !contactUi.includes("name=\"website\""));
+const contactErrorCodes = [
+  "invalid_request",
+  "invalid_name",
+  "invalid_email",
+  "invalid_message",
+  "invalid_token",
+  "recaptcha_failed",
+  "spam",
+  "rate_limited",
+  "unavailable",
+  "server_error",
+];
+check(
+  "form maps every contact error code and waits for reCAPTCHA",
+  contactErrorCodes.every((code) => contactUi.includes(`"${code}"`)) &&
+    contactUi.includes("RECAPTCHA_LOAD_TIMEOUT_MS = 15_000") &&
+    contactUi.includes("securityCheckLoading") &&
+    contactUi.includes("securityCheckFailed") &&
+    contactUi.includes('getElementById(RECAPTCHA_SCRIPT_ID)') &&
+    contactUi.includes('addEventListener("error"'),
+);
+check(
+  "route error codes stay stable",
+  ["invalid_request", "recaptcha_failed", "spam", "rate_limited", "unavailable", "server_error"].every((code) =>
+    routeSource.includes(`"${code}"`),
+  ) &&
+    securitySource.includes('return "invalid_name"') &&
+    securitySource.includes('return "invalid_email"') &&
+    securitySource.includes('return "invalid_message"') &&
+    securitySource.includes('return "invalid_token"') &&
+    routeSource.includes("contactErrorCodeForField(validated.field)"),
+);
 check("stored rate-limit record has no hashedIp", !securitySource.includes("hashedIp") && !routeSource.includes("hashedIp"));
 check("route still writes expiresAt", routeSource.includes("expiresAt: Timestamp.fromDate"));
 check("siteverify fetch times out", routeSource.includes("AbortSignal.timeout(5000)"));

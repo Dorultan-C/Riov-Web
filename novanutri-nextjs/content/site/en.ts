@@ -161,6 +161,17 @@ const messages = {
     captchaConsent:
       "I agree to load Google reCAPTCHA, which may store or read information on this device, so this form can be checked for spam.",
     captchaLoading: "reCAPTCHA is still loading. Please try again in a moment.",
+    securityCheckLoading: "Loading security check…",
+    securityCheckFailed: "The security check could not load. Turn off any ad or script blocker for this site, or reload the page, and try again.",
+    errorRecaptcha: "The security check failed. Reload the page and try again.",
+    errorRejected: "This request was rejected. Reload the page and try again.",
+    errorRateLimit: "You have sent too many messages. Please try again later.",
+    errorName: "Check the name and try again.",
+    errorEmail: "Check the email address and try again.",
+    errorMessage: "Check the message and try again.",
+    errorInvalid: "Some details are not valid. Check the form and try again.",
+    errorUnavailable: "The contact form is temporarily unavailable. Please try again later.",
+    errorOffline: "You seem to be offline. Check your connection and try again.",
     error: "Something went wrong. Please try again.",
   },
   footer: {

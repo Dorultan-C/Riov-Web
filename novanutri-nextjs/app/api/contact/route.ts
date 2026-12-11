@@ -16,6 +16,7 @@ import {
   captchaFailureDocument,
   clientIpFromHeaders,
   contactEmailSubject,
+  contactErrorCodeForField,
   contactNotificationHtml,
   contactNotificationText,
   contactPrecheckLimited,
@@ -44,9 +45,12 @@ export const runtime = "nodejs";
 
 const UNAVAILABLE = {
   error: "Contact form is temporarily unavailable. Please try again later.",
+  code: "unavailable",
 };
-const SPAM = { error: "Spam detected" };
-const TOO_MANY = { error: "Too many requests" };
+const SPAM = { error: "Spam detected", code: "spam" };
+const RECAPTCHA_FAILED = { error: "Spam detected", code: "recaptcha_failed" };
+const TOO_MANY = { error: "Too many requests", code: "rate_limited" };
+const INVALID_REQUEST = { error: "Invalid request", code: "invalid_request" };
 
 function tooManyRequests(): NextResponse {
   return NextResponse.json(TOO_MANY, { status: 429 });
@@ -180,7 +184,7 @@ async function honeypotSuccessResponse(): Promise<NextResponse> {
   return NextResponse.json({ success: true }, { status: 200 });
 }
 
-/** Count the failure, then return the same spam response as before. */
+/** Count the failure, then return 403. If the counter write fails, return 503. */
 async function rejectFailedCaptcha(ip: string, key: string, reason: string): Promise<NextResponse> {
   console.error("Contact API: reCAPTCHA rejected", reason);
   try {
@@ -189,13 +193,13 @@ async function rejectFailedCaptcha(ip: string, key: string, reason: string): Pro
     console.error("Contact API: captcha failure counter failed", error);
     return NextResponse.json(UNAVAILABLE, { status: 503 });
   }
-  return NextResponse.json(SPAM, { status: 403 });
+  return NextResponse.json(RECAPTCHA_FAILED, { status: 403 });
 }
 
 export async function POST(req: Request) {
   const declaredLength = req.headers.get("content-length");
   if (declaredLength && Number.isFinite(Number(declaredLength)) && isContactBodyTooLarge(Number(declaredLength))) {
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    return NextResponse.json(INVALID_REQUEST, { status: 400 });
   }
 
   let raw: string;
@@ -203,17 +207,17 @@ export async function POST(req: Request) {
     raw = await req.text();
   } catch (error) {
     console.error("Contact API: failed to read body", error);
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    return NextResponse.json(INVALID_REQUEST, { status: 400 });
   }
   if (isContactBodyTooLarge(utf8ByteLength(raw))) {
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    return NextResponse.json(INVALID_REQUEST, { status: 400 });
   }
 
   let parsed: unknown;
   try {
     parsed = JSON.parse(raw);
   } catch {
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    return NextResponse.json(INVALID_REQUEST, { status: 400 });
   }
 
   // Filled honeypot: same 200 as a real send, after a similar wait.
@@ -224,7 +228,10 @@ export async function POST(req: Request) {
 
   const validated = validateContactSubmission(parsed);
   if (!validated.ok) {
-    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    return NextResponse.json(
+      { error: "Invalid request", code: contactErrorCodeForField(validated.field) },
+      { status: 400 },
+    );
   }
 
   const source = assessRequestSource({
@@ -308,7 +315,7 @@ export async function POST(req: Request) {
     });
   } catch (error) {
     console.error("Contact API error:", error);
-    return NextResponse.json({ error: "Internal server error" }, { status: 500 });
+    return NextResponse.json({ error: "Internal server error", code: "server_error" }, { status: 500 });
   }
 
   try {

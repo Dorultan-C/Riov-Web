@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Es piekrītu Google reCAPTCHA ielādei, kas var saglabāt vai nolasīt informāciju šajā ierīcē, lai šo veidlapu varētu pārbaudīt, vai tā nav surogātpasts.",
     captchaLoading: "reCAPTCHA vēl tiek ielādēts. Lūdzu, mēģiniet vēlreiz pēc brīža.",
+    securityCheckLoading: "Ielādē drošības pārbaudi…",
+    securityCheckFailed: "Drošības pārbaudi neizdevās ielādēt. Izslēdziet reklāmu vai skriptu bloķētāju šai vietnei vai pārlādējiet lapu un mēģiniet vēlreiz.",
+    errorRecaptcha: "Drošības pārbaude neizdevās. Pārlādējiet lapu un mēģiniet vēlreiz.",
+    errorRejected: "Šis pieprasījums tika noraidīts. Pārlādējiet lapu un mēģiniet vēlreiz.",
+    errorRateLimit: "Jūs esat nosūtījis pārāk daudz ziņojumu. Lūdzu, mēģiniet vēlreiz vēlāk.",
+    errorName: "Pārbaudiet vārdu un mēģiniet vēlreiz.",
+    errorEmail: "Pārbaudiet e-pasta adresi un mēģiniet vēlreiz.",
+    errorMessage: "Pārbaudiet ziņojumu un mēģiniet vēlreiz.",
+    errorInvalid: "Daži dati nav derīgi. Pārbaudiet veidlapu un mēģiniet vēlreiz.",
+    errorUnavailable: "Saziņas veidlapa īslaicīgi nav pieejama. Lūdzu, mēģiniet vēlreiz vēlāk.",
+    errorOffline: "Šķiet, ka esat bezsaistē. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
     error: "Radās kļūda. Lūdzu, mēģiniet vēlreiz.",
   },
   footer: {
