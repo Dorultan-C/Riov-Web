@@ -4,8 +4,8 @@ import markdown, re, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / 'content' / 'privacy' / 'src'
 META = {
-  'en': {'htmlLang':'en','title':'Privacy Policy','policyTitle':'Riov Privacy Policy','lastUpdated':'Last updated: 7 December 2026','version':'Version 2.6','languageName':'English','path':''},
-  'es': {'htmlLang':'es','title':'Política de privacidad','policyTitle':'Política de privacidad de Riov','lastUpdated':'Última actualización: 7 de diciembre de 2026','version':'Versión 2.6','languageName':'Español','path':'es'},
+  'en': {'htmlLang':'en','title':'Privacy Policy','policyTitle':'Riov Privacy Policy','lastUpdated':'Last updated: 11 December 2026','version':'Version 2.7','languageName':'English','path':''},
+  'es': {'htmlLang':'es','title':'Política de privacidad','policyTitle':'Política de privacidad de Riov','lastUpdated':'Última actualización: 11 de diciembre de 2026','version':'Versión 2.7','languageName':'Español','path':'es'},
   'ca': {'htmlLang':'ca','title':'Política de privadesa','policyTitle':'Política de privadesa de Riov','lastUpdated':'Darrera actualització: 7 de desembre de 2026','version':'Versió 2.6','languageName':'Català','path':'ca'},
   'fr': {'htmlLang':'fr','title':'Politique de confidentialité','policyTitle':'Politique de confidentialité de Riov','lastUpdated':'Dernière mise à jour : 7 décembre 2026','version':'Version 2.6','languageName':'Français','path':'fr'},
   'it': {'htmlLang':'it','title':'Informativa sulla privacy','policyTitle':'Informativa sulla privacy di Riov','lastUpdated':'Ultimo aggiornamento: 7 dicembre 2026','version':'Versione 2.6','languageName':'Italiano','path':'it'},
@@ -27,7 +27,7 @@ META = {
   'lv': {'htmlLang':'lv-LV','title':'Privātuma politika','policyTitle':'Riov privātuma politika','lastUpdated':'Pēdējo reizi atjaunināts: 2026. gada 7. decembrī','version':'Versija 2.6','languageName':'Latviešu','path':'lv'},
   'lt': {'htmlLang':'lt-LT','title':'Privatumo politika','policyTitle':'Riov privatumo politika','lastUpdated':'Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.','version':'Versija 2.6','languageName':'Lietuvių','path':'lt'},
   'mt': {'htmlLang':'mt-MT','title':'Politika tal-Privatezza','policyTitle':"Politika tal-Privatezza ta' Riov",'lastUpdated':"L-aħħar aġġornament: 7 ta' Diċembru 2026",'version':'Verżjoni 2.6','languageName':'Malti','path':'mt'},
-  'es-us': {'htmlLang':'es-US','title':'Política de privacidad','policyTitle':'Política de privacidad de Riov','lastUpdated':'Última actualización: 7 de diciembre de 2026','version':'Versión 2.6','languageName':'Español (EE. UU.)','path':'es-us'},
+  'es-us': {'htmlLang':'es-US','title':'Política de privacidad','policyTitle':'Política de privacidad de Riov','lastUpdated':'Última actualización: 11 de diciembre de 2026','version':'Versión 2.7','languageName':'Español (EE. UU.)','path':'es-us'},
   'nb': {'htmlLang':'nb-NO','title':'Personvernerklæring','policyTitle':'Riovs personvernerklæring','lastUpdated':'Sist oppdatert: 7. desember 2026','version':'Versjon 2.6','languageName':'Norsk bokmål','path':'nb'},
   'is': {'htmlLang':'is-IS','title':'Persónuverndarstefna','policyTitle':'Persónuverndarstefna Riov','lastUpdated':'Síðast uppfært: 7. desember 2026','version':'Útgáfa 2.6','languageName':'Íslenska','path':'is'},
   'tr': {'htmlLang':'tr-TR','title':'Gizlilik Politikası','policyTitle':'Riov Gizlilik Politikası','lastUpdated':'Son güncelleme: 7 Aralık 2026','version':'Sürüm 2.6','languageName':'Türkçe','path':'tr'},

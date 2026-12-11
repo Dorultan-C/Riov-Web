@@ -185,7 +185,7 @@ Imate pravo na:
 
 Kako biste ostvarili neko pravo, pošaljite e-poruku na **[info@riov.app](mailto:info@riov.app)** ili upotrijebite postavke u aplikaciji. Odgovorit ćemo u roku od mjesec dana. Taj se rok može produljiti za dva mjeseca kod složenih zahtjeva, o čemu ćemo vas obavijestiti. Možemo zatražiti da potvrdite svoj identitet. Ostvarivanje prava je besplatno.
 
-**Žalbe:** žalbu možete podnijeti španskoj Agenciji za zaštitu podataka (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ili nadzornom organu u mjestu u kojem živite ili radite (nadzorni organi država EU-a i EEA-a navedeni su na [listi članova Evropskog odbora za zaštitu podataka](https://www.edpb.europa.eu/about-edpb/our-members_en)).
+**Žalbe:** žalbu možete podnijeti španskoj Agenciji za zaštitu podataka (**Agencia Española de Protección de Datos**, C/ Jorge Juan 6, 28001 Madrid, www.aepd.es) ili nadzornom organu u mjestu u kojem živite ili radite (nadzorni organi država EU-a i EEA-a navedeni su na [listi članova Evropskog odbora za zaštitu podataka](https://www.edpb.europa.eu/about-edpb/our-members_en); u Bosni i Hercegovini je to Agencija za zaštitu ličnih podataka u Bosni i Hercegovini, azlp.ba).
 
 ## 12. Minimalna dob
 

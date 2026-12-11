@@ -1,6 +1,6 @@
 # Riov Consumer Health Data Privacy Policy
 
-**Last updated: 7 December 2026** · **Effective: 7 December 2026**
+**Last updated: 11 December 2026** · **Effective: 11 December 2026**
 
 This policy explains how Riov handles your consumer health data. It applies if you live in Washington, Nevada or Connecticut, or if your consumer health data is collected in Washington. We apply it to all US users. It adds to our [Privacy Policy](/privacy), which also applies to you.
 
@@ -18,6 +18,7 @@ Riov is provided by Cristian Dorultan, an individual operating under the trade n
 - nutrition targets and your nutrition diary (calories and macros)
 - meals logged from cooking mode
 - foods you save to your diary from the AI food scanner or quick-add
+- photos you take or upload for the AI food scanner, and the nutrition estimates returned, including before you save them to your diary
 - anything we could infer about your health from the above, for example that a gluten-free diet may indicate a health condition
 
 We do not collect precise location, biometric or genetic data, and we do not use geofences.
@@ -34,7 +35,7 @@ Only to provide the features you ask for:
 - showing allergen warnings
 - keeping your nutrition diary and showing your progress against your targets
 
-We do not use it for advertising, we do not sell it, and we do not use it to train AI models. We do not send your allergies, diet, diary or account identity to AI providers. When you use the AI food scanner, only the photo (and any food-name hint you type) is sent to OpenAI for analysis, without your account identity, allergies, diet or diary. The result becomes consumer health data, and the photo is stored in your account, only if you save it to your diary.
+We do not use it for advertising, we do not sell it, and we do not use it to train AI models. We do not send your allergies, diet, diary or account identity to AI providers. When you use the AI food scanner, OpenAI receives the photo and any food-name hint you type, as our processor, so it can identify the food and estimate nutrition, and does not use that data to train its models. The photo is stored in your Riov account only if you save the result to your diary.
 
 ## 5. How we process it
 
@@ -51,6 +52,7 @@ We do **not** share consumer health data with third parties or affiliates. We do
 The following service providers (processors) process it only on our behalf, under contract and on our instructions, to provide the App:
 
 - **Google** (Firebase and Google Cloud): hosting, database, file storage and server functions. This is where the data is stored.
+- **OpenAI** (OpenAI, L.L.C. / OpenAI Ireland Ltd.): receives the scan photo and any food-name hint you type, so it can identify the food and estimate nutrition. OpenAI does not use data sent through its API to train its models. This is not where the data is stored in your Riov account.
 
 We would disclose it to authorities only if the law requires it. If we ever wanted to share it with a third party, we would first ask for your separate consent. We will never sell it without your signed authorization, and we have no plans to sell it.
 

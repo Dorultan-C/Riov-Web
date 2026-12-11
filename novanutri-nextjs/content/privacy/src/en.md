@@ -1,6 +1,6 @@
 # Riov Privacy Policy
 
-**Last updated: 7 December 2026** · Version 2.6
+**Last updated: 11 December 2026** · Version 2.7
 
 This Privacy Policy explains how your personal data is processed when you use the Riov mobile app (the "App") and the website www.riov.app (the "Website"), together the "Services". It is written to meet the EU General Data Protection Regulation (Regulation (EU) 2016/679, "GDPR") and Spain's Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights ("LOPDGDD").
 
@@ -220,7 +220,7 @@ Cristian Dorultan, operating as Riov, Spain · **[info@riov.app](mailto:info@rio
 
 This section applies if you live in the United States. It adds to the rest of this Policy, which also applies to you. Some US laws use the term "personal information"; in this Policy it means the same as "personal data".
 
-**17.1 What we collect, why, and who receives it.** The categories of personal data we collect and where they come from are listed in section 3, and why we use them in section 5. We do not sell your personal data. We disclose it only to the service providers listed in section 7, which process it on our behalf and only on our instructions, and to the other recipients listed there. Your health and diet data (section 4) is "consumer health data" and "sensitive data" under some US state laws, including those of Washington, Nevada and Connecticut. We collect it only with your consent, and our [Consumer Health Data Privacy Policy](/consumer-health-data) explains how we handle it.
+**17.1 What we collect, why, and who receives it.** The categories of personal data we collect and where they come from are listed in section 3, and why we use them in section 5. We do not sell your personal data. We disclose it only to the service providers listed in section 7, which process it on our behalf and only on our instructions, and to the other recipients listed there. Your health and diet data (section 4) is "consumer health data" and "sensitive data" under some US state laws, including those of Washington, Nevada and Connecticut. We collect it only with your consent, and our [Consumer Health Data Privacy Policy](/consumer-health-data) explains how we handle it. When you use the AI food scanner, OpenAI receives the photo and any food-name hint you type, as our processor, so it can identify the food and estimate nutrition. We do not send your account identity, allergies, diet or diary. OpenAI does not use this data to train its models. The photo is stored in your Riov account only if you save the result to your diary.
 
 **17.2 No sale, no targeted advertising.** We do not sell your personal data. We do not share it for cross-context behavioral advertising, and we do not process it for targeted advertising. We may in future include ingredients in generated meal plans or shopping lists that are sponsored by a brand; those items will be labeled "Sponsored". They will be chosen from the recipe and the ingredient, not from your health and diet data or from your activity on other companies' apps or websites. Brands will receive only overall counts of how often their item appeared, never data about you. We do not offer financial incentives in exchange for personal data.
 
