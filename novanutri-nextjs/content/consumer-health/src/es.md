@@ -1,6 +1,6 @@
 # Política de privacidad de datos de salud del consumidor de Riov
 
-**Última actualización: 7 de diciembre de 2026** · **Vigente desde: 7 de diciembre de 2026**
+**Última actualización: 11 de diciembre de 2026** · **Vigente desde: 11 de diciembre de 2026**
 
 Esta política explica cómo trata Riov tus datos de salud del consumidor. Se aplica si resides en Washington, Nevada o Connecticut, o si tus datos de salud del consumidor se recogen en Washington. La aplicamos a todos los usuarios de EE. UU. Se suma a nuestra [Política de privacidad](/privacy/es), que también se aplica a ti.
 
@@ -18,6 +18,7 @@ Riov lo presta Cristian Dorultan, persona física que opera con el nombre comerc
 - objetivos nutricionales y tu diario nutricional (calorías y macronutrientes)
 - comidas registradas desde el Modo de Cocción
 - alimentos que guardas en tu diario desde el escáner de alimentos con IA o el registro rápido
+- fotos que haces o subes para el escáner de alimentos con IA, y las estimaciones de nutrición que se devuelven, incluso antes de guardarlas en tu diario
 - cualquier cosa que pudiéramos inferir sobre tu salud a partir de lo anterior, por ejemplo, que una dieta sin gluten puede indicar una afección de salud
 
 No recogemos datos de ubicación precisa, biométricos ni genéticos, y no usamos geovallas.
@@ -34,7 +35,7 @@ Solo para ofrecerte las funciones que solicitas:
 - mostrar avisos de alérgenos
 - llevar tu diario nutricional y mostrar tu progreso respecto a tus objetivos
 
-No los usamos para publicidad, no los vendemos y no los usamos para entrenar modelos de IA. No enviamos tus alergias, tu dieta, tu diario ni tu identidad de cuenta a proveedores de IA. Cuando usas el escáner de alimentos con IA, solo se envían a OpenAI para su análisis la foto (y cualquier pista con el nombre del alimento que escribas), sin tu identidad de cuenta, tus alergias, tu dieta ni tu diario. El resultado se convierte en datos de salud del consumidor, y la foto se almacena en tu cuenta, solo si lo guardas en tu diario.
+No los usamos para publicidad, no los vendemos y no los usamos para entrenar modelos de IA. No enviamos tus alergias, tu dieta, tu diario ni tu identidad de cuenta a proveedores de IA. Cuando usas el escáner de alimentos con IA, OpenAI recibe la foto y cualquier pista con el nombre del alimento que escribas, como nuestro encargado del tratamiento, para identificar el alimento y estimar la nutrición, y no usa esos datos para entrenar sus modelos. La foto se almacena en tu cuenta de Riov solo si guardas el resultado en tu diario.
 
 ## 5. Cómo los tratamos
 
@@ -51,6 +52,7 @@ Te pedimos tu consentimiento en una pantalla aparte antes de que introduzcas cua
 Los siguientes proveedores de servicios (encargados del tratamiento) los tratan solo por nuestra cuenta, en virtud de un contrato y siguiendo nuestras instrucciones, para prestar la App:
 
 - **Google** (Firebase y Google Cloud): alojamiento, base de datos, almacenamiento de archivos y funciones de servidor. Es donde se almacenan los datos.
+- **OpenAI** (OpenAI, L.L.C. / OpenAI Ireland Ltd.): recibe la foto del escáner y cualquier pista con el nombre del alimento que escribas, para identificar el alimento y estimar la nutrición. OpenAI no usa los datos enviados a través de su API para entrenar sus modelos. No es aquí donde se almacenan los datos en tu cuenta de Riov.
 
 Solo los comunicaríamos a las autoridades si la ley lo exigiera. Si alguna vez quisiéramos compartirlos con un tercero, primero te pediríamos tu consentimiento por separado. Nunca los venderemos sin tu autorización firmada, y no tenemos planes de venderlos.
 
