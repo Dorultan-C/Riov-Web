@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Hozzájárulok a Google reCAPTCHA betöltéséhez, amely információkat tárolhat ezen az eszközön vagy olvashat ki róla, hogy az űrlapot ellenőrizni lehessen kéretlen üzenetek (spam) szempontjából.",
     captchaLoading: "A reCAPTCHA még töltődik. Kérjük, próbálja újra egy pillanat múlva.",
+    securityCheckLoading: "Biztonsági ellenőrzés betöltése…",
+    securityCheckFailed: "A biztonsági ellenőrzés nem töltődött be. Kapcsolja ki a hirdetés- vagy szkriptblokkolót ezen az oldalon, vagy töltse újra az oldalt, majd próbálja újra.",
+    errorRecaptcha: "A biztonsági ellenőrzés nem sikerült. Töltse újra az oldalt, majd próbálja újra.",
+    errorRejected: "Ezt a kérést elutasítottuk. Töltse újra az oldalt, majd próbálja újra.",
+    errorRateLimit: "Túl sok üzenetet küldött. Kérjük, próbálja újra később.",
+    errorName: "Ellenőrizze a nevet, majd próbálja újra.",
+    errorEmail: "Ellenőrizze az e-mail-címet, majd próbálja újra.",
+    errorMessage: "Ellenőrizze az üzenetet, majd próbálja újra.",
+    errorInvalid: "Néhány adat érvénytelen. Ellenőrizze az űrlapot, majd próbálja újra.",
+    errorUnavailable: "A kapcsolatfelvételi űrlap átmenetileg nem érhető el. Kérjük, próbálja újra később.",
+    errorOffline: "Úgy tűnik, nincs kapcsolat. Ellenőrizze a kapcsolatot, majd próbálja újra.",
     error: "Hiba történt. Kérjük, próbálja újra.",
   },
   footer: {

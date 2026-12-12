@@ -166,6 +166,17 @@ const messages = {
     captchaConsent:
       "Wyrażam zgodę na załadowanie Google reCAPTCHA, które może przechowywać lub odczytywać informacje na tym urządzeniu, aby ten formularz mógł zostać sprawdzony pod kątem spamu.",
     captchaLoading: "reCAPTCHA nadal się ładuje. Spróbuj ponownie za chwilę.",
+    securityCheckLoading: "Ładowanie kontroli bezpieczeństwa…",
+    securityCheckFailed: "Nie udało się wczytać kontroli bezpieczeństwa. Wyłącz blokadę reklam lub skryptów dla tej strony albo odśwież stronę i spróbuj ponownie.",
+    errorRecaptcha: "Kontrola bezpieczeństwa nie powiodła się. Odśwież stronę i spróbuj ponownie.",
+    errorRejected: "To żądanie zostało odrzucone. Odśwież stronę i spróbuj ponownie.",
+    errorRateLimit: "Wysłano zbyt wiele wiadomości. Spróbuj ponownie później.",
+    errorName: "Sprawdź imię i nazwisko i spróbuj ponownie.",
+    errorEmail: "Sprawdź adres e-mail i spróbuj ponownie.",
+    errorMessage: "Sprawdź wiadomość i spróbuj ponownie.",
+    errorInvalid: "Niektóre dane są nieprawidłowe. Sprawdź formularz i spróbuj ponownie.",
+    errorUnavailable: "Formularz kontaktowy jest chwilowo niedostępny. Spróbuj ponownie później.",
+    errorOffline: "Wygląda na to, że jesteś offline. Sprawdź połączenie i spróbuj ponownie.",
     error: "Coś poszło nie tak. Spróbuj ponownie.",
   },
   footer: {

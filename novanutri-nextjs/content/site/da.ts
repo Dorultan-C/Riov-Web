@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Jeg samtykker til at indlæse Google reCAPTCHA, som kan gemme eller læse oplysninger på denne enhed, så formularen kan tjekkes for spam.",
     captchaLoading: "reCAPTCHA indlæses stadig. Prøv igen om et øjeblik.",
+    securityCheckLoading: "Indlæser sikkerhedstjek…",
+    securityCheckFailed: "Sikkerhedstjekket kunne ikke indlæses. Slå annonce- eller scriptblokering fra for dette websted, eller genindlæs siden, og prøv igen.",
+    errorRecaptcha: "Sikkerhedstjekket mislykkedes. Genindlæs siden, og prøv igen.",
+    errorRejected: "Denne anmodning blev afvist. Genindlæs siden, og prøv igen.",
+    errorRateLimit: "Du har sendt for mange beskeder. Prøv igen senere.",
+    errorName: "Tjek navnet, og prøv igen.",
+    errorEmail: "Tjek e-mailadressen, og prøv igen.",
+    errorMessage: "Tjek beskeden, og prøv igen.",
+    errorInvalid: "Nogle oplysninger er ikke gyldige. Tjek formularen, og prøv igen.",
+    errorUnavailable: "Kontaktformularen er midlertidigt utilgængelig. Prøv igen senere.",
+    errorOffline: "Du ser ud til at være offline. Tjek forbindelsen, og prøv igen.",
     error: "Noget gik galt. Prøv igen.",
   },
   footer: {

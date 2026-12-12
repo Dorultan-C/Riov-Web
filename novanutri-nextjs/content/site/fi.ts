@@ -172,6 +172,17 @@ const messages = {
     captchaConsent:
       "Hyväksyn Google reCAPTCHAn lataamisen. Se voi tallentaa tietoja tälle laitteelle tai lukea niitä siltä, jotta lomake voidaan tarkistaa roskapostin varalta.",
     captchaLoading: "reCAPTCHA latautuu vielä. Yritä hetken kuluttua uudelleen.",
+    securityCheckLoading: "Ladataan turvatarkistusta…",
+    securityCheckFailed: "Turvatarkistusta ei voitu ladata. Poista mainos- tai komentosarjojen esto käytöstä tällä sivustolla tai lataa sivu uudelleen ja yritä sitten uudelleen.",
+    errorRecaptcha: "Turvatarkistus epäonnistui. Lataa sivu uudelleen ja yritä uudelleen.",
+    errorRejected: "Tämä pyyntö hylättiin. Lataa sivu uudelleen ja yritä uudelleen.",
+    errorRateLimit: "Olet lähettänyt liian monta viestiä. Yritä myöhemmin uudelleen.",
+    errorName: "Tarkista nimi ja yritä uudelleen.",
+    errorEmail: "Tarkista sähköpostiosoite ja yritä uudelleen.",
+    errorMessage: "Tarkista viesti ja yritä uudelleen.",
+    errorInvalid: "Jotkin tiedot eivät ole kelvollisia. Tarkista lomake ja yritä uudelleen.",
+    errorUnavailable: "Yhteydenottolomake ei ole tilapäisesti käytettävissä. Yritä myöhemmin uudelleen.",
+    errorOffline: "Vaikutat olevan offline-tilassa. Tarkista yhteys ja yritä uudelleen.",
     error: "Jokin meni pieleen. Yritä uudelleen.",
   },
   footer: {

@@ -166,6 +166,17 @@ const messages = {
     captchaConsent:
       "Ik ga akkoord met het laden van Google reCAPTCHA, dat informatie op dit apparaat mag opslaan of lezen, zodat dit formulier op spam kan worden gecontroleerd.",
     captchaLoading: "reCAPTCHA is nog aan het laden. Probeer het zo meteen opnieuw.",
+    securityCheckLoading: "Beveiligingscontrole laden…",
+    securityCheckFailed: "De beveiligingscontrole kon niet worden geladen. Schakel de advertentie- of scriptblokkering voor deze site uit, of laad de pagina opnieuw, en probeer het opnieuw.",
+    errorRecaptcha: "De beveiligingscontrole is mislukt. Laad de pagina opnieuw en probeer het opnieuw.",
+    errorRejected: "Dit verzoek is geweigerd. Laad de pagina opnieuw en probeer het opnieuw.",
+    errorRateLimit: "Je hebt te veel berichten verstuurd. Probeer het later opnieuw.",
+    errorName: "Controleer de naam en probeer het opnieuw.",
+    errorEmail: "Controleer het e-mailadres en probeer het opnieuw.",
+    errorMessage: "Controleer het bericht en probeer het opnieuw.",
+    errorInvalid: "Sommige gegevens zijn ongeldig. Controleer het formulier en probeer het opnieuw.",
+    errorUnavailable: "Het contactformulier is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
+    errorOffline: "Je lijkt offline te zijn. Controleer je verbinding en probeer het opnieuw.",
     error: "Er is iets misgegaan. Probeer het opnieuw.",
   },
   footer: {

@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "我同意加载 Google reCAPTCHA。它可能会在此设备上存储或读取信息，以便检查此表单是否为垃圾信息。",
     captchaLoading: "reCAPTCHA 仍在加载，请稍后再试。",
+    securityCheckLoading: "正在加载安全检查…",
+    securityCheckFailed: "安全检查未能加载。请关闭本站的广告或脚本拦截，或重新加载页面后再试。",
+    errorRecaptcha: "安全检查未通过。请重新加载页面后再试。",
+    errorRejected: "这个请求被拒绝了。请重新加载页面后再试。",
+    errorRateLimit: "你发送的消息过多。请稍后再试。",
+    errorName: "请检查姓名后再试。",
+    errorEmail: "请检查电子邮箱后再试。",
+    errorMessage: "请检查留言后再试。",
+    errorInvalid: "部分内容无效。请检查表单后再试。",
+    errorUnavailable: "联系表单暂时无法使用。请稍后再试。",
+    errorOffline: "你似乎处于离线状态。请检查网络连接后再试。",
     error: "出了点问题，请重试。",
   },
   footer: {

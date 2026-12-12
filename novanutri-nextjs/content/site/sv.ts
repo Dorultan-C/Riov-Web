@@ -166,6 +166,17 @@ const messages = {
     captchaConsent:
       "Jag godkänner att Google reCAPTCHA läses in, vilket kan lagra eller läsa information på den här enheten, så att det här formuläret kan kontrolleras för skräppost.",
     captchaLoading: "reCAPTCHA läses fortfarande in. Försök igen om en stund.",
+    securityCheckLoading: "Läser in säkerhetskontroll…",
+    securityCheckFailed: "Säkerhetskontrollen kunde inte läsas in. Stäng av annons- eller skriptblockering för den här webbplatsen, eller ladda om sidan, och försök igen.",
+    errorRecaptcha: "Säkerhetskontrollen misslyckades. Ladda om sidan och försök igen.",
+    errorRejected: "Den här förfrågan avvisades. Ladda om sidan och försök igen.",
+    errorRateLimit: "Du har skickat för många meddelanden. Försök igen senare.",
+    errorName: "Kontrollera namnet och försök igen.",
+    errorEmail: "Kontrollera e-postadressen och försök igen.",
+    errorMessage: "Kontrollera meddelandet och försök igen.",
+    errorInvalid: "Vissa uppgifter är ogiltiga. Kontrollera formuläret och försök igen.",
+    errorUnavailable: "Kontaktformuläret är tillfälligt otillgängligt. Försök igen senare.",
+    errorOffline: "Du verkar vara offline. Kontrollera anslutningen och försök igen.",
     error: "Något gick fel. Försök igen.",
   },
   footer: {

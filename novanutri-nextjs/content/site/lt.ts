@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Sutinku, kad būtų įkelta Google reCAPTCHA, kuri gali saugoti arba skaityti informaciją šiame įrenginyje, kad ši forma galėtų būti patikrinta dėl šlamšto.",
     captchaLoading: "reCAPTCHA vis dar kraunama. Bandykite dar kartą po akimirkos.",
+    securityCheckLoading: "Įkeliamas saugumo patikrinimas…",
+    securityCheckFailed: "Nepavyko įkelti saugumo patikrinimo. Išjunkite reklamų arba scenarijų blokavimą šioje svetainėje arba iš naujo įkelkite puslapį ir bandykite dar kartą.",
+    errorRecaptcha: "Saugumo patikrinimas nepavyko. Iš naujo įkelkite puslapį ir bandykite dar kartą.",
+    errorRejected: "Ši užklausa buvo atmesta. Iš naujo įkelkite puslapį ir bandykite dar kartą.",
+    errorRateLimit: "Išsiuntėte per daug žinučių. Bandykite dar kartą vėliau.",
+    errorName: "Patikrinkite vardą ir bandykite dar kartą.",
+    errorEmail: "Patikrinkite el. pašto adresą ir bandykite dar kartą.",
+    errorMessage: "Patikrinkite žinutę ir bandykite dar kartą.",
+    errorInvalid: "Kai kurie duomenys neteisingi. Patikrinkite formą ir bandykite dar kartą.",
+    errorUnavailable: "Kontaktų forma laikinai nepasiekiama. Bandykite dar kartą vėliau.",
+    errorOffline: "Atrodo, kad esate neprisijungę. Patikrinkite ryšį ir bandykite dar kartą.",
     error: "Kažkas nepavyko. Bandykite dar kartą.",
   },
   footer: {

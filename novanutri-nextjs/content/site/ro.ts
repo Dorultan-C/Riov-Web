@@ -164,6 +164,17 @@ const messages = {
     captchaConsent:
       "Sunt de acord să se încarce Google reCAPTCHA, care poate stoca sau citi informații pe acest dispozitiv, ca formularul să fie verificat împotriva spamului.",
     captchaLoading: "reCAPTCHA se încarcă încă. Încearcă din nou într-o clipă.",
+    securityCheckLoading: "Se încarcă verificarea de securitate…",
+    securityCheckFailed: "Verificarea de securitate nu a putut fi încărcată. Dezactivează blocarea reclamelor sau a scripturilor pentru acest site, sau reîncarcă pagina, și încearcă din nou.",
+    errorRecaptcha: "Verificarea de securitate a eșuat. Reîncarcă pagina și încearcă din nou.",
+    errorRejected: "Această cerere a fost respinsă. Reîncarcă pagina și încearcă din nou.",
+    errorRateLimit: "Ai trimis prea multe mesaje. Încearcă din nou mai târziu.",
+    errorName: "Verifică numele și încearcă din nou.",
+    errorEmail: "Verifică adresa de e-mail și încearcă din nou.",
+    errorMessage: "Verifică mesajul și încearcă din nou.",
+    errorInvalid: "Unele date nu sunt valide. Verifică formularul și încearcă din nou.",
+    errorUnavailable: "Formularul de contact este temporar indisponibil. Încearcă din nou mai târziu.",
+    errorOffline: "Se pare că ești offline. Verifică conexiunea și încearcă din nou.",
     error: "Ceva nu a funcționat. Încearcă din nou.",
   },
   footer: {

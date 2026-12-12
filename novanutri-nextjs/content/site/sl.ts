@@ -171,6 +171,17 @@ const messages = {
     captchaConsent:
       "Strinjam se z nalaganjem storitve Google reCAPTCHA, ki lahko shranjuje ali bere podatke v tej napravi, da se ta obrazec lahko preveri glede neželene pošte.",
     captchaLoading: "reCAPTCHA se še nalaga. Poskusite znova čez trenutek.",
+    securityCheckLoading: "Nalaganje varnostnega preverjanja…",
+    securityCheckFailed: "Varnostnega preverjanja ni bilo mogoče naložiti. Izklopite zaviralnik oglasov ali skript za to spletno mesto ali znova naložite stran in poskusite znova.",
+    errorRecaptcha: "Varnostno preverjanje ni uspelo. Znova naložite stran in poskusite znova.",
+    errorRejected: "Ta zahteva je bila zavrnjena. Znova naložite stran in poskusite znova.",
+    errorRateLimit: "Poslali ste preveč sporočil. Poskusite znova pozneje.",
+    errorName: "Preverite ime in poskusite znova.",
+    errorEmail: "Preverite e-poštni naslov in poskusite znova.",
+    errorMessage: "Preverite sporočilo in poskusite znova.",
+    errorInvalid: "Nekateri podatki niso veljavni. Preverite obrazec in poskusite znova.",
+    errorUnavailable: "Obrazec za stik začasno ni na voljo. Poskusite znova pozneje.",
+    errorOffline: "Zdi se, da ste brez povezave. Preverite povezavo in poskusite znova.",
     error: "Prišlo je do napake. Poskusite znova.",
   },
   footer: {

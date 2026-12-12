@@ -1,15 +1,79 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { GoogleReCaptchaProvider, useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import { useLanguage, useSiteMessages } from "@/components/LanguageProvider";
 import { privacyPath } from "@/lib/i18n/locales";
 
 type ExecuteRecaptcha = (action: string) => Promise<string>;
+type CaptchaStatus = "idle" | "loading" | "ready" | "failed";
 
 /** Must match CONTACT_HONEYPOT_FIELD in lib/contactSecurity.ts. Not an autofill token. */
 const HONEYPOT_FIELD = "riov_leave_blank";
+/** Default script id from react-google-recaptcha-v3. */
+const RECAPTCHA_SCRIPT_ID = "google-recaptcha-v3";
+const RECAPTCHA_LOAD_TIMEOUT_MS = 15_000;
+const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY ?? "";
+
+type ContactErrors = {
+  error: string;
+  errorRecaptcha: string;
+  errorRejected: string;
+  errorRateLimit: string;
+  errorName: string;
+  errorEmail: string;
+  errorMessage: string;
+  errorInvalid: string;
+  errorUnavailable: string;
+};
+
+function messageForContactFailure(code: string | null, status: number, t: ContactErrors): string {
+  switch (code) {
+    case "invalid_name":
+      return t.errorName;
+    case "invalid_email":
+      return t.errorEmail;
+    case "invalid_message":
+      return t.errorMessage;
+    case "invalid_token":
+    case "recaptcha_failed":
+      return t.errorRecaptcha;
+    case "invalid_request":
+      return t.errorInvalid;
+    case "rate_limited":
+      return t.errorRateLimit;
+    case "unavailable":
+      return t.errorUnavailable;
+    case "spam":
+      return t.errorRejected;
+    case "server_error":
+      return t.error;
+    default:
+      break;
+  }
+  if (status === 400) return t.errorInvalid;
+  if (status === 403) return t.errorRecaptcha;
+  if (status === 429) return t.errorRateLimit;
+  if (status === 503) return t.errorUnavailable;
+  return t.error;
+}
+
+async function readContactErrorCode(response: Response): Promise<string | null> {
+  try {
+    const data: unknown = await response.json();
+    if (!data || typeof data !== "object" || Array.isArray(data)) return null;
+    const code = (data as { code?: unknown }).code;
+    return typeof code === "string" ? code : null;
+  } catch {
+    return null;
+  }
+}
+
+function isNetworkFailure(error: unknown): boolean {
+  if (typeof navigator !== "undefined" && navigator.onLine === false) return true;
+  return error instanceof TypeError;
+}
 
 function RecaptchaBridge({ onReady }: { onReady: (execute: ExecuteRecaptcha | null) => void }) {
   const { executeRecaptcha } = useGoogleReCaptcha();
@@ -38,28 +102,80 @@ function withPrivacyLink(template: string, linkText: string, href: string) {
 export default function Contact() {
   const t = useSiteMessages().contact;
   const { lang } = useLanguage();
+  const securityStatusId = useId();
+  const submitStatusId = useId();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [captchaStatus, setCaptchaStatus] = useState<CaptchaStatus>("idle");
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const executeRef = useRef<ExecuteRecaptcha | null>(null);
 
   const onRecaptchaReady = useCallback((execute: ExecuteRecaptcha | null) => {
     executeRef.current = execute;
+    if (execute) setCaptchaStatus("ready");
   }, []);
+
+  useEffect(() => {
+    if (!consent) {
+      setCaptchaStatus("idle");
+      return;
+    }
+    if (!RECAPTCHA_SITE_KEY) {
+      setCaptchaStatus("failed");
+      return;
+    }
+    if (executeRef.current) {
+      setCaptchaStatus("ready");
+      return;
+    }
+
+    setCaptchaStatus("loading");
+    let cancelled = false;
+    const fail = () => {
+      if (cancelled || executeRef.current) return;
+      setCaptchaStatus("failed");
+    };
+    const timeoutId = window.setTimeout(fail, RECAPTCHA_LOAD_TIMEOUT_MS);
+
+    let unbindError = () => {};
+    const bindError = () => {
+      const script = document.getElementById(RECAPTCHA_SCRIPT_ID);
+      if (!(script instanceof HTMLScriptElement)) return false;
+      script.addEventListener("error", fail);
+      unbindError = () => script.removeEventListener("error", fail);
+      return true;
+    };
+    let pollId = 0;
+    if (!bindError()) {
+      pollId = window.setInterval(() => {
+        if (bindError()) window.clearInterval(pollId);
+      }, 100);
+    }
+
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timeoutId);
+      window.clearInterval(pollId);
+      unbindError();
+    };
+  }, [consent]);
 
   const handleContactSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!name || !email || !message || !consent) return;
+    if (captchaStatus !== "ready") return;
 
     setLoading(true);
+    setSubmitError(null);
 
     try {
       const executeRecaptcha = executeRef.current;
       if (!executeRecaptcha) {
-        alert(t.captchaLoading);
+        setSubmitError(t.errorRecaptcha);
         return;
       }
 
@@ -67,16 +183,36 @@ export default function Contact() {
       const honeypotField = new FormData(e.currentTarget).get(HONEYPOT_FIELD);
       const honeypot = typeof honeypotField === "string" ? honeypotField : "";
 
-      const token = await executeRecaptcha("contact_submit");
+      let token: string;
+      try {
+        token = await executeRecaptcha("contact_submit");
+      } catch (error) {
+        console.error("Contact form: reCAPTCHA token failed", error);
+        setSubmitError(t.errorRecaptcha);
+        return;
+      }
+      if (!token) {
+        setSubmitError(t.errorRecaptcha);
+        return;
+      }
 
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message, token, [HONEYPOT_FIELD]: honeypot }),
-      });
+      let response: Response;
+      try {
+        response = await fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, email, message, token, [HONEYPOT_FIELD]: honeypot }),
+        });
+      } catch (error) {
+        console.error("Contact form: network error", error);
+        setSubmitError(isNetworkFailure(error) ? t.errorOffline : t.error);
+        return;
+      }
 
       if (!response.ok) {
-        throw new Error("Form submission failed");
+        const code = await readContactErrorCode(response);
+        setSubmitError(messageForContactFailure(code, response.status, t));
+        return;
       }
 
       setSubmitted(true);
@@ -84,13 +220,18 @@ export default function Contact() {
       setEmail("");
       setMessage("");
       setConsent(false);
-    } catch (error) {
-      console.error("Error submitting form: ", error);
-      alert(t.error);
     } finally {
       setLoading(false);
     }
   };
+
+  const sendDisabled = loading || captchaStatus !== "ready";
+  const describedBy = [
+    captchaStatus === "failed" ? securityStatusId : null,
+    submitError ? submitStatusId : null,
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <section id="contact" className="w-full bg-surface py-20 md:py-24 px-6 border-t border-line">
@@ -185,21 +326,51 @@ export default function Contact() {
                 required
                 onChange={(event) => {
                   const next = event.target.checked;
-                  if (!next) executeRef.current = null;
+                  if (!next) {
+                    executeRef.current = null;
+                    setCaptchaStatus("idle");
+                    setSubmitError(null);
+                  }
                   setConsent(next);
                 }}
               />
               <span>{t.captchaConsent}</span>
             </label>
 
-            {consent ? (
-              <GoogleReCaptchaProvider reCaptchaKey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY ?? ""}>
+            {consent && RECAPTCHA_SITE_KEY ? (
+              <GoogleReCaptchaProvider reCaptchaKey={RECAPTCHA_SITE_KEY}>
                 <RecaptchaBridge onReady={onRecaptchaReady} />
               </GoogleReCaptchaProvider>
             ) : null}
 
-            <button type="submit" disabled={loading} className="btn mt-2 w-full md:w-auto md:self-end">
-              {loading ? t.sending : t.submit}
+            <p className="sr-only" aria-live="polite">
+              {captchaStatus === "loading" ? t.securityCheckLoading : ""}
+            </p>
+            {captchaStatus === "failed" ? (
+              <p id={securityStatusId} role="alert" className="text-sm font-medium text-heading">
+                {t.securityCheckFailed}
+              </p>
+            ) : null}
+            {submitError ? (
+              <p id={submitStatusId} role="alert" className="text-sm font-medium text-heading">
+                {submitError}
+              </p>
+            ) : null}
+
+            <button
+              type="submit"
+              disabled={sendDisabled}
+              aria-busy={loading || captchaStatus === "loading"}
+              aria-describedby={describedBy || undefined}
+              className="btn mt-2 w-full md:w-auto md:self-end"
+            >
+              {loading ? (
+                t.sending
+              ) : captchaStatus === "loading" ? (
+                <span className="text-sm">{t.securityCheckLoading}</span>
+              ) : (
+                t.submit
+              )}
             </button>
 
             <p className="text-sm text-muted">

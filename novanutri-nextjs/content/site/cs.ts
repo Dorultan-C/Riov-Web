@@ -166,6 +166,17 @@ const messages = {
     captchaConsent:
       "Souhlasím s načtením služby Google reCAPTCHA, která může v tomto zařízení ukládat nebo číst informace, aby bylo možné tento formulář zkontrolovat kvůli spamu.",
     captchaLoading: "Služba reCAPTCHA se ještě načítá. Zkus to znovu za chvíli.",
+    securityCheckLoading: "Načítání kontroly zabezpečení…",
+    securityCheckFailed: "Kontrolu zabezpečení se nepodařilo načíst. Vypni blokování reklam nebo skriptů pro tento web, nebo stránku znovu načti, a zkus to znovu.",
+    errorRecaptcha: "Kontrola zabezpečení selhala. Načti stránku znovu a zkus to znovu.",
+    errorRejected: "Tato žádost byla odmítnuta. Načti stránku znovu a zkus to znovu.",
+    errorRateLimit: "Odeslal jsi příliš mnoho zpráv. Zkus to znovu později.",
+    errorName: "Zkontroluj jméno a zkus to znovu.",
+    errorEmail: "Zkontroluj e-mailovou adresu a zkus to znovu.",
+    errorMessage: "Zkontroluj zprávu a zkus to znovu.",
+    errorInvalid: "Některé údaje nejsou platné. Zkontroluj formulář a zkus to znovu.",
+    errorUnavailable: "Kontaktní formulář je dočasně nedostupný. Zkus to znovu později.",
+    errorOffline: "Vypadá to, že jsi offline. Zkontroluj připojení a zkus to znovu.",
     error: "Něco se pokazilo. Zkus to znovu.",
   },
   footer: {
