@@ -7,7 +7,8 @@
     "build": "next build && node scripts/check-css.mjs",
     "start": "next start",
     "lint": "eslint",
-    "check:contact-security": "node scripts/check-contact-security.mjs"
+    "check:contact-security": "node scripts/check-contact-security.mjs",
+    "check:recipe-share": "node scripts/check-recipe-share.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
