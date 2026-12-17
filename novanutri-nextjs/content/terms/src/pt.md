@@ -64,7 +64,7 @@ As funcionalidades podem mudar, ser melhoradas ou ser retiradas ao longo do temp
 
 - Os valores nutricionais, os objetivos de calorias e de macronutrientes, os planos «mediterrânicos» e os totais do diário são **estimativas** apenas para planeamento geral.
 - **A informação sobre alergénios e a filtragem podem estar incompletas ou erradas.** Tal pode dever-se aos dados dos ingredientes, a diferenças entre marcas, a contaminação cruzada, a receitas submetidas por utilizadores ou a erros de IA.
-- Se tiver alergias, intolerâncias ou uma condição médica, ou se estiver grávida, **verifique sempre os ingredientes e os rótulos** e consulte um profissional de saúde antes de alterar a sua alimentação.
+- Se tiver alergias, intolerâncias ou uma condição médica, ou se estiver grávida, **verifique sempre você mesmo os ingredientes e os rótulos** e consulte um profissional de saúde antes de alterar a sua alimentação.
 - Não utilize o Riov numa emergência. Em caso de reação alérgica grave, ligue para o **112**.
 
 A nossa responsabilidade nestas matérias rege-se pela secção 12.

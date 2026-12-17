@@ -4,7 +4,7 @@
 
 Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
 
-Deze verklaring staat los van onze Algemene voorwaarden (Terms and Conditions, momenteel alleen beschikbaar in het Engels). Het aanvaarden van de voorwaarden betekent niet dat u toestemming geeft voor verwerking waarvoor toestemming nodig is. Waar wij uw toestemming nodig hebben, vragen wij daar apart om.
+Deze verklaring staat los van onze Algemene voorwaarden. Het aanvaarden van de voorwaarden betekent niet dat u toestemming geeft voor verwerking waarvoor toestemming nodig is. Waar wij uw toestemming nodig hebben, vragen wij daar apart om.
 
 ## 1. Wie verantwoordelijk is voor uw gegevens (verwerkingsverantwoordelijke)
 
