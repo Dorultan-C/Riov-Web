@@ -4,7 +4,7 @@
 
 Tyto Zásady ochrany osobních údajů vysvětlují, jak se zpracovávají vaše osobní údaje, když používáte mobilní aplikaci Riov („Aplikace“) a webové stránky www.riov.app („Web“), společně „Služby“. Byly vypracovány tak, aby splňovaly obecné nařízení EU o ochraně osobních údajů (nařízení (EU) 2016/679, „GDPR“) a španělský základní zákon (Ley Orgánica) 3/2018 o ochraně osobních údajů a zaručení digitálních práv („LOPDGDD“).
 
-Tyto Zásady jsou oddělené od našich Obchodních podmínek (Terms and Conditions, v současnosti dostupných pouze v angličtině). Přijetí obchodních podmínek neznamená, že souhlasíte s jakýmkoli zpracováním, které souhlas vyžaduje. Kde potřebujeme váš souhlas, žádáme o něj samostatně.
+Tyto Zásady jsou oddělené od našich Obchodních podmínek. Přijetí obchodních podmínek neznamená, že souhlasíte s jakýmkoli zpracováním, které souhlas vyžaduje. Kde potřebujeme váš souhlas, žádáme o něj samostatně.
 
 ## 1. Kdo odpovídá za vaše údaje (správce)
 

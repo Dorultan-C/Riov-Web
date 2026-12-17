@@ -56,6 +56,9 @@ export function privacyAlternates(): Record<string, string> {
     "mk-MK": `${SITE_ORIGIN}/privacy/mk`,
     "uk-UA": `${SITE_ORIGIN}/privacy/uk`,
     "hi-IN": `${SITE_ORIGIN}/privacy/hi`,
+    "pt-PT": `${SITE_ORIGIN}/privacy/pt`,
+    ru: `${SITE_ORIGIN}/privacy/ru`,
+    "zh-Hans": `${SITE_ORIGIN}/privacy/zh`,
     "x-default": `${SITE_ORIGIN}/privacy`,
   };
 }

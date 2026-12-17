@@ -7,6 +7,12 @@ import it from './it';
 import ro from './ro';
 import da from './da';
 import de from './de';
+import pt from './pt';
+import nl from './nl';
+import pl from './pl';
+import sv from './sv';
+import cs from './cs';
+import el from './el';
 import hu from './hu';
 import bg from './bg';
 import sk from './sk';
@@ -27,9 +33,11 @@ import bs from './bs';
 import mk from './mk';
 import uk from './uk';
 import hi from './hi';
+import ru from './ru';
+import zh from './zh';
 
-export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, 'es-us': esUs, nb, is: isIS, tr, sq, sr, bs, mk, uk, hi };
-export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'es-us', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk', 'uk', 'hi'] as const;
+export const TERMS_LOCALES: Record<string, TermsLocale> = { en, es, ca, fr, it, ro, da, de, pt, nl, pl, sv, cs, el, hu, bg, sk, fi, hr, sl, et, lv, lt, mt, 'es-us': esUs, nb, is: isIS, tr, sq, sr, bs, mk, uk, hi, ru, zh };
+export const TRANSLATED_LANGS = ['ca', 'es', 'fr', 'it', 'ro', 'da', 'de', 'pt', 'nl', 'pl', 'sv', 'cs', 'el', 'hu', 'bg', 'sk', 'fi', 'hr', 'sl', 'et', 'lv', 'lt', 'mt', 'es-us', 'nb', 'is', 'tr', 'sq', 'sr', 'bs', 'mk', 'uk', 'hi', 'ru', 'zh'] as const;
 export type TranslatedLang = (typeof TRANSLATED_LANGS)[number];
 export function getTermsLocale(lang: string): TermsLocale | undefined {
   return TERMS_LOCALES[lang];

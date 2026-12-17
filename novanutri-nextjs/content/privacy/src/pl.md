@@ -4,7 +4,7 @@
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są Państwa dane osobowe, gdy korzystają Państwo z mobilnej aplikacji Riov („Aplikacja”) oraz ze strony internetowej www.riov.app („Strona”), łącznie zwanych „Usługami”. Została sporządzona tak, aby spełniać wymogi unijnego ogólnego rozporządzenia o ochronie danych (rozporządzenie (UE) 2016/679, „RODO”) oraz hiszpańskiej ustawy organicznej 3/2018 o ochronie danych osobowych i gwarancji praw cyfrowych („LOPDGDD”).
 
-Niniejsza Polityka jest odrębna od naszego Regulaminu (Terms and Conditions, obecnie dostępnego wyłącznie w języku angielskim). Zaakceptowanie Regulaminu nie oznacza wyrażenia zgody na jakiekolwiek przetwarzanie, które jej wymaga. Tam, gdzie potrzebujemy Państwa zgody, prosimy o nią osobno.
+Niniejsza Polityka jest odrębna od naszego Regulaminu. Zaakceptowanie Regulaminu nie oznacza wyrażenia zgody na jakiekolwiek przetwarzanie, które jej wymaga. Tam, gdzie potrzebujemy Państwa zgody, prosimy o nią osobno.
 
 ## 1. Kto odpowiada za Państwa dane (administrator)
 
