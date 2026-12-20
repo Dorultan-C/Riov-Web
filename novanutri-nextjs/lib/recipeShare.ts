@@ -1,5 +1,5 @@
 import { SITE_ORIGIN } from "./privacy.ts";
-import { APP_LANGS, DEFAULT_SITE_LANG, isSiteLang, type SiteLang } from "./i18n/locales.ts";
+import { DEFAULT_SITE_LANG, isSiteLang, type SiteLang } from "./i18n/locales.ts";
 
 /** Public recipe ids. Blocks path tricks such as slashes and dots. */
 const RECIPE_ID = /^[A-Za-z0-9_-]{1,64}$/;
@@ -213,9 +213,13 @@ function imageUrlOf(recipe: Record<string, unknown>): string | undefined {
 }
 
 function translationPack(recipe: Record<string, unknown>, lang: SiteLang): Record<string, unknown> | null {
-  if (!(APP_LANGS as readonly string[]).includes(lang)) return null;
+  if (!isSiteLang(lang)) return null;
   const translations = asRecord(recipe.translations);
-  return translations ? asRecord(translations[lang]) : null;
+  if (!translations) return null;
+  if (lang === "es-us") {
+    return asRecord(translations["es-US"]) ?? asRecord(translations["es-us"]) ?? asRecord(translations["es"]);
+  }
+  return asRecord(translations[lang]);
 }
 
 function stepNumberOf(step: Record<string, unknown> | null, fallback: number): number {

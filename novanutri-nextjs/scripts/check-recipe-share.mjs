@@ -2,7 +2,12 @@
  * Plain node checks for the public recipe preview.
  * Run from novanutri-nextjs: node scripts/check-recipe-share.mjs
  */
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { SITE_LANGS } from "../lib/i18n/locales.ts";
 import { isSharedRecipeId, mapVerifiedRecipePreview } from "../lib/recipeShare.ts";
+import { getRecipeShareMessages } from "../lib/recipeShareMessages.ts";
 
 let failed = 0;
 let passed = 0;
@@ -130,7 +135,34 @@ const restVerified = {
       mapValue: {
         fields: {
           es: { mapValue: { fields: { name: { stringValue: "Paella ES" }, description: { stringValue: "Arroz" } } } },
-          de: { mapValue: { fields: { name: { stringValue: "Paella DE" } } } },
+          de: {
+            mapValue: {
+              fields: {
+                name: { stringValue: "Paella DE" },
+                description: { stringValue: "Reis" },
+                instructions: {
+                  arrayValue: {
+                    values: [
+                      {
+                        mapValue: {
+                          fields: {
+                            stepNumber: { integerValue: "1" },
+                            title: { stringValue: "Anbraten" },
+                            text: { stringValue: "Reis anbraten" },
+                          },
+                        },
+                      },
+                    ],
+                  },
+                },
+              },
+            },
+          },
+          el: { mapValue: { fields: { name: { stringValue: "Paella EL" }, description: { stringValue: "Ρύζι" } } } },
+          ru: { mapValue: { fields: { name: { stringValue: "Paella RU" }, description: { stringValue: "Рис" } } } },
+          "es-US": {
+            mapValue: { fields: { name: { stringValue: "Paella ES-US" }, description: { stringValue: "Arroz US" } } },
+          },
         },
       },
     },
@@ -148,8 +180,103 @@ check(
   mapVerifiedRecipePreview(restVerified, "abc", "es")?.name === "Paella ES",
 );
 check(
-  "other site languages stay on the English recipe text",
-  mapVerifiedRecipePreview(restVerified, "abc", "de")?.name === "Paella",
+  "German uses the stored translation",
+  mapVerifiedRecipePreview(restVerified, "abc", "de")?.name === "Paella DE" &&
+    mapVerifiedRecipePreview(restVerified, "abc", "de")?.description === "Reis",
+);
+check(
+  "Greek uses the stored translation",
+  mapVerifiedRecipePreview(restVerified, "abc", "el")?.name === "Paella EL" &&
+    mapVerifiedRecipePreview(restVerified, "abc", "el")?.description === "Ρύζι",
+);
+check(
+  "Russian uses the stored translation",
+  mapVerifiedRecipePreview(restVerified, "abc", "ru")?.name === "Paella RU" &&
+    mapVerifiedRecipePreview(restVerified, "abc", "ru")?.description === "Рис",
+);
+check(
+  "US Spanish prefers the es-US translation pack",
+  mapVerifiedRecipePreview(restVerified, "abc", "es-us")?.name === "Paella ES-US" &&
+    mapVerifiedRecipePreview(restVerified, "abc", "es-us")?.description === "Arroz US",
+);
+
+const restEsUsKey = {
+  ...restVerified,
+  fields: {
+    ...restVerified.fields,
+    translations: {
+      mapValue: {
+        fields: {
+          es: { mapValue: { fields: { name: { stringValue: "Paella ES" } } } },
+          "es-us": { mapValue: { fields: { name: { stringValue: "Paella es-us" } } } },
+        },
+      },
+    },
+  },
+};
+check(
+  "US Spanish falls back to the es-us translation pack",
+  mapVerifiedRecipePreview(restEsUsKey, "abc", "es-us")?.name === "Paella es-us",
+);
+
+const restEsFallback = {
+  ...restVerified,
+  fields: {
+    ...restVerified.fields,
+    translations: {
+      mapValue: {
+        fields: {
+          es: { mapValue: { fields: { name: { stringValue: "Paella ES" }, description: { stringValue: "Arroz" } } } },
+        },
+      },
+    },
+  },
+};
+check(
+  "US Spanish falls back to Spanish when no US pack exists",
+  mapVerifiedRecipePreview(restEsFallback, "abc", "es-us")?.name === "Paella ES" &&
+    mapVerifiedRecipePreview(restEsFallback, "abc", "es-us")?.description === "Arroz",
+);
+check(
+  "missing translations stay on the English recipe text",
+  mapVerifiedRecipePreview(restVerified, "abc", "cs")?.name === "Paella" &&
+    mapVerifiedRecipePreview(restVerified, "abc", "cs")?.description === "Rice",
+);
+
+const translatedSteps = {
+  status: "verified",
+  name: "Soup",
+  description: "A bowl of soup",
+  instructions: [
+    { stepNumber: 1, title: "Chop", text: "Chop the onion" },
+    { stepNumber: 2, title: "Cook", text: "Cook it" },
+  ],
+  translations: {
+    de: {
+      name: "Suppe",
+      description: "Eine Schüssel Suppe",
+      instructions: [{ stepNumber: 1, title: "Schneiden", text: "Zwiebel schneiden" }],
+    },
+    el: {
+      name: "Σούπα",
+      instructions: [{ stepNumber: 1, title: "Κόψτε", text: "Κόψτε το κρεμμύδι" }],
+    },
+  },
+};
+const germanPreview = mapVerifiedRecipePreview(translatedSteps, "abc", "de");
+check(
+  "translated steps replace matching root steps",
+  germanPreview?.name === "Suppe" &&
+    germanPreview.firstSteps[0]?.title === "Schneiden" &&
+    germanPreview.firstSteps[0]?.text === "Zwiebel schneiden" &&
+    germanPreview.firstSteps[1]?.title === "Cook",
+);
+const greekPreview = mapVerifiedRecipePreview(translatedSteps, "abc", "el");
+check(
+  "Greek translated steps render when present",
+  greekPreview?.name === "Σούπα" &&
+    greekPreview.description === "A bowl of soup" &&
+    greekPreview.firstSteps[0]?.title === "Κόψτε",
 );
 
 const restDraft = {
@@ -157,6 +284,45 @@ const restDraft = {
   fields: { ...restVerified.fields, status: { stringValue: "draft" } },
 };
 check("draft REST document is not public", mapVerifiedRecipePreview(restDraft, "abc", "en") === null);
+
+const shareViewSource = readFileSync(
+  join(dirname(fileURLToPath(import.meta.url)), "..", "components", "RecipeShareView.tsx"),
+  "utf8",
+);
+check("share CTA links to /download", shareViewSource.includes('href="/download"'));
+check("share CTA shows the Riov logo", shareViewSource.includes('src="/logo.png"'));
+check("share CTA uses the localized getApp label", shareViewSource.includes("{t.getApp}"));
+check("share CTA uses the localized download hint", shareViewSource.includes("{t.afterInstallHint}"));
+check(
+  "share view no longer renders separate store badges",
+  !shareViewSource.includes("google-play-badge") &&
+    !shareViewSource.includes("app-store-badge") &&
+    !shareViewSource.includes("PLAY_STORE_URL") &&
+    !shareViewSource.includes("APP_STORE_URL") &&
+    !shareViewSource.includes("openInRiovUrl") &&
+    !shareViewSource.includes("t.openInApp"),
+);
+check(
+  "share preview still renders the recipe card fields",
+  shareViewSource.includes("preview.imageUrl") &&
+    shareViewSource.includes("preview.name") &&
+    shareViewSource.includes("preview.description") &&
+    shareViewSource.includes("t.servings") &&
+    shareViewSource.includes("t.approxCost") &&
+    shareViewSource.includes("t.spainPrices") &&
+    shareViewSource.includes("t.ingredients") &&
+    shareViewSource.includes("t.firstSteps"),
+);
+
+const englishHint = getRecipeShareMessages("en").afterInstallHint;
+for (const lang of SITE_LANGS) {
+  const messages = getRecipeShareMessages(lang);
+  check(`${lang} share CTA label is present`, messages.getApp.trim().length > 0);
+  check(`${lang} download hint is present`, messages.afterInstallHint.trim().length > 0);
+  if (lang !== "en") {
+    check(`${lang} download hint is not the English copy`, messages.afterInstallHint !== englishHint);
+  }
+}
 
 if (failed > 0) {
   console.error(`recipe share checks: ${passed} passed, ${failed} failed`);
