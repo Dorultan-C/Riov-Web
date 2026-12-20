@@ -2,11 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { getSiteMessages } from "@/content/site";
 import { privacyPath, termsPath } from "@/lib/i18n/locales";
-import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/seo";
 import {
   fillShareText,
   formatRecipeEuro,
-  openInRiovUrl,
   type PublicRecipePreview,
 } from "@/lib/recipeShare";
 import { getRecipeShareMessages } from "@/lib/recipeShareMessages";
@@ -54,16 +52,18 @@ function ShareFooter({ lang }: { lang: PublicRecipePreview["lang"] }) {
   );
 }
 
-function StoreBadges({ lang }: { lang: PublicRecipePreview["lang"] }) {
-  const site = getSiteMessages(lang);
+function DownloadCta({ lang, heading }: { lang: PublicRecipePreview["lang"]; heading?: string }) {
+  const t = getRecipeShareMessages(lang);
   return (
-    <div className="store-col items-center">
-      <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="store-badge">
-        <Image src="/google-play-badge.png" alt={site.hero.googlePlayAlt} fill sizes="192px" className="object-contain" />
+    <div className="mt-8 rounded-2xl border border-line bg-surface p-5 text-center">
+      {heading ? <h2 className="text-lg font-bold text-heading text-balance">{heading}</h2> : null}
+      <a className={`btn w-full${heading ? " mt-4" : ""}`} href="/download">
+        <span className="relative inline-block h-6 w-6 shrink-0 overflow-hidden rounded-[22%] bg-white">
+          <Image src="/logo.png" alt="" fill sizes="24px" className="object-cover" />
+        </span>
+        {t.getApp}
       </a>
-      <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="store-badge">
-        <Image src="/app-store-badge.svg" alt={site.hero.appStoreAlt} fill sizes="192px" className="object-contain" />
-      </a>
+      <p className="mt-4 text-sm text-muted">{t.afterInstallHint}</p>
     </div>
   );
 }
@@ -86,19 +86,13 @@ export function RecipeUnavailable({ lang }: { lang: PublicRecipePreview["lang"] 
     <Frame lang={lang}>
       <h1 className="text-2xl font-bold text-heading text-balance">{t.unavailableTitle}</h1>
       <p className="mt-3 text-body">{t.unavailableBody}</p>
-      <div className="mt-8 rounded-2xl border border-line bg-surface p-5 text-center">
-        <h2 className="text-lg font-bold text-heading">{t.getApp}</h2>
-        <div className="mt-4 flex justify-center">
-          <StoreBadges lang={lang} />
-        </div>
-      </div>
+      <DownloadCta lang={lang} />
     </Frame>
   );
 }
 
 export function RecipeSharePreview({ preview }: { preview: PublicRecipePreview }) {
   const t = getRecipeShareMessages(preview.lang);
-  const openHref = openInRiovUrl(preview.id);
   return (
     <Frame lang={preview.lang}>
       {preview.imageUrl ? (
@@ -164,16 +158,7 @@ export function RecipeSharePreview({ preview }: { preview: PublicRecipePreview }
           </ol>
         </section>
       ) : null}
-      <div className="mt-8 rounded-2xl border border-line bg-surface p-5 text-center">
-        <h2 className="text-lg font-bold text-heading text-balance">{t.getFull}</h2>
-        <a className="btn mt-4 w-full" href={openHref}>
-          {t.openInApp}
-        </a>
-        <div className="mt-4 flex justify-center">
-          <StoreBadges lang={preview.lang} />
-        </div>
-        <p className="mt-4 text-sm text-muted">{t.afterInstallHint}</p>
-      </div>
+      <DownloadCta lang={preview.lang} heading={t.getFull} />
     </Frame>
   );
 }

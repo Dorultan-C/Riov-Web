@@ -25,8 +25,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Spain prices",
     getFull: "Get the full recipe in the Riov app",
     openInApp: "Open in Riov",
-    afterInstallHint:
-      'Already installed? Tap "Open in Riov". Just installed? Come back to this page and tap it.',
+    afterInstallHint: "Download Riov from the App Store or Google Play to view the full recipe.",
     unavailableTitle: "This recipe isn't available",
     unavailableBody: "It may have been removed or is no longer shared.",
     getApp: "Get the Riov app",
@@ -40,8 +39,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Precios de España",
     getFull: "Consigue la receta completa en la app de Riov",
     openInApp: "Abrir en Riov",
-    afterInstallHint:
-      '¿Ya la tienes instalada? Toca "Abrir en Riov". ¿La acabas de instalar? Vuelve a esta página y tócalo.',
+    afterInstallHint: "Descarga Riov desde App Store o Google Play para ver la receta completa.",
     unavailableTitle: "Esta receta no está disponible",
     unavailableBody: "Puede que se haya eliminado o que ya no se comparta.",
     getApp: "Descarga la app de Riov",
@@ -55,8 +53,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Preus d'Espanya",
     getFull: "Troba la recepta completa a l'app de Riov",
     openInApp: "Obre a Riov",
-    afterInstallHint:
-      'Ja la tens instal·lada? Toca "Obre a Riov". L\'acabes d\'instal·lar? Torna a aquesta pàgina i toca\'l.',
+    afterInstallHint: "Descarrega Riov des de l'App Store o Google Play per veure la recepta completa.",
     unavailableTitle: "Aquesta recepta no està disponible",
     unavailableBody: "Pot ser que s'hagi eliminat o que ja no es comparteixi.",
     getApp: "Descarrega l'app de Riov",
@@ -71,7 +68,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     getFull: "Retrouvez la recette complète dans l'application Riov",
     openInApp: "Ouvrir dans Riov",
     afterInstallHint:
-      "Déjà installée ? Touchez « Ouvrir dans Riov ». Vous venez de l'installer ? Revenez sur cette page et touchez-le.",
+      "Téléchargez Riov depuis l'App Store ou Google Play pour voir la recette complète.",
     unavailableTitle: "Cette recette n'est pas disponible",
     unavailableBody: "Elle a peut-être été supprimée ou n'est plus partagée.",
     getApp: "Télécharger l'application Riov",
@@ -85,8 +82,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Prezzi in Spagna",
     getFull: "Trova la ricetta completa nell'app Riov",
     openInApp: "Apri in Riov",
-    afterInstallHint:
-      'L\'hai già installata? Tocca "Apri in Riov". L\'hai appena installata? Torna a questa pagina e toccalo.',
+    afterInstallHint: "Scarica Riov da App Store o Google Play per vedere la ricetta completa.",
     unavailableTitle: "Questa ricetta non è disponibile",
     unavailableBody: "Potrebbe essere stata rimossa o non essere più condivisa.",
     getApp: "Scarica l'app Riov",
@@ -100,8 +96,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Prețuri din Spania",
     getFull: "Găsește rețeta completă în aplicația Riov",
     openInApp: "Deschide în Riov",
-    afterInstallHint:
-      'Ai deja aplicația? Apasă "Deschide în Riov". Tocmai ai instalat-o? Revino pe această pagină și apasă butonul.',
+    afterInstallHint: "Descarcă Riov din App Store sau Google Play pentru a vedea rețeta completă.",
     unavailableTitle: "Această rețetă nu este disponibilă",
     unavailableBody: "Este posibil să fi fost eliminată sau să nu mai fie distribuită.",
     getApp: "Descarcă aplicația Riov",
@@ -115,8 +110,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Priser i Spanien",
     getFull: "Få hele opskriften i Riov-appen",
     openInApp: "Åbn i Riov",
-    afterInstallHint:
-      'Har du den allerede? Tryk på "Åbn i Riov". Har du lige installeret den? Gå tilbage til denne side og tryk på knappen.',
+    afterInstallHint: "Download Riov fra App Store eller Google Play for at se hele opskriften.",
     unavailableTitle: "Denne opskrift er ikke tilgængelig",
     unavailableBody: "Den kan være blevet fjernet eller deles ikke længere.",
     getApp: "Hent Riov-appen",
@@ -131,7 +125,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     getFull: "Das ganze Rezept gibt es in der Riov-App",
     openInApp: "In Riov öffnen",
     afterInstallHint:
-      "Schon installiert? Tippe auf „In Riov öffnen“. Gerade installiert? Komm auf diese Seite zurück und tippe darauf.",
+      "Lade Riov im App Store oder bei Google Play herunter, um das ganze Rezept zu sehen.",
     unavailableTitle: "Dieses Rezept ist nicht verfügbar",
     unavailableBody: "Es wurde vielleicht entfernt oder wird nicht mehr geteilt.",
     getApp: "Riov-App holen",
@@ -145,8 +139,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Preços de Espanha",
     getFull: "Veja a receita completa na app Riov",
     openInApp: "Abrir no Riov",
-    afterInstallHint:
-      'Já a tens instalada? Toca em "Abrir no Riov". Acabaste de a instalar? Volta a esta página e toca nele.',
+    afterInstallHint: "Descarrega o Riov na App Store ou no Google Play para veres a receita completa.",
     unavailableTitle: "Esta receita não está disponível",
     unavailableBody: "Pode ter sido removida ou já não é partilhada.",
     getApp: "Obter a app Riov",
@@ -160,8 +153,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Prijzen in Spanje",
     getFull: "Bekijk het volledige recept in de Riov-app",
     openInApp: "Openen in Riov",
-    afterInstallHint:
-      'Al geïnstalleerd? Tik op "Openen in Riov". Net geïnstalleerd? Ga terug naar deze pagina en tik erop.',
+    afterInstallHint: "Download Riov in de App Store of Google Play om het volledige recept te bekijken.",
     unavailableTitle: "Dit recept is niet beschikbaar",
     unavailableBody: "Het is misschien verwijderd of wordt niet meer gedeeld.",
     getApp: "Download de Riov-app",
@@ -175,8 +167,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Ceny w Hiszpanii",
     getFull: "Pełny przepis znajdziesz w aplikacji Riov",
     openInApp: "Otwórz w Riov",
-    afterInstallHint:
-      "Masz już aplikację? Dotknij „Otwórz w Riov”. Właśnie ją zainstalowano? Wróć na tę stronę i dotknij przycisk.",
+    afterInstallHint: "Pobierz Riov z App Store lub Google Play, aby zobaczyć cały przepis.",
     unavailableTitle: "Ten przepis jest niedostępny",
     unavailableBody: "Mógł zostać usunięty lub nie jest już udostępniany.",
     getApp: "Pobierz aplikację Riov",
@@ -190,8 +181,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Priser i Spanien",
     getFull: "Hela receptet finns i Riov-appen",
     openInApp: "Öppna i Riov",
-    afterInstallHint:
-      'Har du den redan? Tryck på "Öppna i Riov". Har du precis installerat den? Gå tillbaka till den här sidan och tryck på knappen.',
+    afterInstallHint: "Ladda ner Riov från App Store eller Google Play för att se hela receptet.",
     unavailableTitle: "Det här receptet är inte tillgängligt",
     unavailableBody: "Det kan ha tagits bort eller delas inte längre.",
     getApp: "Hämta Riov-appen",
@@ -205,8 +195,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Ceny ve Španělsku",
     getFull: "Celý recept najdete v aplikaci Riov",
     openInApp: "Otevřít v Riov",
-    afterInstallHint:
-      "Už ji máte? Klepněte na „Otevřít v Riov“. Právě jste ji nainstalovali? Vraťte se na tuto stránku a klepněte na tlačítko.",
+    afterInstallHint: "Stáhněte si Riov z App Store nebo Google Play a zobrazte celý recept.",
     unavailableTitle: "Tento recept není dostupný",
     unavailableBody: "Mohl být odstraněn nebo už není sdílen.",
     getApp: "Stáhnout aplikaci Riov",
@@ -221,7 +210,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     getFull: "Δείτε ολόκληρη τη συνταγή στην εφαρμογή Riov",
     openInApp: "Άνοιγμα στο Riov",
     afterInstallHint:
-      "Την έχετε ήδη; Πατήστε «Άνοιγμα στο Riov». Μόλις την εγκαταστήσατε; Επιστρέψτε σε αυτή τη σελίδα και πατήστε το.",
+      "Κατεβάστε το Riov από το App Store ή το Google Play για να δείτε ολόκληρη τη συνταγή.",
     unavailableTitle: "Αυτή η συνταγή δεν είναι διαθέσιμη",
     unavailableBody: "Μπορεί να έχει αφαιρεθεί ή να μην κοινοποιείται πλέον.",
     getApp: "Λήψη της εφαρμογής Riov",
@@ -236,7 +225,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     getFull: "A teljes receptet a Riov appban találod",
     openInApp: "Megnyitás a Riovban",
     afterInstallHint:
-      "Már telepítve van? Koppints a „Megnyitás a Riovban” gombra. Most telepítetted? Térj vissza erre az oldalra, és koppints rá.",
+      "Töltsd le a Riovot az App Store-ból vagy a Google Playről a teljes recept megtekintéséhez.",
     unavailableTitle: "Ez a recept nem érhető el",
     unavailableBody: "Lehet, hogy eltávolították, vagy már nem osztják meg.",
     getApp: "Riov app letöltése",
@@ -250,8 +239,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Цени в Испания",
     getFull: "Вижте цялата рецепта в приложението Riov",
     openInApp: "Отвори в Riov",
-    afterInstallHint:
-      "Вече я имаш? Натисни „Отвори в Riov“. Току-що я инсталира? Върни се на тази страница и натисни бутона.",
+    afterInstallHint: "Изтеглете Riov от App Store или Google Play, за да видите цялата рецепта.",
     unavailableTitle: "Тази рецепта не е достъпна",
     unavailableBody: "Може да е премахната или вече не се споделя.",
     getApp: "Изтегли приложението Riov",
@@ -265,8 +253,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Ceny v Španielsku",
     getFull: "Celý recept nájdete v aplikácii Riov",
     openInApp: "Otvoriť v Riov",
-    afterInstallHint:
-      "Už ju máte? Ťuknite na „Otvoriť v Riov“. Práve ste ju nainštalovali? Vráťte sa na túto stránku a ťuknite na tlačidlo.",
+    afterInstallHint: "Stiahnite si Riov z App Store alebo Google Play a zobrazte celý recept.",
     unavailableTitle: "Tento recept nie je dostupný",
     unavailableBody: "Mohol byť odstránený alebo sa už nezdieľa.",
     getApp: "Stiahnuť aplikáciu Riov",
@@ -280,8 +267,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Espanjan hinnat",
     getFull: "Koko resepti löytyy Riov-sovelluksesta",
     openInApp: "Avaa Riovissa",
-    afterInstallHint:
-      'Onko se jo asennettu? Napauta "Avaa Riovissa". Juuri asennettu? Palaa tälle sivulle ja napauta sitä.',
+    afterInstallHint: "Lataa Riov App Storesta tai Google Playsta nähdäksesi koko reseptin.",
     unavailableTitle: "Tämä resepti ei ole saatavilla",
     unavailableBody: "Se on ehkä poistettu tai sitä ei enää jaeta.",
     getApp: "Lataa Riov-sovellus",
@@ -295,8 +281,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Cijene u Španjolskoj",
     getFull: "Cijeli recept pronađite u aplikaciji Riov",
     openInApp: "Otvori u Riovu",
-    afterInstallHint:
-      'Već je instalirana? Dodirni "Otvori u Riovu". Upravo instalirana? Vrati se na ovu stranicu i dodirni gumb.',
+    afterInstallHint: "Preuzmite Riov s App Storea ili Google Playa da biste vidjeli cijeli recept.",
     unavailableTitle: "Ovaj recept nije dostupan",
     unavailableBody: "Možda je uklonjen ili se više ne dijeli.",
     getApp: "Preuzmi aplikaciju Riov",
@@ -310,8 +295,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Cene v Španiji",
     getFull: "Celoten recept najdete v aplikaciji Riov",
     openInApp: "Odpri v Riov",
-    afterInstallHint:
-      "Jo že nameščena? Tapnite »Odpri v Riov«. Ste jo pravkar namestili? Vrnite se na to stran in tapnite gumb.",
+    afterInstallHint: "Prenesite Riov iz App Store ali Google Play, da si ogledate celoten recept.",
     unavailableTitle: "Ta recept ni na voljo",
     unavailableBody: "Morda je bil odstranjen ali ni več v skupni rabi.",
     getApp: "Prenesi aplikacijo Riov",
@@ -325,8 +309,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Hispaania hinnad",
     getFull: "Terve retsept on Riovi rakenduses",
     openInApp: "Ava Riovis",
-    afterInstallHint:
-      "Kas see on juba olemas? Puuduta „Ava Riovis“. Just installisid? Tule sellele lehele tagasi ja puuduta seda.",
+    afterInstallHint: "Laadi Riov alla App Store'ist või Google Playst, et näha tervet retsepti.",
     unavailableTitle: "See retsept pole saadaval",
     unavailableBody: "See võidi eemaldada või seda enam ei jagata.",
     getApp: "Laadi Riovi rakendus",
@@ -340,8 +323,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Cenas Spānijā",
     getFull: "Pilna recepte ir Riov lietotnē",
     openInApp: "Atvērt Riov",
-    afterInstallHint:
-      "Jau instalēta? Pieskaries “Atvērt Riov”. Tikko instalēji? Atgriezies šajā lapā un pieskaries tai.",
+    afterInstallHint: "Lejupielādējiet Riov no App Store vai Google Play, lai skatītu pilnu recepti.",
     unavailableTitle: "Šī recepte nav pieejama",
     unavailableBody: "Iespējams, tā ir noņemta vai vairs netiek kopīgota.",
     getApp: "Lejupielādēt Riov lietotni",
@@ -355,8 +337,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Kainos Ispanijoje",
     getFull: "Visą receptą rasite Riov programėlėje",
     openInApp: "Atidaryti Riov",
-    afterInstallHint:
-      "Jau įdiegta? Bakstelėkite „Atidaryti Riov“. Ką tik įdiegėte? Grįžkite į šį puslapį ir bakstelėkite.",
+    afterInstallHint: "Atsisiųskite Riov iš „App Store“ arba „Google Play“, kad pamatytumėte visą receptą.",
     unavailableTitle: "Šis receptas nepasiekiamas",
     unavailableBody: "Jis galėjo būti pašalintas arba nebėra bendrinamas.",
     getApp: "Atsisiųsti Riov programėlę",
@@ -370,8 +351,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Prezzijiet fi Spanja",
     getFull: "Sib ir-riċetta sħiħa fl-app Riov",
     openInApp: "Iftaħ f'Riov",
-    afterInstallHint:
-      'Diġà installata? Miss "Iftaħ f\'Riov". Għadek kif installajtha? Erġa\' lura f\'din il-paġna u missha.',
+    afterInstallHint: "Niżżel Riov mill-App Store jew Google Play biex tara r-riċetta sħiħa.",
     unavailableTitle: "Din ir-riċetta mhix disponibbli",
     unavailableBody: "Jista' jkun tneħħiet jew m'għadhiex tinqasam.",
     getApp: "Niżżel l-app Riov",
@@ -385,8 +365,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Precios de España",
     getFull: "Obtén la receta completa en la app de Riov",
     openInApp: "Abrir en Riov",
-    afterInstallHint:
-      '¿Ya la tienes instalada? Toca "Abrir en Riov". ¿La acabas de instalar? Vuelve a esta página y tócalo.',
+    afterInstallHint: "Descarga Riov desde App Store o Google Play para ver la receta completa.",
     unavailableTitle: "Esta receta no está disponible",
     unavailableBody: "Puede que se haya eliminado o que ya no se comparta.",
     getApp: "Descarga la app de Riov",
@@ -400,8 +379,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Priser i Spania",
     getFull: "Hele oppskriften finner du i Riov-appen",
     openInApp: "Åpne i Riov",
-    afterInstallHint:
-      "Har du den allerede? Trykk på «Åpne i Riov». Har du nettopp installert den? Gå tilbake til denne siden og trykk på knappen.",
+    afterInstallHint: "Last ned Riov fra App Store eller Google Play for å se hele oppskriften.",
     unavailableTitle: "Denne oppskriften er ikke tilgjengelig",
     unavailableBody: "Den kan ha blitt fjernet eller deles ikke lenger.",
     getApp: "Last ned Riov-appen",
@@ -415,8 +393,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Verð á Spáni",
     getFull: "Sjáðu alla uppskriftina í Riov-appinu",
     openInApp: "Opna í Riov",
-    afterInstallHint:
-      "Ertu nú þegar með appið? Ýttu á „Opna í Riov“. Varstu að setja það upp? Komdu aftur á þessa síðu og ýttu á hnappinn.",
+    afterInstallHint: "Sæktu Riov úr App Store eða Google Play til að sjá alla uppskriftina.",
     unavailableTitle: "Þessi uppskrift er ekki tiltæk",
     unavailableBody: "Hún kann að hafa verið fjarlægð eða er ekki lengur deilt.",
     getApp: "Sækja Riov-appið",
@@ -430,8 +407,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "İspanya fiyatları",
     getFull: "Tarifin tamamı Riov uygulamasında",
     openInApp: "Riov'da aç",
-    afterInstallHint:
-      'Zaten yüklü mü? "Riov\'da aç"a dokun. Yeni mi yükledin? Bu sayfaya geri dön ve ona dokun.',
+    afterInstallHint: "Tarifin tamamını görmek için Riov'u App Store veya Google Play'den indir.",
     unavailableTitle: "Bu tarif kullanılamıyor",
     unavailableBody: "Kaldırılmış veya artık paylaşılmıyor olabilir.",
     getApp: "Riov uygulamasını indir",
@@ -445,8 +421,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Çmimet në Spanjë",
     getFull: "Recetën e plotë e gjen në aplikacionin Riov",
     openInApp: "Hap në Riov",
-    afterInstallHint:
-      'E ke tashmë? Prek "Hap në Riov". Sapo e instale? Kthehu te kjo faqe dhe preke.',
+    afterInstallHint: "Shkarko Riov nga App Store ose Google Play për të parë recetën e plotë.",
     unavailableTitle: "Kjo recetë nuk është e disponueshme",
     unavailableBody: "Mund të jetë hequr ose nuk ndahet më.",
     getApp: "Shkarko aplikacionin Riov",
@@ -460,8 +435,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Цене у Шпанији",
     getFull: "Цео рецепт је у апликацији Riov",
     openInApp: "Отвори у Riov",
-    afterInstallHint:
-      "Већ је инсталирана? Додирни „Отвори у Riov“. Тек инсталирана? Врати се на ову страницу и додирни дугме.",
+    afterInstallHint: "Преузмите Riov са App Store-а или Google Play-а да бисте видели цео рецепт.",
     unavailableTitle: "Овај рецепт није доступан",
     unavailableBody: "Можда је уклоњен или се више не дели.",
     getApp: "Преузми апликацију Riov",
@@ -475,8 +449,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Cijene u Španiji",
     getFull: "Cijeli recept je u aplikaciji Riov",
     openInApp: "Otvori u Riov",
-    afterInstallHint:
-      'Već je instalirana? Dodirni "Otvori u Riov". Upravo instalirana? Vrati se na ovu stranicu i dodirni dugme.',
+    afterInstallHint: "Preuzmite Riov s App Storea ili Google Playa da biste vidjeli cijeli recept.",
     unavailableTitle: "Ovaj recept nije dostupan",
     unavailableBody: "Možda je uklonjen ili se više ne dijeli.",
     getApp: "Preuzmi aplikaciju Riov",
@@ -490,8 +463,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Цени во Шпанија",
     getFull: "Целиот рецепт е во апликацијата Riov",
     openInApp: "Отвори во Riov",
-    afterInstallHint:
-      "Веќе ја имаш? Допри „Отвори во Riov“. Штотуку ја инсталира? Врати се на оваа страница и допри го копчето.",
+    afterInstallHint: "Преземете го Riov од App Store или Google Play за да го видите целиот рецепт.",
     unavailableTitle: "Овој рецепт не е достапен",
     unavailableBody: "Можеби е отстранет или веќе не се споделува.",
     getApp: "Преземи ја апликацијата Riov",
@@ -505,8 +477,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Ціни в Іспанії",
     getFull: "Повний рецепт є в застосунку Riov",
     openInApp: "Відкрити в Riov",
-    afterInstallHint:
-      "Уже встановлено? Торкніться «Відкрити в Riov». Щойно встановили? Поверніться на цю сторінку й торкніться кнопки.",
+    afterInstallHint: "Завантажте Riov з App Store або Google Play, щоб переглянути повний рецепт.",
     unavailableTitle: "Цей рецепт недоступний",
     unavailableBody: "Можливо, його видалено або ним більше не діляться.",
     getApp: "Завантажити застосунок Riov",
@@ -520,8 +491,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "स्पेन की कीमतें",
     getFull: "पूरी रेसिपी Riov ऐप में पाएँ",
     openInApp: "Riov में खोलें",
-    afterInstallHint:
-      'पहले से इंस्टॉल है? "Riov में खोलें" पर टैप करें। अभी इंस्टॉल किया? इस पेज पर वापस आएँ और उसे टैप करें।',
+    afterInstallHint: "पूरी रेसिपी देखने के लिए Riov को App Store या Google Play से डाउनलोड करें।",
     unavailableTitle: "यह रेसिपी उपलब्ध नहीं है",
     unavailableBody: "हो सकता है इसे हटा दिया गया हो या अब साझा न किया जाता हो।",
     getApp: "Riov ऐप पाएँ",
@@ -535,8 +505,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "Цены в Испании",
     getFull: "Полный рецепт есть в приложении Riov",
     openInApp: "Открыть в Riov",
-    afterInstallHint:
-      "Уже установлено? Нажмите «Открыть в Riov». Только что установили? Вернитесь на эту страницу и нажмите кнопку.",
+    afterInstallHint: "Скачайте Riov из App Store или Google Play, чтобы увидеть полный рецепт.",
     unavailableTitle: "Этот рецепт недоступен",
     unavailableBody: "Возможно, он удалён или больше не доступен по ссылке.",
     getApp: "Скачать приложение Riov",
@@ -550,7 +519,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "西班牙价格",
     getFull: "在 Riov 应用中查看完整食谱",
     openInApp: "在 Riov 中打开",
-    afterInstallHint: "已经安装了？点按「在 Riov 中打开」。刚刚安装？返回此页面再点按它。",
+    afterInstallHint: "从 App Store 或 Google Play 下载 Riov，即可查看完整食谱。",
     unavailableTitle: "此食谱不可用",
     unavailableBody: "它可能已被删除或不再共享。",
     getApp: "获取 Riov 应用",
@@ -564,8 +533,7 @@ const MESSAGES: Record<SiteLang, RecipeShareMessages> = {
     spainPrices: "أسعار إسبانيا",
     getFull: "احصل على الوصفة كاملة في تطبيق Riov",
     openInApp: "افتح في Riov",
-    afterInstallHint:
-      'هل التطبيق مثبّت لديك؟ اضغط "افتح في Riov". ثبّته للتو؟ عُد إلى هذه الصفحة واضغطه.',
+    afterInstallHint: "نزّل Riov من App Store أو Google Play لعرض الوصفة كاملة.",
     unavailableTitle: "هذه الوصفة غير متاحة",
     unavailableBody: "ربما تمت إزالتها أو لم تعد مشتركة.",
     getApp: "احصل على تطبيق Riov",
