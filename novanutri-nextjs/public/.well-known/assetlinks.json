@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.riov.app",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_PLAY_APP_SIGNING_SHA256"]
+      "sha256_cert_fingerprints": ["B9:97:EF:5F:F6:4A:5C:28:81:89:43:1A:4D:3C:76:A3:F8:80:0E:34:7A:2C:D4:AD:90:F7:AE:C2:12:44:8F:B8"]
     }
   }
 ]
