@@ -1,6 +1,6 @@
 # Política de privacidad de Riov
 
-**Última actualización: 11 de diciembre de 2026** · Versión 2.7
+**Última actualización: 15 de enero de 2027** · Versión 2.8
 
 Esta Política de privacidad explica cómo se tratan tus datos personales cuando utilizas la aplicación móvil Riov (la "App") y el sitio web www.riov.app (el "Sitio web"), conjuntamente los "Servicios". Está redactada para cumplir el Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679, "RGPD") y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales ("LOPDGDD").
 
@@ -45,6 +45,7 @@ Riov es una app de planificación de comidas y de compra. Sus principales funcio
 | Categoría | Ejemplos | Origen |
 |---|---|---|
 | Datos de la cuenta | Correo electrónico, nombre visible, ID de usuario, método de inicio de sesión, contraseña (almacenada solo como hash por Google Firebase), idioma, región | Tú / inicio de sesión con Google |
+| Resultado de la comprobación de edad | Si la comprobación de edad permitió o bloqueó el acceso, y cuándo se comprobó. No guardamos tu mes y año de nacimiento ni el rango de edad que envía la tienda de aplicaciones | La comprobación de edad en la App (sección 12) |
 | Origen del registro | La etiqueta de campaña del enlace que usaste para llegar a Riov (por ejemplo, 'tiktok' o 'youtube') y cuándo te registraste | El enlace que usaste (no usamos cookies ni el almacenamiento del dispositivo para esto) |
 | Datos de la cuenta de invitado | ID de usuario anónimo y el contenido que creas como invitado | Generados automáticamente |
 | Datos del perfil | Foto de perfil, objetivos nutricionales, idioma y región | Tú / la configuración de tu dispositivo |
@@ -82,6 +83,7 @@ Puedes dar, retirar o borrar tu consentimiento sobre los datos de salud en cualq
 | Finalidad | Base jurídica (RGPD) |
 |---|---|
 | Crear y gestionar tu cuenta (incluidas la cuenta de invitado y el inicio de sesión con Google) y prestar las funciones principales: catálogo, Modo de Cocción, planificador, Cesta, exportación a PDF, favoritos | Ejecución de un contrato, art. 6.1.b) |
+| Comprobar que los usuarios tienen al menos 16 años y bloquear el acceso a los menores de 16 | Interés legítimo en mantener los Servicios para usuarios de 16 años o más y en proteger a los menores, art. 6.1.f) |
 | Filtrado por alergias, ingredientes que no te gustan y dieta; diario nutricional; registro desde el Modo de Cocción; guardar resultados del escáner o del registro rápido | Consentimiento explícito, art. 6.1.a) + art. 9.2.a) |
 | Escáner de alimentos con IA (la foto y cualquier pista con el nombre del alimento que escribas se envían a OpenAI para su análisis) | Consentimiento, art. 6.1.a), solicitado antes del primer uso. Guardar los resultados en tu diario requiere además el consentimiento sobre datos de salud de la sección 4 |
 | Traducción con IA de recetas y anuncios | Interés legítimo en ofrecer contenido en varios idiomas, art. 6.1.f). Solo afecta al texto de las recetas, no a datos personales |
@@ -143,6 +145,8 @@ Puedes solicitar una copia de las garantías correspondientes en [info@riov.app]
 | Datos | Plazo de conservación |
 |---|---|
 | Cuenta, perfil, planes, Cesta, favoritos | Hasta que elimines tu cuenta, o hasta que se elimine por inactividad (ver más abajo) |
+| Resultado de la comprobación de edad | Se conserva con tu cuenta y se elimina con ella. Si la comprobación bloquea una cuenta, eliminamos los datos de la cuenta 30 días después del bloqueo, salvo que nos pidas eliminarlos antes. Después conservamos solo tus datos de inicio de sesión, el registro de "bloqueado" y su fecha, para que el bloqueo siga aplicándose, durante un máximo de 3 años o hasta que nos pidas eliminarlos |
+| Resultado de la comprobación de edad guardado en tu dispositivo | Hasta que borres el almacenamiento de la App o desinstales la App |
 | Origen del registro | 12 meses desde el registro; después se elimina (pueden conservarse los recuentos globales) |
 | Datos de salud y alimentación | Hasta que retires el consentimiento y elijas el borrado, o elimines tu cuenta. Los datos en pausa se eliminan conforme a las mismas reglas de la cuenta |
 | Registros que acreditan que hemos eliminado tus datos de salud (ID de la cuenta, fecha, qué se eliminó; sin datos de salud) | 3 años desde la eliminación, para demostrar que atendimos tu solicitud |
@@ -192,14 +196,18 @@ Para ejercer un derecho, escribe a **[info@riov.app](mailto:info@riov.app)** o u
 
 ## 12. Edad mínima
 
-La edad mínima legal para usar Riov es de **14 años** (art. 7 LOPDGDD). Si vives fuera de España y tu país establece una edad de consentimiento digital superior (por ejemplo, 15 años en Francia o 16 en Rumanía), se aplica esa edad. Por debajo de esa edad, solo tratamos tus datos con el consentimiento de tu padre, madre o tutor. Para aplicar una única regla en todas partes, al registrarse pedimos a todos los usuarios que confirmen que tienen **al menos 16 años o que cuentan con el consentimiento de su padre, madre o tutor**. No recogemos a sabiendas datos de menores de la edad aplicable sin ese consentimiento. Si descubrimos que lo hemos hecho, los eliminaremos. Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app). Nadie menor de 13 años puede usar Riov, ni siquiera con el consentimiento de su padre, madre o tutor (véase la sección 17). No recogemos a sabiendas datos personales de menores de 13 años. Si descubrimos que lo hemos hecho, los eliminaremos.
+Debes tener al menos **16 años** para usar Riov. Esto se aplica en todos los países, también a las cuentas de invitado. Nadie menor de 16 años puede usar Riov, ni siquiera con el consentimiento de su padre, madre o tutor.
+
+**Comprobación de la edad.** Las versiones actuales de la App comprueban que el usuario tiene al menos 16 años. Cuando la ley exige que la tienda de aplicaciones o el sistema operativo comparta un rango de edad con las apps, la App pide ese rango a la tienda (por ejemplo, Google Play Age Signals o Apple Declared Age Range). Pedimos el rango solo cuando la tienda indica que el intercambio es obligatorio. En los demás casos, o si no hay ningún rango disponible, la App pide tu mes y año de nacimiento. El mes y el año de nacimiento se usan solo para esta comprobación y no se guardan. No guardamos el rango de edad ni otra información que envía la tienda, y no enviamos nada de ello a la analítica, a nuestro proveedor de IA ni a nuestro proveedor de suscripciones. Solo guardamos el resultado, permitido o bloqueado, y la fecha de la comprobación, en tu cuenta. El resultado también se guarda en tu dispositivo. El resultado se usa solo para aplicar la edad mínima.
+
+**Si el acceso se bloquea.** Si el resultado indica que el usuario es menor de 16 años, la App bloquea el acceso. El bloqueo no caduca por sí solo. Eliminamos los datos de una cuenta bloqueada 30 días después del bloqueo y conservamos solo un registro limitado del bloqueo (sección 9). Si crees que un bloqueo es un error, si ya tienes 16 años o más, o si quieres que se elimine una cuenta bloqueada, escribe a [info@riov.app](mailto:info@riov.app). Los padres o tutores también pueden contactarnos en esa dirección. No conservamos a sabiendas datos personales de menores de 16 años más allá de lo que describe esta sección. Si descubrimos que un usuario es menor de 16 años, bloqueamos el acceso.
 
 ## 13. Sitio web, cookies y tecnologías similares
 
 - **Vercel Analytics:** registra visitas a páginas de forma agregada, sin cookies y sin almacenar identificadores personales.
 - **Google reCAPTCHA** (formulario de contacto): puede instalar cookies y recoger datos del dispositivo y de la interacción para detectar bots. Se aplican la [Política de privacidad](https://policies.google.com/privacy) y los [Términos](https://policies.google.com/terms) de Google.
 - **Almacenamiento estrictamente necesario:** se utiliza solo para hacer funcionar el sitio o la App, por ejemplo, para mantener tu sesión iniciada.
-- **App:** utiliza el almacenamiento local del dispositivo para el inicio de sesión, los ajustes y los datos sin conexión. No utiliza identificadores publicitarios ni rastreadores publicitarios de terceros, y no te rastrea en apps o sitios web de otras empresas.
+- **App:** utiliza el almacenamiento local del dispositivo para el inicio de sesión, los ajustes y los datos sin conexión. No utiliza identificadores publicitarios ni rastreadores publicitarios de terceros, y no te rastrea en apps o sitios web de otras empresas. También guarda el resultado de la comprobación de edad (sección 12).
 - **Analítica de uso (solo en la App para iOS y Android, opcional):** si activas **Compartir estadísticas de uso** en **Menú › Datos de salud y privacidad**, o respondes **Sí** a la pregunta sobre ello que aparece una sola vez en la pantalla de Inicio, la App utiliza Google Analytics for Firebase. Guarda un identificador de instancia de la app en tu dispositivo y envía a Google información sobre cómo usas la App (ver sección 3). Está desactivada por defecto y no se recoge nada hasta que la activas. Es independiente de tu consentimiento sobre los datos de salud y nunca se usa con fines publicitarios. Puedes desactivarla en cualquier momento en el mismo lugar: la recogida se detiene, el identificador de tu dispositivo se restablece y los datos ya recogidos se eliminan automáticamente en un plazo de 2 meses (sección 9). Retirar el consentimiento no afecta al tratamiento realizado antes. El ajuste va asociado a tu cuenta, así que, si usas Riov en varios dispositivos, los demás dejan de recoger datos la próxima vez que cargan tu perfil.
 
 No utilizamos cookies publicitarias. Si añadimos cookies no esenciales, primero te pediremos el consentimiento mediante un banner de cookies y actualizaremos esta sección.
@@ -242,7 +250,7 @@ Para ejercer estos derechos, usa **Menú › Datos de salud y privacidad** o "El
 
 **17.6 Do Not Track y otros tipos de rastreo.** Riov no te rastrea a lo largo del tiempo ni entre sitios web o apps de terceros, y la App no usa identificadores publicitarios (sección 13). Por eso no cambiamos la forma en que recogemos datos cuando tu navegador o dispositivo envía una señal "Do Not Track" ("no rastrear") o similar. Ninguna otra empresa recoge, a través de la App, datos personales sobre tu actividad a lo largo del tiempo y entre diferentes sitios web o apps. En el Sitio web, Google reCAPTCHA en el formulario de contacto recoge datos del dispositivo y de la interacción para detectar bots, conforme a la política de privacidad de Google (sección 13). Google Analytics for Firebase solo se usa si lo activas, actúa como nuestro encargado del tratamiento y tiene desactivados el uso compartido de datos con Google, las señales de Google y las funciones de publicidad (sección 7).
 
-**17.7 Menores.** Riov no está dirigido a menores de 13 años, y nadie menor de 13 años puede usarlo, ni siquiera con el consentimiento de su padre, madre o tutor. No recogemos a sabiendas datos personales de menores de 13 años. Si descubrimos que lo hemos hecho, los eliminaremos. Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app).
+**17.7 Menores.** Riov no está dirigido a menores de 16 años, y nadie menor de 16 años puede usarlo, ni siquiera con el consentimiento de su padre, madre o tutor. No recogemos a sabiendas datos personales de menores de 16 años. Si descubrimos que un usuario es menor de 16 años, bloqueamos el acceso a la cuenta. Eliminamos los datos de la cuenta 30 días después, salvo que nos pidas eliminarla antes, y conservamos solo un registro limitado del bloqueo (sección 9). Los padres o tutores pueden escribir a [info@riov.app](mailto:info@riov.app).
 
 **17.8 Cambios y contacto.** Te informaremos de los cambios sustanciales en la App o por correo electrónico antes de que entren en vigor (sección 15), y volveremos a pedirte tu consentimiento cuando la ley lo exija. La fecha que aparece al principio de esta Política indica cuándo se actualizó por última vez. Puedes contactarnos en [info@riov.app](mailto:info@riov.app) (sección 16).
 

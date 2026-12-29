@@ -1,6 +1,6 @@
 # Privacyverklaring van Riov
 
-**Laatst bijgewerkt: 7 december 2026** · Versie 2.6
+**Laatst bijgewerkt: 15 januari 2027** · Versie 2.8
 
 Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
 
@@ -43,6 +43,7 @@ Riov is een app voor maaltijdplanning en boodschappen. De belangrijkste functies
 | Categorie | Voorbeelden | Bron |
 |---|---|---|
 | Accountgegevens | E-mailadres, weergavenaam, gebruikers-ID, inlogmethode, wachtwoord (alleen als hash opgeslagen door Google Firebase), taal, regio | U / inloggen met Google |
+| Resultaat van de leeftijdscontrole | Of de leeftijdscontrole de toegang heeft toegestaan of geblokkeerd, en wanneer dit is gecontroleerd. Wij bewaren uw geboortemaand en geboortejaar niet, en ook niet de leeftijdscategorie die de appwinkel stuurt | De leeftijdscontrole in de App (sectie 12) |
 | Aanmeldbron | Het campagnelabel in de link waarmee u bij Riov bent gekomen (bijvoorbeeld ‘tiktok’ of ‘youtube’) en het moment waarop u zich hebt aangemeld | De link die u hebt gebruikt (wij gebruiken hiervoor geen cookies of opslag op het apparaat) |
 | Gegevens van gastaccounts | Anonieme gebruikers-ID en de inhoud die u als gast aanmaakt | Automatisch gegenereerd |
 | Profielgegevens | Profielfoto, voedingsdoelen, taal en regio | U / de instellingen van uw apparaat |
@@ -79,6 +80,7 @@ U kunt uw toestemming voor gezondheidsgegevens op elk moment geven, intrekken of
 | Doel | Rechtsgrond (AVG) |
 |---|---|
 | Uw account aanmaken en beheren (inclusief gast en inloggen met Google) en de kernfuncties leveren: catalogus, kookmodus, planner, Mand, PDF-export, favorieten | Uitvoering van een overeenkomst, art. 6 lid 1, onder b |
+| Controleren dat gebruikers minstens 16 jaar oud zijn, en de toegang blokkeren voor gebruikers onder de 16 jaar | Gerechtvaardigd belang om de Diensten voor te behouden aan gebruikers van 16 jaar en ouder en om kinderen te beschermen, art. 6 lid 1, onder f |
 | Filteren op allergieën, ingrediënten die u niet lekker vindt en dieet; voedingsdagboek; loggen vanuit de kookmodus; resultaten van de scanner of van snel toevoegen opslaan | Uitdrukkelijke toestemming, art. 6 lid 1, onder a + art. 9 lid 2, onder a |
 | AI-voedingsscanner (de foto en een eventuele hint met de naam van het voedingsmiddel die u typt, worden ter analyse naar OpenAI gestuurd) | Toestemming, art. 6 lid 1, onder a, gevraagd vóór het eerste gebruik. Het opslaan van de resultaten in uw dagboek vereist ook de toestemming voor gezondheidsgegevens uit sectie 4 |
 | AI-vertaling van recepten en aankondigingen | Gerechtvaardigd belang bij het aanbieden van inhoud in meerdere talen, art. 6 lid 1, onder f. Het gaat alleen om receptteksten, niet om persoonsgegevens |
@@ -140,6 +142,8 @@ U kunt een kopie van de relevante waarborgen opvragen via [info@riov.app](mailto
 | Gegevens | Bewaartermijn |
 |---|---|
 | Account, profiel, plannen, Mand, favorieten | Totdat u uw account verwijdert, of totdat het wegens inactiviteit wordt verwijderd (zie hieronder) |
+| Resultaat van de leeftijdscontrole | Bewaard bij uw account en samen daarmee verwijderd. Als de controle een account blokkeert, verwijderen wij de gegevens van het account 30 dagen na de blokkering, tenzij u ons vraagt ze eerder te verwijderen. Daarna bewaren wij alleen uw inloggegevens, de registratie "geblokkeerd" en de datum daarvan, zodat de blokkering blijft gelden, gedurende maximaal 3 jaar of tot u ons vraagt ze te verwijderen |
+| Resultaat van de leeftijdscontrole dat op uw apparaat is opgeslagen | Totdat u de opslag van de App wist of de App verwijdert |
 | Aanmeldbron | 12 maanden vanaf de aanmelding, daarna verwijderd (totaaltellingen mogen worden bewaard) |
 | Gezondheids- en voedingsgegevens | Totdat u uw toestemming intrekt en voor verwijdering kiest, of uw account verwijdert. Gepauzeerde gegevens worden volgens dezelfde accountregels verwijderd |
 | Aantekeningen dat wij uw gezondheidsgegevens hebben verwijderd (account-ID, datum, wat is verwijderd; geen gezondheidsgegevens) | 3 jaar vanaf de verwijdering, om aan te tonen dat wij uw verzoek hebben uitgevoerd |
@@ -189,14 +193,18 @@ Om een recht uit te oefenen, mailt u **[info@riov.app](mailto:info@riov.app)** o
 
 ## 12. Minimumleeftijd
 
-De wettelijke minimumleeftijd voor het gebruik van Riov is **14** (art. 7 LOPDGDD). Als u buiten Spanje woont en uw land een hogere leeftijd voor digitale toestemming hanteert (bijvoorbeeld 15 in Frankrijk of 16 in Roemenië), geldt die leeftijd. Onder die leeftijd verwerken wij uw gegevens alleen met toestemming van een ouder of voogd. Om overal één regel toe te passen, vragen wij bij het aanmaken van een account elke gebruiker te bevestigen dat hij **minstens 16 jaar oud is, of toestemming van een ouder of voogd heeft**. Wij verzamelen niet bewust gegevens van kinderen onder de toepasselijke leeftijd zonder die toestemming. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens. Ouders of voogden kunnen contact opnemen via [info@riov.app](mailto:info@riov.app). Niemand jonger dan 13 jaar mag Riov gebruiken, ook niet met toestemming van een ouder of voogd. Wij verzamelen niet bewust persoonsgegevens van kinderen jonger dan 13 jaar. Als wij merken dat wij dat toch hebben gedaan, verwijderen wij die gegevens.
+U moet minstens **16 jaar** oud zijn om Riov te gebruiken. Dit geldt in elk land, ook voor gastaccounts. Niemand onder de 16 jaar mag Riov gebruiken, ook niet met toestemming van een ouder of voogd.
+
+**Leeftijdscontrole.** De huidige versies van de App controleren dat de gebruiker minstens 16 jaar oud is. Waar de wet vereist dat de appwinkel of het besturingssysteem een leeftijdscategorie met apps deelt, vraagt de App die categorie aan de winkel (bijvoorbeeld Google Play Age Signals of Apple Declared Age Range). Wij vragen de categorie alleen waar de winkel aangeeft dat delen verplicht is. Anders, of als er geen categorie beschikbaar is, vraagt de App naar uw geboortemaand en geboortejaar. De geboortemaand en het geboortejaar worden alleen voor deze controle gebruikt en worden niet bewaard. Wij bewaren de leeftijdscategorie of andere informatie die de winkel stuurt niet, en wij sturen niets daarvan naar analytics, onze AI-aanbieder of onze abonnementsaanbieder. Wij bewaren alleen het resultaat, toegestaan of geblokkeerd, en de datum van de controle, op uw account. Het resultaat wordt ook op uw apparaat bewaard. Het resultaat wordt alleen gebruikt om de minimumleeftijd toe te passen.
+
+**Als de toegang wordt geblokkeerd.** Als het resultaat laat zien dat de gebruiker jonger is dan 16 jaar, blokkeert de App de toegang. De blokkering verloopt niet vanzelf. Wij verwijderen de gegevens van een geblokkeerd account 30 dagen na de blokkering en bewaren alleen een beperkte registratie van de blokkering (sectie 9). Als u denkt dat een blokkering een vergissing is, als u nu 16 jaar of ouder bent, of als u een geblokkeerd account wilt laten verwijderen, mail dan naar [info@riov.app](mailto:info@riov.app). Ouders of voogden kunnen ons ook op dat adres bereiken. Wij bewaren niet bewust persoonsgegevens van kinderen onder de 16 jaar buiten wat deze sectie beschrijft. Als wij vernemen dat een gebruiker jonger is dan 16 jaar, blokkeren wij de toegang.
 
 ## 13. Website, cookies en vergelijkbare technologieën
 
 - **Vercel Analytics:** registreert geaggregeerde paginabezoeken zonder cookies en zonder persoonlijke identificatiegegevens op te slaan.
 - **Google reCAPTCHA** (contactformulier): kan cookies plaatsen en apparaat- en interactiegegevens verzamelen om bots te herkennen. Het [Privacybeleid](https://policies.google.com/privacy) en de [Servicevoorwaarden](https://policies.google.com/terms) van Google zijn van toepassing.
 - **Strikt noodzakelijke opslag:** uitsluitend gebruikt om de site of App te laten werken, bijvoorbeeld om u ingelogd te houden.
-- **App:** gebruikt lokale opslag op het apparaat voor inloggen, instellingen en offlinegegevens. De App gebruikt geen advertentie-ID’s of advertentietrackers van derden en volgt u niet over de apps of websites van andere bedrijven.
+- **App:** gebruikt lokale opslag op het apparaat voor inloggen, instellingen en offlinegegevens. De App gebruikt geen advertentie-ID’s of advertentietrackers van derden en volgt u niet over de apps of websites van andere bedrijven. De App slaat ook het resultaat van de leeftijdscontrole op (sectie 12).
 - **Gebruiksanalyse (alleen iOS- en Android-App, optioneel):** als u **Share usage analytics** inschakelt via **Menu › Health data & privacy**, of **Yes** antwoordt op de eenmalige vraag hierover op het startscherm, gebruikt de App Google Analytics for Firebase. De App slaat een app-instantie-ID op uw apparaat op en stuurt Google informatie over hoe u de App gebruikt (zie sectie 3). De gebruiksanalyse staat standaard uit en er wordt niets verzameld totdat u haar inschakelt. Zij staat los van uw toestemming voor gezondheidsgegevens en wordt nooit voor reclame gebruikt. U kunt haar op elk moment uitschakelen op dezelfde plek: het verzamelen stopt, de ID op uw apparaat wordt gereset en reeds verzamelde gegevens worden binnen 2 maanden automatisch verwijderd (sectie 9). Intrekking heeft geen invloed op verwerking die eerder heeft plaatsgevonden. De instelling volgt uw account: als u Riov op meerdere apparaten gebruikt, stopt een ander apparaat met verzamelen zodra het uw profiel de volgende keer laadt.
 
 Wij gebruiken geen advertentiecookies. Als wij niet-essentiële cookies toevoegen, vragen wij eerst uw toestemming via een cookiebanner en actualiseren wij dit onderdeel.

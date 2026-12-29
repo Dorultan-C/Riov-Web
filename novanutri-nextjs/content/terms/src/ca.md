@@ -1,6 +1,6 @@
 # Termes i condicions de Riov
 
-**Darrera actualització: 7 de desembre de 2026** · Versió 2.3
+**Darrera actualització: 15 de gener de 2027** · Versió 2.4
 
 ## 1. Qui som
 
@@ -21,7 +21,9 @@ Les teves dades personals es tracten d'acord amb la nostra **Política de privad
 
 ## 3. Requisits per utilitzar els Serveis
 
-L'edat mínima legal per utilitzar Riov és de **14 anys**, o l'edat de consentiment digital superior del teu país si vius fora d'Espanya (per exemple, 15 anys a França o 16 a Romania). Per sota d'aquesta edat, només pots fer servir els Serveis amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla senzilla a tot arreu, Riov fa servir els **16 anys** com a llindar uniforme: en registrar-te, confirmes que tens com a mínim 16 anys o que el teu pare, mare o tutor ha donat el seu consentiment perquè utilitzis els Serveis. Si tens menys de 18 anys, confirmes que el teu pare, mare o tutor està d'acord que utilitzis els Serveis. Els Serveis són per a ús personal i no comercial. Ningú menor de **13** anys pot utilitzar els Serveis, ni tan sols amb el consentiment del seu pare, mare o tutor.
+Has de tenir almenys **16 anys** per utilitzar Riov. Això s'aplica a tots els països, també als comptes de convidat. Ningú menor de 16 anys pot utilitzar els Serveis, ni tan sols amb el consentiment del seu pare, mare o tutor. En registrar-te, confirmes que tens almenys 16 anys. Si tens 16 o 17 anys, confirmes també que el teu pare, mare o tutor està d'acord que utilitzis els Serveis. Els Serveis són per a ús personal i no comercial.
+
+**Com comprovem l'edat.** En les versions actuals de l'App, comprovem que l'usuari té almenys 16 anys. Quan la llei exigeix que la botiga d'aplicacions o el sistema operatiu comparteixi un interval d'edat amb les apps, l'App demana aquest interval a la botiga (per exemple, Google Play Age Signals o Apple Declared Age Range). En els altres casos, o si no hi ha cap interval disponible, l'App demana el teu mes i any de naixement. No guardem el teu mes i any de naixement ni l'interval que envia la botiga. Només guardem si l'accés es va permetre o es va bloquejar, i quan es va comprovar (consulta la Política de privadesa, secció 12). Si el resultat indica que l'usuari és menor de 16 anys, es bloqueja l'accés a l'App. Quan la llei exigeix que un pare, mare o tutor aprovi a través de la botiga l'ús per part d'un menor de 16 o 17 anys, l'accés pot quedar en espera fins que es doni aquesta aprovació. Si creus que un bloqueig és un error, o vols que s'elimini un compte bloquejat, escriu a [info@riov.app](mailto:info@riov.app).
 
 ## 4. Comptes i accés com a convidat
 
@@ -131,8 +133,11 @@ Et concedim una llicència personal, intransferible i revocable per fer servir l
   - activitat il·lícita
   - risc per a altres usuaris o per als Serveis
   - inactivitat prolongada, tal com es descriu a la Política de privadesa
+  - el compte no compleix l'edat mínima de la secció 3
 
   Sempre que sigui possible, t'avisarem amb antelació i t'indicarem el motiu.
+
+  **Comptes bloquejats per edat:** si la comprovació d'edat indica que l'usuari és menor de 16 anys, bloquegem l'accés al compte en lloc de tancar-lo de seguida. Conservem un compte bloquejat durant 30 dies perquè es pugui comunicar un error i sol·licitar les dades, i després eliminem les dades del compte. A partir d'aleshores conservem només les teves dades d'inici de sessió i el registre que el compte està bloquejat, durant un màxim de 3 anys, perquè el bloqueig continuï aplicant-se. Pots demanar-nos que eliminem un compte bloquejat, inclòs aquest registre, en qualsevol moment escrivint a [info@riov.app](mailto:info@riov.app).
 - **Cessament dels Serveis:** si deixem d'oferir-los, t'avisarem amb almenys 30 dies d'antelació i et permetrem exportar les teves dades quan sigui viable.
 
 ## 14. Disponibilitat

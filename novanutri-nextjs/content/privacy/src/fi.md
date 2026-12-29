@@ -1,6 +1,6 @@
 # Riovin tietosuojaseloste
 
-**Päivitetty viimeksi 7. joulukuuta 2026** · Versio 2.6
+**Päivitetty viimeksi 15. tammikuuta 2027** · Versio 2.8
 
 Tässä tietosuojaselosteessa kerrotaan, miten henkilötietojasi käsitellään, kun käytät Riov-mobiilisovellusta (”Sovellus”) ja verkkosivustoa www.riov.app (”Verkkosivusto”), yhdessä ”Palvelut”. Se on laadittu täyttämään EU:n yleisen tietosuoja-asetuksen (asetus (EU) 2016/679, ”GDPR”) ja Espanjan henkilötietojen suojasta ja digitaalisten oikeuksien takaamisesta annetun orgaanisen lain 3/2018 (”LOPDGDD”) vaatimukset.
 
@@ -43,6 +43,7 @@ Riov on ateriasuunnittelu- ja ostossovellus. Sen tärkeimmät ominaisuudet ovat:
 | Luokka | Esimerkkejä | Lähde |
 |---|---|---|
 | Tilitiedot | Sähköposti, näyttönimi, käyttäjätunnus, kirjautumistapa, salasana (Google Firebase tallentaa sen vain tiivisteenä), kieli, alue | Sinä / Google-kirjautuminen |
+| Iän tarkistuksen tulos | Salliko iän tarkistus pääsyn vai estikö se sen, ja milloin tarkistus tehtiin. Emme säilytä syntymäkuukauttasi ja -vuottasi emmekä sovelluskaupan lähettämää ikähaarukkaa | Iän tarkistus Sovelluksessa (kohta 12) |
 | Rekisteröitymisen lähde | Kampanjatunniste linkissä, jonka kautta tulit Rioviin (esimerkiksi 'tiktok' tai 'youtube'), ja rekisteröitymisajankohta | Käyttämäsi linkki (emme käytä tähän evästeitä emmekä laitteen tallennustilaa) |
 | Vierastilin tiedot | Anonyymi käyttäjätunnus ja sisältö, jonka luot vieraana | Luodaan automaattisesti |
 | Profiilitiedot | Profiilikuva, ravitsemustavoitteet, kieli ja alue | Sinä / laitteesi asetukset |
@@ -79,6 +80,7 @@ Voit antaa, peruuttaa tai poistaa terveystietoja koskevan suostumuksesi milloin 
 | Käyttötarkoitus | Oikeusperuste (GDPR) |
 |---|---|
 | Tilisi luominen ja ylläpito (myös vierastili ja Google-kirjautuminen) sekä perusominaisuuksien tarjoaminen: luettelo, kokkaustila, suunnittelija, Ostoskori, PDF-vienti, suosikit | Sopimuksen täytäntöönpano, 6 art. 1 kohdan b alakohta |
+| Sen tarkistaminen, että käyttäjät ovat vähintään 16-vuotiaita, ja pääsyn estäminen alle 16-vuotiailta käyttäjiltä | Oikeutettu etu pitää Palvelut vähintään 16-vuotiaille käyttäjille ja suojella lapsia, 6 art. 1 kohdan f alakohta |
 | Suodatus allergioiden, ei-mieluisten raaka-aineiden ja ruokavalion mukaan; ravintopäiväkirja; kirjaukset kokkaustilassa; skannerin tai pikalisäyksen tulosten tallentaminen | Nimenomainen suostumus, 6 art. 1 kohdan a alakohta + 9 art. 2 kohdan a alakohta |
 | Tekoälyruokaskanneri (valokuva ja mahdollinen kirjoittamasi vihje ruoan nimestä lähetetään OpenAI:lle analysoitaviksi) | Suostumus, 6 art. 1 kohdan a alakohta, jota pyydetään ennen ensimmäistä käyttöä. Tulosten tallentaminen päiväkirjaan edellyttää myös kohdan 4 mukaista terveystietoja koskevaa suostumusta |
 | Reseptien ja ilmoitusten tekoälykäännös | Oikeutettu etu tarjota sisältöä useilla kielillä, 6 art. 1 kohdan f alakohta. Tämä koskee vain reseptien tekstiä, ei henkilötietoja |
@@ -140,6 +142,8 @@ Voit pyytää kopion asiaankuuluvista suojatoimista osoitteesta [info@riov.app](
 | Tiedot | Säilytys |
 |---|---|
 | Tili, profiili, suunnitelmat, Ostoskori, suosikit | Kunnes poistat tilisi tai se poistetaan käyttämättömyyden vuoksi (ks. alla) |
+| Iän tarkistuksen tulos | Säilytetään tilisi yhteydessä ja poistetaan sen mukana. Jos tarkistus estää tilin, poistamme tilin tiedot 30 päivän kuluttua estosta, ellet pyydä meitä poistamaan niitä aiemmin. Sen jälkeen säilytämme vain kirjautumistietosi, merkinnän "estetty" ja sen päivämäärän, jotta esto pysyy voimassa, enintään 3 vuotta tai kunnes pyydät meitä poistamaan ne |
+| Laitteellesi tallennettu iän tarkistuksen tulos | Kunnes tyhjennät Sovelluksen tallennustilan tai poistat Sovelluksen |
 | Rekisteröitymisen lähde | 12 kuukautta rekisteröitymisestä, minkä jälkeen poistetaan (kokonaismäärät voidaan säilyttää) |
 | Terveys- ja ruokavaliotiedot | Kunnes peruutat suostumuksesi ja valitset poiston tai poistat tilisi. Keskeytetyt tiedot poistetaan samojen tilisääntöjen mukaisesti |
 | Merkinnät siitä, että poistimme terveystietosi (tilin tunniste, päivämäärä, mitä poistettiin; ei terveystietoja) | 3 vuotta poistosta, jotta voimme osoittaa noudattaneemme pyyntöäsi |
@@ -189,14 +193,18 @@ Voit käyttää oikeuttasi lähettämällä sähköpostia osoitteeseen **[info@r
 
 ## 12. Vähimmäisikä
 
-Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta (LOPDGDD:n 7 artikla). Jos asut Espanjan ulkopuolella ja maassasi digitaalisen suostumuksen ikäraja on korkeampi (esimerkiksi 15 Ranskassa tai 16 Romaniassa), sovelletaan tätä ikärajaa. Tämän ikärajan alittavien käyttäjien tietoja käsittelemme vain vanhemman tai huoltajan suostumuksella. Jotta sama sääntö pätisi kaikkialla, pyydämme rekisteröitymisen yhteydessä jokaista käyttäjää vahvistamaan, että hän on **vähintään 16-vuotias tai että hänellä on vanhemman tai huoltajan suostumus**. Emme tietoisesti kerää tietoja sovellettavan ikärajan alittavilta lapsilta ilman tätä suostumusta. Jos saamme tietää, että näin on tapahtunut, poistamme tiedot. Vanhemmat tai huoltajat voivat ottaa yhteyttä osoitteeseen [info@riov.app](mailto:info@riov.app). Alle 13-vuotiaat eivät saa käyttää Rioviä, vaikka vanhempi tai huoltaja antaisi suostumuksensa. Emme tietoisesti kerää henkilötietoja alle 13-vuotiailta lapsilta. Jos saamme tietää, että näin on tapahtunut, poistamme tiedot.
+Sinun on oltava vähintään **16-vuotias** käyttääksesi Riovia. Tämä koskee kaikkia maita, myös vierastilejä. Alle 16-vuotias ei saa käyttää Riovia edes vanhemman tai huoltajan suostumuksella.
+
+**Iän tarkistus.** Sovelluksen nykyiset versiot tarkistavat, että käyttäjä on vähintään 16-vuotias. Jos laki edellyttää, että sovelluskauppa tai käyttöjärjestelmä jakaa ikähaarukan sovelluksille, Sovellus pyytää kaupalta tämän haarukan (esimerkiksi Google Play Age Signals tai Apple Declared Age Range). Pyydämme haarukan vain silloin, kun kauppa ilmoittaa, että jakaminen on pakollista. Muussa tapauksessa, tai jos haarukkaa ei ole saatavilla, Sovellus kysyy syntymäkuukautesi ja -vuotesi. Syntymäkuukautta ja -vuotta käytetään vain tähän tarkistukseen, eikä niitä tallenneta. Emme tallenna ikähaarukkaa tai muita kaupan lähettämiä tietoja, emmekä lähetä niistä mitään analytiikkaan, tekoälypalveluntarjoajallemme tai tilauspalveluntarjoajallemme. Säilytämme vain tuloksen, sallittu tai estetty, ja tarkistuksen päivämäärän tililläsi. Tulos säilytetään myös laitteellasi. Tulosta käytetään vain vähimmäisiän soveltamiseen.
+
+**Jos pääsy estetään.** Jos tulos osoittaa, että käyttäjä on alle 16-vuotias, Sovellus estää pääsyn. Esto ei vanhene itsestään. Poistamme estetyn tilin tiedot 30 päivän kuluttua estosta ja säilytämme vain rajatun merkinnän estosta (kohta 9). Jos arvelet, että esto on virhe, jos olet nyt vähintään 16-vuotias, tai jos haluat estetyn tilin poistettavaksi, kirjoita osoitteeseen [info@riov.app](mailto:info@riov.app). Vanhemmat tai huoltajat voivat myös ottaa meihin yhteyttä tähän osoitteeseen. Emme tietoisesti säilytä alle 16-vuotiaiden lasten henkilötietoja tämän kohdan kuvaamaa laajemmin. Jos saamme tietää, että käyttäjä on alle 16-vuotias, estämme pääsyn.
 
 ## 13. Verkkosivusto, evästeet ja vastaavat tekniikat
 
 - **Vercel Analytics:** kirjaa koostetusti sivukäynnit ilman evästeitä ja tallentamatta henkilöön liittyviä tunnisteita.
 - **Google reCAPTCHA** (yhteydenottolomake): voi asettaa evästeitä ja kerätä laite- ja vuorovaikutustietoja bottien tunnistamiseksi. Sovelletaan Googlen [tietosuojakäytäntöä](https://policies.google.com/privacy) ja [käyttöehtoja](https://policies.google.com/terms).
 - **Välttämätön tallennus:** käytetään vain sivuston tai Sovelluksen toimintaan, esimerkiksi jotta pysyt kirjautuneena.
-- **Sovellus:** käyttää laitteen paikallista tallennustilaa kirjautumiseen, asetuksiin ja offline-tietoihin. Se ei käytä mainostunnisteita eikä kolmansien osapuolten mainosseurantaa, eikä se seuraa sinua muiden yritysten sovelluksissa tai verkkosivustoilla.
+- **Sovellus:** käyttää laitteen paikallista tallennustilaa kirjautumiseen, asetuksiin ja offline-tietoihin. Se ei käytä mainostunnisteita eikä kolmansien osapuolten mainosseurantaa, eikä se seuraa sinua muiden yritysten sovelluksissa tai verkkosivustoilla. Se tallentaa myös iän tarkistuksen tuloksen (kohta 12).
 - **Käyttöanalytiikka (vain iOS- ja Android-sovellus, vapaaehtoinen):** jos otat käyttöön asetuksen **Share usage analytics** kohdassa **Menu › Health data & privacy** tai vastaat **Yes** asiaa koskevaan kertaluonteiseen kysymykseen aloitusnäytössä, Sovellus käyttää Google Analytics for Firebasea. Se tallentaa laitteellesi sovellusinstanssin tunnisteen ja lähettää Googlelle tietoja siitä, miten käytät Sovellusta (ks. kohta 3). Se on oletuksena pois päältä, eikä mitään kerätä ennen kuin otat sen käyttöön. Se on erillinen terveystietoja koskevasta suostumuksestasi, eikä sitä koskaan käytetä mainontaan. Voit poistaa sen käytöstä milloin tahansa samasta paikasta: keruu loppuu, laitteesi tunniste nollataan ja jo kerätyt tiedot poistetaan automaattisesti 2 kuukauden kuluessa (kohta 9). Peruuttaminen ei vaikuta ennen sitä tapahtuneeseen käsittelyyn. Asetus seuraa tiliäsi, joten jos käytät Riovia useilla laitteilla, toinen laite lopettaa keruun, kun se seuraavan kerran lataa profiilisi.
 
 Emme käytä mainosevästeitä. Jos lisäämme muita kuin välttämättömiä evästeitä, pyydämme ensin suostumuksesi evästebannerin kautta ja päivitämme tämän kohdan.

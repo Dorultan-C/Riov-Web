@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation de Riov
 
-**Dernière mise à jour : 7 décembre 2026** · Version 2.3
+**Dernière mise à jour : 15 janvier 2027** · Version 2.4
 
 ## 1. Qui sommes-nous
 
@@ -21,7 +21,9 @@ Vos données personnelles sont traitées conformément à notre **Politique de c
 
 ## 3. Conditions d'accès
 
-L'âge minimum légal pour utiliser Riov est de **14 ans**, ou l'âge du consentement numérique plus élevé de votre pays si vous résidez hors d'Espagne (par exemple 15 ans en France ou 16 ans en Roumanie). En dessous de cet âge, vous ne pouvez utiliser les Services qu'avec le consentement d'un parent ou d'un tuteur. Afin d'appliquer une règle unique et simple partout, Riov retient **16 ans** comme seuil uniforme : lors de l'inscription, vous confirmez avoir au moins 16 ans ou que votre parent ou tuteur a consenti à ce que vous utilisiez les Services. Si vous avez moins de 18 ans, vous confirmez qu'un parent ou un tuteur accepte que vous utilisiez les Services. Les Services sont destinés à un usage personnel et non commercial. Personne de moins de **13** ans ne peut utiliser les Services, même avec le consentement d'un parent ou tuteur.
+Vous devez avoir au moins **16 ans** pour utiliser Riov. Cette règle s'applique dans tous les pays, y compris aux comptes invités. Personne de moins de 16 ans ne peut utiliser les Services, même avec le consentement d'un parent ou d'un tuteur. Lors de l'inscription, vous confirmez avoir au moins 16 ans. Si vous avez 16 ou 17 ans, vous confirmez également qu'un parent ou un tuteur accepte que vous utilisiez les Services. Les Services sont destinés à un usage personnel et non commercial.
+
+**Comment nous vérifions l'âge.** Dans les versions actuelles de l'Application, nous vérifions que l'utilisateur a au moins 16 ans. Lorsque la loi exige que la boutique d'applications ou le système d'exploitation partage une tranche d'âge avec les applications, l'Application demande cette tranche à la boutique (par exemple Google Play Age Signals ou Apple Declared Age Range). Dans les autres cas, ou si aucune tranche n'est disponible, l'Application demande votre mois et votre année de naissance. Nous ne conservons ni votre mois et votre année de naissance, ni la tranche envoyée par la boutique. Nous conservons uniquement si l'accès a été autorisé ou bloqué, et la date de la vérification (voir la Politique de confidentialité, section 12). Si le résultat indique que l'utilisateur a moins de 16 ans, l'accès à l'Application est bloqué. Lorsque la loi exige qu'un parent ou un tuteur approuve, via la boutique, l'utilisation par une personne de 16 ou 17 ans, l'accès peut rester en attente jusqu'à cette approbation. Si vous pensez qu'un blocage est une erreur, ou si vous souhaitez qu'un compte bloqué soit supprimé, écrivez à [info@riov.app](mailto:info@riov.app).
 
 ## 4. Comptes et accès invité
 
@@ -131,8 +133,11 @@ Nous vous accordons une licence personnelle, non transférable et révocable pou
   - activité illicite
   - risque pour les autres utilisateurs ou pour les Services
   - inactivité prolongée, comme décrit dans la Politique de confidentialité
+  - le compte ne respecte pas l'âge minimum prévu à la section 3
 
   Dans la mesure du possible, nous vous prévenons à l'avance et vous indiquons le motif.
+
+  **Comptes bloqués pour motif d'âge :** si la vérification de l'âge indique que l'utilisateur a moins de 16 ans, nous bloquons l'accès au compte au lieu de le fermer immédiatement. Nous conservons un compte bloqué pendant 30 jours afin qu'une erreur puisse être signalée et que les données puissent être demandées, puis nous supprimons les données du compte. Ensuite, nous conservons uniquement vos informations de connexion et l'enregistrement indiquant que le compte est bloqué, pendant 3 ans au maximum, afin que le blocage continue de s'appliquer. Vous pouvez nous demander de supprimer un compte bloqué, y compris cet enregistrement, à tout moment en écrivant à [info@riov.app](mailto:info@riov.app).
 - **Arrêt des Services :** si nous cessons de les proposer, nous vous en informerons au moins 30 jours à l'avance et vous permettrons d'exporter vos données lorsque cela est possible.
 
 ## 14. Disponibilité

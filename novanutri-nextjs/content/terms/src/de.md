@@ -1,6 +1,6 @@
 # Allgemeine Geschäftsbedingungen von Riov
 
-**Zuletzt aktualisiert: 7. Dezember 2026** · Version 2.3
+**Zuletzt aktualisiert: 15. Januar 2027** · Version 2.4
 
 ## 1. Wer wir sind
 
@@ -21,7 +21,9 @@ Ihre personenbezogenen Daten werden gemäß unserer gesonderten **Datenschutzerk
 
 ## 3. Nutzungsvoraussetzungen
 
-Das gesetzliche Mindestalter für die Nutzung von Riov beträgt **14** Jahre, oder das höhere digitale Einwilligungsalter Ihres Landes, wenn Sie außerhalb Spaniens leben (zum Beispiel 15 in Frankreich oder 16 in Rumänien). Unterhalb dieses Alters dürfen Sie die Dienste nur mit der Einwilligung eines Elternteils oder Erziehungsberechtigten nutzen. Um überall eine einzige, einfache Regel anzuwenden, verwendet Riov **16** Jahre als einheitliche Altersgrenze: Bei der Registrierung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind oder dass ein Elternteil oder Erziehungsberechtigter in Ihre Nutzung der Dienste eingewilligt hat. Wenn Sie unter 18 Jahre alt sind, bestätigen Sie, dass ein Elternteil oder Erziehungsberechtigter mit Ihrer Nutzung der Dienste einverstanden ist. Die Dienste sind für die persönliche, nicht gewerbliche Nutzung bestimmt. Niemand unter **13** Jahren darf die Dienste nutzen, auch nicht mit Einwilligung eines Elternteils oder Erziehungsberechtigten.
+Sie müssen mindestens **16 Jahre** alt sein, um Riov zu nutzen. Das gilt in jedem Land, auch für Gastkonten. Niemand unter 16 Jahren darf die Dienste nutzen, auch nicht mit Einwilligung eines Elternteils oder Erziehungsberechtigten. Bei der Registrierung bestätigen Sie, dass Sie mindestens 16 Jahre alt sind. Wenn Sie 16 oder 17 Jahre alt sind, bestätigen Sie außerdem, dass ein Elternteil oder Erziehungsberechtigter mit Ihrer Nutzung der Dienste einverstanden ist. Die Dienste sind für die persönliche, nicht gewerbliche Nutzung bestimmt.
+
+**Wie wir das Alter prüfen.** In den aktuellen Versionen der App prüfen wir, dass der Nutzer mindestens 16 Jahre alt ist. Wo das Gesetz verlangt, dass der App-Store oder das Betriebssystem eine Altersspanne an Apps weitergibt, fragt die App diese Spanne beim Store ab (zum Beispiel Google Play Age Signals oder Apple Declared Age Range). Andernfalls, oder wenn keine Spanne verfügbar ist, fragt die App nach Ihrem Geburtsmonat und Geburtsjahr. Wir speichern weder Ihren Geburtsmonat und Ihr Geburtsjahr noch die vom Store gesendete Spanne. Wir speichern nur, ob der Zugang erlaubt oder gesperrt wurde, und wann dies geprüft wurde (siehe Datenschutzerklärung, Abschnitt 12). Wenn das Ergebnis zeigt, dass der Nutzer unter 16 Jahre alt ist, wird der Zugang zur App gesperrt. Wo das Gesetz verlangt, dass ein Elternteil oder Erziehungsberechtigter die Nutzung durch eine 16- oder 17-jährige Person über den App-Store genehmigt, kann der Zugang zurückgehalten werden, bis diese Genehmigung vorliegt. Wenn Sie meinen, dass eine Sperre ein Fehler ist, oder wenn Sie ein gesperrtes Konto löschen lassen möchten, schreiben Sie an [info@riov.app](mailto:info@riov.app).
 
 ## 4. Konten und Gastzugang
 
@@ -131,8 +133,11 @@ Wir räumen Ihnen eine persönliche, nicht übertragbare, widerrufliche Lizenz e
   - rechtswidrige Aktivitäten
   - Gefahr für andere Nutzer oder für die Dienste
   - lange Inaktivität, wie in der Datenschutzerklärung beschrieben
+  - das Konto erfüllt nicht das Mindestalter in Abschnitt 3
 
   Wenn möglich, warnen wir Sie vorab und nennen den Grund.
+
+  **Wegen des Alters gesperrte Konten:** Wenn die Altersprüfung zeigt, dass der Nutzer unter 16 Jahre alt ist, sperren wir den Zugang zum Konto, statt es sofort zu schließen. Wir behalten ein gesperrtes Konto 30 Tage lang, damit ein Fehler gemeldet und die Daten angefordert werden können, und löschen danach die Daten des Kontos. Danach behalten wir nur Ihre Anmeldedaten und den Vermerk, dass das Konto gesperrt ist, für höchstens 3 Jahre, damit die Sperre weiter gilt. Sie können uns jederzeit bitten, ein gesperrtes Konto einschließlich dieses Vermerks zu löschen, indem Sie an [info@riov.app](mailto:info@riov.app) schreiben.
 - **Einstellung der Dienste:** Wenn wir sie nicht mehr anbieten, kündigen wir dies mindestens 30 Tage im Voraus an und ermöglichen Ihnen, soweit machbar, Ihre Daten zu exportieren.
 
 ## 14. Verfügbarkeit

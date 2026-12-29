@@ -1,6 +1,6 @@
 # Termenii și condițiile Riov
 
-**Ultima actualizare: 7 decembrie 2026** · Versiunea 2.3
+**Ultima actualizare: 15 ianuarie 2027** · Versiunea 2.4
 
 ## 1. Cine suntem
 
@@ -21,7 +21,9 @@ Datele tale cu caracter personal sunt prelucrate conform **Politicii noastre de 
 
 ## 3. Condiții de eligibilitate
 
-Vârsta minimă legală pentru a folosi Riov este de **14 ani** sau vârsta mai mare a consimțământului digital din țara ta, dacă locuiești în afara Spaniei (de exemplu 15 ani în Franța sau 16 ani în România). Sub această vârstă, poți folosi Serviciile numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă simplă peste tot, Riov folosește vârsta de **16 ani** ca prag uniform: la înregistrare confirmi că ai cel puțin 16 ani sau că părintele ori tutorele tău și-a dat consimțământul ca tu să folosești Serviciile. Dacă ai sub 18 ani, confirmi că un părinte sau tutore este de acord să utilizezi Serviciile. Serviciile sunt destinate uzului personal, necomercial. Nimeni sub **13** ani nu poate folosi Serviciile, nici măcar cu consimțământul unui părinte sau tutore.
+Trebuie să ai cel puțin **16 ani** pentru a folosi Riov. Această regulă se aplică în toate țările, inclusiv conturilor de vizitator. Nimeni sub 16 ani nu poate folosi Serviciile, nici măcar cu consimțământul unui părinte sau tutore. La înregistrare confirmi că ai cel puțin 16 ani. Dacă ai 16 sau 17 ani, confirmi și că un părinte sau tutore este de acord să folosești Serviciile. Serviciile sunt destinate uzului personal, necomercial.
+
+**Cum verificăm vârsta.** În versiunile actuale ale Aplicației, verificăm că utilizatorul are cel puțin 16 ani. Când legea cere ca magazinul de aplicații sau sistemul de operare să transmită aplicațiilor un interval de vârstă, Aplicația cere magazinului acel interval (de exemplu Google Play Age Signals sau Apple Declared Age Range). În celelalte cazuri, sau dacă nu este disponibil niciun interval, Aplicația îți cere luna și anul nașterii. Nu păstrăm luna și anul nașterii tale și nici intervalul trimis de magazin. Păstrăm doar dacă accesul a fost permis sau blocat și când a fost verificat (vezi Politica de confidențialitate, secțiunea 12). Dacă rezultatul arată că utilizatorul are sub 16 ani, accesul la Aplicație este blocat. Când legea cere ca un părinte sau tutore să aprobe prin magazin folosirea de către o persoană de 16 sau 17 ani, accesul poate rămâne în așteptare până la acea aprobare. Dacă crezi că un blocaj este o greșeală, sau dacă vrei să fie șters un cont blocat, scrie la [info@riov.app](mailto:info@riov.app).
 
 ## 4. Conturi și acces ca vizitator
 
@@ -131,8 +133,11 @@ Aplicația, Site-ul, software-ul și designul acestora, numele și logoul Riov, 
   - activitate ilegală
   - risc pentru alți utilizatori sau pentru Servicii
   - inactivitate prelungită, conform Politicii de confidențialitate
+  - contul nu îndeplinește vârsta minimă din secțiunea 3
 
   Când este posibil, te vom avertiza în prealabil și îți vom comunica motivul.
+
+  **Conturi blocate din cauza vârstei:** dacă verificarea vârstei arată că utilizatorul are sub 16 ani, blocăm accesul la cont în loc să îl închidem imediat. Păstrăm un cont blocat timp de 30 de zile, pentru ca o greșeală să poată fi semnalată și datele să poată fi cerute, apoi ștergem datele contului. După aceea păstrăm doar datele tale de conectare și înregistrarea că respectivul cont este blocat, timp de cel mult 3 ani, pentru ca blocajul să se aplice în continuare. Ne poți cere să ștergem un cont blocat, inclusiv acea înregistrare, oricând, scriind la [info@riov.app](mailto:info@riov.app).
 - **Încetarea Serviciilor:** dacă nu le mai oferim, te vom anunța cu cel puțin 30 de zile înainte și îți vom permite să îți exporți datele, atunci când este posibil.
 
 ## 14. Disponibilitate

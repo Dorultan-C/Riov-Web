@@ -1,6 +1,6 @@
 # Polityka prywatności Riov
 
-**Ostatnia aktualizacja: 7 grudnia 2026 r.** · Wersja 2.6
+**Ostatnia aktualizacja: 15 stycznia 2027 r.** · Wersja 2.8
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są Państwa dane osobowe, gdy korzystają Państwo z mobilnej aplikacji Riov („Aplikacja”) oraz ze strony internetowej www.riov.app („Strona”), łącznie zwanych „Usługami”. Została sporządzona tak, aby spełniać wymogi unijnego ogólnego rozporządzenia o ochronie danych (rozporządzenie (UE) 2016/679, „RODO”) oraz hiszpańskiej ustawy organicznej 3/2018 o ochronie danych osobowych i gwarancji praw cyfrowych („LOPDGDD”).
 
@@ -43,6 +43,7 @@ Riov to aplikacja do planowania posiłków i zakupów spożywczych. Jej główne
 | Kategoria | Przykłady | Źródło |
 |---|---|---|
 | Dane konta | Adres e-mail, nazwa wyświetlana, identyfikator użytkownika, metoda logowania, hasło (przechowywane wyłącznie jako skrót przez Google Firebase), język, region | Państwo / logowanie przez Google |
+| Wynik sprawdzenia wieku | Czy sprawdzenie wieku zezwoliło na dostęp, czy go zablokowało, oraz kiedy zostało przeprowadzone. Nie przechowujemy miesiąca i roku urodzenia ani przedziału wieku przesłanego przez sklep z aplikacjami | Sprawdzenie wieku w Aplikacji (sekcja 12) |
 | Źródło rejestracji | Etykieta kampanii w linku, którego użyli Państwo, aby trafić do Riov (na przykład „tiktok” lub „youtube”), oraz moment rejestracji | Link, którego użyli Państwo (nie używamy w tym celu plików cookie ani pamięci urządzenia) |
 | Dane konta gościa | Anonimowy identyfikator użytkownika i treści utworzone jako gość | Generowane automatycznie |
 | Dane profilu | Zdjęcie profilowe, cele żywieniowe, język i region | Państwo / ustawienia urządzenia |
@@ -79,6 +80,7 @@ W każdej chwili mogą Państwo wyrazić, cofnąć lub usunąć zgodę na przetw
 | Cel | Podstawa prawna (RODO) |
 |---|---|
 | Tworzenie i prowadzenie Państwa konta (w tym konta gościa i logowania przez Google) oraz zapewnianie podstawowych funkcji: katalogu, trybu gotowania, planera, Koszyka, eksportu do PDF, ulubionych | Wykonanie umowy, art. 6 ust. 1 lit. b |
+| Sprawdzanie, czy użytkownicy mają co najmniej 16 lat, oraz blokowanie dostępu użytkownikom poniżej 16 lat | Prawnie uzasadniony interes w utrzymaniu Usług dla użytkowników w wieku 16 lat i starszych oraz w ochronie dzieci, art. 6 ust. 1 lit. f |
 | Filtrowanie według alergii, nielubianych składników i diety; dziennik żywieniowy; zapisywanie posiłków z trybu gotowania; zapisywanie wyników skanera lub szybkiego dodawania | Wyraźna zgoda, art. 6 ust. 1 lit. a + art. 9 ust. 2 lit. a |
 | Skaner żywności z AI (zdjęcie i ewentualna wpisana przez Państwa podpowiedź z nazwą produktu są wysyłane do OpenAI w celu analizy) | Zgoda, art. 6 ust. 1 lit. a, o którą pytamy przed pierwszym użyciem. Zapisanie wyników w dzienniku wymaga także zgody na przetwarzanie danych dotyczących zdrowia z sekcji 4 |
 | Tłumaczenie przepisów i ogłoszeń przez AI | Prawnie uzasadniony interes polegający na oferowaniu treści w kilku językach, art. 6 ust. 1 lit. f. Dotyczy to wyłącznie tekstu przepisów, a nie danych osobowych |
@@ -140,6 +142,8 @@ Kopię odpowiednich zabezpieczeń mogą Państwo uzyskać, pisząc na adres [inf
 | Dane | Okres przechowywania |
 |---|---|
 | Konto, profil, plany, Koszyk, ulubione | Do czasu usunięcia przez Państwa konta lub do jego usunięcia z powodu braku aktywności (poniżej) |
+| Wynik sprawdzenia wieku | Przechowywany wraz z kontem i usuwany razem z nim. Jeśli sprawdzenie zablokuje konto, usuwamy dane konta 30 dni po zablokowaniu, chyba że poproszą Państwo o wcześniejsze usunięcie. Potem przechowujemy wyłącznie dane logowania, zapis „zablokowane” i jego datę, aby blokada nadal obowiązywała, przez maksymalnie 3 lata albo do czasu, gdy poproszą Państwo o ich usunięcie |
+| Wynik sprawdzenia wieku zapisany na urządzeniu | Do czasu wyczyszczenia pamięci Aplikacji albo odinstalowania Aplikacji |
 | Źródło rejestracji | 12 miesięcy od rejestracji, następnie usuwane (ogólne zliczenia mogą być zachowane) |
 | Dane dotyczące zdrowia i diety | Do czasu cofnięcia przez Państwa zgody i wyboru usunięcia albo usunięcia konta. Dane wstrzymane są usuwane na tych samych zasadach co konto |
 | Adnotacje o usunięciu Państwa danych dotyczących zdrowia (identyfikator konta, data, co usunięto; bez danych dotyczących zdrowia) | 3 lata od usunięcia, aby wykazać, że uwzględniliśmy Państwa żądanie |
@@ -189,14 +193,18 @@ Aby skorzystać z prawa, prosimy napisać na adres **[info@riov.app](mailto:info
 
 ## 12. Minimalny wiek
 
-Minimalny wiek prawny do korzystania z Riov wynosi **14** lat (art. 7 LOPDGDD). Jeśli mieszkają Państwo poza Hiszpanią, a Państwa kraj ustanawia wyższy wiek zgody w środowisku cyfrowym (na przykład 15 lat we Francji lub 16 lat w Rumunii), obowiązuje ten wiek. Poniżej tego wieku przetwarzamy Państwa dane wyłącznie za zgodą rodzica lub opiekuna prawnego. Aby stosować jedną zasadę wszędzie, przy rejestracji prosimy każdego użytkownika o potwierdzenie, że ma **co najmniej 16 lat lub zgodę rodzica albo opiekuna prawnego**. Nie zbieramy świadomie danych dzieci poniżej obowiązującego wieku bez takiej zgody. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane. Rodzice lub opiekunowie prawni mogą skontaktować się pod adresem [info@riov.app](mailto:info@riov.app). Nikt poniżej 13. roku życia nie może korzystać z Riov, nawet za zgodą rodzica albo opiekuna prawnego. Nie zbieramy świadomie danych osobowych dzieci poniżej 13. roku życia. Jeśli dowiemy się, że to zrobiliśmy, usuniemy te dane.
+Aby korzystać z Riov, muszą Państwo mieć co najmniej **16 lat**. Dotyczy to każdego kraju, także kont gościa. Nikt poniżej 16 lat nie może korzystać z Riov, nawet za zgodą rodzica lub opiekuna.
+
+**Sprawdzenie wieku.** Aktualne wersje Aplikacji sprawdzają, czy użytkownik ma co najmniej 16 lat. Tam, gdzie prawo wymaga, aby sklep z aplikacjami lub system operacyjny udostępniał aplikacjom przedział wieku, Aplikacja prosi sklep o ten przedział (na przykład Google Play Age Signals lub Apple Declared Age Range). Prosimy o przedział tylko tam, gdzie sklep wskazuje, że udostępnienie jest wymagane. W pozostałych przypadkach, albo gdy żaden przedział nie jest dostępny, Aplikacja prosi o miesiąc i rok urodzenia. Miesiąc i rok urodzenia są używane wyłącznie do tego sprawdzenia i nie są przechowywane. Nie przechowujemy przedziału wieku ani innych informacji przesłanych przez sklep i nie przekazujemy żadnej z nich do analityki, naszemu dostawcy AI ani naszemu dostawcy subskrypcji. Przechowujemy wyłącznie wynik, dozwolone albo zablokowane, oraz datę sprawdzenia, na koncie. Wynik jest przechowywany także na urządzeniu. Wynik służy wyłącznie do stosowania minimalnego wieku.
+
+**Jeśli dostęp zostanie zablokowany.** Jeśli wynik wskazuje, że użytkownik ma mniej niż 16 lat, Aplikacja blokuje dostęp. Blokada nie wygasa sama. Dane zablokowanego konta usuwamy 30 dni po zablokowaniu i zachowujemy wyłącznie ograniczony zapis blokady (sekcja 9). Jeśli uważają Państwo, że blokada jest pomyłką, jeśli mają już Państwo 16 lat lub więcej, albo jeśli chcą Państwo usunąć zablokowane konto, prosimy o wiadomość na [info@riov.app](mailto:info@riov.app). Rodzice lub opiekunowie mogą się z nami skontaktować także pod tym adresem. Nie przechowujemy świadomie danych osobowych dzieci poniżej 16 lat poza zakresem opisanym w tej sekcji. Jeśli dowiemy się, że użytkownik ma mniej niż 16 lat, blokujemy dostęp.
 
 ## 13. Strona, pliki cookie i podobne technologie
 
 - **Vercel Analytics:** rejestruje zagregowane odwiedziny stron bez plików cookie i bez przechowywania danych identyfikujących osoby.
 - **Google reCAPTCHA** (formularz kontaktowy): może zapisywać pliki cookie i zbierać dane o urządzeniu i interakcji w celu wykrywania botów. Zastosowanie mają [Polityka prywatności](https://policies.google.com/privacy) i [Warunki korzystania z usług](https://policies.google.com/terms) Google.
 - **Pamięć ściśle niezbędna:** wykorzystywana wyłącznie do działania Strony lub Aplikacji, na przykład do utrzymania Państwa zalogowania.
-- **Aplikacja:** korzysta z lokalnej pamięci urządzenia na potrzeby logowania, ustawień i danych offline. Aplikacja nie wykorzystuje identyfikatorów reklamowych ani zewnętrznych narzędzi śledzących w celach reklamowych i nie śledzi Państwa w aplikacjach ani na stronach innych firm.
+- **Aplikacja:** korzysta z lokalnej pamięci urządzenia na potrzeby logowania, ustawień i danych offline. Aplikacja nie wykorzystuje identyfikatorów reklamowych ani zewnętrznych narzędzi śledzących w celach reklamowych i nie śledzi Państwa w aplikacjach ani na stronach innych firm. Przechowuje także wynik sprawdzenia wieku (sekcja 12).
 - **Analityka użycia (tylko Aplikacja na iOS i Androida, opcjonalnie):** jeśli Państwo włączą **Share usage analytics** w **Menu › Health data & privacy** albo odpowiedzą **Yes** na jednorazowe pytanie na ten temat na ekranie głównym, Aplikacja korzysta z Google Analytics for Firebase. Aplikacja zapisuje na Państwa urządzeniu identyfikator instancji aplikacji i wysyła do Google informacje o tym, jak Państwo z niej korzystają (zob. sekcja 3). Analityka jest domyślnie wyłączona i nic nie jest zbierane, dopóki Państwo jej nie włączą. Jest odrębna od Państwa zgody na przetwarzanie danych dotyczących zdrowia i nigdy nie jest wykorzystywana do reklamy. Mogą Państwo wyłączyć ją w dowolnym momencie w tym samym miejscu: zbieranie danych ustaje, identyfikator na Państwa urządzeniu jest resetowany, a dane już zebrane są automatycznie usuwane w ciągu 2 miesięcy (sekcja 9). Cofnięcie zgody nie wpływa na przetwarzanie, które miało miejsce wcześniej. Ustawienie jest powiązane z Państwa kontem, więc jeśli korzystają Państwo z Riov na kilku urządzeniach, inne urządzenie przestaje zbierać dane przy następnym wczytaniu Państwa profilu.
 
 Nie używamy reklamowych plików cookie. Jeśli dodamy pliki cookie, które nie są niezbędne, najpierw poprosimy o Państwa zgodę za pomocą banera cookie i zaktualizujemy tę sekcję.

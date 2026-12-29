@@ -1,6 +1,6 @@
 # Riov lietošanas noteikumi
 
-**Pēdējo reizi atjaunināts: 2026. gada 7. decembrī** · Versija 2.3
+**Pēdējo reizi atjaunināts: 2027. gada 15. janvārī** · Versija 2.4
 
 ## 1. Kas mēs esam
 
@@ -21,7 +21,9 @@ Jūsu personas dati tiek apstrādāti saskaņā ar mūsu atsevišķo **Privātum
 
 ## 3. Atbilstība prasībām
 
-Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi vai augstāks digitālās piekrišanas vecums jūsu valstī, ja dzīvojat ārpus Spānijas (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā). Ja esat jaunāks, Pakalpojumus drīkstat izmantot tikai ar vecāka vai aizbildņa piekrišanu. Lai visur piemērotu vienu vienkāršu noteikumu, Riov izmanto vienotu vecuma slieksni — **16** gadi: reģistrējoties jūs apstiprināt, ka jums ir vismaz 16 gadi vai ka jūsu vecāks vai aizbildnis ir piekritis, ka izmantojat Pakalpojumus. Ja jums vēl nav 18 gadu, jūs apstiprināt, ka vecāks vai aizbildnis piekrīt, ka izmantojat Pakalpojumus. Pakalpojumi ir paredzēti personiskai, nekomerciālai lietošanai. Neviens, kas jaunāks par **13** gadiem, nedrīkst izmantot Pakalpojumus, pat ar vecāka vai aizbildņa piekrišanu.
+Lai izmantotu Riov, jums jābūt vismaz **16 gadus** vecam. Tas attiecas uz katru valsti, tostarp viesu kontiem. Neviens, kas jaunāks par 16 gadiem, nedrīkst izmantot Pakalpojumus, pat ar vecāka vai aizbildņa piekrišanu. Reģistrējoties jūs apstiprināt, ka esat vismaz 16 gadus vecs. Ja jums ir 16 vai 17 gadi, jūs arī apstiprināt, ka vecāks vai aizbildnis piekrīt, ka izmantojat Pakalpojumus. Pakalpojumi ir paredzēti personīgai, nekomerciālai lietošanai.
+
+**Kā mēs pārbaudām vecumu.** Pašreizējās Lietotnes versijās mēs pārbaudām, ka lietotājs ir vismaz 16 gadus vecs. Ja likums prasa, lai lietotņu veikals vai operētājsistēma kopīgotu vecuma diapazonu ar lietotnēm, Lietotne pieprasa šo diapazonu no veikala (piemēram, Google Play Age Signals vai Apple Declared Age Range). Citādi, vai ja diapazons nav pieejams, Lietotne lūdz jūsu dzimšanas mēnesi un gadu. Mēs neglabājam jūsu dzimšanas mēnesi un gadu, ne arī veikala nosūtīto diapazonu. Mēs glabājam tikai to, vai piekļuve tika atļauta vai bloķēta, un kad tā tika pārbaudīta (skatiet Privātuma politiku, 12. sadaļu). Ja rezultāts rāda, ka lietotājs ir jaunāks par 16 gadiem, piekļuve Lietotnei tiek bloķēta. Ja likums prasa, lai vecāks vai aizbildnis veikalā apstiprinātu 16 vai 17 gadus vecas personas lietošanu, piekļuve var palikt apturēta, līdz šis apstiprinājums ir dots. Ja uzskatāt, ka bloķēšana ir kļūda, vai vēlaties, lai bloķēts konts tiktu dzēsts, rakstiet uz [info@riov.app](mailto:info@riov.app).
 
 ## 4. Konti un viesa piekļuve
 
@@ -131,8 +133,11 @@ Mēs jums piešķiram personisku, nenododamu, atsaucamu licenci izmantot Lietotn
   - nelikumīgas darbības
   - risks citiem lietotājiem vai Pakalpojumiem
   - ilgstoša neaktivitāte, kā aprakstīts Privātuma politikā
+  - konts neatbilst 3. sadaļā noteiktajam minimālajam vecumam
 
   Ja iespējams, mēs jūs brīdināsim iepriekš un norādīsim iemeslu.
+
+  **Vecuma dēļ bloķēti konti:** ja vecuma pārbaude rāda, ka lietotājs ir jaunāks par 16 gadiem, mēs bloķējam piekļuvi kontam, nevis to uzreiz slēdzam. Mēs glabājam bloķētu kontu 30 dienas, lai varētu ziņot par kļūdu un pieprasīt datus, un pēc tam dzēšam konta datus. Pēc tam mēs glabājam tikai jūsu pierakstīšanās datus un ierakstu, ka konts ir bloķēts, ne ilgāk kā 3 gadus, lai bloķēšana joprojām būtu spēkā. Jūs jebkurā laikā varat lūgt mūs dzēst bloķētu kontu, tostarp šo ierakstu, rakstot uz [info@riov.app](mailto:info@riov.app).
 - **Pakalpojumu darbības izbeigšana:** ja mēs pārtrauksim tos piedāvāt, mēs par to paziņosim vismaz 30 dienas iepriekš un, ja iespējams, ļausim jums eksportēt savus datus.
 
 ## 14. Pieejamība

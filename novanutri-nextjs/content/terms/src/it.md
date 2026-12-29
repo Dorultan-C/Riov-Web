@@ -1,6 +1,6 @@
 # Termini e condizioni di Riov
 
-**Ultimo aggiornamento: 7 dicembre 2026** · Versione 2.3
+**Ultimo aggiornamento: 15 gennaio 2027** · Versione 2.4
 
 ## 1. Chi siamo
 
@@ -21,7 +21,9 @@ I tuoi dati personali sono trattati secondo la nostra **Informativa sulla privac
 
 ## 3. Requisiti
 
-L'età minima legale per utilizzare Riov è di **14 anni**, oppure l'età del consenso digitale più alta prevista nel tuo Paese se vivi fuori dalla Spagna (ad esempio 15 anni in Francia o 16 in Romania). Al di sotto di tale età, puoi usare i Servizi solo con il consenso di un genitore o tutore. Per applicare un'unica regola semplice ovunque, Riov adotta **16 anni** come soglia uniforme: al momento della registrazione confermi di avere almeno 16 anni o che un genitore o tutore ha acconsentito al tuo utilizzo dei Servizi. Se hai meno di 18 anni, confermi che un genitore o tutore è d'accordo con il tuo utilizzo dei Servizi. I Servizi sono destinati a un uso personale e non commerciale. Nessuno di età inferiore a **13** anni può usare i Servizi, nemmeno con il consenso di un genitore o tutore.
+Devi avere almeno **16 anni** per utilizzare Riov. Questa regola vale in ogni paese, anche per gli account ospite. Nessuno di età inferiore a 16 anni può usare i Servizi, nemmeno con il consenso di un genitore o tutore. Al momento della registrazione confermi di avere almeno 16 anni. Se hai 16 o 17 anni, confermi anche che un genitore o tutore è d'accordo con il tuo utilizzo dei Servizi. I Servizi sono destinati a un uso personale e non commerciale.
+
+**Come verifichiamo l'età.** Nelle versioni attuali dell'App verifichiamo che l'utente abbia almeno 16 anni. Quando la legge impone allo store di app o al sistema operativo di condividere una fascia d'età con le app, l'App chiede quella fascia allo store (ad esempio Google Play Age Signals o Apple Declared Age Range). Negli altri casi, o se non è disponibile alcuna fascia, l'App chiede il tuo mese e anno di nascita. Non conserviamo il tuo mese e anno di nascita né la fascia inviata dallo store. Conserviamo solo se l'accesso è stato consentito o bloccato e quando è stata effettuata la verifica (vedi l'Informativa sulla privacy, sezione 12). Se il risultato indica che l'utente ha meno di 16 anni, l'accesso all'App viene bloccato. Quando la legge impone che un genitore o tutore approvi tramite lo store l'uso da parte di un minore di 16 o 17 anni, l'accesso può restare in sospeso fino a tale approvazione. Se ritieni che un blocco sia un errore, o se vuoi che un account bloccato venga eliminato, scrivi a [info@riov.app](mailto:info@riov.app).
 
 ## 4. Account e accesso come ospite
 
@@ -131,8 +133,11 @@ Ti concediamo una licenza personale, non trasferibile e revocabile per utilizzar
   - attività illecite
   - rischio per altri utenti o per i Servizi
   - inattività prolungata, come descritto nell'Informativa sulla privacy
+  - l'account non soddisfa l'età minima di cui alla sezione 3
 
   Ove possibile, ti avviseremo in anticipo e ti indicheremo il motivo.
+
+  **Account bloccati per età:** se la verifica dell'età indica che l'utente ha meno di 16 anni, blocchiamo l'accesso all'account invece di chiuderlo subito. Conserviamo un account bloccato per 30 giorni, così che un errore possa essere segnalato e i dati possano essere richiesti, poi eliminiamo i dati dell'account. Successivamente conserviamo solo i tuoi dati di accesso e la registrazione che l'account è bloccato, per un massimo di 3 anni, affinché il blocco continui ad applicarsi. Puoi chiederci di eliminare un account bloccato, inclusa quella registrazione, in qualsiasi momento scrivendo a [info@riov.app](mailto:info@riov.app).
 - **Interruzione dei Servizi:** se smettiamo di offrirli, ti daremo un preavviso di almeno 30 giorni e ti consentiremo di esportare i tuoi dati, ove possibile.
 
 ## 14. Disponibilità

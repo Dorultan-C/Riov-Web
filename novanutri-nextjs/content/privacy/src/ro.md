@@ -1,6 +1,6 @@
 # Politica de confidențialitate Riov
 
-**Ultima actualizare: 7 decembrie 2026** · Versiunea 2.6
+**Ultima actualizare: 15 ianuarie 2027** · Versiunea 2.8
 
 Prezenta Politică de confidențialitate explică modul în care sunt prelucrate datele tale cu caracter personal atunci când utilizezi aplicația mobilă Riov („Aplicația”) și site-ul www.riov.app („Site-ul”), denumite împreună „Serviciile”. Aceasta este redactată în conformitate cu Regulamentul general privind protecția datelor al UE (Regulamentul (UE) 2016/679, „GDPR”) și cu Legea organică spaniolă 3/2018 privind protecția datelor cu caracter personal și garantarea drepturilor digitale („LOPDGDD”).
 
@@ -43,6 +43,7 @@ Riov este o aplicație de planificare a meselor și a cumpărăturilor. Principa
 | Categorie | Exemple | Sursă |
 |---|---|---|
 | Datele contului | E-mail, nume afișat, ID de utilizator, metodă de conectare, parolă (stocată doar ca hash de Google Firebase), limbă, regiune | Tu / conectare cu Google |
+| Rezultatul verificării vârstei | Dacă verificarea vârstei a permis sau a blocat accesul și când a fost verificată. Nu păstrăm luna și anul nașterii tale și nici intervalul de vârstă trimis de magazinul de aplicații | Verificarea vârstei în Aplicație (secțiunea 12) |
 | Sursa înregistrării | Eticheta de campanie din linkul pe care l-ai folosit pentru a ajunge la Riov (de exemplu „tiktok” sau „youtube”) și momentul în care te-ai înregistrat | Linkul pe care l-ai folosit (nu folosim cookie-uri sau stocarea de pe dispozitiv pentru aceasta) |
 | Datele contului de vizitator | ID de utilizator anonim și conținutul pe care îl creezi ca vizitator | Generate automat |
 | Datele profilului | Fotografie de profil, obiective nutriționale, limbă și regiune | Tu / setările dispozitivului tău |
@@ -79,6 +80,7 @@ Datele despre alergiile, intoleranțele, ingredientele care nu îți plac, **tip
 | Scop | Temei juridic (GDPR) |
 |---|---|
 | Crearea și administrarea contului tău (inclusiv contul de vizitator și conectarea cu Google) și furnizarea funcțiilor principale: catalog, modul „Mod de Gătire”, planificator, Coș, export PDF, favorite | Executarea unui contract, art. 6 alin. (1) lit. (b) |
+| Verificarea faptului că utilizatorii au cel puțin 16 ani și blocarea accesului pentru utilizatorii sub 16 ani | Interes legitim de a păstra Serviciile pentru utilizatorii de 16 ani și peste și de a proteja copiii, art. 6 alin. (1) lit. (f) |
 | Filtrarea după alergii, ingrediente nedorite și dietă; jurnal nutrițional; înregistrarea din modul „Mod de Gătire”; salvarea rezultatelor din scaner sau din adăugarea rapidă | Consimțământ explicit, art. 6 alin. (1) lit. (a) + art. 9 alin. (2) lit. (a) |
 | Scaner de alimente cu IA (fotografia și eventualul indiciu cu numele alimentului pe care îl scrii, trimise către OpenAI pentru analiză) | Consimțământ, art. 6 alin. (1) lit. (a), solicitat înainte de prima utilizare. Salvarea rezultatelor în jurnal necesită și consimțământul privind datele de sănătate din secțiunea 4 |
 | Traducerea cu IA a rețetelor și a anunțurilor | Interes legitim de a oferi conținut în mai multe limbi, art. 6 alin. (1) lit. (f). Implică doar textul rețetelor, nu date cu caracter personal |
@@ -140,6 +142,8 @@ Poți solicita o copie a garanțiilor relevante la [info@riov.app](mailto:info@r
 | Date | Perioada de păstrare |
 |---|---|
 | Cont, profil, planuri, Coș, favorite | Până când îți ștergi contul sau până când acesta este șters pentru inactivitate (vezi mai jos) |
+| Rezultatul verificării vârstei | Se păstrează împreună cu contul tău și se șterge odată cu acesta. Dacă verificarea blochează un cont, ștergem datele contului la 30 de zile după blocare, cu excepția cazului în care ne ceri să le ștergem mai devreme. După aceea păstrăm doar datele tale de conectare, înregistrarea „blocat” și data acesteia, pentru ca blocajul să se aplice în continuare, timp de cel mult 3 ani sau până când ne ceri să le ștergem |
+| Rezultatul verificării vârstei păstrat pe dispozitivul tău | Până când ștergi stocarea Aplicației sau dezinstalezi Aplicația |
 | Sursa înregistrării | 12 luni de la înregistrare, apoi este ștearsă (totalurile generale pot fi păstrate) |
 | Date privind sănătatea și alimentația | Până când îți retragi consimțământul și alegi ștergerea sau până când îți ștergi contul. Datele în pauză sunt șterse conform acelorași reguli ale contului |
 | Evidența faptului că am șters datele tale privind sănătatea (ID-ul contului, data, ce s-a șters; fără date privind sănătatea) | 3 ani de la ștergere, pentru a dovedi că am dat curs cererii tale |
@@ -189,14 +193,18 @@ Pentru a-ți exercita un drept, scrie la **[info@riov.app](mailto:info@riov.app)
 
 ## 12. Vârsta minimă
 
-Vârsta minimă legală pentru a folosi Riov este de **14 ani** (art. 7 LOPDGDD). Dacă locuiești în afara Spaniei și țara ta stabilește o vârstă mai mare pentru consimțământul digital (de exemplu 15 ani în Franța sau 16 ani în România), se aplică acea vârstă. Sub această vârstă, îți prelucrăm datele numai cu consimțământul unui părinte sau tutore. Pentru a aplica o singură regulă peste tot, la înregistrare îi rugăm pe toți utilizatorii să confirme că au **cel puțin 16 ani sau că au consimțământul părintelui ori al tutorelui**. Nu colectăm cu bună știință date de la copii sub vârsta aplicabilă fără acest consimțământ. Dacă aflăm că am făcut acest lucru, le vom șterge. Părinții sau tutorii ne pot contacta la [info@riov.app](mailto:info@riov.app). Nimeni sub 13 ani nu poate folosi Riov, nici măcar cu consimțământul unui părinte sau tutore. Nu colectăm cu bună știință date personale de la copii sub 13 ani. Dacă aflăm că am făcut acest lucru, le vom șterge.
+Trebuie să ai cel puțin **16 ani** pentru a folosi Riov. Această regulă se aplică în toate țările, inclusiv conturilor de vizitator. Nimeni sub 16 ani nu poate folosi Riov, nici măcar cu consimțământul unui părinte sau tutore.
+
+**Verificarea vârstei.** Versiunile actuale ale Aplicației verifică dacă utilizatorul are cel puțin 16 ani. Când legea cere ca magazinul de aplicații sau sistemul de operare să transmită aplicațiilor un interval de vârstă, Aplicația cere magazinului acel interval (de exemplu Google Play Age Signals sau Apple Declared Age Range). Cerem intervalul doar când magazinul indică faptul că transmiterea este obligatorie. În celelalte cazuri, sau dacă nu este disponibil niciun interval, Aplicația îți cere luna și anul nașterii. Luna și anul nașterii sunt folosite doar pentru această verificare și nu sunt păstrate. Nu păstrăm intervalul de vârstă și nici alte informații trimise de magazin și nu trimitem nimic din acestea către analiză, către furnizorul nostru de IA sau către furnizorul nostru de abonamente. Păstrăm doar rezultatul, permis sau blocat, și data verificării, în contul tău. Rezultatul este păstrat și pe dispozitivul tău. Rezultatul este folosit doar pentru a aplica vârsta minimă.
+
+**Dacă accesul este blocat.** Dacă rezultatul arată că utilizatorul are sub 16 ani, Aplicația blochează accesul. Blocajul nu expiră de la sine. Ștergem datele unui cont blocat la 30 de zile după blocare și păstrăm doar o înregistrare limitată a blocajului (secțiunea 9). Dacă crezi că un blocaj este o greșeală, dacă ai acum 16 ani sau mai mult, sau dacă vrei să fie șters un cont blocat, scrie la [info@riov.app](mailto:info@riov.app). Părinții sau tutorii ne pot contacta și la această adresă. Nu păstrăm cu bună știință date personale ale copiilor sub 16 ani dincolo de ceea ce descrie această secțiune. Dacă aflăm că un utilizator are sub 16 ani, blocăm accesul.
 
 ## 13. Site, cookie-uri și tehnologii similare
 
 - **Vercel Analytics:** înregistrează vizitele pe pagini în mod agregat, fără cookie-uri și fără a stoca identificatori personali.
 - **Google reCAPTCHA** (formularul de contact): poate plasa cookie-uri și poate colecta date despre dispozitiv și interacțiune pentru a detecta roboții. Se aplică [Politica de confidențialitate](https://policies.google.com/privacy) și [Termenii](https://policies.google.com/terms) Google.
 - **Stocare strict necesară:** folosită doar pentru funcționarea Site-ului sau a Aplicației, de exemplu pentru a te menține conectat(ă).
-- **Aplicația:** folosește stocarea locală a dispozitivului pentru conectare, setări și date offline. Nu folosește identificatori publicitari sau instrumente de urmărire publicitară ale terților și nu te urmărește în aplicațiile sau pe site-urile altor companii.
+- **Aplicația:** folosește stocarea locală a dispozitivului pentru conectare, setări și date offline. Nu folosește identificatori publicitari sau instrumente de urmărire publicitară ale terților și nu te urmărește în aplicațiile sau pe site-urile altor companii. De asemenea, păstrează rezultatul verificării vârstei (secțiunea 12).
 - **Statistici de utilizare (doar în Aplicația pentru iOS și Android, opționale):** dacă activezi opțiunea „Trimite statistici de utilizare” din **Meniu › Date de sănătate și confidențialitate** sau dacă răspunzi **Da** la întrebarea despre statistici care apare o singură dată pe ecranul Acasă, Aplicația folosește Google Analytics for Firebase. Aceasta stochează pe dispozitivul tău un identificator al instanței aplicației și trimite către Google informații despre cum folosești Aplicația (vezi secțiunea 3). Opțiunea este dezactivată implicit și nu se colectează nimic până când nu o activezi. Este separată de consimțământul privind datele de sănătate și nu este folosită niciodată în scopuri publicitare. O poți dezactiva oricând din același loc: colectarea se oprește, identificatorul de pe dispozitiv este resetat, iar datele deja colectate sunt șterse automat în cel mult 2 luni (secțiunea 9). Retragerea consimțământului nu afectează prelucrarea efectuată înainte. Setarea este asociată contului tău, așa că, dacă folosești Riov pe mai multe dispozitive, celelalte nu mai colectează date după ce îți încarcă din nou profilul.
 
 Nu folosim cookie-uri publicitare. Dacă vom adăuga cookie-uri neesențiale, îți vom cere mai întâi consimțământul printr-un banner de cookie-uri și vom actualiza această secțiune.

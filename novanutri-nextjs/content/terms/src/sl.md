@@ -1,6 +1,6 @@
 # Pogoji uporabe Riov
 
-**Zadnja posodobitev: 7. decembra 2026** · Različica 2.3
+**Zadnja posodobitev: 15. januarja 2027** · Različica 2.4
 
 ## 1. Kdo smo
 
@@ -21,7 +21,9 @@ Z vašimi osebnimi podatki ravnamo v skladu z našo ločeno **Politiko zasebnost
 
 ## 3. Pogoji za uporabo
 
-Zakonsko določena najnižja starost za uporabo Riova je **14** let ali višja starost za digitalno privolitev v vaši državi, če živite zunaj Španije (na primer 15 v Franciji ali 16 v Romuniji). Pod to starostjo lahko Storitve uporabljate le s privolitvijo starša ali skrbnika. Da bi povsod veljalo eno preprosto pravilo, Riov kot enoten prag uporablja starost **16** let: ob registraciji potrdite, da ste stari najmanj 16 let ali da je vaš starš ali skrbnik privolil v vašo uporabo Storitev. Če ste mlajši od 18 let, potrdite, da se starš ali skrbnik strinja z vašo uporabo Storitev. Storitve so namenjene osebni, nekomercialni uporabi. Nihče, mlajši od **13** let, ne sme uporabljati Storitev, niti s privolitvijo starša ali skrbnika.
+Za uporabo Riova morate biti stari najmanj **16 let**. To velja v vsaki državi, tudi za račune gostov. Nihče, mlajši od 16 let, ne sme uporabljati Storitev, niti s privolitvijo starša ali skrbnika. Ob registraciji potrdite, da ste stari najmanj 16 let. Če ste stari 16 ali 17 let, potrdite tudi, da se starš ali skrbnik strinja, da uporabljate Storitve. Storitve so namenjene osebni, nekomercialni uporabi.
+
+**Kako preverjamo starost.** V trenutnih različicah Aplikacije preverimo, da je uporabnik star najmanj 16 let. Kjer zakon zahteva, da trgovina z aplikacijami ali operacijski sistem aplikacijam posreduje starostni razpon, Aplikacija ta razpon zahteva od trgovine (na primer Google Play Age Signals ali Apple Declared Age Range). Sicer, ali če razpon ni na voljo, Aplikacija zahteva vaš mesec in leto rojstva. Ne hranimo vašega meseca in leta rojstva niti razpona, ki ga pošlje trgovina. Hranimo samo, ali je bil dostop dovoljen ali blokiran, in kdaj je bilo to preverjeno (glejte Politiko zasebnosti, razdelek 12). Če rezultat pokaže, da je uporabnik mlajši od 16 let, se dostop do Aplikacije blokira. Kjer zakon zahteva, da starš ali skrbnik prek trgovine odobri uporabo osebe, stare 16 ali 17 let, lahko dostop ostane zadržan, dokler ta odobritev ni dana. Če menite, da je blokada napaka, ali želite, da se blokirani račun izbriše, pišite na [info@riov.app](mailto:info@riov.app).
 
 ## 4. Računi in dostop za goste
 
@@ -131,8 +133,11 @@ Podeljujemo vam osebno, neprenosljivo in preklicno licenco za uporabo Aplikacije
   - nezakonita dejavnost
   - tveganje za druge uporabnike ali za Storitve
   - dolgotrajna neaktivnost, kot je opisano v Politiki zasebnosti
+  - račun ne izpolnjuje najnižje starosti iz razdelka 3
 
   Kadar je mogoče, vas bomo vnaprej opozorili in navedli razlog.
+
+  **Računi, blokirani zaradi starosti:** če preverjanje starosti pokaže, da je uporabnik mlajši od 16 let, blokiramo dostop do računa, namesto da bi ga takoj zaprli. Blokirani račun hranimo 30 dni, da je mogoče prijaviti napako in zahtevati podatke, nato pa izbrišemo podatke računa. Po tem hranimo samo vaše podatke za prijavo in zapis, da je račun blokiran, največ 3 leta, da blokada še naprej velja. Kadar koli nas lahko prosite, da izbrišemo blokirani račun, vključno s tem zapisom, tako da pišete na [info@riov.app](mailto:info@riov.app).
 - **Ukinitev Storitev:** če jih prenehamo ponujati, vas bomo o tem obvestili najmanj 30 dni vnaprej in vam omogočili izvoz podatkov, kadar je to izvedljivo.
 
 ## 14. Razpoložljivost

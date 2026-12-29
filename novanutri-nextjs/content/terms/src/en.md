@@ -1,6 +1,6 @@
 # Riov Terms and Conditions
 
-**Last updated: 7 December 2026** · Version 2.3
+**Last updated: 15 January 2027** · Version 2.4
 
 ## 1. Who we are
 
@@ -21,7 +21,9 @@ Your personal data is handled under our separate **Privacy Policy**. Accepting t
 
 ## 3. Eligibility
 
-The legal minimum age to use Riov is **14**, or the higher age of digital consent in your country if you live outside Spain (for example 15 in France or 16 in Romania). Below that age, you may use the Services only with the consent of a parent or guardian. To apply one simple rule everywhere, Riov uses **16** as a uniform threshold: at sign-up you confirm that you are at least 16 years old, or that your parent or guardian has consented to you using the Services. If you are under 18, you confirm that a parent or guardian agrees to you using the Services. The Services are for personal, non-commercial use. Nobody under **13** may use the Services, even with a parent's or guardian's consent.
+You must be at least **16 years old** to use Riov. This applies in every country, including to guest accounts. Nobody under 16 may use the Services, even with a parent's or guardian's consent. When you sign up, you confirm that you are at least 16 years old. If you are 16 or 17, you also confirm that a parent or guardian agrees to you using the Services. The Services are for personal, non-commercial use.
+
+**How we check age.** In current versions of the App, we check that the user is at least 16. Where the law requires the app store or operating system to share an age range with apps, the App asks the store for that range (for example Google Play Age Signals or Apple Declared Age Range). Otherwise, or if no range is available, the App asks for your birth month and year. We do not keep your birth month and year or the range the store sends. We keep only whether access was allowed or blocked, and when it was checked (see the Privacy Policy, section 12). If the result shows that the user is under 16, access to the App is blocked. Where the law requires a parent or guardian to approve use by a 16- or 17-year-old through the app store, access may stay on hold until that approval is given. If you think a block is a mistake, or you want a blocked account deleted, email [info@riov.app](mailto:info@riov.app).
 
 ## 4. Accounts and guest access
 
@@ -131,8 +133,11 @@ We grant you a personal, non-transferable, revocable licence to use the App for 
   - illegal activity
   - risk to other users or to the Services
   - long inactivity, as described in the Privacy Policy
+  - the account does not meet the minimum age in section 3
 
   Where possible, we will warn you in advance and give the reason.
+
+  **Accounts blocked for age:** if the age check shows that the user is under 16, we block access to the account instead of closing it straight away. We keep a blocked account for 30 days so that a mistake can be reported and the data can be requested, then delete the account's data. After that we keep only your sign-in details and the record that the account is blocked, for up to 3 years, so the block still applies. You can ask us to delete a blocked account, including that record, at any time by emailing [info@riov.app](mailto:info@riov.app).
 - **Discontinuing the Services:** if we stop offering them, we will give at least 30 days' notice and let you export your data where feasible.
 
 ## 14. Availability

@@ -1,6 +1,6 @@
 # Skilmálar og skilyrði Riov
 
-**Síðast uppfært: 7. desember 2026** · Útgáfa 2.3
+**Síðast uppfært: 15. janúar 2027** · Útgáfa 2.4
 
 ## 1. Hverjir við erum
 
@@ -21,7 +21,9 @@ Persónuupplýsingar þínar eru meðhöndlaðar samkvæmt aðskilinni **persón
 
 ## 3. Hæfisskilyrði
 
-Lagalegur lágmarksaldur til að nota Riov er **14**, eða hærri aldur fyrir stafrænt samþykki í landi þínu ef þú býrð utan Spánar (til dæmis 15 í Frakklandi eða 16 í Rúmeníu). Undir þeim aldri mátt þú nota þjónustuna aðeins með samþykki foreldris eða forráðamanns. Til að beita einni einfaldri reglu alls staðar notar Riov **16** sem samræmd mörk: við skráningu staðfestir þú að þú sért að minnsta kosti 16 ára, eða að foreldri þitt eða forráðamaður hafi samþykkt að þú notir þjónustuna. Ef þú ert yngri en 18 ára staðfestir þú að foreldri eða forráðamaður samþykki að þú notir þjónustuna. Þjónustan er til persónulegra nota, ekki í atvinnuskyni. Enginn yngri en **13** ára má nota þjónustuna, jafnvel ekki með samþykki foreldris eða forráðamanns.
+Þú þarft að vera að minnsta kosti **16 ára** til að nota Riov. Þetta gildir í öllum löndum, einnig fyrir gestareikninga. Enginn undir 16 ára aldri má nota Þjónustuna, ekki einu sinni með samþykki foreldris eða forráðamanns. Þegar þú skráir þig staðfestir þú að þú sért að minnsta kosti 16 ára. Ef þú ert 16 eða 17 ára staðfestir þú einnig að foreldri eða forráðamaður samþykki að þú notir Þjónustuna. Þjónustan er ætluð til persónulegrar, óviðskiptalegrar notkunar.
+
+**Hvernig við athugum aldur.** Í núverandi útgáfum appsins athugum við að notandinn sé að minnsta kosti 16 ára. Þar sem lög krefjast þess að appverslunin eða stýrikerfið deili aldursbili með öppum biður appið verslunina um það bil (til dæmis Google Play Age Signals eða Apple Declared Age Range). Annars, eða ef ekkert bil er tiltækt, biður appið um fæðingarmánuð og fæðingarár. Við geymum hvorki fæðingarmánuð þinn og fæðingarár né það bil sem verslunin sendir. Við geymum aðeins hvort aðgangur var leyfður eða lokaður, og hvenær það var athugað (sjá persónuverndarstefnuna, kafla 12). Ef niðurstaðan sýnir að notandinn er undir 16 ára aldri er aðgangi að appinu lokað. Þar sem lög krefjast þess að foreldri eða forráðamaður samþykki notkun 16 eða 17 ára einstaklings í gegnum appverslunina getur aðgangur verið í bið þar til það samþykki er veitt. Ef þú telur að lokun sé mistök, eða ef þú vilt að lokuðum reikningi sé eytt, sendu tölvupóst á [info@riov.app](mailto:info@riov.app).
 
 ## 4. Aðgangar og gestaaðgangur
 
@@ -131,8 +133,11 @@ Við veitum þér persónulegt, óframseljanlegt, afturkallanlegt leyfi til að 
   - ólögleg starfsemi
   - áhætta fyrir aðra notendur eða fyrir þjónustuna
   - langvarandi óvirkni, eins og lýst er í persónuverndarstefnunni
+  - reikningurinn uppfyllir ekki lágmarksaldurinn í kafla 3
 
   Þar sem unnt er munum við vara þig við fyrirfram og tilgreina ástæðuna.
+
+  **Reikningar sem lokað er vegna aldurs:** ef aldursathugunin sýnir að notandinn er undir 16 ára aldri lokum við aðgangi að reikningnum í stað þess að loka honum strax. Við geymum lokaðan reikning í 30 daga svo hægt sé að tilkynna mistök og biðja um gögnin, og eyðum síðan gögnum reikningsins. Eftir það geymum við aðeins innskráningarupplýsingar þínar og skráninguna um að reikningnum sé lokað, í allt að 3 ár, svo lokunin gildi áfram. Þú getur hvenær sem er beðið okkur um að eyða lokuðum reikningi, þar með talið þeirri skráningu, með því að senda tölvupóst á [info@riov.app](mailto:info@riov.app).
 - **Þjónustu hætt:** ef við hættum að bjóða hana munum við gefa að minnsta kosti 30 daga fyrirvara og leyfa þér að flytja gögn þín út þar sem unnt er.
 
 ## 14. Aðgengi

@@ -1,6 +1,6 @@
 # Riovi privaatsuspoliitika
 
-**Viimati uuendatud: 7. detsember 2026** · Versioon 2.6
+**Viimati uuendatud: 15. jaanuar 2027** · Versioon 2.8
 
 Käesolev privaatsuspoliitika selgitab, kuidas teie isikuandmeid töödeldakse, kui kasutate mobiilirakendust Riov („Rakendus“) ja veebisaiti www.riov.app („Veebisait“), koos „Teenused“. See on koostatud vastavalt ELi isikuandmete kaitse üldmäärusele (määrus (EL) 2016/679, „GDPR“) ja Hispaania isikuandmete kaitse ja digitaalsete õiguste tagamise orgaanilisele seadusele 3/2018 („LOPDGDD“).
 
@@ -43,6 +43,7 @@ Riov on toidukordade planeerimise ja toidukaupade ostmise rakendus. Selle peamis
 | Kategooria | Näited | Allikas |
 |---|---|---|
 | Konto andmed | E-post, kuvatav nimi, kasutaja ID, sisselogimisviis, parool (Google Firebase salvestab selle ainult räsina), keel, piirkond | Teie / Google'i kaudu sisselogimine |
+| Vanusekontrolli tulemus | Kas vanusekontroll lubas või blokeeris juurdepääsu ja millal seda kontrolliti. Me ei säilita teie sünnikuud ja -aastat ega rakenduste poe saadetud vanusevahemikku | Vanusekontroll Rakenduses (punkt 12) |
 | Registreerumise allikas | Kampaania märgis lingis, mille kaudu Riovini jõudsite (näiteks 'tiktok' või 'youtube'), ja registreerumise aeg | Teie kasutatud link (me ei kasuta selleks küpsiseid ega seadme salvestusruumi) |
 | Külaliskonto andmed | Anonüümne kasutaja ID ja sisu, mille loote külalisena | Luuakse automaatselt |
 | Profiiliandmed | Profiilifoto, toitumiseesmärgid, keel ja piirkond | Teie / teie seadme seaded |
@@ -79,6 +80,7 @@ Terviseandmete nõusoleku saate igal ajal anda, tagasi võtta või kustutada jao
 | Eesmärk | Õiguslik alus (GDPR) |
 |---|---|
 | Teie konto loomine ja haldamine (sealhulgas külaliskonto ja Google'i kaudu sisselogimine) ning põhifunktsioonide pakkumine: kataloog, toiduvalmistamise režiim, planeerija, Ostukorv, PDF-eksport, lemmikud | Lepingu täitmine, artikli 6 lõike 1 punkt b |
+| Kontrollimine, et kasutajad on vähemalt 16-aastased, ja juurdepääsu blokeerimine alla 16-aastastele kasutajatele | Õigustatud huvi hoida Teenused vähemalt 16-aastastele kasutajatele ja kaitsta lapsi, artikli 6 lõike 1 punkt f |
 | Allergiate, mittemeeldivate koostisosade ja toitumisviisi järgi filtreerimine; toidupäevik; toiduvalmistamise režiimi logimine; skanneri või kiirlisamise tulemuste salvestamine | Selgesõnaline nõusolek, artikli 6 lõike 1 punkt a + artikli 9 lõike 2 punkt a |
 | Tehisintellektiga toiduskanner (foto ja teie sisestatud võimalik toidunime vihje saadetakse analüüsimiseks OpenAI-le) | Nõusolek, artikli 6 lõike 1 punkt a, mida küsitakse enne esimest kasutamist. Tulemuste salvestamiseks päevikusse on vaja ka punktis 4 kirjeldatud terviseandmete nõusolekut |
 | Retseptide ja teadaannete tõlkimine tehisintellekti abil | Õigustatud huvi pakkuda sisu mitmes keeles, artikli 6 lõike 1 punkt f. Hõlmab ainult retseptide teksti, mitte isikuandmeid |
@@ -140,6 +142,8 @@ Asjakohaste kaitsemeetmete koopiat saate küsida aadressil [info@riov.app](mailt
 | Andmed | Säilitamine |
 |---|---|
 | Konto, profiil, kavad, Ostukorv, lemmikud | Kuni kustutate oma konto või kuni see kustutatakse tegevusetuse tõttu (vt allpool) |
+| Vanusekontrolli tulemus | Säilitatakse koos teie kontoga ja kustutatakse koos sellega. Kui kontroll blokeerib konto, kustutame konto andmed 30 päeva pärast blokeerimist, välja arvatud juhul, kui palute meil need varem kustutada. Pärast seda säilitame ainult teie sisselogimisandmed, kirje "blokeeritud" ja selle kuupäeva, et blokeering kehtiks edasi, kuni 3 aastat või kuni palute meil need kustutada |
+| Teie seadmesse salvestatud vanusekontrolli tulemus | Kuni kustutate Rakenduse salvestusruumi või desinstallite Rakenduse |
 | Registreerumise allikas | 12 kuud alates registreerumisest, seejärel kustutatakse (koondarvud võidakse säilitada) |
 | Tervise- ja toitumisandmed | Kuni võtate nõusoleku tagasi ja valite kustutamise või kustutate oma konto. Peatatud andmed kustutatakse samade konto reeglite kohaselt |
 | Kirjed selle kohta, et kustutasime teie terviseandmed (konto ID, kuupäev, mida kustutati; terviseandmeteta) | 3 aastat alates kustutamisest, et tõendada teie taotluse täitmist |
@@ -189,14 +193,18 @@ Teil on õigus:
 
 ## 12. Vanuse alammäär
 
-Riovi kasutamise seaduslik alammäär on **14** aastat (LOPDGDD artikkel 7). Kui elate väljaspool Hispaaniat ja teie riik on kehtestanud kõrgema digitaalse nõusoleku vanuse (näiteks 15 Prantsusmaal või 16 Rumeenias), kehtib see vanus. Sellest noorema isiku andmeid töötleme ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks reegel, palume registreerumisel igal kasutajal kinnitada, et ta on **vähemalt 16-aastane või tal on vanema või eestkostja nõusolek**. Me ei kogu teadlikult andmeid kohaldatavast vanusest nooremate laste kohta ilma selle nõusolekuta. Kui saame teada, et oleme seda teinud, kustutame need. Vanemad või eestkostjad saavad kirjutada aadressile [info@riov.app](mailto:info@riov.app). Keegi alla 13-aastane ei tohi Riovi kasutada, isegi mitte vanema või eestkostja nõusolekul. Me ei kogu teadlikult isikuandmeid alla 13-aastaste laste kohta. Kui saame teada, et oleme seda teinud, kustutame need.
+Riovi kasutamiseks peate olema vähemalt **16-aastane**. See kehtib igas riigis, sealhulgas külaliskontode puhul. Keegi alla 16-aastane ei tohi Riovi kasutada, isegi mitte vanema või eestkostja nõusolekul.
+
+**Vanusekontroll.** Rakenduse praegused versioonid kontrollivad, et kasutaja on vähemalt 16-aastane. Kui seadus nõuab, et rakenduste pood või operatsioonisüsteem jagaks rakendustega vanusevahemikku, küsib Rakendus poelt seda vahemikku (näiteks Google Play Age Signals või Apple Declared Age Range). Küsime vahemikku ainult siis, kui pood näitab, et jagamine on kohustuslik. Muul juhul või kui vahemikku pole saadaval, küsib Rakendus teie sünnikuud ja -aastat. Sünnikuud ja -aastat kasutatakse ainult selleks kontrolliks ja neid ei salvestata. Me ei salvesta vanusevahemikku ega muud teavet, mida pood saadab, ega saada midagi sellest analüütikasse, meie tehisintellekti teenusepakkujale ega meie tellimuste teenusepakkujale. Säilitame ainult tulemuse, lubatud või blokeeritud, ja kontrolli kuupäeva teie kontol. Tulemus säilitatakse ka teie seadmes. Tulemust kasutatakse ainult vanuse alammäära kohaldamiseks.
+
+**Kui juurdepääs on blokeeritud.** Kui tulemus näitab, et kasutaja on alla 16-aastane, blokeerib Rakendus juurdepääsu. Blokeering ei aegu iseenesest. Kustutame blokeeritud konto andmed 30 päeva pärast blokeerimist ja säilitame ainult piiratud kirje blokeeringu kohta (punkt 9). Kui arvate, et blokeering on viga, kui olete nüüd vähemalt 16-aastane, või kui soovite blokeeritud konto kustutada, kirjutage aadressile [info@riov.app](mailto:info@riov.app). Vanemad või eestkostjad võivad meiega ühendust võtta ka sellel aadressil. Me ei säilita teadlikult alla 16-aastaste laste isikuandmeid üle selle, mida see punkt kirjeldab. Kui saame teada, et kasutaja on alla 16-aastane, blokeerime juurdepääsu.
 
 ## 13. Veebisait, küpsised ja sarnased tehnoloogiad
 
 - **Vercel Analytics:** salvestab koondatud lehekülastused ilma küpsisteta ja ilma isiklikke identifikaatoreid salvestamata.
 - **Google reCAPTCHA** (kontaktivorm): võib seada küpsiseid ning koguda seadme- ja interaktsiooniandmeid, et tuvastada roboteid. Kohalduvad Google'i [privaatsuspoliitika](https://policies.google.com/privacy) ja [tingimused](https://policies.google.com/terms).
 - **Rangelt vajalik salvestamine:** kasutatakse ainult saidi või Rakenduse toimimiseks, näiteks selleks, et te jääksite sisselogituks.
-- **Rakendus:** kasutab sisselogimiseks, seadete ja võrguühenduseta andmete jaoks seadme kohalikku salvestusruumi. See ei kasuta reklaamiidentifikaatoreid ega kolmandate osapoolte reklaamijälgijaid ega jälgi teid teiste ettevõtete rakendustes või veebisaitidel.
+- **Rakendus:** kasutab sisselogimiseks, seadete ja võrguühenduseta andmete jaoks seadme kohalikku salvestusruumi. See ei kasuta reklaamiidentifikaatoreid ega kolmandate osapoolte reklaamijälgijaid ega jälgi teid teiste ettevõtete rakendustes või veebisaitidel. See salvestab ka vanusekontrolli tulemuse (punkt 12).
 - **Kasutusanalüütika (ainult iOS-i ja Androidi Rakendus, vabatahtlik):** kui lülitate sisse valiku **Share usage analytics** jaotises **Menu › Health data & privacy** või vastate avakuval ühekordsele küsimusele **Yes**, kasutab Rakendus Google Analytics for Firebase'i. See salvestab teie seadmesse rakenduse eksemplari identifikaatori ja saadab Google'ile teavet selle kohta, kuidas te Rakendust kasutate (vt punkt 3). Vaikimisi on see välja lülitatud ja midagi ei koguta enne, kui selle sisse lülitate. See on eraldi teie terviseandmete nõusolekust ja seda ei kasutata kunagi reklaamiks. Saate selle samas kohas igal ajal välja lülitada: kogumine lõpeb, teie seadmes olev identifikaator lähtestatakse ja juba kogutud andmed kustutatakse automaatselt 2 kuu jooksul (punkt 9). Tagasivõtmine ei mõjuta varem toimunud töötlemist. Seade järgib teie kontot, nii et kui kasutate Riovi mitmes seadmes, lõpetab teine seade kogumise järgmisel korral, kui see teie profiili laadib.
 
 Me ei kasuta reklaamiküpsiseid. Kui lisame mittevajalikke küpsiseid, küsime esmalt küpsiste bänneri kaudu teie nõusolekut ja uuendame seda punkti.

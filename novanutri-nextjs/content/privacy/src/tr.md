@@ -1,6 +1,6 @@
 # Riov Gizlilik Politikası
 
-**Son güncelleme: 7 Aralık 2026** · Sürüm 2.6
+**Son güncelleme: 15 Ocak 2027** · Sürüm 2.8
 
 Bu Gizlilik Politikası, Riov mobil uygulamasını (“Uygulama”) ve www.riov.app web sitesini (“Web Sitesi”), birlikte “Hizmetler”, kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. AB Genel Veri Koruma Tüzüğü (Tüzük (AB) 2016/679, “GDPR”) ile İspanya’nın Kişisel Verilerin Korunması ve Dijital Hakların Güvencesi hakkındaki 3/2018 sayılı Organik Kanunu (“LOPDGDD”) karşılanacak şekilde hazırlanmıştır.
 
@@ -43,6 +43,7 @@ Riov bir yemek planlama ve market uygulamasıdır. Başlıca özellikleri şunla
 | Kategori | Örnekler | Kaynak |
 |---|---|---|
 | Hesap verileri | E-posta, görünen ad, kullanıcı kimliği, oturum açma yöntemi, parola (yalnızca Google Firebase tarafından karma olarak saklanır), dil, bölge | Siz / Google ile oturum açma |
+| Yaş kontrolü sonucu | Yaş kontrolünün erişime izin verip vermediği veya erişimi engelleyip engellemediği ve kontrolün ne zaman yapıldığı. Doğum ayınızı ve yılınızı veya uygulama mağazasının gönderdiği yaş aralığını saklamayız | Uygulamadaki yaş kontrolü (bölüm 12) |
 | Kayıt kaynağı | Riov’a ulaşmak için kullandığınız bağlantıdaki kampanya etiketi (örneğin ‘tiktok’ veya ‘youtube’) ve ne zaman kaydolduğunuz | Kullandığınız bağlantı (bunun için çerez veya cihaz depolaması kullanmıyoruz) |
 | Misafir hesabı verileri | Anonim kullanıcı kimliği ve misafir olarak oluşturduğunuz içerik | Otomatik olarak oluşturulur |
 | Profil verileri | Profil fotoğrafı, beslenme hedefleri, dil ve bölge | Siz / cihaz ayarlarınız |
@@ -79,6 +80,7 @@ Sağlık verisi onayınızı istediğiniz zaman Menu › Health data & privacy b
 | Amaç | Hukuki dayanak (GDPR) |
 |---|---|
 | Hesabınızı (misafir ve Google ile oturum açma dâhil) oluşturmak ve işletmek ve temel özellikleri sunmak: katalog, pişirme modu, planlayıcı, Sepet, PDF dışa aktarma, favoriler | Sözleşmenin ifası, madde 6(1)(b) |
+| Kullanıcıların en az 16 yaşında olduğunu kontrol etmek ve 16 yaşından küçük kullanıcıların erişimini engellemek | Hizmetleri 16 yaş ve üzeri kullanıcılara ayırmak ve çocukları korumak yönündeki meşru menfaat, madde 6(1)(f) |
 | Alerji, sevmediğiniz şeyler ve beslenme filtreleme; beslenme günlüğü; pişirme modu kaydı; tarayıcı veya hızlı ekleme sonuçlarını kaydetme | Açık rıza, madde 6(1)(a) + madde 9(2)(a) |
 | Yapay zekâ yemek tarayıcı (fotoğraf ve varsa yazdığınız yemek adı ipucu analiz için OpenAI’a gönderilir) | Onay, madde 6(1)(a), ilk kullanımdan önce istenir. Sonuçları günlüğünüze kaydetmek ayrıca bölüm 4’teki sağlık verisi onayını gerektirir |
 | Tariflerin ve duyuruların yapay zekâ ile çevirisi | İçeriği birkaç dilde sunmaya ilişkin meşru menfaat, madde 6(1)(f). Bu yalnızca tarif metnini kapsar, kişisel verileri değil |
@@ -140,6 +142,8 @@ Bazı sağlayıcılar Amerika Birleşik Devletleri’nde veya Avrupa Ekonomik Al
 | Veri | Saklama |
 |---|---|
 | Hesap, profil, planlar, Sepet, favoriler | Hesabınızı silene veya hareketsizlik nedeniyle silinene kadar (aşağıya bakın) |
+| Yaş kontrolü sonucu | Hesabınızla birlikte saklanır ve onunla birlikte silinir. Kontrol bir hesabı engellerse, daha erken silmemizi istemediğiniz sürece hesabın verilerini engelden 30 gün sonra sileriz. Bundan sonra yalnızca oturum açma bilgilerinizi, "engellendi" kaydını ve tarihini, engelin geçerli kalması için en fazla 3 yıl veya siz silmemizi isteyene kadar saklarız |
+| Cihazınızda saklanan yaş kontrolü sonucu | Uygulamanın depolamasını temizleyene veya Uygulamayı kaldırana kadar |
 | Kayıt kaynağı | Kayıttan itibaren 12 ay, ardından silinir (toplam sayılar saklanabilir) |
 | Sağlık ve beslenme verileri | Onayınızı geri çekip silmeyi seçene veya hesabınızı silene kadar. Askıdaki veriler aynı hesap kurallarına göre silinir |
 | Sağlık verilerinizi sildiğimize dair kayıtlar (hesap kimliği, tarih, neyin silindiği; sağlık verisi yok) | Talebinizi yerine getirdiğimizi göstermek için silmeden itibaren 3 yıl |
@@ -189,14 +193,18 @@ Bir hakkı kullanmak için **[info@riov.app](mailto:info@riov.app)** adresine e-
 
 ## 12. Asgari yaş
 
-Riov’u kullanmak için yasal asgari yaş **14**’tür (LOPDGDD madde 7). İspanya dışında yaşıyorsanız ve ülkeniz daha yüksek bir dijital rıza yaşı belirliyorsa (örneğin Fransa’da 15 veya Romanya’da 16), o yaş geçerlidir. O yaşın altında verilerinizi yalnızca ebeveyn veya vasinin onayıyla işleriz. Her yerde tek bir kural uygulamak için kayıt sırasında her kullanıcıdan **en az 16 yaşında olduğunu veya ebeveyninin ya da vasisinin onayına sahip olduğunu** doğrulamasını isteriz. Geçerli yaşın altındaki çocuklardan bu onay olmadan bilerek veri toplamayız. Topladığımızı öğrenirsek sileriz. Ebeveynler veya vasiler [info@riov.app](mailto:info@riov.app) adresiyle iletişime geçebilir. 13 yaşın altındaki hiç kimse, ebeveyn veya vasi onayıyla bile Riov’u kullanamaz. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız. Topladığımızı öğrenirsek sileriz.
+Riov’u kullanmak için en az **16 yaşında** olmalısınız. Bu kural her ülkede, misafir hesapları için de geçerlidir. 16 yaşından küçük hiç kimse, ebeveyn veya vasi onayı olsa bile Riov’u kullanamaz.
+
+**Yaş kontrolü.** Uygulamanın güncel sürümleri kullanıcının en az 16 yaşında olduğunu kontrol eder. Yasanın uygulama mağazasının veya işletim sisteminin uygulamalarla bir yaş aralığı paylaşmasını zorunlu kıldığı yerlerde Uygulama bu aralığı mağazadan ister (örneğin Google Play Age Signals veya Apple Declared Age Range). Aralığı yalnızca mağaza paylaşımın zorunlu olduğunu belirttiğinde isteriz. Aksi halde veya bir aralık yoksa Uygulama doğum ayınızı ve yılınızı sorar. Doğum ayı ve yılı yalnızca bu kontrol için kullanılır ve saklanmaz. Yaş aralığını veya mağazanın gönderdiği diğer bilgileri saklamayız ve bunların hiçbirini analitiğe, yapay zekâ sağlayıcımıza veya abonelik sağlayıcımıza göndermeyiz. Yalnızca sonucu, izin verildi veya engellendi, ve kontrolün tarihini hesabınızda saklarız. Sonuç cihazınızda da saklanır. Sonuç yalnızca asgari yaşı uygulamak için kullanılır.
+
+**Erişim engellenirse.** Sonuç kullanıcının 16 yaşından küçük olduğunu gösterirse Uygulama erişimi engeller. Engel kendiliğinden sona ermez. Engellenmiş bir hesabın verilerini engelden 30 gün sonra sileriz ve yalnızca sınırlı bir engel kaydı saklarız (bölüm 9). Bir engelin hata olduğunu düşünüyorsanız, artık 16 yaşında veya daha büyükseniz ya da engellenmiş bir hesabın silinmesini istiyorsanız [info@riov.app](mailto:info@riov.app) adresine yazın. Ebeveynler veya vasiler de bu adresten bize ulaşabilir. Bu bölümde açıklananın ötesinde 16 yaşından küçük çocukların kişisel verilerini bilerek saklamayız. Bir kullanıcının 16 yaşından küçük olduğunu öğrenirsek erişimi engelleriz.
 
 ## 13. Web Sitesi, çerezler ve benzeri teknolojiler
 
 - **Vercel Analytics:** çerez kullanmadan ve kişisel tanımlayıcıları saklamadan toplulaştırılmış sayfa ziyaretlerini kaydeder.
 - **Google reCAPTCHA** (iletişim formu): botları tespit etmek için çerez yerleştirebilir ve cihaz ile etkileşim verilerini toplayabilir. Google’ın [Gizlilik Politikası](https://policies.google.com/privacy) ve [Şartları](https://policies.google.com/terms) geçerlidir.
 - **Kesinlikle gerekli depolama:** yalnızca siteyi veya Uygulamayı çalıştırmak için, örneğin oturumunuzu açık tutmak için kullanılır.
-- **Uygulama:** oturum açma, ayarlar ve çevrimdışı veriler için yerel cihaz depolaması kullanır. Reklam tanımlayıcıları veya üçüncü taraf reklam izleyicileri kullanmaz ve sizi diğer şirketlerin uygulamaları veya web siteleri arasında izlemez.
+- **Uygulama:** oturum açma, ayarlar ve çevrimdışı veriler için yerel cihaz depolaması kullanır. Reklam tanımlayıcıları veya üçüncü taraf reklam izleyicileri kullanmaz ve sizi diğer şirketlerin uygulamaları veya web siteleri arasında izlemez. Yaş kontrolünün sonucunu da saklar (bölüm 12).
 - **Kullanım analitiği (yalnızca iOS ve Android Uygulaması, isteğe bağlı):** **Menu › Health data & privacy** bölümünde **Share usage analytics** seçeneğini açarsanız ya da Ana ekranda bununla ilgili tek seferlik soruya **Yes** yanıtı verirseniz Uygulama Google Analytics for Firebase kullanır. Cihazınızda bir uygulama örneği kimliği saklar ve Uygulamayı nasıl kullandığınıza dair bilgileri Google’a gönderir (bkz. bölüm 3). Varsayılan olarak kapalıdır ve siz açana kadar hiçbir şey toplanmaz. Sağlık verisi onayınızdan ayrıdır ve asla reklam için kullanılmaz. Aynı yerden istediğiniz zaman kapatabilirsiniz: toplama durur, cihazınızdaki kimlik sıfırlanır ve halihazırda toplanan veriler 2 ay içinde otomatik olarak silinir (bölüm 9). Geri çekme, daha önce gerçekleşen işlemeyi etkilemez. Ayar hesabınızı izler; bu nedenle Riov’u birden fazla cihazda kullanıyorsanız, başka bir cihaz profilinizi bir sonraki yüklediğinde toplamayı durdurur.
 
 Reklam çerezleri kullanmıyoruz. Zorunlu olmayan çerezler eklersek önce bir çerez bannerı aracılığıyla onayınızı isteyecek ve bu bölümü güncelleyeceğiz.

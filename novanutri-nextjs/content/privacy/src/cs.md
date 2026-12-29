@@ -1,6 +1,6 @@
 # Zásady ochrany osobních údajů Riov
 
-**Poslední aktualizace: 7. prosince 2026** · Verze 2.6
+**Poslední aktualizace: 15. ledna 2027** · Verze 2.8
 
 Tyto Zásady ochrany osobních údajů vysvětlují, jak se zpracovávají vaše osobní údaje, když používáte mobilní aplikaci Riov („Aplikace“) a webové stránky www.riov.app („Web“), společně „Služby“. Byly vypracovány tak, aby splňovaly obecné nařízení EU o ochraně osobních údajů (nařízení (EU) 2016/679, „GDPR“) a španělský základní zákon (Ley Orgánica) 3/2018 o ochraně osobních údajů a zaručení digitálních práv („LOPDGDD“).
 
@@ -43,6 +43,7 @@ Riov je aplikace pro plánování jídel a nákupů potravin. Jejími hlavními 
 | Kategorie | Příklady | Zdroj |
 |---|---|---|
 | Údaje o účtu | E-mail, zobrazované jméno, ID uživatele, způsob přihlášení, heslo (ukládá se pouze jako hash u Google Firebase), jazyk, region | Vy / přihlášení přes Google |
+| Výsledek ověření věku | Zda ověření věku přístup povolilo nebo zablokovalo a kdy k ověření došlo. Neuchováváme váš měsíc a rok narození ani věkové rozmezí zaslané obchodem s aplikacemi | Ověření věku v Aplikaci (oddíl 12) |
 | Zdroj registrace | Označení kampaně v odkazu, kterým jste se k Riov dostali (například ‚tiktok‘ nebo ‚youtube‘), a okamžik registrace | Odkaz, který jste použili (nepoužíváme k tomu cookies ani úložiště zařízení) |
 | Údaje hostovského účtu | Anonymní ID uživatele a obsah, který vytvoříte jako host | Generováno automaticky |
 | Údaje profilu | Profilová fotografie, výživové cíle, jazyk a region | Vy / nastavení vašeho zařízení |
@@ -79,6 +80,7 @@ Souhlas se zdravotními údaji můžete kdykoli udělit, odvolat nebo smazat v M
 | Účel | Právní základ (GDPR) |
 |---|---|
 | Vytvoření a provoz vašeho účtu (včetně hostovského účtu a přihlášení přes Google) a poskytování základních funkcí: katalog, režim vaření, plánovač, Košík, export do PDF, oblíbené | Plnění smlouvy, čl. 6 odst. 1 písm. b) |
+| Ověření, že uživatelům je alespoň 16 let, a zablokování přístupu uživatelům mladším 16 let | Oprávněný zájem na tom, aby Služby zůstaly určeny uživatelům od 16 let, a na ochraně dětí, čl. 6 odst. 1 písm. f) |
 | Filtrování podle alergií, surovin, které nemáte rádi, a stravy; výživový deník; zaznamenávání z režimu vaření; ukládání výsledků ze skeneru nebo rychlého přidání | Výslovný souhlas, čl. 6 odst. 1 písm. a) + čl. 9 odst. 2 písm. a) |
 | Skener jídla s AI (fotografie a případná nápověda k názvu jídla, kterou zadáte, se k analýze odesílají společnosti OpenAI) | Souhlas, čl. 6 odst. 1 písm. a), vyžádaný před prvním použitím. Uložení výsledků do vašeho deníku vyžaduje také souhlas se zdravotními údaji z oddílu 4 |
 | Překlad receptů a oznámení pomocí AI | Oprávněný zájem nabízet obsah ve více jazycích, čl. 6 odst. 1 písm. f). Týká se pouze textu receptů, nikoli osobních údajů |
@@ -140,6 +142,8 @@ O kopii příslušných záruk můžete požádat na [info@riov.app](mailto:info
 | Údaje | Doba uchování |
 |---|---|
 | Účet, profil, plány, Košík, oblíbené | Dokud svůj účet nesmažete, nebo dokud se nesmaže pro nečinnost (viz níže) |
+| Výsledek ověření věku | Uchovává se s vaším účtem a maže se spolu s ním. Pokud ověření účet zablokuje, smažeme údaje účtu 30 dní po zablokování, pokud nás nepožádáte o dřívější smazání. Poté uchováváme pouze vaše přihlašovací údaje, záznam „zablokováno“ a jeho datum, aby zablokování nadále platilo, nejvýše 3 roky nebo dokud nás nepožádáte o jejich smazání |
+| Výsledek ověření věku uložený ve vašem zařízení | Dokud nevymažete úložiště Aplikace nebo Aplikaci neodinstalujete |
 | Zdroj registrace | 12 měsíců od registrace, poté se smaže (celkové počty mohou být zachovány) |
 | Zdravotní a stravovací údaje | Dokud neodvoláte souhlas a nezvolíte smazání, nebo dokud nesmažete účet. Pozastavené údaje se mažou podle stejných pravidel pro účty |
 | Záznamy o tom, že jsme smazali vaše zdravotní údaje (ID účtu, datum, co bylo smazáno; žádné zdravotní údaje) | 3 roky od smazání, abychom prokázali, že jsme vaší žádosti vyhověli |
@@ -189,14 +193,18 @@ Chcete-li některé právo uplatnit, napište na **[info@riov.app](mailto:info@r
 
 ## 12. Minimální věk
 
-Zákonný minimální věk pro používání Riov je **14** let (čl. 7 LOPDGDD). Pokud žijete mimo Španělsko a vaše země stanoví vyšší věk pro digitální souhlas (například 15 ve Francii nebo 16 v Rumunsku), platí tento věk. Pod touto věkovou hranicí zpracováváme vaše údaje jen se souhlasem rodiče nebo zákonného zástupce. Abychom všude uplatňovali jedno pravidlo, žádáme při registraci každého uživatele, aby potvrdil, že mu je **nejméně 16 let, nebo že má souhlas rodiče či zákonného zástupce**. Vědomě neshromažďujeme údaje od dětí pod příslušnou věkovou hranicí bez tohoto souhlasu. Pokud zjistíme, že jsme tak učinili, údaje smažeme. Rodiče nebo zákonní zástupci mohou kontaktovat [info@riov.app](mailto:info@riov.app). Nikdo mladší 13 let nesmí Riov používat, ani se souhlasem rodiče nebo zákonného zástupce. Vědomě neshromažďujeme osobní údaje od dětí mladších 13 let. Pokud zjistíme, že jsme tak učinili, údaje smažeme.
+K používání Riov musíte mít alespoň **16 let**. Platí to v každé zemi, včetně hostovských účtů. Nikdo mladší 16 let nesmí Riov používat, a to ani se souhlasem rodiče nebo zákonného zástupce.
+
+**Ověření věku.** Aktuální verze Aplikace ověřují, že uživateli je alespoň 16 let. Kde zákon vyžaduje, aby obchod s aplikacemi nebo operační systém sdílel s aplikacemi věkové rozmezí, požádá Aplikace obchod o toto rozmezí (například Google Play Age Signals nebo Apple Declared Age Range). O rozmezí žádáme pouze tam, kde obchod uvede, že je sdílení vyžadováno. Jinak, nebo pokud žádné rozmezí není k dispozici, požádá Aplikace o váš měsíc a rok narození. Měsíc a rok narození se používají pouze k tomuto ověření a neukládají se. Neukládáme věkové rozmezí ani jiné informace, které obchod odešle, a nic z toho neposíláme do analytiky, našemu poskytovateli AI ani našemu poskytovateli předplatného. Uchováváme pouze výsledek, povoleno nebo zablokováno, a datum ověření, a to ve vašem účtu. Výsledek se uchovává také ve vašem zařízení. Výsledek se používá pouze k uplatnění minimálního věku.
+
+**Pokud je přístup zablokován.** Pokud výsledek ukáže, že uživateli je méně než 16 let, Aplikace přístup zablokuje. Zablokování samo nevyprší. Údaje zablokovaného účtu smažeme 30 dní po zablokování a uchováme pouze omezený záznam o zablokování (oddíl 9). Pokud se domníváte, že zablokování je omyl, pokud vám už je 16 let nebo více, nebo pokud chcete zablokovaný účet smazat, napište na [info@riov.app](mailto:info@riov.app). Rodiče nebo zákonní zástupci nás mohou kontaktovat také na této adrese. Vědomě neuchováváme osobní údaje dětí mladších 16 let nad rámec toho, co tento oddíl popisuje. Pokud zjistíme, že uživateli je méně než 16 let, přístup zablokujeme.
 
 ## 13. Web, cookies a podobné technologie
 
 - **Vercel Analytics:** zaznamenává agregované návštěvy stránek bez cookies a bez ukládání osobních identifikátorů.
 - **Google reCAPTCHA** (kontaktní formulář): může ukládat cookies a shromažďovat údaje o zařízení a interakci, aby odhalila boty. Platí [Zásady ochrany soukromí](https://policies.google.com/privacy) a [Smluvní podmínky](https://policies.google.com/terms) společnosti Google.
 - **Nezbytně nutné úložiště:** používá se pouze k provozu Webu nebo Aplikace, například k tomu, abyste zůstali přihlášeni.
-- **Aplikace:** používá místní úložiště zařízení pro přihlášení, nastavení a offline data. Aplikace nepoužívá reklamní identifikátory ani reklamní sledovače třetích stran a nesleduje vás napříč aplikacemi či weby jiných společností.
+- **Aplikace:** používá místní úložiště zařízení pro přihlášení, nastavení a offline data. Aplikace nepoužívá reklamní identifikátory ani reklamní sledovače třetích stran a nesleduje vás napříč aplikacemi či weby jiných společností. Uchovává také výsledek ověření věku (oddíl 12).
 - **Analytika používání (pouze Aplikace pro iOS a Android, volitelná):** pokud zapnete **Share usage analytics** v **Menu › Health data & privacy** nebo odpovíte **Yes** na jednorázovou otázku o ní na úvodní obrazovce, Aplikace používá Google Analytics for Firebase. Aplikace ve vašem zařízení uloží ID instance aplikace a odešle společnosti Google informace o tom, jak Aplikaci používáte (viz oddíl 3). Analytika je ve výchozím stavu vypnutá a dokud ji nezapnete, nic se neshromažďuje. Je oddělená od vašeho souhlasu se zdravotními údaji a nikdy se nepoužívá k reklamě. Můžete ji kdykoli vypnout na stejném místě: shromažďování se zastaví, identifikátor ve vašem zařízení se resetuje a již shromážděné údaje se automaticky smažou do 2 měsíců (oddíl 9). Odvolání nemá vliv na zpracování, které proběhlo dříve. Nastavení se řídí vaším účtem, takže pokud používáte Riov na více zařízeních, jiné zařízení přestane shromažďovat údaje při příštím načtení vašeho profilu.
 
 Nepoužíváme reklamní cookies. Pokud přidáme cookies, které nejsou nezbytně nutné, nejprve vás požádáme o souhlas prostřednictvím cookie lišty a aktualizujeme tento oddíl.

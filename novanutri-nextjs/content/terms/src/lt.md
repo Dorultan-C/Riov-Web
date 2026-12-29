@@ -1,6 +1,6 @@
 # Riov naudojimo sąlygos
 
-**Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.** · Versija 2.3
+**Paskutinį kartą atnaujinta: 2027 m. sausio 15 d.** · Versija 2.4
 
 ## 1. Kas mes esame
 
@@ -21,7 +21,9 @@ Jūsų asmens duomenys tvarkomi pagal atskirą mūsų **Privatumo politiką**. �
 
 ## 3. Teisė naudotis
 
-Mažiausias teisėtas amžius naudotis Riov yra **14 metų**, o jei gyvenate ne Ispanijoje, – aukštesnis skaitmeninio sutikimo amžius jūsų šalyje (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje). Jaunesni asmenys Paslaugomis gali naudotis tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena paprasta taisyklė, Riov taiko vienodą **16 metų** ribą: registruodamiesi patvirtinate, kad jums yra bent 16 metų arba kad jūsų tėvai ar globėjas sutiko, jog naudotumėtės Paslaugomis. Jei jums nėra 18 metų, patvirtinate, kad tėvai ar globėjas sutinka, jog naudotumėtės Paslaugomis. Paslaugos skirtos asmeniniam, nekomerciniam naudojimui. Niekas, jaunesnis nei **13** metų, negali naudotis Paslaugomis, net turėdamas tėvų ar globėjo sutikimą.
+Norėdami naudotis Riov, turite būti bent **16 metų**. Tai taikoma kiekvienoje šalyje, įskaitant svečio paskyras. Niekas, jaunesnis nei 16 metų, negali naudotis Paslaugomis, net turėdamas tėvų ar globėjo sutikimą. Registruodamiesi patvirtinate, kad jums yra bent 16 metų. Jei jums 16 ar 17 metų, taip pat patvirtinate, kad tėvai ar globėjas sutinka, kad naudotumėtės Paslaugomis. Paslaugos skirtos asmeniniam, nekomerciniam naudojimui.
+
+**Kaip tikriname amžių.** Dabartinėse Programėlės versijose tikriname, kad naudotojui yra bent 16 metų. Kai įstatymas reikalauja, kad programėlių parduotuvė ar operacinė sistema dalytųsi amžiaus intervalu su programėlėmis, Programėlė prašo parduotuvės šio intervalo (pavyzdžiui, Google Play Age Signals arba Apple Declared Age Range). Kitais atvejais arba jei intervalo nėra, Programėlė prašo jūsų gimimo mėnesio ir metų. Nesaugome jūsų gimimo mėnesio ir metų nei parduotuvės atsiųsto intervalo. Saugome tik tai, ar prieiga buvo leista, ar užblokuota, ir kada tai buvo patikrinta (žr. Privatumo politiką, 12 skyrių). Jei rezultatas rodo, kad naudotojui mažiau nei 16 metų, prieiga prie Programėlės užblokuojama. Kai įstatymas reikalauja, kad tėvai ar globėjas per parduotuvę patvirtintų 16 ar 17 metų asmens naudojimąsi, prieiga gali likti sustabdyta, kol šis patvirtinimas bus duotas. Jei manote, kad blokavimas yra klaida, arba norite, kad užblokuota paskyra būtų ištrinta, rašykite adresu [info@riov.app](mailto:info@riov.app).
 
 ## 4. Paskyros ir svečio prieiga
 
@@ -131,8 +133,11 @@ Suteikiame jums asmeninę, neperduodamą, atšaukiamą licenciją naudoti Progra
   - neteisėta veikla
   - pavojus kitiems naudotojams ar Paslaugoms
   - ilgas neaktyvumas, kaip aprašyta Privatumo politikoje
+  - paskyra neatitinka 3 skyriuje nustatyto mažiausio amžiaus
 
   Kai įmanoma, iš anksto jus įspėsime ir nurodysime priežastį.
+
+  **Dėl amžiaus užblokuotos paskyros:** jei amžiaus patikra rodo, kad naudotojui mažiau nei 16 metų, blokuojame prieigą prie paskyros, užuot ją iškart uždarę. Užblokuotą paskyrą saugome 30 dienų, kad būtų galima pranešti apie klaidą ir paprašyti duomenų, o tada ištriname paskyros duomenis. Po to saugome tik jūsų prisijungimo duomenis ir įrašą, kad paskyra užblokuota, ne ilgiau kaip 3 metus, kad blokavimas ir toliau galiotų. Bet kada galite paprašyti mūsų ištrinti užblokuotą paskyrą, įskaitant šį įrašą, parašę adresu [info@riov.app](mailto:info@riov.app).
 - **Paslaugų nutraukimas:** jei nustosime jas teikti, apie tai pranešime ne mažiau kaip prieš 30 dienų ir, kai įmanoma, leisime jums eksportuoti savo duomenis.
 
 ## 14. Prieinamumas

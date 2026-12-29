@@ -1,6 +1,6 @@
 # A Riov adatvédelmi tájékoztatója
 
-**Utolsó frissítés: 2026. december 7.** · Verzió: 2.6
+**Utolsó frissítés: 2027. január 15.** · Verzió: 2.8
 
 Ez az adatvédelmi tájékoztató elmagyarázza, hogyan kezeljük az Ön személyes adatait, amikor a Riov mobilalkalmazást (az „Alkalmazás”) és a www.riov.app weboldalt (a „Weboldal”, együtt: a „Szolgáltatások”) használja. A tájékoztató az uniós általános adatvédelmi rendelet (az (EU) 2016/679 rendelet, „GDPR”) és a személyes adatok védelméről és a digitális jogok biztosításáról szóló 3/2018. számú spanyol sarkalatos törvény („LOPDGDD”) követelményeinek megfelelően készült.
 
@@ -43,6 +43,7 @@ A Riov étkezéstervező és bevásárló alkalmazás. Fő funkciói:
 | Kategória | Példák | Forrás |
 |---|---|---|
 | Fiókadatok | E-mail-cím, megjelenített név, felhasználói azonosító, bejelentkezési mód, jelszó (a Google Firebase csak hash formájában tárolja), nyelv, régió | Ön / Google-bejelentkezés |
+| Az életkor-ellenőrzés eredménye | Hogy az életkor-ellenőrzés engedélyezte vagy letiltotta-e a hozzáférést, és mikor történt az ellenőrzés. Nem őrizzük meg a születési hónapját és évét, sem az alkalmazásbolt által küldött életkori tartományt | Az életkor-ellenőrzés az Alkalmazásban (12. szakasz) |
 | Regisztrációs forrás | A Riovhoz vezető link kampánycímkéje (például 'tiktok' vagy 'youtube') és a regisztráció időpontja | Az Ön által használt link (ehhez nem használunk sütiket vagy az eszközön való tárolást) |
 | Vendégfiók adatai | Névtelen felhasználói azonosító és a vendégként létrehozott tartalom | Automatikusan jön létre |
 | Profiladatok | Profilfotó, táplálkozási célok, nyelv és régió | Ön / az eszköze beállításai |
@@ -79,6 +80,7 @@ Egészségügyi adatokra vonatkozó hozzájárulását bármikor megadhatja, vis
 | Cél | Jogalap (GDPR) |
 |---|---|
 | Fiókjának létrehozása és működtetése (beleértve a vendégfiókot és a Google-bejelentkezést) és az alapfunkciók biztosítása: katalógus, főzési mód, tervező, Kosár, PDF-export, kedvencek | Szerződés teljesítése, 6. cikk (1) bekezdés b) pont |
+| Annak ellenőrzése, hogy a felhasználók legalább 16 évesek, és a hozzáférés letiltása a 16 év alatti felhasználók számára | Jogos érdek ahhoz, hogy a Szolgáltatások a 16 éves és idősebb felhasználók számára maradjanak, és a gyermekek védelméhez, 6. cikk (1) bekezdés f) pont |
 | Szűrés allergiák, nem kedvelt hozzávalók és étrend szerint; táplálkozási napló; rögzítés főzési módban; szkenner- vagy gyors hozzáadási eredmények mentése | Kifejezett hozzájárulás, 6. cikk (1) bekezdés a) pont + 9. cikk (2) bekezdés a) pont |
 | MI-ételszkenner (a fotót és az Ön által esetleg beírt ételnév-tippet elemzésre az OpenAI-nak küldjük) | Hozzájárulás, 6. cikk (1) bekezdés a) pont, amelyet az első használat előtt kérünk. Az eredmények naplóba mentéséhez a 4. szakasz szerinti, egészségügyi adatokra vonatkozó hozzájárulás is szükséges |
 | Receptek és közlemények MI-fordítása | Jogos érdek a tartalom több nyelven való kínálásához, 6. cikk (1) bekezdés f) pont. Ez csak a receptek szövegét érinti, személyes adatokat nem |
@@ -140,6 +142,8 @@ A vonatkozó garanciák másolatát az [info@riov.app](mailto:info@riov.app) cí
 | Adat | Megőrzés |
 |---|---|
 | Fiók, profil, tervek, Kosár, kedvencek | Amíg Ön nem törli a fiókját, vagy amíg inaktivitás miatt nem töröljük (lásd alább) |
+| Az életkor-ellenőrzés eredménye | A fiókjával együtt őrizzük meg, és azzal együtt töröljük. Ha az ellenőrzés letilt egy fiókot, a fiók adatait a letiltás után 30 nappal töröljük, kivéve ha korábbi törlést kér. Ezt követően csak a bejelentkezési adatait, a „letiltva” nyilvántartást és annak dátumát őrizzük meg, hogy a letiltás továbbra is érvényes legyen, legfeljebb 3 évig, vagy amíg nem kéri a törlésüket |
+| Az eszközén tárolt életkor-ellenőrzési eredmény | Amíg nem törli az Alkalmazás tárhelyét, vagy nem távolítja el az Alkalmazást |
 | Regisztrációs forrás | A regisztrációtól számított 12 hónapig, utána töröljük (az összesített számok megőrizhetők) |
 | Egészségügyi és étrendi adatok | Amíg vissza nem vonja a hozzájárulását és a törlést választja, vagy amíg nem törli a fiókját. A szüneteltetett adatokat ugyanazon fiókszabályok szerint töröljük |
 | Nyilvántartás arról, hogy töröltük az egészségügyi adatait (fiókazonosító, dátum, mi került törlésre; egészségügyi adatok nélkül) | A törléstől számított 3 évig, annak igazolására, hogy teljesítettük a kérelmét |
@@ -189,14 +193,18 @@ Jogai gyakorlásához írjon az **[info@riov.app](mailto:info@riov.app)** címre
 
 ## 12. Korhatár
 
-A Riov használatának törvényes alsó korhatára **14** év (LOPDGDD 7. cikk). Ha Ön Spanyolországon kívül él, és az Ön országa magasabb digitális beleegyezési korhatárt határoz meg (például Franciaországban 15, Romániában 16 év), akkor az a korhatár alkalmazandó. E korhatár alatt adatait csak szülő vagy gondviselő hozzájárulásával kezeljük. Hogy mindenhol egyetlen szabályt alkalmazzunk, a regisztrációkor minden felhasználótól kérjük annak megerősítését, hogy **legalább 16 éves, vagy rendelkezik szülője vagy gondviselője hozzájárulásával**. Nem gyűjtünk tudatosan adatokat az alkalmazandó korhatár alatti gyermekektől e hozzájárulás nélkül. Ha tudomásunkra jut, hogy ez mégis megtörtént, az adatokat töröljük. Szülők vagy gondviselők az [info@riov.app](mailto:info@riov.app) címen vehetik fel velünk a kapcsolatot. Senki sem használhatja a Riovot 13 éves kora alatt, még szülő vagy gondviselő hozzájárulásával sem. Nem gyűjtünk tudatosan személyes adatokat 13 év alatti gyermekektől. Ha tudomásunkra jut, hogy ez mégis megtörtént, az adatokat töröljük.
+A Riov használatához legalább **16 évesnek** kell lennie. Ez minden országban érvényes, a vendégfiókokra is. Senki sem használhatja a Riovot 16 éves kora alatt, még szülő vagy gondviselő hozzájárulásával sem.
+
+**Életkor-ellenőrzés.** Az Alkalmazás jelenlegi verziói ellenőrzik, hogy a felhasználó legalább 16 éves. Ahol a törvény előírja, hogy az alkalmazásbolt vagy az operációs rendszer életkori tartományt osszon meg az alkalmazásokkal, az Alkalmazás ezt a tartományt kéri az áruháztól (például Google Play Age Signals vagy Apple Declared Age Range). A tartományt csak ott kérjük, ahol az áruház jelzi, hogy a megosztás kötelező. Egyébként, vagy ha nincs elérhető tartomány, az Alkalmazás a születési hónapját és évét kéri. A születési hónapot és évet csak ehhez az ellenőrzéshez használjuk, és nem tároljuk. Nem tároljuk az életkori tartományt vagy az áruház által küldött egyéb információkat, és ezekből semmit sem küldünk az elemzésnek, az MI-szolgáltatónknak vagy az előfizetési szolgáltatónknak. Csak az eredményt — engedélyezve vagy letiltva — és az ellenőrzés dátumát őrizzük meg a fiókján. Az eredmény az eszközén is megmarad. Az eredményt csak az alsó korhatár alkalmazására használjuk.
+
+**Ha a hozzáférés le van tiltva.** Ha az eredmény azt mutatja, hogy a felhasználó 16 évesnél fiatalabb, az Alkalmazás letiltja a hozzáférést. A letiltás magától nem jár le. A letiltott fiók adatait a letiltás után 30 nappal töröljük, és csak a letiltás korlátozott nyilvántartását őrizzük meg (9. szakasz). Ha úgy véli, hogy a letiltás tévedés, ha már 16 éves vagy idősebb, vagy ha töröltetni szeretne egy letiltott fiókot, írjon az [info@riov.app](mailto:info@riov.app) címre. Szülők vagy gondviselők ezen a címen is kapcsolatba léphetnek velünk. Tudatosan nem őrzünk 16 év alatti gyermekek személyes adatait azon túl, amit ez a szakasz leír. Ha tudomásunkra jut, hogy egy felhasználó 16 évesnél fiatalabb, letiltjuk a hozzáférést.
 
 ## 13. Weboldal, sütik és hasonló technológiák
 
 - **Vercel Analytics:** sütik nélkül és személyes azonosítók tárolása nélkül rögzíti az összesített oldallátogatásokat.
 - **Google reCAPTCHA** (kapcsolatfelvételi űrlap): sütiket helyezhet el, valamint eszköz- és interakciós adatokat gyűjthet a botok felismeréséhez. A Google [adatvédelmi irányelvei](https://policies.google.com/privacy) és [feltételei](https://policies.google.com/terms) alkalmazandók.
 - **Feltétlenül szükséges tárolás:** csak a weboldal vagy az Alkalmazás működtetésére szolgál, például hogy bejelentkezve maradjon.
-- **Alkalmazás:** az eszköz helyi tárhelyét használja a bejelentkezéshez, a beállításokhoz és az offline adatokhoz. Nem használ reklámazonosítókat vagy harmadik féltől származó reklámkövetőket, és nem követi Önt más vállalatok alkalmazásaiban vagy weboldalain.
+- **Alkalmazás:** az eszköz helyi tárhelyét használja a bejelentkezéshez, a beállításokhoz és az offline adatokhoz. Nem használ reklámazonosítókat vagy harmadik féltől származó reklámkövetőket, és nem követi Önt más vállalatok alkalmazásaiban vagy weboldalain. Az életkor-ellenőrzés eredményét is tárolja (12. szakasz).
 - **Használati analitika (csak az iOS- és Android-alkalmazásban, nem kötelező):** ha bekapcsolja a **Share usage analytics** lehetőséget a **Menu › Health data & privacy** menüpontban, vagy a kezdőképernyőn megjelenő egyszeri kérdésre **Yes** választ ad, az Alkalmazás a Google Analytics for Firebase szolgáltatást használja. Ez egy alkalmazáspéldány-azonosítót tárol az eszközén, és információkat küld a Google-nak arról, hogyan használja az Alkalmazást (lásd a 3. szakaszt). Alapértelmezés szerint ki van kapcsolva, és semmit nem gyűjtünk, amíg be nem kapcsolja. Elkülönül az egészségügyi adatokra vonatkozó hozzájárulásától, és soha nem használjuk reklámcélra. Ugyanott bármikor kikapcsolhatja: a gyűjtés leáll, az eszközén lévő azonosító visszaáll, a már összegyűjtött adatok pedig 2 hónapon belül automatikusan törlődnek (9. szakasz). A visszavonás nem érinti a korábban történt adatkezelést. A beállítás a fiókjához kötődik, így ha a Riovot több eszközön használja, egy másik eszköz a profilja következő betöltésekor leállítja a gyűjtést.
 
 Reklámsütiket nem használunk. Ha nem feltétlenül szükséges sütiket vezetünk be, előbb egy sütisávban kérjük a hozzájárulását, és frissítjük ezt a szakaszt.

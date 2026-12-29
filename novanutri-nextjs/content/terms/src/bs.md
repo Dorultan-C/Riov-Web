@@ -1,6 +1,6 @@
 # Uslovi korištenja Riova
 
-**Posljednje ažuriranje: 7. decembra 2026.** · Verzija 2.3
+**Posljednje ažuriranje: 15. januara 2027.** · Verzija 2.4
 
 ## 1. Ko smo mi
 
@@ -21,7 +21,9 @@ Vašim se ličnim podacima postupa u skladu s našom zasebnom **Politikom privat
 
 ## 3. Uslovi za korištenje
 
-Zakonska minimalna dob za korištenje Riova je **14** godina ili viša dob digitalne saglasnosti u vašoj zemlji ako živite izvan Španije (na primjer 15 u Francuskoj ili 16 u Rumuniji). Ispod te dobi Usluge smijete koristiti samo uz saglasnost roditelja ili staratelja. Kako bi se svuda primjenjivalo jedno jednostavno pravilo, Riov kao jedinstveni prag primjenjuje dob od **16** godina: pri registraciji potvrđujete da imate najmanje 16 godina ili da je vaš roditelj ili staratelj dao saglasnost da koristite Usluge. Ako ste mlađi od 18 godina, potvrđujete da se roditelj ili staratelj slaže s time da koristite Usluge. Usluge su namijenjene ličnoj, nekomercijalnoj upotrebi. Niko mlađi od **13** godina ne smije koristiti Usluge, čak ni uz saglasnost roditelja ili staratelja.
+Morate imati najmanje **16 godina** da biste koristili Riov. To važi u svakoj zemlji, uključujući naloge gostiju. Niko mlađi od 16 godina ne smije koristiti Usluge, čak ni uz saglasnost roditelja ili staratelja. Pri registraciji potvrđujete da imate najmanje 16 godina. Ako imate 16 ili 17 godina, potvrđujete i da se roditelj ili staratelj slaže s tim da koristite Usluge. Usluge su namijenjene ličnoj, nekomercijalnoj upotrebi.
+
+**Kako provjeravamo dob.** U trenutnim verzijama Aplikacije provjeravamo da korisnik ima najmanje 16 godina. Gdje zakon zahtijeva da prodavnica aplikacija ili operativni sistem dijeli raspon dobi s aplikacijama, Aplikacija od prodavnice traži taj raspon (na primjer Google Play Age Signals ili Apple Declared Age Range). Inače, ili ako raspon nije dostupan, Aplikacija traži vaš mjesec i godinu rođenja. Ne čuvamo vaš mjesec i godinu rođenja niti raspon koji prodavnica šalje. Čuvamo samo da li je pristup dozvoljen ili blokiran i kada je to provjereno (vidjeti Politiku privatnosti, odjeljak 12). Ako rezultat pokaže da je korisnik mlađi od 16 godina, pristup Aplikaciji se blokira. Gdje zakon zahtijeva da roditelj ili staratelj putem prodavnice odobri korištenje osobe od 16 ili 17 godina, pristup može ostati na čekanju dok se to odobrenje ne da. Ako smatrate da je blokada greška ili želite da se blokirani nalog izbriše, pišite na [info@riov.app](mailto:info@riov.app).
 
 ## 4. Nalozi i pristup za goste
 
@@ -131,8 +133,11 @@ Dajemo vam ličnu, neprenosivu i opozivu licencu za upotrebu Aplikacije u njenu 
   - nezakonita aktivnost
   - rizik za druge korisnike ili za Usluge
   - duža neaktivnost, kako je opisano u Politici privatnosti
+  - nalog ne ispunjava minimalnu dob iz odjeljka 3
 
   Kada je to moguće, unaprijed ćemo vas upozoriti i navesti razlog.
+
+  **Nalozi blokirani zbog dobi:** ako provjera dobi pokaže da je korisnik mlađi od 16 godina, blokiramo pristup nalogu umjesto da ga odmah zatvorimo. Blokirani nalog čuvamo 30 dana kako bi se greška mogla prijaviti i podaci zatražiti, a zatim brišemo podatke naloga. Nakon toga čuvamo samo vaše podatke za prijavu i zapis da je nalog blokiran, najviše 3 godine, kako bi blokada i dalje važila. Možete nas u bilo kojem trenutku zamoliti da izbrišemo blokirani nalog, uključujući taj zapis, pisanjem na [info@riov.app](mailto:info@riov.app).
 - **Prestanak pružanja Usluga:** ako ih prestanemo nuditi, obavijestit ćemo vas najmanje 30 dana unaprijed i omogućiti vam izvoz podataka kada je to izvedivo.
 
 ## 14. Dostupnost
