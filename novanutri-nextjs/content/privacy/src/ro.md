@@ -58,6 +58,8 @@ Riov este o aplicație de planificare a meselor și a cumpărăturilor. Principa
 
 Nu prelucrăm date ale cardurilor de plată. În prezent nu sunt oferite funcții cu plată (vezi secțiunea 6).
 
+Păstrăm o evidență a versiunii Termenilor pe care utilizatorul a acceptat-o, a datei și a limbii Aplicației.
+
 ## 4. Date privind sănătatea și alimentația (articolul 9 din GDPR)
 
 Datele despre alergiile, intoleranțele, ingredientele care nu îți plac, **tipul de dietă** (de exemplu vegană sau mediteraneeană, care pot dezvălui afecțiuni de sănătate sau convingeri), jurnalul nutrițional, mesele înregistrate din modul „Mod de Gătire” și alimentele salvate prin scaner sau adăugare rapidă pot dezvălui informații despre sănătatea ta. Le tratăm pe toate ca **categorii speciale de date**. Le prelucrăm **numai cu consimțământul tău explicit** (art. 9 alin. (2) lit. (a) GDPR).

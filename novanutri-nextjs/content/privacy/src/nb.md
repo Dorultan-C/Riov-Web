@@ -58,6 +58,8 @@ Riov er en app for måltidsplanlegging og dagligvarer. Hovedfunksjonene er:
 
 Vi behandler ikke betalingskortopplysninger. Betalte funksjoner tilbys ikke for øyeblikket (se punkt 6).
 
+Vi lagrer en registrering av hvilken versjon av Vilkårene brukeren godtok, datoen og appens språk.
+
 ## 4. Helse- og kostholdsopplysninger (artikkel 9 i GDPR)
 
 Opplysninger om allergier, intoleranser, ingredienser du ikke liker, **kostholdstype** (for eksempel vegansk eller middelhavskost, som kan avsløre helsetilstander eller overbevisninger), ernæringsdagbok, måltider logget fra kokkemodus og mat lagret via skanneren eller hurtigtillegg kan avsløre opplysninger om helsen din. Vi behandler alt dette som **særlige kategorier av personopplysninger**. Vi behandler det **bare med uttrykkelig samtykke fra deg** (art. 9 nr. 2 bokstav a i GDPR).

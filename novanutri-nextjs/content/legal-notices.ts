@@ -137,11 +137,89 @@ const UNTIL: Record<string, string> = {
   zh: "在 {{EFFECTIVE}} 之前，适用{link}。",
 };
 
+const PRIVACY_UNTIL_27: Record<string, string> = {
+  en: "Until {{EFFECTIVE}}, the {link} applies.",
+  es: "Hasta el {{EFFECTIVE}}, se aplica la {link}.",
+  "es-us": "Hasta el {{EFFECTIVE}}, se aplica la {link}.",
+  pt: "Até {{EFFECTIVE}}, aplica-se a {link}.",
+  ru: "До {{EFFECTIVE}} применяется {link}.",
+  zh: "在 {{EFFECTIVE}} 之前，适用{link}。",
+};
+
+const PRIVACY_UNTIL_26: Record<string, string> = {
+  ca: "Fins al {{EFFECTIVE}}, s'apliquen la {local} en la teva llengua i la {english} més recent.",
+  fr: "Jusqu'au {{EFFECTIVE}}, la {local} dans votre langue et la {english} plus récente s'appliquent.",
+  it: "Fino al {{EFFECTIVE}}, si applicano la {local} nella tua lingua e la più recente {english}.",
+  ro: "Până la {{EFFECTIVE}}, se aplică {local} în limba ta și {english} mai nouă.",
+  da: "Indtil {{EFFECTIVE}} gælder {local} på dit sprog og den nyere {english}.",
+  de: "Bis zum {{EFFECTIVE}} gelten die {local} in Ihrer Sprache und die neuere {english}.",
+  nl: "Tot {{EFFECTIVE}} gelden de {local} in uw taal en de nieuwere {english}.",
+  pl: "Do {{EFFECTIVE}} obowiązują {local} w Państwa języku oraz nowsza {english}.",
+  sv: "Fram till {{EFFECTIVE}} gäller {local} på ditt språk och den nyare {english}.",
+  cs: "Do {{EFFECTIVE}} platí {local} ve vašem jazyce a novější {english}.",
+  el: "Έως τις {{EFFECTIVE}} ισχύουν η {local} στη γλώσσα σας και η νεότερη {english}.",
+  hu: "{{EFFECTIVE}} időpontjáig az Ön nyelvén elérhető {local} és az újabb {english} alkalmazandó.",
+  bg: "До {{EFFECTIVE}} се прилагат {local} на Вашия език и по-новата {english}.",
+  sk: "Do {{EFFECTIVE}} platia {local} vo vašom jazyku a novšia {english}.",
+  fi: "{{EFFECTIVE}} asti sovelletaan omalla kielelläsi olevaa {local} ja uudempaa {english}.",
+  hr: "Do {{EFFECTIVE}} primjenjuju se {local} na vašem jeziku i novija {english}.",
+  sl: "Do {{EFFECTIVE}} veljata {local} v vašem jeziku in novejša {english}.",
+  et: "Kuni {{EFFECTIVE}} kehtivad {local} teie keeles ja uuem {english}.",
+  lv: "Līdz {{EFFECTIVE}} ir spēkā {local} jūsu valodā un jaunākā {english}.",
+  lt: "Iki {{EFFECTIVE}} taikoma {local} jūsų kalba ir naujesnė {english}.",
+  mt: "Sa {{EFFECTIVE}}, japplikaw il-{local} bil-lingwa tiegħek u l-{english} aktar ġdida.",
+  nb: "Frem til {{EFFECTIVE}} gjelder {local} på ditt språk og den nyere {english}.",
+  is: "Til {{EFFECTIVE}} gilda {local} á þínu tungumáli og nýrri {english}.",
+  tr: "{{EFFECTIVE}} tarihine kadar dilinizdeki {local} ve daha yeni {english} geçerlidir.",
+  sq: "Deri më {{EFFECTIVE}}, zbatohen {local} në gjuhën tuaj dhe {english} më e re.",
+  sr: "До {{EFFECTIVE}} примењују се {local} на вашем језику и новија {english}.",
+  bs: "Do {{EFFECTIVE}} primjenjuju se {local} na vašem jeziku i novija {english}.",
+  mk: "До {{EFFECTIVE}} се применуваат {local} на вашиот јазик и поновата {english}.",
+  uk: "До {{EFFECTIVE}} застосовуються {local} вашою мовою та новіша {english}.",
+  hi: "{{EFFECTIVE}} तक आपकी भाषा में {local} और नई {english} लागू रहेंगी।",
+};
+
+const PRIVACY_ENGLISH_27: Record<string, string> = {
+  ca: "Política de privadesa 2.7 en anglès",
+  fr: "Politique de confidentialité 2.7 en anglais",
+  it: "Informativa sulla privacy 2.7 in inglese",
+  ro: "Politica de confidențialitate 2.7 în engleză",
+  da: "Privatlivspolitik 2.7 på engelsk",
+  de: "Datenschutzerklärung 2.7 auf Englisch",
+  nl: "Privacyverklaring 2.7 in het Engels",
+  pl: "Polityka prywatności 2.7 w języku angielskim",
+  sv: "Integritetspolicy 2.7 på engelska",
+  cs: "Zásady ochrany osobních údajů 2.7 v angličtině",
+  el: "Πολιτική απορρήτου 2.7 στα αγγλικά",
+  hu: "Adatvédelmi tájékoztató 2.7 angolul",
+  bg: "Политика за поверителност 2.7 на английски",
+  sk: "Zásady ochrany osobných údajov 2.7 v angličtine",
+  fi: "Tietosuojaseloste 2.7 englanniksi",
+  hr: "Politika privatnosti 2.7 na engleskom",
+  sl: "Politika zasebnosti 2.7 v angleščini",
+  et: "Privaatsuspoliitika 2.7 inglise keeles",
+  lv: "Privātuma politika 2.7 angļu valodā",
+  lt: "Privatumo politika 2.7 anglų kalba",
+  mt: "Politika tal-Privatezza 2.7 bl-Ingliż",
+  nb: "Personvernerklæring 2.7 på engelsk",
+  is: "Persónuverndarstefna 2.7 á ensku",
+  tr: "İngilizce Gizlilik Politikası 2.7",
+  sq: "Politika e Privatësisë 2.7 në anglisht",
+  sr: "Политика приватности 2.7 на енглеском",
+  bs: "Politika privatnosti 2.7 na engleskom",
+  mk: "Политика за приватност 2.7 на англиски",
+  uk: "Політика конфіденційності 2.7 англійською",
+  hi: "अंग्रेज़ी में गोपनीयता नीति 2.7",
+};
+
+function link(href: string, label: string): string {
+  return `<a href="${href}">${label}</a>`;
+}
+
 function notice(lang: string, href: string, label: string): string {
   const template = UNTIL[lang];
   if (!template) throw new Error(`Missing pending-notice text for ${lang}`);
-  const link = `<a href="${href}">${label}</a>`;
-  return applyLegalDates(`<p>${template.replace("{link}", link)}</p>`);
+  return applyLegalDates(`<p>${template.replace("{link}", link(href, label))}</p>`);
 }
 
 export function termsPendingNotice(lang: string): string {
@@ -150,5 +228,15 @@ export function termsPendingNotice(lang: string): string {
 
 export function privacyPendingNotice(lang: string): string {
   const version = previousPrivacyVersion(lang);
-  return notice(lang, previousPrivacyHref(lang), `${PRIVACY_LABEL[lang]} ${version}`);
+  const local = link(previousPrivacyHref(lang), `${PRIVACY_LABEL[lang]} ${version}`);
+  if (version === "2.7") {
+    const template = PRIVACY_UNTIL_27[lang];
+    if (!template) throw new Error(`Missing privacy notice text for ${lang}`);
+    return applyLegalDates(`<p>${template.replace("{link}", local)}</p>`);
+  }
+  const template = PRIVACY_UNTIL_26[lang];
+  const englishLabel = PRIVACY_ENGLISH_27[lang];
+  if (!template || !englishLabel) throw new Error(`Missing privacy notice text for ${lang}`);
+  const english = link("/privacy/2.7", englishLabel);
+  return applyLegalDates(`<p>${template.replace("{local}", local).replace("{english}", english)}</p>`);
 }

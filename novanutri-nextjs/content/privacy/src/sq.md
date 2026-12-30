@@ -58,6 +58,8 @@ Riov është një aplikacion për planifikimin e vakteve dhe për blerjet ushqim
 
 Nuk përpunojmë të dhëna të kartave të pagesës. Veçoritë me pagesë nuk ofrohen aktualisht (shih seksionin 6).
 
+Mbajmë një regjistrim se cilin version të Kushteve pranoi përdoruesi, datën dhe gjuhën e Aplikacionit.
+
 ## 4. Të dhënat shëndetësore dhe ushqyese (neni 9 i GDPR)
 
 Alergjitë, intolerancat, përbërësit që nuk ju pëlqejnë, **lloji juaj i dietës** (për shembull vegan ose mesdhetar, që mund të zbulojë gjendje shëndetësore ose bindje), ditari juaj i ushqyerjes, vaktet e regjistruara nga modaliteti i gatimit dhe të dhënat për ushqimet e regjistruara me skaner ose shtim të shpejtë mund të zbulojnë informacion për shëndetin tuaj. Të gjitha këto i trajtojmë si **të dhëna personale të kategorive të veçanta**. I përpunojmë **vetëm me pëlqimin tuaj të shprehur qartë** (neni 9(2)(a) i GDPR).

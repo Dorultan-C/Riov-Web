@@ -58,6 +58,8 @@ Riov to aplikacja do planowania posiłków i zakupów spożywczych. Jej główne
 
 Nie przetwarzamy danych kart płatniczych. Funkcje płatne nie są obecnie oferowane (zob. sekcja 6).
 
+Przechowujemy zapis tego, którą wersję Regulaminu użytkownik zaakceptował, datę oraz język Aplikacji.
+
 ## 4. Dane dotyczące zdrowia i diety (art. 9 RODO)
 
 Dane o Państwa alergiach, nietolerancjach, nielubianych składnikach, **rodzaju diety** (na przykład wegańskiej lub śródziemnomorskiej, co może ujawniać stan zdrowia lub przekonania), dzienniku żywieniowym, posiłkach zapisanych w trybie gotowania oraz jedzeniu zapisanym przez skaner lub szybkie dodawanie mogą ujawniać informacje o Państwa zdrowiu. Traktujemy je wszystkie jako **dane szczególnej kategorii**. Przetwarzamy je **wyłącznie za Państwa wyraźną zgodą** (art. 9 ust. 2 lit. a RODO).

@@ -1,6 +1,7 @@
 import type { TermsLocale } from "@/lib/terms";
 import { TERMS_LOCALES, termsHref } from "@/content/terms-helpers";
 import { applyLegalDates } from "@/content/legal-dates";
+import PendingLegalNotice from "@/components/PendingLegalNotice";
 import PersistLangLink from "@/components/PersistLangLink";
 
 const CONTENT_CLASS =
@@ -49,12 +50,7 @@ export default function TermsView({
           className="text-muted mb-12 font-medium"
           dangerouslySetInnerHTML={{ __html: applyLegalDates(locale.metaHtml) }}
         />
-        {pendingNoticeHtml ? (
-          <div
-            className="text-body mb-8 [&_a]:text-accent [&_a]:underline"
-            dangerouslySetInnerHTML={{ __html: pendingNoticeHtml }}
-          />
-        ) : null}
+        {pendingNoticeHtml ? <PendingLegalNotice html={pendingNoticeHtml} /> : null}
         <div
           className={CONTENT_CLASS}
           dangerouslySetInnerHTML={{ __html: locale.contentHtml }}

@@ -58,6 +58,8 @@ Riov je aplikace pro plánování jídel a nákupů potravin. Jejími hlavními 
 
 Nezpracováváme údaje o platebních kartách. Placené funkce se v současné době nenabízejí (viz oddíl 6).
 
+Uchováváme záznam o tom, kterou verzi Podmínek uživatel přijal, datum a jazyk Aplikace.
+
 ## 4. Zdravotní a stravovací údaje (článek 9 GDPR)
 
 Údaje o vašich alergiích, intolerancích, surovinách, které nemáte rádi, **typu stravy** (například veganská nebo středomořská, což může odhalit zdravotní stav nebo přesvědčení), výživovém deníku, jídlech zaznamenaných z režimu vaření a jídle uloženém prostřednictvím skeneru nebo rychlého přidání mohou odhalovat informace o vašem zdraví. Všechny je považujeme za **zvláštní kategorie osobních údajů**. Zpracováváme je **pouze s vaším výslovným souhlasem** (čl. 9 odst. 2 písm. a) GDPR).

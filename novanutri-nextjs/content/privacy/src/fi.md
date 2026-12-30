@@ -58,6 +58,8 @@ Riov on ateriasuunnittelu- ja ostossovellus. Sen tärkeimmät ominaisuudet ovat:
 
 Emme käsittele maksukorttitietoja. Maksullisia ominaisuuksia ei tällä hetkellä tarjota (ks. kohta 6).
 
+Säilytämme tiedon siitä, minkä Ehtojen version käyttäjä hyväksyi, päivämäärän ja Sovelluksen kielen.
+
 ## 4. Terveys- ja ruokavaliotiedot (GDPR:n 9 artikla)
 
 Tiedot allergioistasi, intoleransseistasi, raaka-aineista, joista et pidä, **ruokavaliotyypistäsi** (esimerkiksi vegaaninen tai välimerellinen, mikä voi paljastaa terveydentilan tai vakaumuksen), ravintopäiväkirjastasi, kokkaustilasta kirjatuista aterioista sekä skannerilla tai pikalisäyksellä tallennetusta ruoasta voivat paljastaa terveyttäsi koskevia tietoja. Käsittelemme niitä kaikkia **erityisiin henkilötietoryhmiin kuuluvina tietoina**. Käsittelemme niitä **vain nimenomaisella suostumuksellasi** (GDPR:n 9 artiklan 2 kohdan a alakohta).

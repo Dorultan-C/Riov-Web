@@ -58,6 +58,8 @@ Riov és una app de planificació d'àpats i de compra. Les seves funcions princ
 
 No tractem dades de targetes de pagament. Actualment no s'ofereixen funcions de pagament (vegeu la secció 6).
 
+Conservem un registre de quina versió dels Termes va acceptar l'usuari, la data i l'idioma de l'App.
+
 ## 4. Dades de salut i alimentació (article 9 del RGPD)
 
 Les dades sobre les teves al·lèrgies, intoleràncies, ingredients que no t'agraden, **tipus de dieta** (per exemple, vegana o mediterrània, que pot revelar problemes de salut o conviccions), diari nutricional, àpats registrats des del Mode de cocció i aliments desats mitjançant l'escàner o el registre ràpid poden revelar informació sobre la teva salut. Les tractem totes com a **categories especials de dades**. Les tractem **només amb el teu consentiment explícit** (art. 9.2.a) RGPD).

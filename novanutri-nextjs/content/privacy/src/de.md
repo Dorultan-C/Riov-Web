@@ -58,6 +58,8 @@ Riov ist eine App für Essensplanung und Lebensmitteleinkauf. Ihre Hauptfunktion
 
 Wir verarbeiten keine Zahlungskartendaten. Kostenpflichtige Funktionen werden derzeit nicht angeboten (siehe Abschnitt 6).
 
+Wir speichern einen Nachweis darüber, welche Version der Bedingungen der Nutzer akzeptiert hat, das Datum und die Sprache der App.
+
 ## 4. Gesundheits- und Ernährungsdaten (Artikel 9 DSGVO)
 
 Daten über Ihre Allergien, Unverträglichkeiten, unbeliebten Zutaten, Ihre **Ernährungsform** (zum Beispiel vegan oder mediterran, was Gesundheitszustände oder Überzeugungen offenbaren kann), Ihr Ernährungstagebuch, aus dem Kochmodus protokollierte Mahlzeiten und über den Scanner oder den Schnelleintrag gespeicherte Lebensmittel können Informationen über Ihre Gesundheit offenbaren. Wir behandeln sie alle als **Daten besonderer Kategorien**. Wir verarbeiten sie **nur mit Ihrer ausdrücklichen Einwilligung** (Art. 9 Abs. 2 lit. a DSGVO).

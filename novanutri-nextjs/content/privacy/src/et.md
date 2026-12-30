@@ -58,6 +58,8 @@ Riov on toidukordade planeerimise ja toidukaupade ostmise rakendus. Selle peamis
 
 Me ei töötle maksekaartide andmeid. Tasulisi funktsioone praegu ei pakuta (vt punkt 6).
 
+Säilitame kirje selle kohta, millise Tingimuste versiooni kasutaja aktsepteeris, kuupäeva ja Rakenduse keele.
+
 ## 4. Tervise- ja toitumisandmed (GDPR artikkel 9)
 
 Andmed teie allergiate, talumatuse, koostisosade, mis teile ei maitse, **toitumisviisi** (näiteks vegan või Vahemere, mis võib paljastada terviseseisundi või veendumused), toidupäeviku, toiduvalmistamise režiimist logitud toidukordade ning skanneri või kiirlisamise kaudu salvestatud toidu kohta võivad paljastada teavet teie tervise kohta. Käsitleme kõiki neid andmeid **eriliigiliste isikuandmetena**. Töötleme neid **ainult teie selgesõnalisel nõusolekul** (GDPR artikli 9 lõike 2 punkt a).

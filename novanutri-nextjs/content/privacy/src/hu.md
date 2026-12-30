@@ -58,6 +58,8 @@ A Riov étkezéstervező és bevásárló alkalmazás. Fő funkciói:
 
 Bankkártyaadatokat nem kezelünk. Fizetős funkciókat jelenleg nem kínálunk (lásd a 6. szakaszt).
 
+Nyilvántartást vezetünk arról, hogy a felhasználó a Feltételek melyik verzióját fogadta el, a dátumról és az Alkalmazás nyelvéről.
+
 ## 4. Egészségügyi és étrendi adatok (GDPR 9. cikk)
 
 Az allergiáira, intoleranciáira, nem kedvelt hozzávalóira, **étrendtípusára** (például vegán vagy mediterrán, amely egészségi állapotra vagy meggyőződésre utalhat), táplálkozási naplójára, a főzési módból rögzített étkezéseire, valamint a szkennerrel vagy gyors hozzáadással mentett ételekre vonatkozó adatok az Ön egészségére vonatkozó információkat fedhetnek fel. Ezeket mind **különleges kategóriájú adatként** kezeljük. Kizárólag az Ön **kifejezett hozzájárulásával** kezeljük őket (GDPR 9. cikk (2) bekezdés a) pont).

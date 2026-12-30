@@ -58,6 +58,8 @@ Riov bir yemek planlama ve market uygulamasıdır. Başlıca özellikleri şunla
 
 Ödeme kartı verilerini işlemiyoruz. Ücretli özellikler şu anda sunulmamaktadır (bkz. bölüm 6).
 
+Kullanıcının hangi Şartlar sürümünü kabul ettiğini, tarihi ve Uygulama dilini kaydederiz.
+
 ## 4. Sağlık ve beslenme verileri (GDPR madde 9)
 
 Alerjileriniz, intoleranslarınız, sevmediğiniz malzemeler, **beslenme türünüz** (örneğin vegan veya Akdeniz; bu, sağlık durumlarını veya inançları ortaya çıkarabilir), beslenme günlüğünüz, pişirme modundan kaydedilen öğünler ve tarayıcı veya hızlı ekleme ile kaydedilen yiyeceklere ilişkin veriler sağlığınız hakkında bilgi ortaya çıkarabilir. Bunların tamamını **özel nitelikli kişisel veri** olarak ele alıyoruz. Bunları **yalnızca açık rızanızla** işliyoruz (GDPR madde 9(2)(a)).

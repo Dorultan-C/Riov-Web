@@ -58,6 +58,8 @@ Riov est une application de planification des repas et des courses. Ses principa
 
 Nous ne traitons pas de données de carte de paiement. Aucune fonctionnalité payante n'est actuellement proposée (voir la section 6).
 
+Nous conservons un enregistrement de la version des Conditions que l'utilisateur a acceptée, de la date et de la langue de l'Application.
+
 ## 4. Données de santé et d'alimentation (article 9 du RGPD)
 
 Les données relatives à vos allergies, intolérances, ingrédients que vous n'aimez pas, **type de régime** (par exemple végan ou méditerranéen, qui peut révéler un état de santé ou des convictions), journal nutritionnel, repas enregistrés en Mode Cuisson et aliments enregistrés via le scanner ou l'ajout rapide peuvent révéler des informations sur votre santé. Nous les traitons toutes comme des **catégories particulières de données**. Nous les traitons **uniquement avec votre consentement explicite** (art. 9, paragraphe 2, point a), du RGPD).

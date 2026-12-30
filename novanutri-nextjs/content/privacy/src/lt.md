@@ -58,6 +58,8 @@ Riov yra valgių planavimo ir pirkinių programėlė. Pagrindinės jos funkcijos
 
 Netvarkome mokėjimo kortelių duomenų. Mokamos funkcijos šiuo metu nesiūlomos (žr. 6 skyrių).
 
+Saugome įrašą apie tai, kurią Sąlygų versiją naudotojas priėmė, datą ir Programėlės kalbą.
+
 ## 4. Sveikatos ir mitybos duomenys (GDPR 9 straipsnis)
 
 Duomenys apie jūsų alergijas, netoleravimą, nemėgstamus ingredientus, **mitybos tipą** (pavyzdžiui, veganišką ar Viduržemio jūros, kuris gali atskleisti sveikatos būklę ar įsitikinimus), mitybos dienoraštį, valgius, užregistruotus gaminimo režime, ir maistą, išsaugotą per skenerį ar greitą pridėjimą, gali atskleisti informaciją apie jūsų sveikatą. Visus juos laikome **specialių kategorijų duomenimis**. Tvarkome juos **tik gavę jūsų aiškų sutikimą** (GDPR 9 straipsnio 2 dalies a punktas).

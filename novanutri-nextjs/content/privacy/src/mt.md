@@ -58,6 +58,8 @@ Riov huwa app għall-ippjanar tal-ikliet u x-xiri tal-merkanzija. Il-karatterist
 
 Ma nipproċessawx data tal-karti tal-ħlas. Karatteristiċi bi ħlas bħalissa mhumiex offruti (ara t-taqsima 6).
 
+Inżommu rekord ta' liema verżjoni tat-Termini aċċetta l-utent, id-data u l-lingwa tal-App.
+
 ## 4. Data dwar is-saħħa u d-dieta (l-Artikolu 9 tal-GDPR)
 
 Data dwar l-allerġiji, l-intolleranzi, l-ingredjenti li ma togħġbokx, it-**tip ta' dieta** (pereżempju vegana jew Mediterranja, li jistgħu jiżvelaw kundizzjonijiet tas-saħħa jew twemmin), id-djarju tan-nutrizzjoni, l-ikliet irreġistrati mill-mod tat-tisjir, u l-ikel maħżun permezz tal-iskaner jew tad-dħul rapidu jistgħu jiżvelaw informazzjoni dwar is-saħħa tiegħek. Nittrattawha kollha bħala **data ta' kategorija speċjali**. Nipproċessawha **biss bil-kunsens espliċitu tiegħek** (l-Art. 9(2)(a) tal-GDPR).

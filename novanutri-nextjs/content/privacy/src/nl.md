@@ -58,6 +58,8 @@ Riov is een app voor maaltijdplanning en boodschappen. De belangrijkste functies
 
 Wij verwerken geen betaalkaartgegevens. Betaalde functies worden momenteel niet aangeboden (zie sectie 6).
 
+Wij bewaren een registratie van welke versie van de Voorwaarden de gebruiker heeft aanvaard, de datum en de taal van de App.
+
 ## 4. Gezondheids- en voedingsgegevens (artikel 9 AVG)
 
 Gegevens over uw allergieën, intoleranties, ingrediënten die u niet lekker vindt, **type dieet** (bijvoorbeeld veganistisch of mediterraan, wat gezondheidsproblemen of overtuigingen kan onthullen), voedingsdagboek, maaltijden die vanuit de kookmodus zijn gelogd en eten dat via de scanner of snel toevoegen is opgeslagen, kunnen informatie over uw gezondheid prijsgeven. Wij behandelen dit alles als **bijzondere categorieën van persoonsgegevens**. Wij verwerken het **uitsluitend met uw uitdrukkelijke toestemming** (art. 9 lid 2, onder a, AVG).

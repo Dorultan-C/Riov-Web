@@ -58,6 +58,8 @@ Riov je aplikacija za načrtovanje obrokov in nakupovanje živil. Njene glavne f
 
 Podatkov o plačilnih karticah ne obdelujemo. Plačljive funkcije se trenutno ne ponujajo (glejte razdelek 6).
 
+Hranimo zapis o tem, katero različico Pogojev je uporabnik sprejel, datum in jezik Aplikacije.
+
 ## 4. Podatki o zdravju in prehrani (člen 9 GDPR)
 
 Podatki o vaših alergijah, intolerancah, sestavinah, ki jih ne marate, **vrsti prehrane** (na primer veganska ali mediteranska, ki lahko razkrije zdravstveno stanje ali prepričanja), prehranskem dnevniku, obrokih, zabeleženih v načinu kuhanja, in hrani, shranjeni s skenerjem ali hitrim dodajanjem, lahko razkrijejo informacije o vašem zdravju. Vse te podatke obravnavamo kot **posebne vrste osebnih podatkov**. Obdelujemo jih **samo z vašo izrecno privolitvijo** (člen 9(2)(a) GDPR).

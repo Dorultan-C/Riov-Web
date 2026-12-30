@@ -58,6 +58,8 @@ Riov er app fyrir matseðlaskipulag og matvörur. Helstu eiginleikar þess eru:
 
 Við vinnum ekki með greiðslukortaupplýsingar. Greiddir eiginleikar eru ekki í boði eins og er (sjá kafla 6).
 
+Við geymum skráningu um hvaða útgáfu Skilmálanna notandinn samþykkti, dagsetninguna og tungumál appsins.
+
 ## 4. Heilsufars- og mataræðisgögn (9. gr. GDPR)
 
 Gögn um ofnæmi þitt, óþol, hráefni sem þér líkar illa við, **tegund mataræðis** (til dæmis vegan eða miðjarðarhafs, sem getur leitt í ljós heilsufarsástand eða lífsskoðanir), næringardagbók, máltíðir sem skráðar eru úr eldunarham og mat sem vistaður er í gegnum skannann eða hraðskráningu geta leitt í ljós upplýsingar um heilsufar þitt. Við meðhöndlum þetta allt sem **sérstaka flokka persónuupplýsinga**. Við vinnum það **aðeins með afdráttarlausu samþykki þínu** (a-liður 2. mgr. 9. gr. GDPR).

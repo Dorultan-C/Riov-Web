@@ -58,6 +58,8 @@ Riov ir lietotne maltīšu plānošanai un pārtikas preču iepirkšanai. Tās g
 
 Mēs neapstrādājam maksājumu karšu datus. Maksas funkcijas pašlaik netiek piedāvātas (skatiet 6. sadaļu).
 
+Mēs glabājam ierakstu par to, kuru Noteikumu versiju lietotājs pieņēma, datumu un Lietotnes valodu.
+
 ## 4. Veselības un uztura dati (GDPR 9. pants)
 
 Dati par jūsu alerģijām, nepanesību, nevēlamajām sastāvdaļām, **uztura veidu** (piemēram, vegānu vai Vidusjūras, kas var atklāt veselības stāvokli vai pārliecību), uztura dienasgrāmatu, gatavošanas režīmā reģistrētajām maltītēm un ar skeneri vai ātro pievienošanu saglabāto pārtiku var atklāt informāciju par jūsu veselību. Visus šos datus mēs uzskatām par **īpašu kategoriju personas datiem**. Mēs tos apstrādājam **tikai ar jūsu nepārprotamu piekrišanu** (GDPR 9. panta 2. punkta a) apakšpunkts).

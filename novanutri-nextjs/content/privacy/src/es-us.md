@@ -60,6 +60,8 @@ Riov es una app de planificación de comidas y de compra. Sus principales funcio
 
 No tratamos datos de tarjetas de pago. Actualmente no se ofrecen funciones de pago (ver sección 6).
 
+Conservamos un registro de qué versión de los Términos aceptó el usuario, la fecha y el idioma de la App.
+
 ## 4. Datos de salud y alimentación (artículo 9 del GDPR)
 
 Los datos sobre tus alergias, intolerancias, ingredientes que no te gustan, **tipo de dieta** (por ejemplo, vegana o mediterránea, que puede revelar problemas de salud o convicciones), diario nutricional, comidas registradas desde el Modo de Cocción y alimentos guardados mediante el escáner o el registro rápido pueden revelar información sobre tu salud. Tratamos todos ellos como **categorías especiales de datos**. Los tratamos **únicamente con tu consentimiento explícito** (art. 9(2)(a) GDPR).
