@@ -1,6 +1,6 @@
 # Riovin tietosuojaseloste
 
-**Päivitetty viimeksi 15. tammikuuta 2027** · Versio 2.8
+**Päivitetty viimeksi {{LAST_UPDATED}}** · **Voimassa: {{EFFECTIVE}}** · Versio 2.8
 
 Tässä tietosuojaselosteessa kerrotaan, miten henkilötietojasi käsitellään, kun käytät Riov-mobiilisovellusta (”Sovellus”) ja verkkosivustoa www.riov.app (”Verkkosivusto”), yhdessä ”Palvelut”. Se on laadittu täyttämään EU:n yleisen tietosuoja-asetuksen (asetus (EU) 2016/679, ”GDPR”) ja Espanjan henkilötietojen suojasta ja digitaalisten oikeuksien takaamisesta annetun orgaanisen lain 3/2018 (”LOPDGDD”) vaatimukset.
 

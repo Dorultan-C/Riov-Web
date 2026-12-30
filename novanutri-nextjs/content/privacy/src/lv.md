@@ -1,6 +1,6 @@
 # Riov privātuma politika
 
-**Pēdējo reizi atjaunināts: 2027. gada 15. janvārī** · Versija 2.8
+**Pēdējo reizi atjaunināts: {{LAST_UPDATED}}** · **Spēkā no: {{EFFECTIVE}}** · Versija 2.8
 
 Šajā privātuma politikā ir izskaidrots, kā tiek apstrādāti jūsu personas dati, kad izmantojat mobilo lietotni Riov (“Lietotne”) un tīmekļa vietni www.riov.app (“Tīmekļa vietne”), kopā “Pakalpojumi”. Tā ir sagatavota saskaņā ar ES Vispārīgo datu aizsardzības regulu (Regula (ES) 2016/679, “GDPR”) un Spānijas Organisko likumu 3/2018 par personas datu aizsardzību un digitālo tiesību garantēšanu (“LOPDGDD”).
 

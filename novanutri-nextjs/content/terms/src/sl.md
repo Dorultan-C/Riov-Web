@@ -1,6 +1,6 @@
 # Pogoji uporabe Riov
 
-**Zadnja posodobitev: 15. januarja 2027** · Različica 2.4
+**Zadnja posodobitev: {{LAST_UPDATED}}** · **Velja od: {{EFFECTIVE}}** · Različica 2.4
 
 ## 1. Kdo smo
 

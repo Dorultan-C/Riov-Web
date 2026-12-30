@@ -1,6 +1,6 @@
 # Algemene voorwaarden van Riov
 
-**Laatst bijgewerkt: 15 januari 2027** · Versie 2.4
+**Laatst bijgewerkt: {{LAST_UPDATED}}** · **Van kracht: {{EFFECTIVE}}** · Versie 2.4
 
 ## 1. Wie wij zijn
 

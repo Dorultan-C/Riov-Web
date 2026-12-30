@@ -1,6 +1,6 @@
 # Termenii și condițiile Riov
 
-**Ultima actualizare: 15 ianuarie 2027** · Versiunea 2.4
+**Ultima actualizare: {{LAST_UPDATED}}** · **În vigoare: {{EFFECTIVE}}** · Versiunea 2.4
 
 ## 1. Cine suntem
 

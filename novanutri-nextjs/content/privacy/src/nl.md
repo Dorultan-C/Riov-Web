@@ -1,6 +1,6 @@
 # Privacyverklaring van Riov
 
-**Laatst bijgewerkt: 15 januari 2027** · Versie 2.8
+**Laatst bijgewerkt: {{LAST_UPDATED}}** · **Van kracht: {{EFFECTIVE}}** · Versie 2.8
 
 Deze privacyverklaring legt uit hoe uw persoonsgegevens worden verwerkt wanneer u de mobiele Riov-app (de “App”) en de website www.riov.app (de “Website”), samen de “Diensten”, gebruikt. Zij is opgesteld om te voldoen aan de Algemene Verordening Gegevensbescherming van de EU (Verordening (EU) 2016/679, “AVG”) en aan de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (“LOPDGDD”).
 

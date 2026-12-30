@@ -1,6 +1,6 @@
 # Riovs vilkår og betingelser
 
-**Senest opdateret: 15. januar 2027** · Version 2.4
+**Senest opdateret: {{LAST_UPDATED}}** · **Gældende fra: {{EFFECTIVE}}** · Version 2.4
 
 ## 1. Hvem vi er
 

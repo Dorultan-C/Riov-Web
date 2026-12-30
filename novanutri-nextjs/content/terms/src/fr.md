@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation de Riov
 
-**Dernière mise à jour : 15 janvier 2027** · Version 2.4
+**Dernière mise à jour : {{LAST_UPDATED}}** · **En vigueur: {{EFFECTIVE}}** · Version 2.4
 
 ## 1. Qui sommes-nous
 

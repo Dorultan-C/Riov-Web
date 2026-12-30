@@ -1,6 +1,6 @@
 # Skilmálar og skilyrði Riov
 
-**Síðast uppfært: 15. janúar 2027** · Útgáfa 2.4
+**Síðast uppfært: {{LAST_UPDATED}}** · **Gildir frá: {{EFFECTIVE}}** · Útgáfa 2.4
 
 ## 1. Hverjir við erum
 

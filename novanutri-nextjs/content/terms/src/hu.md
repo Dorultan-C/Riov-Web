@@ -1,6 +1,6 @@
 # A Riov általános szerződési feltételei
 
-**Utolsó frissítés: 2027. január 15.** · Verzió: 2.4
+**Utolsó frissítés: {{LAST_UPDATED}}** · **Hatályos: {{EFFECTIVE}}** · Verzió: 2.4
 
 ## 1. Kik vagyunk
 

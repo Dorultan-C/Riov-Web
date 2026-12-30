@@ -1,6 +1,6 @@
 # Kushtet dhe Termat e Riov
 
-**Përditësuar së fundi: 15 janar 2027** · Versioni 2.4
+**Përditësuar së fundi: {{LAST_UPDATED}}** · **Në fuqi: {{EFFECTIVE}}** · Versioni 2.4
 
 ## 1. Kush jemi
 

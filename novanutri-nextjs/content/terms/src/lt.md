@@ -1,6 +1,6 @@
 # Riov naudojimo sąlygos
 
-**Paskutinį kartą atnaujinta: 2027 m. sausio 15 d.** · Versija 2.4
+**Paskutinį kartą atnaujinta: {{LAST_UPDATED}}** · **Įsigalioja: {{EFFECTIVE}}** · Versija 2.4
 
 ## 1. Kas mes esame
 

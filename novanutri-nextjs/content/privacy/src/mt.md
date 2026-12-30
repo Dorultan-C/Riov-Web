@@ -1,6 +1,6 @@
 # Politika tal-Privatezza ta' Riov
 
-**L-aħħar aġġornament: 15 ta' Jannar 2027** · Verżjoni 2.8
+**L-aħħar aġġornament: {{LAST_UPDATED}}** · **Fis-seħħ: {{EFFECTIVE}}** · Verżjoni 2.8
 
 Din il-Politika tal-Privatezza tispjega kif tiġi pproċessata d-data personali tiegħek meta tuża l-app mobbli Riov (l-"App") u s-sit web www.riov.app (is-"Sit web"), flimkien "is-Servizzi". Hija miktuba biex tissodisfa r-Regolament Ġenerali dwar il-Protezzjoni tad-Data tal-UE (ir-Regolament (UE) 2016/679, "GDPR") u l-Liġi Organika 3/2018 tal-Ispanja dwar il-Protezzjoni tad-Data Personali u l-Garanzija tad-Drittijiet Diġitali ("LOPDGDD").
 

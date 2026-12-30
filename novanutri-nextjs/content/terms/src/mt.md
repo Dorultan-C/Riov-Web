@@ -1,6 +1,6 @@
 # Termini u Kondizzjonijiet ta' Riov
 
-**L-aħħar aġġornament: 15 ta' Jannar 2027** · Verżjoni 2.4
+**L-aħħar aġġornament: {{LAST_UPDATED}}** · **Fis-seħħ: {{EFFECTIVE}}** · Verżjoni 2.4
 
 ## 1. Min aħna
 

@@ -1,6 +1,6 @@
 # Riovs personvernerklæring
 
-**Sist oppdatert: 15. januar 2027** · Versjon 2.8
+**Sist oppdatert: {{LAST_UPDATED}}** · **Gjelder fra: {{EFFECTIVE}}** · Versjon 2.8
 
 Denne personvernerklæringen forklarer hvordan personopplysningene dine behandles når du bruker mobilappen Riov («appen») og nettstedet www.riov.app («nettstedet»), samlet kalt «tjenestene». Den er utformet for å oppfylle EUs personvernforordning (forordning (EU) 2016/679, «GDPR») og Spanias organiske lov 3/2018 om vern av personopplysninger og garanti for digitale rettigheter («LOPDGDD»).
 

@@ -1,6 +1,6 @@
 # Riov lietošanas noteikumi
 
-**Pēdējo reizi atjaunināts: 2027. gada 15. janvārī** · Versija 2.4
+**Pēdējo reizi atjaunināts: {{LAST_UPDATED}}** · **Spēkā no: {{EFFECTIVE}}** · Versija 2.4
 
 ## 1. Kas mēs esam
 

@@ -1,6 +1,6 @@
 # Riov Terms and Conditions
 
-**Last updated: 15 January 2027** · Version 2.4
+**Last updated: {{LAST_UPDATED}}** · **Effective: {{EFFECTIVE}}** · Version 2.4
 
 ## 1. Who we are
 

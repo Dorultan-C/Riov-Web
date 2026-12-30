@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PrivacyPolicyView from "@/components/PrivacyPolicyView";
 import { getPrivacyLocale, privacyAlternates, privacyHref } from "@/content/privacy-helpers";
+import { privacyPendingNotice } from "@/content/legal-notices";
 import { pageMetadata } from "@/lib/seo";
 
 const locale = getPrivacyLocale("en")!;
@@ -14,5 +15,5 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function PrivacyPolicyPage() {
-  return <PrivacyPolicyView locale={locale} />;
+  return <PrivacyPolicyView locale={locale} pendingNoticeHtml={privacyPendingNotice(locale.lang)} />;
 }

@@ -1,6 +1,6 @@
 # Obchodné podmienky Riov
 
-**Posledná aktualizácia: 15. januára 2027** · Verzia 2.4
+**Posledná aktualizácia: {{LAST_UPDATED}}** · **Účinné od: {{EFFECTIVE}}** · Verzia 2.4
 
 ## 1. Kto sme
 

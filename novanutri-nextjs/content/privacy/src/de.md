@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Riov
 
-**Zuletzt aktualisiert: 15. Januar 2027** · Version 2.8
+**Zuletzt aktualisiert: {{LAST_UPDATED}}** · **Gültig ab: {{EFFECTIVE}}** · Version 2.8
 
 Diese Datenschutzerklärung erläutert, wie Ihre personenbezogenen Daten verarbeitet werden, wenn Sie die mobile Riov-App (die „App“) und die Website www.riov.app (die „Website“), zusammen die „Dienste“, nutzen. Sie ist so abgefasst, dass sie der EU-Datenschutz-Grundverordnung (Verordnung (EU) 2016/679, „DSGVO“) und dem spanischen Organgesetz 3/2018 über den Schutz personenbezogener Daten und die Gewährleistung digitaler Rechte („LOPDGDD“) entspricht.
 

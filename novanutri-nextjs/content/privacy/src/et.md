@@ -1,6 +1,6 @@
 # Riovi privaatsuspoliitika
 
-**Viimati uuendatud: 15. jaanuar 2027** · Versioon 2.8
+**Viimati uuendatud: {{LAST_UPDATED}}** · **Jõustub: {{EFFECTIVE}}** · Versioon 2.8
 
 Käesolev privaatsuspoliitika selgitab, kuidas teie isikuandmeid töödeldakse, kui kasutate mobiilirakendust Riov („Rakendus“) ja veebisaiti www.riov.app („Veebisait“), koos „Teenused“. See on koostatud vastavalt ELi isikuandmete kaitse üldmäärusele (määrus (EL) 2016/679, „GDPR“) ja Hispaania isikuandmete kaitse ja digitaalsete õiguste tagamise orgaanilisele seadusele 3/2018 („LOPDGDD“).
 

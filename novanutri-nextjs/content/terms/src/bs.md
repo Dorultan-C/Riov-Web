@@ -1,6 +1,6 @@
 # Uslovi korištenja Riova
 
-**Posljednje ažuriranje: 15. januara 2027.** · Verzija 2.4
+**Posljednje ažuriranje: {{LAST_UPDATED}}** · **Na snazi od: {{EFFECTIVE}}** · Verzija 2.4
 
 ## 1. Ko smo mi
 

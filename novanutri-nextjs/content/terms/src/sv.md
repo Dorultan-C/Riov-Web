@@ -1,6 +1,6 @@
 # Riovs användarvillkor
 
-**Senast uppdaterad: 15 januari 2027** · Version 2.4
+**Senast uppdaterad: {{LAST_UPDATED}}** · **Gäller från: {{EFFECTIVE}}** · Version 2.4
 
 ## 1. Vilka vi är
 

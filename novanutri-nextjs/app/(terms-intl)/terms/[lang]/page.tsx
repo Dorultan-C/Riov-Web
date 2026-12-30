@@ -9,6 +9,7 @@ import {
   type TranslatedLang,
 } from "@/content/terms-helpers";
 import { pageMetadata } from "@/lib/seo";
+import { termsPendingNotice } from "@/content/legal-notices";
 
 export const dynamicParams = false;
 
@@ -46,5 +47,5 @@ export default async function TermsLangPage({
   }
   const locale = getTermsLocale(lang as TranslatedLang);
   if (!locale) notFound();
-  return <TermsView locale={locale} />;
+  return <TermsView locale={locale} pendingNoticeHtml={termsPendingNotice(locale.lang)} />;
 }

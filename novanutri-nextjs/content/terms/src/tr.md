@@ -1,6 +1,6 @@
 # Riov Şartlar ve Koşulları
 
-**Son güncelleme: 15 Ocak 2027** · Sürüm 2.4
+**Son güncelleme: {{LAST_UPDATED}}** · **Yürürlük: {{EFFECTIVE}}** · Sürüm 2.4
 
 ## 1. Biz kimiz
 

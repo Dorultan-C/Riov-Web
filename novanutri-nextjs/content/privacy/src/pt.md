@@ -1,6 +1,6 @@
 # Política de privacidade da Riov
 
-**Última atualização: 15 de janeiro de 2027** · Versão 2.8
+**Última atualização: {{LAST_UPDATED}}** · **Em vigor: {{EFFECTIVE}}** · Versão 2.8
 
 A presente Política de privacidade explica como são tratados os seus dados pessoais quando utiliza a aplicação móvel Riov (a «Aplicação») e o sítio www.riov.app (o «Sítio»), em conjunto os «Serviços». Foi redigida para cumprir o Regulamento Geral sobre a Proteção de Dados da UE (Regulamento (UE) 2016/679, «RGPD») e a Lei Orgânica espanhola 3/2018 de Proteção de Dados Pessoais e garantia dos direitos digitais («LOPDGDD»).
 

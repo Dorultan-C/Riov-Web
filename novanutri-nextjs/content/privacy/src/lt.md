@@ -1,6 +1,6 @@
 # Riov privatumo politika
 
-**Paskutinį kartą atnaujinta: 2027 m. sausio 15 d.** · Versija 2.8
+**Paskutinį kartą atnaujinta: {{LAST_UPDATED}}** · **Įsigalioja: {{EFFECTIVE}}** · Versija 2.8
 
 Ši Privatumo politika paaiškina, kaip tvarkomi jūsų asmens duomenys, kai naudojatės mobiliąja programėle Riov („Programėlė“) ir svetaine www.riov.app („Svetainė“), kartu vadinamomis „Paslaugomis“. Ji parengta laikantis ES Bendrojo duomenų apsaugos reglamento (Reglamentas (ES) 2016/679, „GDPR“) ir Ispanijos Organinio įstatymo 3/2018 dėl asmens duomenų apsaugos ir skaitmeninių teisių garantijų („LOPDGDD“).
 

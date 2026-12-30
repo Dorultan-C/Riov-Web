@@ -1,6 +1,6 @@
 # Regulamin Riov
 
-**Ostatnia aktualizacja: 15 stycznia 2027 r.** · Wersja 2.4
+**Ostatnia aktualizacja: {{LAST_UPDATED}}** · **Obowiązuje od: {{EFFECTIVE}}** · Wersja 2.4
 
 ## 1. Kim jesteśmy
 

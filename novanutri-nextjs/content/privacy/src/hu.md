@@ -1,6 +1,6 @@
 # A Riov adatvédelmi tájékoztatója
 
-**Utolsó frissítés: 2027. január 15.** · Verzió: 2.8
+**Utolsó frissítés: {{LAST_UPDATED}}** · **Hatályos: {{EFFECTIVE}}** · Verzió: 2.8
 
 Ez az adatvédelmi tájékoztató elmagyarázza, hogyan kezeljük az Ön személyes adatait, amikor a Riov mobilalkalmazást (az „Alkalmazás”) és a www.riov.app weboldalt (a „Weboldal”, együtt: a „Szolgáltatások”) használja. A tájékoztató az uniós általános adatvédelmi rendelet (az (EU) 2016/679 rendelet, „GDPR”) és a személyes adatok védelméről és a digitális jogok biztosításáról szóló 3/2018. számú spanyol sarkalatos törvény („LOPDGDD”) követelményeinek megfelelően készült.
 

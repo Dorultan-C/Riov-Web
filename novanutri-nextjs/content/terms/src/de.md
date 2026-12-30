@@ -1,6 +1,6 @@
 # Allgemeine Geschäftsbedingungen von Riov
 
-**Zuletzt aktualisiert: 15. Januar 2027** · Version 2.4
+**Zuletzt aktualisiert: {{LAST_UPDATED}}** · **Gültig ab: {{EFFECTIVE}}** · Version 2.4
 
 ## 1. Wer wir sind
 

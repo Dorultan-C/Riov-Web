@@ -1,6 +1,6 @@
 # Riovs integritetspolicy
 
-**Senast uppdaterad: 15 januari 2027** · Version 2.8
+**Senast uppdaterad: {{LAST_UPDATED}}** · **Gäller från: {{EFFECTIVE}}** · Version 2.8
 
 Den här integritetspolicyn förklarar hur dina personuppgifter behandlas när du använder mobilappen Riov (”Appen”) och webbplatsen www.riov.app (”Webbplatsen”), tillsammans ”Tjänsterna”. Den är utformad för att uppfylla EU:s dataskyddsförordning (förordning (EU) 2016/679, ”GDPR”) och Spaniens organiska lag 3/2018 om skydd av personuppgifter och garanti för digitala rättigheter (”LOPDGDD”).
 

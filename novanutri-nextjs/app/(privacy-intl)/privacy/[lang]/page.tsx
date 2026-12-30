@@ -9,6 +9,7 @@ import {
   type TranslatedLang,
 } from "@/content/privacy-helpers";
 import { pageMetadata } from "@/lib/seo";
+import { privacyPendingNotice } from "@/content/legal-notices";
 
 export const dynamicParams = false;
 
@@ -46,5 +47,5 @@ export default async function PrivacyLangPage({
   }
   const locale = getPrivacyLocale(lang as TranslatedLang);
   if (!locale) notFound();
-  return <PrivacyPolicyView locale={locale} />;
+  return <PrivacyPolicyView locale={locale} pendingNoticeHtml={privacyPendingNotice(locale.lang)} />;
 }

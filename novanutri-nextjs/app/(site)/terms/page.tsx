@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import TermsView from "@/components/TermsView";
 import { getTermsLocale, termsAlternates, termsHref } from "@/content/terms-helpers";
+import { termsPendingNotice } from "@/content/legal-notices";
 import { pageMetadata } from "@/lib/seo";
 
 const locale = getTermsLocale("en")!;
@@ -14,5 +15,5 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function TermsPage() {
-  return <TermsView locale={locale} />;
+  return <TermsView locale={locale} pendingNoticeHtml={termsPendingNotice(locale.lang)} />;
 }

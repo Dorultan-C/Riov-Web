@@ -1,6 +1,6 @@
 # Riovin käyttöehdot
 
-**Päivitetty viimeksi 15. tammikuuta 2027** · Versio 2.4
+**Päivitetty viimeksi {{LAST_UPDATED}}** · **Voimassa: {{EFFECTIVE}}** · Versio 2.4
 
 ## 1. Keitä olemme
 

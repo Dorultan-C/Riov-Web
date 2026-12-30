@@ -1,6 +1,6 @@
 # Riov Gizlilik Politikası
 
-**Son güncelleme: 15 Ocak 2027** · Sürüm 2.8
+**Son güncelleme: {{LAST_UPDATED}}** · **Yürürlük: {{EFFECTIVE}}** · Sürüm 2.8
 
 Bu Gizlilik Politikası, Riov mobil uygulamasını (“Uygulama”) ve www.riov.app web sitesini (“Web Sitesi”), birlikte “Hizmetler”, kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. AB Genel Veri Koruma Tüzüğü (Tüzük (AB) 2016/679, “GDPR”) ile İspanya’nın Kişisel Verilerin Korunması ve Dijital Hakların Güvencesi hakkındaki 3/2018 sayılı Organik Kanunu (“LOPDGDD”) karşılanacak şekilde hazırlanmıştır.
 

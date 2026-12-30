@@ -1,6 +1,6 @@
 # Riov Privacy Policy
 
-**Last updated: 15 January 2027** · Version 2.8
+**Last updated: {{LAST_UPDATED}}** · **Effective: {{EFFECTIVE}}** · Version 2.8
 
 This Privacy Policy explains how your personal data is processed when you use the Riov mobile app (the "App") and the website www.riov.app (the "Website"), together the "Services". It is written to meet the EU General Data Protection Regulation (Regulation (EU) 2016/679, "GDPR") and Spain's Organic Law 3/2018 on Personal Data Protection and Guarantee of Digital Rights ("LOPDGDD").
 

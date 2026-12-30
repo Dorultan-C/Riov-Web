@@ -1,6 +1,6 @@
 # Politika e Privatësisë e Riov
 
-**Përditësuar së fundi: 15 janar 2027** · Versioni 2.8
+**Përditësuar së fundi: {{LAST_UPDATED}}** · **Në fuqi: {{EFFECTIVE}}** · Versioni 2.8
 
 Kjo Politikë Privatësie shpjegon se si përpunohen të dhënat tuaja personale kur përdorni aplikacionin celular Riov (“Aplikacioni”) dhe faqen e internetit www.riov.app (“Faqja”), së bashku “Shërbimet”. Është hartuar për të përmbushur Rregulloren e përgjithshme të BE-së për mbrojtjen e të dhënave (Rregullorja (BE) 2016/679, “GDPR”) dhe Ligjin Organik spanjoll 3/2018 për mbrojtjen e të dhënave personale dhe garantimin e të drejtave dixhitale (“LOPDGDD”).
 

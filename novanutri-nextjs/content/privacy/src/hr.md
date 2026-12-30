@@ -1,6 +1,6 @@
 # Politika privatnosti Riova
 
-**Posljednje ažuriranje: 15. siječnja 2027.** · Verzija 2.8
+**Posljednje ažuriranje: {{LAST_UPDATED}}** · **Na snazi od: {{EFFECTIVE}}** · Verzija 2.8
 
 Ova Politika privatnosti objašnjava kako se obrađuju vaši osobni podaci kada koristite mobilnu aplikaciju Riov („Aplikacija”) i web-stranicu www.riov.app („Web-stranica”), zajedno „Usluge”. Sastavljena je kako bi bila u skladu s Općom uredbom EU-a o zaštiti podataka (Uredba (EU) 2016/679, „GDPR”) i španjolskim Organskim zakonom 3/2018 o zaštiti osobnih podataka i jamstvu digitalnih prava („LOPDGDD”).
 

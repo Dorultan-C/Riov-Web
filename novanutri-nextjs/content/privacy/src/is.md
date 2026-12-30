@@ -1,6 +1,6 @@
 # Persónuverndarstefna Riov
 
-**Síðast uppfært: 15. janúar 2027** · Útgáfa 2.8
+**Síðast uppfært: {{LAST_UPDATED}}** · **Gildir frá: {{EFFECTIVE}}** · Útgáfa 2.8
 
 Þessi persónuverndarstefna útskýrir hvernig persónuupplýsingar þínar eru unnar þegar þú notar farsímaappið Riov („appið“) og vefsíðuna www.riov.app („vefsíðan“), saman nefnd „þjónustan“. Hún er samin til að uppfylla almennu persónuverndarreglugerð ESB (reglugerð (ESB) 2016/679, „GDPR“) og spænsku lífrænu lögin 3/2018 um vernd persónuupplýsinga og tryggingu stafrænna réttinda („LOPDGDD“).
 

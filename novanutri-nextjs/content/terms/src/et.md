@@ -1,6 +1,6 @@
 # Riovi kasutustingimused
 
-**Viimati uuendatud: 15. jaanuar 2027** · Versioon 2.4
+**Viimati uuendatud: {{LAST_UPDATED}}** · **Jõustub: {{EFFECTIVE}}** · Versioon 2.4
 
 ## 1. Kes me oleme
 

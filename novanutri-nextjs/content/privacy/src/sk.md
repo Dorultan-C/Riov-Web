@@ -1,6 +1,6 @@
 # Zásady ochrany osobných údajov Riov
 
-**Posledná aktualizácia: 15. januára 2027** · Verzia 2.8
+**Posledná aktualizácia: {{LAST_UPDATED}}** · **Účinné od: {{EFFECTIVE}}** · Verzia 2.8
 
 Tieto zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú vaše osobné údaje, keď používate mobilnú aplikáciu Riov („Aplikácia“) a webovú stránku www.riov.app („Webová stránka“), spolu ďalej len „Služby“. Sú vypracované tak, aby spĺňali všeobecné nariadenie EÚ o ochrane údajov (nariadenie (EÚ) 2016/679, „GDPR“) a španielsky organický zákon č. 3/2018 o ochrane osobných údajov a záruke digitálnych práv („LOPDGDD“).
 
