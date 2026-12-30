@@ -15,9 +15,17 @@ export function applyLegalDates(html: string): string {
     .replaceAll("{{EFFECTIVE}}", LEGAL_EFFECTIVE_DATE);
 }
 
-/** True once LEGAL_EFFECTIVE_DATE is a YYYY-MM-DD date and that date has arrived. */
+function currentDateInMadrid(today = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Madrid",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(today);
+}
+
+/** True once LEGAL_EFFECTIVE_DATE is a YYYY-MM-DD date and that date has arrived in Europe/Madrid. */
 export function effectiveDateHasArrived(today = new Date()): boolean {
   if (!ISO_DATE.test(LEGAL_EFFECTIVE_DATE)) return false;
-  const current = today.toISOString().slice(0, 10);
-  return current >= LEGAL_EFFECTIVE_DATE;
+  return currentDateInMadrid(today) >= LEGAL_EFFECTIVE_DATE;
 }
