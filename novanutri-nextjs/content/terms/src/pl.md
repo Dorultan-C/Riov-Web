@@ -1,6 +1,6 @@
 # Regulamin Riov
 
-**Ostatnia aktualizacja: 7 grudnia 2026 r.** · Wersja 2.3
+**Ostatnia aktualizacja: {{LAST_UPDATED}}** · **Obowiązuje od: {{EFFECTIVE}}** · Wersja 2.4
 
 ## 1. Kim jesteśmy
 
@@ -21,7 +21,9 @@ Państwa dane osobowe są przetwarzane zgodnie z naszą odrębną **Polityką pr
 
 ## 3. Uprawnienie do korzystania
 
-Ustawowy minimalny wiek korzystania z Riov wynosi **14** lat albo wyższy wiek zgody cyfrowej w Państwa kraju, jeżeli mieszkają Państwo poza Hiszpanią (na przykład 15 lat we Francji lub 16 lat w Rumunii). Poniżej tego wieku z Usług można korzystać wyłącznie za zgodą rodzica lub opiekuna. Aby wszędzie stosować jedną prostą zasadę, Riov przyjmuje **16** lat jako jednolity próg: przy rejestracji Państwo potwierdzają, że mają co najmniej 16 lat albo że rodzic lub opiekun wyraził zgodę na korzystanie przez Państwa z Usług. Jeżeli nie ukończyli Państwo 18 lat, potwierdzają Państwo, że rodzic lub opiekun zgadza się na korzystanie przez Państwa z Usług. Usługi są przeznaczone do osobistego, niekomercyjnego użytku. Nikt poniżej **13** lat nie może korzystać z Usług, nawet za zgodą rodzica lub opiekuna.
+Aby korzystać z Riov, muszą Państwo mieć co najmniej **16 lat**. Dotyczy to każdego kraju, także kont gościa. Nikt poniżej 16 lat nie może korzystać z Usług, nawet za zgodą rodzica lub opiekuna. Przy rejestracji potwierdzają Państwo, że mają co najmniej 16 lat. Jeśli mają Państwo 16 lub 17 lat, potwierdzają Państwo także, że rodzic lub opiekun zgadza się na korzystanie przez Państwa z Usług. Usługi są przeznaczone do użytku osobistego, niekomercyjnego.
+
+**Jak sprawdzamy wiek.** W aktualnych wersjach Aplikacji sprawdzamy, czy użytkownik ma co najmniej 16 lat. Tam, gdzie prawo wymaga, aby sklep z aplikacjami lub system operacyjny udostępniał aplikacjom przedział wieku, Aplikacja prosi sklep o ten przedział (na przykład Google Play Age Signals lub Apple Declared Age Range). W pozostałych przypadkach, albo gdy żaden przedział nie jest dostępny, Aplikacja prosi o miesiąc i rok urodzenia. Nie przechowujemy miesiąca i roku urodzenia ani przedziału przesłanego przez sklep. Przechowujemy wyłącznie informację, czy dostęp został dozwolony czy zablokowany, oraz kiedy to sprawdzono (zob. Polityka prywatności, sekcja 12). Jeśli wynik wskazuje, że użytkownik ma mniej niż 16 lat, dostęp do Aplikacji zostaje zablokowany. Tam, gdzie prawo wymaga, aby rodzic lub opiekun zatwierdził za pośrednictwem sklepu korzystanie przez osobę w wieku 16 lub 17 lat, dostęp może pozostać wstrzymany do czasu udzielenia tego zatwierdzenia. Jeśli uważają Państwo, że blokada jest pomyłką, albo chcą Państwo usunąć zablokowane konto, prosimy o wiadomość na [info@riov.app](mailto:info@riov.app).
 
 ## 4. Konta i dostęp gościa
 
@@ -131,8 +133,11 @@ Udzielamy Państwu osobistej, niezbywalnej i odwołalnej licencji na korzystanie
   - działalność bezprawna
   - ryzyko dla innych użytkowników lub dla Usług
   - długa bezczynność, zgodnie z opisem w Polityce prywatności
+  - konto nie spełnia minimalnego wieku określonego w sekcji 3
 
   Jeżeli to możliwe, uprzedzimy Państwa i podamy powód.
+
+  **Konta zablokowane z powodu wieku:** jeśli sprawdzenie wieku wykaże, że użytkownik ma mniej niż 16 lat, blokujemy dostęp do konta zamiast zamykać je od razu. Zablokowane konto przechowujemy przez 30 dni, aby można było zgłosić pomyłkę i zażądać danych, a następnie usuwamy dane konta. Potem przechowujemy wyłącznie dane logowania oraz zapis, że konto jest zablokowane, przez maksymalnie 3 lata, aby blokada nadal obowiązywała. Mogą Państwo w każdej chwili poprosić nas o usunięcie zablokowanego konta, w tym tego zapisu, pisząc na [info@riov.app](mailto:info@riov.app).
 - **Zaprzestanie świadczenia Usług:** jeżeli przestaniemy je oferować, powiadomimy Państwa z co najmniej 30-dniowym wyprzedzeniem i, jeżeli będzie to wykonalne, umożliwimy eksport danych.
 
 ## 14. Dostępność

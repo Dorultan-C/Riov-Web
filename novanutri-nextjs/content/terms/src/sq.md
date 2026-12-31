@@ -1,6 +1,6 @@
 # Kushtet dhe Termat e Riov
 
-**Përditësuar së fundi: 7 dhjetor 2026** · Versioni 2.3
+**Përditësuar së fundi: {{LAST_UPDATED}}** · **Në fuqi: {{EFFECTIVE}}** · Versioni 2.4
 
 ## 1. Kush jemi
 
@@ -21,7 +21,9 @@ Të dhënat tuaja personale përpunohen sipas **Politikës sonë të Privatësis
 
 ## 3. Përshtatshmëria
 
-Mosha minimale ligjore për të përdorur Riov është **14** vjeç, ose mosha më e lartë për pëlqimin dixhital në shtetin tuaj nëse jetoni jashtë Spanjës (për shembull 15 në Francë ose 16 në Rumani). Nën atë moshë mund t’i përdorni Shërbimet vetëm me pëlqimin e prindit ose kujdestarit. Për të zbatuar një rregull të vetëm e të thjeshtë kudo, Riov përdor **16** si prag të përbashkët: gjatë regjistrimit konfirmoni se jeni të paktën 16 vjeç ose se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Nëse jeni nën 18 vjeç, konfirmoni se prindi ose kujdestari juaj ka pranuar që t’i përdorni Shërbimet. Shërbimet janë për përdorim personal, jo për qëllime tregtare. Askush nën **13** vjeç nuk lejohet t’i përdorë Shërbimet, madje as me pëlqimin e prindit ose kujdestarit.
+Duhet të jeni të paktën **16 vjeç** për të përdorur Riov. Kjo vlen në çdo shtet, përfshirë llogaritë e mysafirit. Askush nën 16 vjeç nuk mund t’i përdorë Shërbimet, as me pëlqimin e prindit ose kujdestarit. Kur regjistroheni, konfirmoni se jeni të paktën 16 vjeç. Nëse jeni 16 ose 17 vjeç, konfirmoni gjithashtu se një prind ose kujdestar është dakord që ju t’i përdorni Shërbimet. Shërbimet janë për përdorim personal, jotregtar.
+
+**Si e kontrollojmë moshën.** Në versionet aktuale të Aplikacionit, kontrollojmë që përdoruesi është të paktën 16 vjeç. Aty ku ligji kërkon që dyqani i aplikacioneve ose sistemi operativ të ndajë një interval moshe me aplikacionet, Aplikacioni e kërkon atë interval nga dyqani (për shembull Google Play Age Signals ose Apple Declared Age Range). Përndryshe, ose nëse nuk ka interval të disponueshëm, Aplikacioni kërkon muajin dhe vitin tuaj të lindjes. Nuk e mbajmë muajin dhe vitin tuaj të lindjes, as intervalin që dërgon dyqani. Mbajmë vetëm nëse qasja u lejua ose u bllokua, dhe kur u kontrollua (shih Politikën e Privatësisë, seksioni 12). Nëse rezultati tregon se përdoruesi është nën 16 vjeç, qasja në Aplikacion bllokohet. Aty ku ligji kërkon që një prind ose kujdestar të miratojë përmes dyqanit përdorimin nga një person 16 ose 17 vjeç, qasja mund të mbetet në pritje derisa të jepet ajo miratim. Nëse mendoni se një bllokim është gabim, ose dëshironi që një llogari e bllokuar të fshihet, shkruani te [info@riov.app](mailto:info@riov.app).
 
 ## 4. Llogaritë dhe qasja si mysafir
 
@@ -131,8 +133,11 @@ Ju japim një licencë personale, të patransferueshme dhe të revokueshme për 
   - veprimtari e paligjshme
   - rrezik për përdoruesit e tjerë ose për Shërbimet
   - pasivitet i zgjatur, siç përshkruhet në Politikën e Privatësisë
+  - llogaria nuk plotëson moshën minimale të seksionit 3
 
   Kur është e mundur, do t’ju paralajmërojmë paraprakisht dhe do të tregojmë arsyen.
+
+  **Llogaritë e bllokuara për shkak të moshës:** nëse kontrolli i moshës tregon se përdoruesi është nën 16 vjeç, e bllokojmë qasjen në llogari në vend që ta mbyllim menjëherë. Një llogari të bllokuar e mbajmë 30 ditë, që një gabim të mund të raportohet dhe të dhënat të mund të kërkohen, dhe pastaj i fshijmë të dhënat e llogarisë. Pas kësaj mbajmë vetëm të dhënat tuaja të hyrjes dhe regjistrimin se llogaria është e bllokuar, për jo më shumë se 3 vjet, që bllokimi të vazhdojë të zbatohet. Mund të na kërkoni në çdo kohë të fshijmë një llogari të bllokuar, përfshirë atë regjistrim, duke shkruar te [info@riov.app](mailto:info@riov.app).
 - **Ndërprerja e shërbimit:** nëse ndalojmë ofrimin e tij, do të japim të paktën 30 ditë njoftim dhe do t’ju lejojmë t’i eksportoni të dhënat tuaja aty ku është e mundur.
 
 ## 14. Disponueshmëria

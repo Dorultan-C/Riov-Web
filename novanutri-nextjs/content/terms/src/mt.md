@@ -1,6 +1,6 @@
 # Termini u Kondizzjonijiet ta' Riov
 
-**L-aħħar aġġornament: 7 ta' Diċembru 2026** · Verżjoni 2.3
+**L-aħħar aġġornament: {{LAST_UPDATED}}** · **Fis-seħħ: {{EFFECTIVE}}** · Verżjoni 2.4
 
 ## 1. Min aħna
 
@@ -21,7 +21,9 @@ Id-data personali tiegħek tiġi ttrattata skont il-**Politika tal-Privatezza** 
 
 ## 3. Eliġibbiltà
 
-L-età minima legali biex tuża Riov hija **14-il sena**, jew l-età ogħla ta' kunsens diġitali fil-pajjiż tiegħek jekk tgħix barra mill-Ispanja (pereżempju 15 fi Franza jew 16 fir-Rumanija). Taħt dik l-età, tista' tuża s-Servizzi biss bil-kunsens ta' ġenitur jew gwardjan. Biex tapplika regola sempliċi waħda kullimkien, Riov juża **16-il sena** bħala limitu uniformi: meta tirreġistra tikkonferma li għandek mill-inqas 16-il sena, jew li l-ġenitur jew il-gwardjan tiegħek ta l-kunsens biex tuża s-Servizzi. Jekk għandek inqas minn 18-il sena, tikkonferma li ġenitur jew gwardjan jaqbel li tuża s-Servizzi. Is-Servizzi huma għal użu personali u mhux kummerċjali. L-ebda persuna taħt **13-il sena** ma tista' tuża s-Servizzi, anki bil-kunsens ta' ġenitur jew gwardjan.
+Trid tkun għandek mill-inqas **16-il sena** biex tuża Riov. Dan japplika f'kull pajjiż, inkluż għall-kontijiet ta' mistieden. Ħadd taħt is-16-il sena ma jista' juża s-Servizzi, lanqas bil-kunsens ta' ġenitur jew tutur. Meta tirreġistra, tikkonferma li għandek mill-inqas 16-il sena. Jekk għandek 16 jew 17-il sena, tikkonferma wkoll li ġenitur jew tutur jaqbel li tuża s-Servizzi. Is-Servizzi huma għal użu personali u mhux kummerċjali.
+
+**Kif niċċekkjaw l-età.** Fil-verżjonijiet attwali tal-App, niċċekkjaw li l-utent għandu mill-inqas 16-il sena. Fejn il-liġi teħtieġ li l-ħanut tal-apps jew is-sistema operattiva taqsam firxa ta' età mal-apps, l-App titlob dik il-firxa mill-ħanut (pereżempju Google Play Age Signals jew Apple Declared Age Range). Inkella, jew jekk ma jkunx hemm firxa disponibbli, l-App titlob ix-xahar u s-sena tat-twelid tiegħek. Ma nżommux ix-xahar u s-sena tat-twelid tiegħek u lanqas il-firxa li jibgħat il-ħanut. Inżommu biss jekk l-aċċess ġiex permess jew imblukkat, u meta ġie ċċekkjat (ara l-Politika tal-Privatezza, it-taqsima 12). Jekk ir-riżultat juri li l-utent għandu inqas minn 16-il sena, l-aċċess għall-App jiġi mblukkat. Fejn il-liġi teħtieġ li ġenitur jew tutur japprova permezz tal-ħanut l-użu minn persuna ta' 16 jew 17-il sena, l-aċċess jista' jibqa' sospiż sakemm tingħata dik l-approvazzjoni. Jekk taħseb li imblukkar huwa żball, jew trid li kont imblukkat jitħassar, ikteb lil [info@riov.app](mailto:info@riov.app).
 
 ## 4. Kontijiet u aċċess bħala mistieden
 
@@ -131,8 +133,11 @@ Nagħtuk liċenzja personali, mhux trasferibbli u revokabbli biex tuża l-App g�
   - attività illegali
   - riskju għal utenti oħra jew għas-Servizzi
   - inattività twila, kif deskritt fil-Politika tal-Privatezza
+  - il-kont ma jissodisfax l-età minima tat-taqsima 3
 
   Fejn possibbli, se nwissuk bil-quddiem u nagħtu r-raġuni.
+
+  **Kontijiet imblukkati minħabba l-età:** jekk iċ-ċekk tal-età juri li l-utent għandu inqas minn 16-il sena, nimblukkaw l-aċċess għall-kont minflok ma nagħlquh mill-ewwel. Inżommu kont imblukkat għal 30 jum sabiex żball ikun jista' jiġi rrappurtat u d-data tkun tista' tintalab, u mbagħad inħassru d-data tal-kont. Wara dan inżommu biss id-dettalji tal-illoggjar tiegħek u r-rekord li l-kont huwa mblukkat, għal massimu ta' 3 snin, sabiex l-imblukkar jibqa' japplika. Tista' titlobna nħassru kont imblukkat, inkluż dak ir-rekord, fi kwalunkwe ħin billi tikteb lil [info@riov.app](mailto:info@riov.app).
 - **Twaqqif tas-Servizzi:** jekk nieqfu nipprovduhom, se nagħtu avviż ta' mill-inqas 30 jum u inħallik tesporta d-data tiegħek fejn huwa fattibbli.
 
 ## 14. Disponibbiltà

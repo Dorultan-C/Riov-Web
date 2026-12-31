@@ -1,6 +1,6 @@
 # Riovi kasutustingimused
 
-**Viimati uuendatud: 7. detsember 2026** · Versioon 2.3
+**Viimati uuendatud: {{LAST_UPDATED}}** · **Jõustub: {{EFFECTIVE}}** · Versioon 2.4
 
 ## 1. Kes me oleme
 
@@ -21,7 +21,9 @@ Teie isikuandmeid käsitletakse meie eraldi **Privaatsuspoliitika** kohaselt. Ne
 
 ## 3. Kasutamise tingimused
 
-Riovi kasutamise seaduslik alammäär on **14** aastat või teie riigis kehtiv kõrgem digitaalse nõusoleku vanus, kui elate väljaspool Hispaaniat (näiteks 15 Prantsusmaal või 16 Rumeenias). Sellest noorem võib Teenuseid kasutada ainult vanema või eestkostja nõusolekul. Et kõikjal kehtiks üks lihtne reegel, kasutab Riov ühtse piirina vanust **16** aastat: registreerumisel kinnitate, et olete vähemalt 16-aastane või et teie vanem või eestkostja on andnud nõusoleku Teenuste kasutamiseks. Kui olete alla 18-aastane, kinnitate, et vanem või eestkostja on nõus, et kasutate Teenuseid. Teenused on mõeldud isiklikuks, mitteäriliseks kasutamiseks. Keegi alla **13**-aastane ei tohi Teenuseid kasutada, isegi mitte vanema või eestkostja nõusolekul.
+Riovi kasutamiseks peate olema vähemalt **16-aastane**. See kehtib igas riigis, sealhulgas külaliskontode puhul. Keegi alla 16-aastane ei tohi Teenuseid kasutada, isegi mitte vanema või eestkostja nõusolekul. Registreerumisel kinnitate, et olete vähemalt 16-aastane. Kui olete 16- või 17-aastane, kinnitate ka, et vanem või eestkostja on nõus, et kasutate Teenuseid. Teenused on mõeldud isiklikuks, mitteäriliseks kasutamiseks.
+
+**Kuidas me vanust kontrollime.** Rakenduse praegustes versioonides kontrollime, et kasutaja on vähemalt 16-aastane. Kui seadus nõuab, et rakenduste pood või operatsioonisüsteem jagaks rakendustega vanusevahemikku, küsib Rakendus poelt seda vahemikku (näiteks Google Play Age Signals või Apple Declared Age Range). Muul juhul või kui vahemikku pole saadaval, küsib Rakendus teie sünnikuud ja -aastat. Me ei säilita teie sünnikuud ja -aastat ega poe saadetud vahemikku. Säilitame ainult selle, kas juurdepääs lubati või blokeeriti, ja millal seda kontrolliti (vt Privaatsuspoliitika, punkt 12). Kui tulemus näitab, et kasutaja on alla 16-aastane, blokeeritakse juurdepääs Rakendusele. Kui seadus nõuab, et vanem või eestkostja kinnitaks poe kaudu 16- või 17-aastase kasutamise, võib juurdepääs jääda ootele, kuni see kinnitus on antud. Kui arvate, et blokeering on viga, või soovite blokeeritud konto kustutada, kirjutage aadressile [info@riov.app](mailto:info@riov.app).
 
 ## 4. Kontod ja külalisjuurdepääs
 
@@ -131,8 +133,11 @@ Anname teile isikliku, mitteülekantava ja tagasivõetava litsentsi kasutada Rak
   - ebaseaduslik tegevus
   - oht teistele kasutajatele või Teenustele
   - pikaajaline tegevusetus, nagu on kirjeldatud Privaatsuspoliitikas
+  - konto ei vasta punktis 3 sätestatud vanuse alammäärale
 
   Võimaluse korral hoiatame teid ette ja teatame põhjuse.
+
+  **Vanuse tõttu blokeeritud kontod:** kui vanusekontroll näitab, et kasutaja on alla 16-aastane, blokeerime juurdepääsu kontole, selle asemel et konto kohe sulgeda. Hoiame blokeeritud kontot 30 päeva, et veast saaks teatada ja andmeid saaks küsida, ning seejärel kustutame konto andmed. Pärast seda säilitame ainult teie sisselogimisandmed ja kirje, et konto on blokeeritud, kuni 3 aastat, et blokeering kehtiks edasi. Võite igal ajal paluda meil blokeeritud konto, sealhulgas selle kirje, kustutada, kirjutades aadressile [info@riov.app](mailto:info@riov.app).
 - **Teenuste lõpetamine:** kui lõpetame nende pakkumise, teatame sellest vähemalt 30 päeva ette ja võimaldame teil võimaluse korral oma andmed eksportida.
 
 ## 14. Kättesaadavus

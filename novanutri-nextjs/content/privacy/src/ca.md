@@ -1,6 +1,6 @@
 # Política de privadesa de Riov
 
-**Darrera actualització: 7 de desembre de 2026** · Versió 2.6
+**Darrera actualització: {{LAST_UPDATED}}** · **En vigor: {{EFFECTIVE}}** · Versió 2.8
 
 Aquesta Política de privadesa explica com es tracten les teves dades personals quan utilitzes l'aplicació mòbil Riov (l'"App") i el lloc web www.riov.app (el "Lloc web"), conjuntament els "Serveis". Està redactada per complir el Reglament general de protecció de dades de la UE (Reglament (UE) 2016/679, "RGPD") i la Llei orgànica 3/2018, de protecció de dades personals i garantia dels drets digitals ("LOPDGDD").
 
@@ -43,6 +43,7 @@ Riov és una app de planificació d'àpats i de compra. Les seves funcions princ
 | Categoria | Exemples | Origen |
 |---|---|---|
 | Dades del compte | Correu electrònic, nom visible, ID d'usuari, mètode d'inici de sessió, contrasenya (emmagatzemada només com a hash per Google Firebase), idioma, regió | Tu / inici de sessió amb Google |
+| Resultat de la comprovació d'edat | Si la comprovació d'edat va permetre o va bloquejar l'accés, i quan es va comprovar. No guardem el teu mes i any de naixement ni l'interval d'edat que envia la botiga d'aplicacions | La comprovació d'edat a l'App (secció 12) |
 | Origen del registre | L'etiqueta de campanya de l'enllaç que vas fer servir per arribar a Riov (per exemple 'tiktok' o 'youtube') i quan et vas registrar | L'enllaç que vas fer servir (no fem servir galetes ni l'emmagatzematge del dispositiu per a això) |
 | Dades del compte de convidat | ID d'usuari anònim i el contingut que crees com a convidat | Generades automàticament |
 | Dades del perfil | Foto de perfil, objectius nutricionals, idioma i regió | Tu / la configuració del teu dispositiu |
@@ -56,6 +57,8 @@ Riov és una app de planificació d'àpats i de compra. Les seves funcions princ
 | Dades del lloc web | Correu electrònic de la llista d'espera, estadístiques d'ús anònimes (Vercel Analytics), senyals de reCAPTCHA | Tu / automàtic |
 
 No tractem dades de targetes de pagament. Actualment no s'ofereixen funcions de pagament (vegeu la secció 6).
+
+Conservem un registre de quina versió dels Termes va acceptar l'usuari, la data i l'idioma de l'App.
 
 ## 4. Dades de salut i alimentació (article 9 del RGPD)
 
@@ -79,6 +82,7 @@ Pots donar, retirar o esborrar el teu consentiment sobre les dades de salut en q
 | Finalitat | Base jurídica (RGPD) |
 |---|---|
 | Crear i gestionar el teu compte (inclosos el compte de convidat i l'inici de sessió amb Google) i prestar les funcions principals: catàleg, Mode de cocció, planificador, Cistella, exportació a PDF, preferits | Execució d'un contracte, art. 6.1.b) |
+| Comprovar que els usuaris tenen almenys 16 anys i bloquejar l'accés als menors de 16 | Interès legítim a mantenir els Serveis per a usuaris de 16 anys o més i a protegir els menors, art. 6.1.f) |
 | Filtratge per al·lèrgies, ingredients que no t'agraden i dieta; diari nutricional; registre des del Mode de cocció; desar resultats de l'escàner o del registre ràpid | Consentiment explícit, art. 6.1.a) + art. 9.2.a) |
 | Escàner d'aliments amb IA (la foto i qualsevol pista amb el nom de l'aliment que escriguis, enviades a OpenAI per analitzar-les) | Consentiment, art. 6.1.a), sol·licitat abans del primer ús. Desar els resultats al teu diari requereix, a més, el consentiment sobre dades de salut de la secció 4 |
 | Traducció amb IA de receptes i avisos | Interès legítim a oferir contingut en diversos idiomes, art. 6.1.f). Només afecta el text de les receptes, no dades personals |
@@ -140,6 +144,8 @@ Pots sol·licitar una còpia de les garanties corresponents a [info@riov.app](ma
 | Dades | Termini de conservació |
 |---|---|
 | Compte, perfil, plans, Cistella, preferits | Fins que eliminis el teu compte, o fins que s'elimini per inactivitat (vegeu més avall) |
+| Resultat de la comprovació d'edat | Es conserva amb el teu compte i s'elimina amb ell. Si la comprovació bloqueja un compte, eliminem les dades del compte 30 dies després del bloqueig, llevat que ens demanis eliminar-les abans. Després conservem només les teves dades d'inici de sessió, el registre de "bloquejat" i la seva data, perquè el bloqueig continuï aplicant-se, durant un màxim de 3 anys o fins que ens demanis eliminar-los |
+| Resultat de la comprovació d'edat desat al teu dispositiu (només mentre no has iniciat la sessió) | Fins que esborris l'emmagatzematge de l'App o desinstal·lis l'App |
 | Origen del registre | 12 mesos des del registre; després s'elimina (es poden conservar els recomptes globals) |
 | Dades de salut i alimentació | Fins que retiris el consentiment i triïs l'esborrament, o eliminis el teu compte. Les dades en pausa s'eliminen d'acord amb les mateixes regles del compte |
 | Registres que demostren que hem eliminat les teves dades de salut (ID del compte, data, què s'ha eliminat; sense dades de salut) | 3 anys des de l'eliminació, per demostrar que hem atès la teva sol·licitud |
@@ -189,14 +195,18 @@ Per exercir un dret, escriu a **[info@riov.app](mailto:info@riov.app)** o fes se
 
 ## 12. Edat mínima
 
-L'edat mínima legal per utilitzar Riov és de **14 anys** (art. 7 LOPDGDD). Si vius fora d'Espanya i el teu país estableix una edat de consentiment digital superior (per exemple, 15 anys a França o 16 a Romania), s'aplica aquesta edat. Per sota d'aquesta edat, només tractem les teves dades amb el consentiment del teu pare, mare o tutor. Per aplicar una única regla a tot arreu, en el registre demanem a tots els usuaris que confirmin que tenen **com a mínim 16 anys o que compten amb el consentiment del seu pare, mare o tutor**. No recollim conscientment dades de menors de l'edat aplicable sense aquest consentiment. Si descobrim que ho hem fet, les eliminarem. Els pares o tutors poden escriure a [info@riov.app](mailto:info@riov.app). Ningú menor de 13 anys pot utilitzar Riov, ni tan sols amb el consentiment del seu pare, mare o tutor. No recollim conscientment dades personals de menors de 13 anys. Si descobrim que ho hem fet, les eliminarem.
+Has de tenir almenys **16 anys** per utilitzar Riov. Això s'aplica a tots els països, també als comptes de convidat. Ningú menor de 16 anys pot utilitzar Riov, ni tan sols amb el consentiment del seu pare, mare o tutor.
+
+**Comprovació de l'edat.** Les versions actuals de l'App comproven que l'usuari té almenys 16 anys. Quan la llei exigeix que la botiga d'aplicacions o el sistema operatiu comparteixi un interval d'edat amb les apps, l'App demana aquest interval a la botiga (per exemple, Google Play Age Signals o Apple Declared Age Range). Demanem l'interval només quan la botiga indica que l'intercanvi és obligatori. En els altres casos, o si no hi ha cap interval disponible, l'App demana el teu mes i any de naixement. El mes i l'any de naixement s'utilitzen només per a aquesta comprovació i no es guarden. No guardem l'interval d'edat ni altra informació que envia la botiga, i no n'enviem res a l'analítica, al nostre proveïdor d'IA ni al nostre proveïdor de subscripcions. Només guardem el resultat, permès o bloquejat, i la data de la comprovació, al teu compte. Mentre no has iniciat la sessió, el resultat es guarda al teu dispositiu. El resultat s'utilitza només per aplicar l'edat mínima.
+
+**Si l'accés es bloqueja.** Si el resultat indica que l'usuari és menor de 16 anys, l'App bloqueja l'accés. El bloqueig no caduca per si sol. Eliminem les dades d'un compte bloquejat 30 dies després del bloqueig i conservem només un registre limitat del bloqueig (secció 9). Si creus que un bloqueig és un error, si ja tens 16 anys o més, o si vols que s'elimini un compte bloquejat, escriu a [info@riov.app](mailto:info@riov.app). Els pares o tutors també poden contactar-nos en aquesta adreça. No conservem conscientment dades personals de menors de 16 anys més enllà del que descriu aquesta secció. Si descobrim que un usuari és menor de 16 anys, bloquegem l'accés.
 
 ## 13. Lloc web, galetes i tecnologies similars
 
 - **Vercel Analytics:** registra visites a pàgines de manera agregada, sense galetes i sense emmagatzemar identificadors personals.
 - **Google reCAPTCHA** (formulari de contacte): pot instal·lar galetes i recollir dades del dispositiu i de la interacció per detectar bots. S'hi apliquen la [Política de privadesa](https://policies.google.com/privacy) i els [Termes](https://policies.google.com/terms) de Google.
 - **Emmagatzematge estrictament necessari:** es fa servir només per fer funcionar el lloc o l'App, per exemple, per mantenir la teva sessió iniciada.
-- **App:** fa servir l'emmagatzematge local del dispositiu per a l'inici de sessió, la configuració i les dades sense connexió. No fa servir identificadors publicitaris ni rastrejadors publicitaris de tercers, i no et rastreja en apps o llocs web d'altres empreses.
+- **App:** fa servir l'emmagatzematge local del dispositiu per a l'inici de sessió, la configuració i les dades sense connexió. No fa servir identificadors publicitaris ni rastrejadors publicitaris de tercers, i no et rastreja en apps o llocs web d'altres empreses. També desa el resultat de la comprovació d'edat mentre no has iniciat la sessió (secció 12).
 - **Analítica d'ús (només a l'App per a iOS i Android, opcional):** si actives **Comparteix estadístiques d'ús** a **Menú › Dades de salut i privadesa**, o respons **Sí** a la pregunta sobre això que apareix una sola vegada a la pantalla d'Inici, l'App fa servir Google Analytics for Firebase. Desa un identificador d'instància de l'app al teu dispositiu i envia a Google informació sobre com fas servir l'App (vegeu la secció 3). Està desactivada per defecte i no es recull res fins que l'actives. És independent del teu consentiment sobre les dades de salut i no es fa servir mai amb finalitats publicitàries. La pots desactivar en qualsevol moment al mateix lloc: la recollida s'atura, l'identificador del dispositiu es restableix i les dades ja recollides s'eliminen automàticament en un termini de 2 mesos (secció 9). Retirar el consentiment no afecta el tractament fet abans. El paràmetre va associat al teu compte, de manera que, si fas servir Riov en diversos dispositius, els altres deixen de recollir dades la propera vegada que carreguen el teu perfil.
 
 No fem servir galetes publicitàries. Si afegim galetes no essencials, primer et demanarem el consentiment mitjançant un bàner de galetes i actualitzarem aquesta secció.

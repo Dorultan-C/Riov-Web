@@ -1,6 +1,6 @@
 # Politika tal-Privatezza ta' Riov
 
-**L-aħħar aġġornament: 7 ta' Diċembru 2026** · Verżjoni 2.6
+**L-aħħar aġġornament: {{LAST_UPDATED}}** · **Fis-seħħ: {{EFFECTIVE}}** · Verżjoni 2.8
 
 Din il-Politika tal-Privatezza tispjega kif tiġi pproċessata d-data personali tiegħek meta tuża l-app mobbli Riov (l-"App") u s-sit web www.riov.app (is-"Sit web"), flimkien "is-Servizzi". Hija miktuba biex tissodisfa r-Regolament Ġenerali dwar il-Protezzjoni tad-Data tal-UE (ir-Regolament (UE) 2016/679, "GDPR") u l-Liġi Organika 3/2018 tal-Ispanja dwar il-Protezzjoni tad-Data Personali u l-Garanzija tad-Drittijiet Diġitali ("LOPDGDD").
 
@@ -43,6 +43,7 @@ Riov huwa app għall-ippjanar tal-ikliet u x-xiri tal-merkanzija. Il-karatterist
 | Kategorija | Eżempji | Sors |
 |---|---|---|
 | Data tal-kont | Email, isem murija, ID tal-utent, metodu ta' sign-in, password (maħżuna biss bħala hash minn Google Firebase), lingwa, reġjun | Int / sign-in bi Google |
+| Riżultat taċ-ċekk tal-età | Jekk iċ-ċekk tal-età ppermettiex jew imblukkax l-aċċess, u meta ġie ċċekkjat. Ma nżommux ix-xahar u s-sena tat-twelid tiegħek u lanqas il-firxa tal-età mibgħuta mill-ħanut tal-apps | Iċ-ċekk tal-età fl-App (it-taqsima 12) |
 | Sors tar-reġistrazzjoni | It-tikketta tal-kampanja fil-link li użajt biex wasalt għal Riov (pereżempju 'tiktok' jew 'youtube') u meta rreġistrajt | Il-link li użajt (ma nużawx cookies jew ħażna tal-apparat għal dan) |
 | Data tal-kont ta' mistieden | ID anonimu tal-utent u l-kontenut li toħloq bħala mistieden | Iġġenerata awtomatikament |
 | Data tal-profil | Ritratt tal-profil, miri nutrizzjonali, lingwa u reġjun | Int / is-settings tal-apparat tiegħek |
@@ -56,6 +57,8 @@ Riov huwa app għall-ippjanar tal-ikliet u x-xiri tal-merkanzija. Il-karatterist
 | Data tas-sit web | Email tal-lista ta' stennija, statistika anonima tal-użu (Vercel Analytics), sinjali reCAPTCHA | Int / awtomatika |
 
 Ma nipproċessawx data tal-karti tal-ħlas. Karatteristiċi bi ħlas bħalissa mhumiex offruti (ara t-taqsima 6).
+
+Inżommu rekord ta' liema verżjoni tat-Termini aċċetta l-utent, id-data u l-lingwa tal-App.
 
 ## 4. Data dwar is-saħħa u d-dieta (l-Artikolu 9 tal-GDPR)
 
@@ -79,6 +82,7 @@ Tista' tagħti, tirtira jew tħassar il-kunsens tiegħek dwar id-data tas-saħħ
 | Għan | Bażi legali (GDPR) |
 |---|---|
 | Il-ħolqien u t-tmexxija tal-kont tiegħek (inkluż mistieden u sign-in bi Google) u l-forniment tal-karatteristiċi ewlenin: katalgu, mod tat-tisjir, ippjanar, Basket, esportazzjoni bħala PDF, favoriti | Eżekuzzjoni ta' kuntratt, Art. 6(1)(b) |
+| Li niċċekkjaw li l-utenti għandhom mill-inqas 16-il sena, u li nimblukkaw l-aċċess għal utenti taħt is-16-il sena | Interess leġittimu li nżommu s-Servizzi għal utenti ta' 16-il sena u aktar u li nipproteġu lit-tfal, Art. 6(1)(f) |
 | Iffiltrar skont l-allerġiji, dak li ma togħġbokx u d-dieta; djarju tan-nutrizzjoni; reġistrazzjoni mill-mod tat-tisjir; ħżin tar-riżultati tal-iskaner jew tad-dħul rapidu | Kunsens espliċitu, Art. 6(1)(a) + Art. 9(2)(a) |
 | Skaner tal-ikel bl-IA (ir-ritratt u kwalunkwe suġġeriment dwar isem l-ikel li tikteb, mibgħutin lil OpenAI għall-analiżi) | Kunsens, Art. 6(1)(a), mitlub qabel l-ewwel użu. Il-ħżin tar-riżultati fid-djarju tiegħek jeħtieġ ukoll il-kunsens dwar id-data tas-saħħa fit-taqsima 4 |
 | Traduzzjoni bl-IA tar-riċetti u tal-avviżi | Interess leġittimu li noffru kontenut f'bosta lingwi, Art. 6(1)(f). Dan jinvolvi biss test tar-riċetti, mhux data personali |
@@ -140,6 +144,8 @@ Tista' titlob kopja tas-salvagwardji rilevanti fuq [info@riov.app](mailto:info@r
 | Data | Żamma |
 |---|---|
 | Kont, profil, pjanijiet, Basket, favoriti | Sakemm tħassar il-kont tiegħek, jew sakemm jitħassar minħabba inattività (hawn taħt) |
+| Riżultat taċ-ċekk tal-età | Jinżamm mal-kont tiegħek u jitħassar miegħu. Jekk iċ-ċekk jimblokka kont, inħassru d-data tal-kont 30 jum wara l-imblukkar, sakemm ma titlobniex inħassruha qabel. Wara dan inżommu biss id-dettalji tal-illoggjar tiegħek, ir-rekord "imblukkat" u d-data tiegħu, sabiex l-imblukkar jibqa' japplika, għal massimu ta' 3 snin jew sakemm titlobna nħassruhom |
+| Riżultat taċ-ċekk tal-età maħżun fuq l-apparat tiegħek (biss sakemm ma tkunx illoggjat) | Sakemm tħassar il-ħażna tal-App jew tneħħi l-App |
 | Sors tar-reġistrazzjoni | 12-il xahar mir-reġistrazzjoni, imbagħad titħassar (l-għadd ġenerali jista' jinżamm) |
 | Data dwar is-saħħa u d-dieta | Sakemm tirtira l-kunsens u tagħżel it-tħassir, jew tħassar il-kont tiegħek. Id-data sospiża titħassar skont l-istess regoli tal-kont |
 | Rekords li ħassarna d-data tiegħek dwar is-saħħa (ID tal-kont, data, x'inħassar; l-ebda data dwar is-saħħa) | 3 snin mit-tħassir, biex nuru li onorajna t-talba tiegħek |
@@ -189,14 +195,18 @@ Biex teżerċita dritt, ibgħat email lil **[info@riov.app](mailto:info@riov.app
 
 ## 12. Età minima
 
-L-età minima legali biex tuża Riov hija **14-il sena** (l-artikolu 7 tal-LOPDGDD). Jekk tgħix barra mill-Ispanja u pajjiżek jistabbilixxi età ogħla ta' kunsens diġitali (pereżempju 15 fi Franza jew 16 fir-Rumanija), tapplika dik l-età. Taħt dik l-età, nipproċessaw id-data tiegħek biss bil-kunsens ta' ġenitur jew gwardjan. Biex napplikaw regola waħda kullimkien, meta jirreġistra nitolbu lil kull utent jikkonferma li għandu **mill-inqas 16-il sena, jew li għandu l-kunsens tal-ġenitur jew tal-gwardjan tiegħu**. Ma niġbrux xjentement data minn tfal taħt l-età applikabbli mingħajr dak il-kunsens. Jekk insiru nafu li għamilna dan, inħassruha. Il-ġenituri jew il-gwardjani jistgħu jikkuntattjaw [info@riov.app](mailto:info@riov.app). L-ebda persuna taħt it-13-il sena ma tista' tuża Riov, anki bil-kunsens ta' ġenitur jew gwardjan. Ma niġbrux xjentement data personali minn tfal taħt it-13-il sena. Jekk insiru nafu li għamilna dan, inħassruha.
+Trid tkun għandek mill-inqas **16-il sena** biex tuża Riov. Dan japplika f'kull pajjiż, inkluż għall-kontijiet ta' mistieden. Ħadd taħt is-16-il sena ma jista' juża Riov, lanqas bil-kunsens ta' ġenitur jew tutur.
+
+**Ċekk tal-età.** Il-verżjonijiet attwali tal-App jiċċekkjaw li l-utent għandu mill-inqas 16-il sena. Fejn il-liġi teħtieġ li l-ħanut tal-apps jew is-sistema operattiva taqsam firxa ta' età mal-apps, l-App titlob dik il-firxa mill-ħanut (pereżempju Google Play Age Signals jew Apple Declared Age Range). Nitolbu l-firxa biss fejn il-ħanut jindika li l-qsim huwa meħtieġ. Inkella, jew jekk ma jkunx hemm firxa disponibbli, l-App titlob ix-xahar u s-sena tat-twelid tiegħek. Ix-xahar u s-sena tat-twelid jintużaw biss għal dan iċ-ċekk u ma jinħażnux. Ma naħżnux il-firxa tal-età jew informazzjoni oħra li jibgħat il-ħanut, u ma nibagħtu xejn minnha lill-analitika, lill-fornitur tal-IA tagħna jew lill-fornitur tal-abbonament tagħna. Inżommu biss ir-riżultat, permess jew imblukkat, u d-data taċ-ċekk, fuq il-kont tiegħek. Sakemm ma tkunx illoggjat, ir-riżultat jinżamm minflok fuq l-apparat tiegħek. Ir-riżultat jintuża biss biex tiġi applikata l-età minima.
+
+**Jekk l-aċċess jiġi mblukkat.** Jekk ir-riżultat juri li l-utent għandu inqas minn 16-il sena, l-App timblokka l-aċċess. L-imblukkar ma jiskadix waħdu. Inħassru d-data ta' kont imblukkat 30 jum wara l-imblukkar u nżommu biss rekord limitat tal-imblukkar (it-taqsima 9). Jekk taħseb li imblukkar huwa żball, jekk issa għandek 16-il sena jew aktar, jew jekk trid li kont imblukkat jitħassar, ikteb lil [info@riov.app](mailto:info@riov.app). Ġenituri jew tuturi jistgħu wkoll jikkuntattjawna f'dak l-indirizz. Ma nżommux intenzjonalment data personali ta' tfal taħt is-16-il sena lil hinn minn dak li tiddeskrivi din it-taqsima. Jekk insiru nafu li utent għandu inqas minn 16-il sena, nimblukkaw l-aċċess.
 
 ## 13. Sit web, cookies u teknoloġiji simili
 
 - **Vercel Analytics:** jirreġistra żjarat aggregati tal-paġni mingħajr cookies u mingħajr ma jaħżen identifikaturi personali.
 - **Google reCAPTCHA** (formola ta' kuntatt): jista' jissettja cookies u jiġbor data dwar l-apparat u l-interazzjoni biex jindividwa bots. Tapplika l-[Politika tal-Privatezza](https://policies.google.com/privacy) u t-[Termini](https://policies.google.com/terms) ta' Google.
 - **Ħażna strettament meħtieġa:** tintuża biss biex jaħdem is-sit jew l-App, pereżempju biex iżżommok sign-in.
-- **App:** tuża ħażna lokali tal-apparat għas-sign-in, is-settings u d-data offline. Ma tużax identifikaturi tar-reklamar jew trackers tar-reklamar ta' partijiet terzi, u ma ssegwikx fl-apps jew is-siti web ta' kumpaniji oħra.
+- **App:** tuża ħażna lokali tal-apparat għas-sign-in, is-settings u d-data offline. Ma tużax identifikaturi tar-reklamar jew trackers tar-reklamar ta' partijiet terzi, u ma ssegwikx fl-apps jew is-siti web ta' kumpaniji oħra. Taħżen ukoll ir-riżultat taċ-ċekk tal-età sakemm ma tkunx illoggjat (it-taqsima 12).
 - **Analitika tal-użu (App tal-iOS u tal-Android biss, fakultattiva):** jekk tixgħel **Aqsam l-analitika tal-użu** f'**Menu › Data dwar is-saħħa u privatezza**, jew twieġeb **Iva** għall-mistoqsija darba dwarha fl-iskrin tal-Home, l-App tuża Google Analytics for Firebase. Taħżen identifikatur tal-istanza tal-app fuq l-apparat tiegħek u tibgħat lil Google informazzjoni dwar kif tuża l-App (ara t-taqsima 3). Hija mitfija awtomatikament u ma tinġabar xejn sakemm ma tixgħelhiex. Hija separata mill-kunsens tiegħek dwar id-data tas-saħħa u qatt ma tintuża għar-reklamar. Tista' titfiha meta trid fl-istess post: il-ġbir jieqaf, l-identifikatur fuq l-apparat tiegħek jiġi rrisettjat, u d-data diġà miġbura titħassar awtomatikament fi żmien 2 xhur (taqsima 9). L-irtirar ma jaffettwax l-ipproċessar li sar qabel. Is-setting isegwi l-kont tiegħek, għalhekk jekk tuża Riov fuq bosta apparati, apparat ieħor jieqaf jiġbor id-data d-darba li jmiss li jtella' l-profil tiegħek.
 
 Ma nużawx cookies tar-reklamar. Jekk nżidu cookies mhux essenzjali, nitolbu l-kunsens tiegħek l-ewwel permezz ta' banner tal-cookies u naġġornaw din it-taqsima.

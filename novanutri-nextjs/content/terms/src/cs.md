@@ -1,6 +1,6 @@
 # Obchodní podmínky Riov
 
-**Poslední aktualizace: 7. prosince 2026** · Verze 2.3
+**Poslední aktualizace: {{LAST_UPDATED}}** · **Účinné od: {{EFFECTIVE}}** · Verze 2.4
 
 ## 1. Kdo jsme
 
@@ -21,7 +21,9 @@ Vaše osobní údaje zpracováváme podle našich samostatných **Zásad ochrany
 
 ## 3. Způsobilost
 
-Zákonný minimální věk pro používání Riov je **14** let, nebo vyšší věk digitálního souhlasu ve vaší zemi, pokud žijete mimo Španělsko (například 15 ve Francii nebo 16 v Rumunsku). Pod tímto věkem můžete Služby používat pouze se souhlasem rodiče nebo zákonného zástupce. Aby se všude uplatňovalo jedno jednoduché pravidlo, používá Riov jako jednotnou hranici **16** let: při registraci potvrzujete, že vám je alespoň 16 let, nebo že váš rodič či zákonný zástupce souhlasil s tím, že Služby používáte. Pokud je vám méně než 18 let, potvrzujete, že rodič nebo zákonný zástupce souhlasí s tím, že Služby používáte. Služby jsou určeny k osobnímu, nekomerčnímu použití. Nikdo mladší **13** let nesmí Služby používat, a to ani se souhlasem rodiče nebo zákonného zástupce.
+K používání Riov musíte mít alespoň **16 let**. Platí to v každé zemi, včetně hostovských účtů. Nikdo mladší 16 let nesmí Služby používat, a to ani se souhlasem rodiče nebo zákonného zástupce. Při registraci potvrzujete, že vám je alespoň 16 let. Pokud je vám 16 nebo 17 let, potvrzujete také, že rodič nebo zákonný zástupce souhlasí s tím, že Služby používáte. Služby jsou určeny k osobnímu, nekomerčnímu použití.
+
+**Jak ověřujeme věk.** V aktuálních verzích Aplikace ověřujeme, že uživateli je alespoň 16 let. Kde zákon vyžaduje, aby obchod s aplikacemi nebo operační systém sdílel s aplikacemi věkové rozmezí, požádá Aplikace obchod o toto rozmezí (například Google Play Age Signals nebo Apple Declared Age Range). Jinak, nebo pokud žádné rozmezí není k dispozici, požádá Aplikace o váš měsíc a rok narození. Neuchováváme váš měsíc a rok narození ani rozmezí, které obchod odešle. Uchováváme pouze to, zda byl přístup povolen nebo zablokován, a kdy k ověření došlo (viz Zásady ochrany osobních údajů, oddíl 12). Pokud výsledek ukáže, že uživateli je méně než 16 let, přístup k Aplikaci se zablokuje. Kde zákon vyžaduje, aby rodič nebo zákonný zástupce prostřednictvím obchodu schválil používání osobou ve věku 16 nebo 17 let, může přístup zůstat pozastaven, dokud toto schválení nebude uděleno. Pokud se domníváte, že zablokování je omyl, nebo chcete zablokovaný účet smazat, napište na [info@riov.app](mailto:info@riov.app).
 
 ## 4. Účty a přístup hosta
 
@@ -131,8 +133,11 @@ Udělujeme vám osobní, nepřevoditelnou a odvolatelnou licenci k používání
   - protiprávní činnost
   - riziko pro ostatní uživatele nebo pro Služby
   - dlouhá nečinnost, jak je popsána v Zásadách ochrany osobních údajů
+  - účet nesplňuje minimální věk podle oddílu 3
 
   Je-li to možné, předem vás upozorníme a uvedeme důvod.
+
+  **Účty zablokované kvůli věku:** pokud ověření věku ukáže, že uživateli je méně než 16 let, zablokujeme přístup k účtu, místo abychom jej ihned uzavřeli. Zablokovaný účet uchováváme 30 dní, aby bylo možné nahlásit omyl a požádat o údaje, a poté údaje účtu smažeme. Poté uchováváme pouze vaše přihlašovací údaje a záznam o tom, že je účet zablokován, nejvýše 3 roky, aby zablokování nadále platilo. Můžete nás kdykoli požádat o smazání zablokovaného účtu včetně tohoto záznamu, a to e-mailem na [info@riov.app](mailto:info@riov.app).
 - **Ukončení Služeb:** pokud je přestaneme nabízet, oznámíme vám to alespoň 30 dní předem a tam, kde to bude proveditelné, vám umožníme export údajů.
 
 ## 14. Dostupnost

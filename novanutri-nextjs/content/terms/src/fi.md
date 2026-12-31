@@ -1,6 +1,6 @@
 # Riovin käyttöehdot
 
-**Päivitetty viimeksi 7. joulukuuta 2026** · Versio 2.3
+**Päivitetty viimeksi {{LAST_UPDATED}}** · **Voimassa: {{EFFECTIVE}}** · Versio 2.4
 
 ## 1. Keitä olemme
 
@@ -21,7 +21,9 @@ Henkilötietojasi käsitellään erillisen **Tietosuojaselosteemme** mukaisesti.
 
 ## 3. Kelpoisuus
 
-Riovin käytön lakisääteinen vähimmäisikä on **14** vuotta tai maasi korkeampi digitaalisen suostumuksen ikäraja, jos asut Espanjan ulkopuolella (esimerkiksi 15 Ranskassa tai 16 Romaniassa). Tämän ikärajan alittavana voit käyttää Palveluja vain vanhemman tai huoltajan suostumuksella. Jotta yksi yksinkertainen sääntö pätisi kaikkialla, Riov käyttää yhtenäisenä rajana **16** vuotta: rekisteröityessäsi vahvistat olevasi vähintään 16-vuotias tai että vanhempasi tai huoltajasi on antanut suostumuksensa siihen, että käytät Palveluja. Jos olet alle 18-vuotias, vahvistat, että vanhempasi tai huoltajasi hyväksyy Palvelujen käyttösi. Palvelut on tarkoitettu henkilökohtaiseen, ei-kaupalliseen käyttöön. Alle **13**-vuotiaat eivät saa käyttää Palveluja, vaikka vanhempi tai huoltaja antaisi suostumuksensa.
+Sinun on oltava vähintään **16-vuotias** käyttääksesi Riovia. Tämä koskee kaikkia maita, myös vierastilejä. Alle 16-vuotias ei saa käyttää Palveluja edes vanhemman tai huoltajan suostumuksella. Rekisteröityessäsi vahvistat olevasi vähintään 16-vuotias. Jos olet 16- tai 17-vuotias, vahvistat myös, että vanhempi tai huoltaja hyväksyy Palvelujen käytön. Palvelut on tarkoitettu henkilökohtaiseen, ei-kaupalliseen käyttöön.
+
+**Miten tarkistamme iän.** Sovelluksen nykyisissä versioissa tarkistamme, että käyttäjä on vähintään 16-vuotias. Jos laki edellyttää, että sovelluskauppa tai käyttöjärjestelmä jakaa ikähaarukan sovelluksille, Sovellus pyytää kaupalta tämän haarukan (esimerkiksi Google Play Age Signals tai Apple Declared Age Range). Muussa tapauksessa, tai jos haarukkaa ei ole saatavilla, Sovellus kysyy syntymäkuukautesi ja -vuotesi. Emme säilytä syntymäkuukauttasi ja -vuottasi emmekä kaupan lähettämää haarukkaa. Säilytämme vain tiedon siitä, sallittiinko vai estettiinkö pääsy, ja milloin tarkistus tehtiin (katso Tietosuojaseloste, kohta 12). Jos tulos osoittaa, että käyttäjä on alle 16-vuotias, pääsy Sovellukseen estetään. Jos laki edellyttää, että vanhempi tai huoltaja hyväksyy sovelluskaupan kautta 16- tai 17-vuotiaan käytön, pääsy voi jäädä odottamaan, kunnes hyväksyntä on annettu. Jos arvelet, että esto on virhe, tai haluat estetyn tilin poistettavaksi, kirjoita osoitteeseen [info@riov.app](mailto:info@riov.app).
 
 ## 4. Tilit ja vieraskäyttö
 
@@ -131,8 +133,11 @@ Myönnämme sinulle henkilökohtaisen, ei-siirrettävän, peruutettavissa olevan
   - laiton toiminta
   - riski muille käyttäjille tai Palveluille
   - pitkä käyttämättömyys Tietosuojaselosteessa kuvatulla tavalla
+  - tili ei täytä kohdan 3 vähimmäisikää
 
   Mahdollisuuksien mukaan varoitamme sinua etukäteen ja kerromme syyn.
+
+  **Iän vuoksi estetyt tilit:** jos iän tarkistus osoittaa, että käyttäjä on alle 16-vuotias, estämme pääsyn tiliin sen sijaan, että sulkisimme sen heti. Säilytämme estetyn tilin 30 päivää, jotta virheestä voidaan ilmoittaa ja tiedot voidaan pyytää, ja poistamme sen jälkeen tilin tiedot. Sen jälkeen säilytämme vain kirjautumistietosi ja merkinnän siitä, että tili on estetty, enintään 3 vuotta, jotta esto pysyy voimassa. Voit milloin tahansa pyytää meitä poistamaan estetyn tilin, mukaan lukien tämän merkinnän, kirjoittamalla osoitteeseen [info@riov.app](mailto:info@riov.app).
 - **Palvelujen lopettaminen:** jos lopetamme niiden tarjoamisen, ilmoitamme siitä vähintään 30 päivää etukäteen ja annamme sinun viedä tietosi, kun se on mahdollista.
 
 ## 14. Saatavuus

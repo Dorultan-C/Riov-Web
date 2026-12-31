@@ -1,6 +1,6 @@
 # Riov privatumo politika
 
-**Paskutinį kartą atnaujinta: 2026 m. gruodžio 7 d.** · Versija 2.6
+**Paskutinį kartą atnaujinta: {{LAST_UPDATED}}** · **Įsigalioja: {{EFFECTIVE}}** · Versija 2.8
 
 Ši Privatumo politika paaiškina, kaip tvarkomi jūsų asmens duomenys, kai naudojatės mobiliąja programėle Riov („Programėlė“) ir svetaine www.riov.app („Svetainė“), kartu vadinamomis „Paslaugomis“. Ji parengta laikantis ES Bendrojo duomenų apsaugos reglamento (Reglamentas (ES) 2016/679, „GDPR“) ir Ispanijos Organinio įstatymo 3/2018 dėl asmens duomenų apsaugos ir skaitmeninių teisių garantijų („LOPDGDD“).
 
@@ -43,6 +43,7 @@ Riov yra valgių planavimo ir pirkinių programėlė. Pagrindinės jos funkcijos
 | Kategorija | Pavyzdžiai | Šaltinis |
 |---|---|---|
 | Paskyros duomenys | El. paštas, rodomas vardas, naudotojo ID, prisijungimo būdas, slaptažodis (saugomas tik kaip maiša „Google Firebase“), kalba, regionas | Jūs / prisijungimas per „Google“ |
+| Amžiaus patikros rezultatas | Ar amžiaus patikra leido, ar užblokavo prieigą ir kada ji buvo atlikta. Nesaugome jūsų gimimo mėnesio ir metų nei programėlių parduotuvės atsiųsto amžiaus intervalo | Amžiaus patikra Programėlėje (12 skyrius) |
 | Registracijos šaltinis | Kampanijos žymė nuorodoje, kuria pasiekėte Riov (pavyzdžiui, „tiktok“ arba „youtube“), ir registracijos laikas | Nuoroda, kuria naudojotės (tam nenaudojame slapukų ar įrenginio saugyklos) |
 | Svečio paskyros duomenys | Anoniminis naudotojo ID ir turinys, kurį sukuriate kaip svečias | Sugeneruojama automatiškai |
 | Profilio duomenys | Profilio nuotrauka, mitybos tikslai, kalba ir regionas | Jūs / jūsų įrenginio nustatymai |
@@ -56,6 +57,8 @@ Riov yra valgių planavimo ir pirkinių programėlė. Pagrindinės jos funkcijos
 | Svetainės duomenys | Laukiančiųjų sąrašo el. paštas, anoniminė naudojimo statistika („Vercel Analytics“), reCAPTCHA signalai | Jūs / automatiškai |
 
 Netvarkome mokėjimo kortelių duomenų. Mokamos funkcijos šiuo metu nesiūlomos (žr. 6 skyrių).
+
+Saugome įrašą apie tai, kurią Sąlygų versiją naudotojas priėmė, datą ir Programėlės kalbą.
 
 ## 4. Sveikatos ir mitybos duomenys (GDPR 9 straipsnis)
 
@@ -79,6 +82,7 @@ Sveikatos duomenų sutikimą bet kada galite duoti, atšaukti ar ištrinti skilt
 | Tikslas | Teisinis pagrindas (GDPR) |
 |---|---|
 | Jūsų paskyros (įskaitant svečio ir prisijungimą per „Google“) kūrimas ir valdymas bei pagrindinių funkcijų teikimas: katalogas, gaminimo režimas, planuoklis, Krepšelis, eksportas į PDF, mėgstamiausi | Sutarties vykdymas, 6 straipsnio 1 dalies b punktas |
+| Tikrinimas, kad naudotojams yra bent 16 metų, ir prieigos blokavimas jaunesniems nei 16 metų naudotojams | Teisėtas interesas išlaikyti Paslaugas 16 metų ir vyresniems naudotojams ir apsaugoti vaikus, 6 straipsnio 1 dalies f punktas |
 | Filtravimas pagal alergijas, nemėgstamus produktus ir mitybą; mitybos dienoraštis; įrašai gaminimo režime; skenerio ar greito pridėjimo rezultatų išsaugojimas | Aiškus sutikimas, 6 straipsnio 1 dalies a punktas + 9 straipsnio 2 dalies a punktas |
 | DI maisto skeneris (nuotrauka ir jūsų įvesta galima užuomina apie maisto pavadinimą siunčiamos analizei OpenAI) | Sutikimas, 6 straipsnio 1 dalies a punktas, prašoma prieš pirmą naudojimą. Rezultatų išsaugojimui dienoraštyje taip pat reikalingas 4 skyriuje nurodytas sveikatos duomenų sutikimas |
 | Receptų ir pranešimų vertimas DI pagalba | Teisėtas interesas siūlyti turinį keliomis kalbomis, 6 straipsnio 1 dalies f punktas. Tai apima tik receptų tekstą, o ne asmens duomenis |
@@ -140,6 +144,8 @@ Susijusių apsaugos priemonių kopijos galite paprašyti adresu [info@riov.app](
 | Duomenys | Saugojimo laikotarpis |
 |---|---|
 | Paskyra, profilis, planai, Krepšelis, mėgstamiausi | Kol ištrinsite savo paskyrą arba kol ji bus ištrinta dėl neaktyvumo (žemiau) |
+| Amžiaus patikros rezultatas | Saugomas kartu su jūsų paskyra ir ištrinamas kartu su ja. Jei patikra užblokuoja paskyrą, paskyros duomenis ištriname praėjus 30 dienų po užblokavimo, nebent paprašote juos ištrinti anksčiau. Po to saugome tik jūsų prisijungimo duomenis, įrašą „užblokuota“ ir jo datą, kad blokavimas ir toliau galiotų, ne ilgiau kaip 3 metus arba kol paprašysite mūsų juos ištrinti |
+| Jūsų įrenginyje išsaugotas amžiaus patikros rezultatas (tik kol nesate prisijungę) | Kol neišvalote Programėlės saugyklos arba nepašalinate Programėlės |
 | Registracijos šaltinis | 12 mėnesių nuo registracijos, tada ištrinama (bendri skaičiai gali būti saugomi) |
 | Sveikatos ir mitybos duomenys | Kol atšauksite sutikimą ir pasirinksite ištrynimą arba ištrinsite paskyrą. Sustabdyti duomenys ištrinami pagal tas pačias paskyros taisykles |
 | Įrašai apie sveikatos duomenų ištrynimą (paskyros ID, data, kas ištrinta; be sveikatos duomenų) | 3 metai nuo ištrynimo, kad būtų galima parodyti, jog įvykdėme jūsų prašymą |
@@ -189,14 +195,18 @@ Norėdami pasinaudoti teise, rašykite adresu **[info@riov.app](mailto:info@riov
 
 ## 12. Mažiausias amžius
 
-Mažiausias teisėtas amžius naudotis Riov yra **14 metų** (LOPDGDD 7 straipsnis). Jei gyvenate ne Ispanijoje ir jūsų šalyje nustatytas aukštesnis skaitmeninio sutikimo amžius (pavyzdžiui, 15 metų Prancūzijoje arba 16 metų Rumunijoje), taikomas tas amžius. Jaunesnių asmenų duomenis tvarkome tik gavę tėvų ar globėjo sutikimą. Kad visur galiotų viena taisyklė, registruodamiesi prašome kiekvieno naudotojo patvirtinti, kad jam **yra bent 16 metų arba jis turi tėvų ar globėjo sutikimą**. Sąmoningai nerenkame duomenų iš vaikų, jaunesnių už taikomą amžių, be tokio sutikimo. Jei sužinosime, kad tai padarėme, juos ištrinsime. Tėvai ar globėjai gali susisiekti adresu [info@riov.app](mailto:info@riov.app). Niekas, jaunesnis nei 13 metų, negali naudotis Riov, net turėdamas tėvų ar globėjo sutikimą. Sąmoningai nerenkame asmens duomenų iš vaikų, jaunesnių nei 13 metų. Jei sužinosime, kad tai padarėme, juos ištrinsime.
+Norėdami naudotis Riov, turite būti bent **16 metų**. Tai taikoma kiekvienoje šalyje, įskaitant svečio paskyras. Niekas, jaunesnis nei 16 metų, negali naudotis Riov, net turėdamas tėvų ar globėjo sutikimą.
+
+**Amžiaus patikra.** Dabartinės Programėlės versijos tikrina, kad naudotojui yra bent 16 metų. Kai įstatymas reikalauja, kad programėlių parduotuvė ar operacinė sistema dalytųsi amžiaus intervalu su programėlėmis, Programėlė prašo parduotuvės šio intervalo (pavyzdžiui, Google Play Age Signals arba Apple Declared Age Range). Intervalo prašome tik tada, kai parduotuvė nurodo, kad dalijimasis yra privalomas. Kitais atvejais arba jei intervalo nėra, Programėlė prašo jūsų gimimo mėnesio ir metų. Gimimo mėnuo ir metai naudojami tik šiai patikrai ir nesaugomi. Nesaugome amžiaus intervalo ar kitos informacijos, kurią siunčia parduotuvė, ir nieko iš to nesiunčiame analitikai, mūsų DI teikėjui ar mūsų prenumeratos teikėjui. Saugome tik rezultatą, leista arba užblokuota, ir patikros datą jūsų paskyroje. Kol nesate prisijungę, rezultatas vietoj to saugomas jūsų įrenginyje. Rezultatas naudojamas tik mažiausiam amžiui taikyti.
+
+**Jei prieiga užblokuota.** Jei rezultatas rodo, kad naudotojui mažiau nei 16 metų, Programėlė užblokuoja prieigą. Blokavimas savaime nesibaigia. Užblokuotos paskyros duomenis ištriname praėjus 30 dienų po užblokavimo ir saugome tik ribotą blokavimo įrašą (9 skyrius). Jei manote, kad blokavimas yra klaida, jei jums jau yra 16 ar daugiau metų, arba jei norite, kad užblokuota paskyra būtų ištrinta, rašykite adresu [info@riov.app](mailto:info@riov.app). Tėvai ar globėjai taip pat gali su mumis susisiekti šiuo adresu. Sąmoningai nesaugome jaunesnių nei 16 metų vaikų asmens duomenų daugiau, nei aprašyta šiame skyriuje. Jei sužinome, kad naudotojui mažiau nei 16 metų, užblokuojame prieigą.
 
 ## 13. Svetainė, slapukai ir panašios technologijos
 
 - **Vercel Analytics:** fiksuoja apibendrintus puslapių apsilankymus be slapukų ir nesaugodama asmens identifikatorių.
 - **Google reCAPTCHA** (kontaktų forma): gali nustatyti slapukus ir rinkti įrenginio bei sąveikos duomenis robotams aptikti. Taikoma „Google“ [Privatumo politika](https://policies.google.com/privacy) ir [Sąlygos](https://policies.google.com/terms).
 - **Būtinai reikalinga saugykla:** naudojama tik svetainei ar Programėlei veikti, pavyzdžiui, kad liktumėte prisijungę.
-- **Programėlė:** naudoja vietinę įrenginio saugyklą prisijungimui, nustatymams ir duomenims be interneto. Ji nenaudoja reklamos identifikatorių ar trečiųjų šalių reklamos sekimo priemonių ir neseka jūsų kitų bendrovių programėlėse ar svetainėse.
+- **Programėlė:** naudoja vietinę įrenginio saugyklą prisijungimui, nustatymams ir duomenims be interneto. Ji nenaudoja reklamos identifikatorių ar trečiųjų šalių reklamos sekimo priemonių ir neseka jūsų kitų bendrovių programėlėse ar svetainėse. Ji taip pat saugo amžiaus patikros rezultatą, kol nesate prisijungę (12 skyrius).
 - **Naudojimo analitika (tik iOS ir Android Programėlė, neprivaloma):** jei įjungiate **Bendrinti naudojimo analitiką** skiltyje **Meniu › Sveikatos duomenys ir privatumas** arba atsakote **Taip** į vienkartinį klausimą apie ją pagrindiniame ekrane, Programėlė naudoja „Google Analytics for Firebase“. Ji išsaugo Programėlės egzemplioriaus identifikatorių jūsų įrenginyje ir siunčia „Google“ informaciją apie tai, kaip naudojatės Programėle (žr. 3 skyrių). Pagal numatytuosius nustatymus ji išjungta ir niekas nerenkama, kol neįjungsite. Ji nepriklauso nuo jūsų sveikatos duomenų sutikimo ir niekada nenaudojama reklamai. Ją galite bet kada išjungti toje pačioje vietoje: rinkimas sustoja, jūsų įrenginyje esantis identifikatorius iš naujo nustatomas, o jau surinkti duomenys ištrinami automatiškai per 2 mėnesius (9 skyrius). Atšaukimas neturi įtakos tvarkymui, kuris vyko anksčiau. Nustatymas seka jūsų paskyrą, todėl jei Riov naudojate keliuose įrenginiuose, kitas įrenginys nustoja rinkti duomenis, kai kitą kartą įkelia jūsų profilį.
 
 Nenaudojame reklaminių slapukų. Jei pridėsime nebūtinų slapukų, pirmiausia paprašysime jūsų sutikimo per slapukų reklamjuostę ir atnaujinsime šį skyrių.

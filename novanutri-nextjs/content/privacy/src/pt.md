@@ -1,6 +1,6 @@
 # Política de privacidade da Riov
 
-**Última atualização: 11 de dezembro de 2026** · Versão 2.7
+**Última atualização: {{LAST_UPDATED}}** · **Em vigor: {{EFFECTIVE}}** · Versão 2.8
 
 A presente Política de privacidade explica como são tratados os seus dados pessoais quando utiliza a aplicação móvel Riov (a «Aplicação») e o sítio www.riov.app (o «Sítio»), em conjunto os «Serviços». Foi redigida para cumprir o Regulamento Geral sobre a Proteção de Dados da UE (Regulamento (UE) 2016/679, «RGPD») e a Lei Orgânica espanhola 3/2018 de Proteção de Dados Pessoais e garantia dos direitos digitais («LOPDGDD»).
 
@@ -45,6 +45,7 @@ O Riov é uma aplicação de planeamento de refeições e de compras. As suas pr
 | Categoria | Exemplos | Fonte |
 |---|---|---|
 | Dados da conta | Correio eletrónico, nome a apresentar, identificador de utilizador, método de início de sessão, palavra-passe (armazenada apenas como resumo criptográfico pelo Google Firebase), língua, região | O utilizador / início de sessão com o Google |
+| Resultado da verificação da idade | Se a verificação da idade permitiu ou bloqueou o acesso, e quando foi verificada. Não conservamos o seu mês e ano de nascimento nem o intervalo de idade enviado pela loja de aplicações | A verificação da idade na Aplicação (secção 12) |
 | Origem do registo | A etiqueta de campanha na ligação que utilizou para chegar ao Riov (por exemplo, «tiktok» ou «youtube») e o momento em que se registou | A ligação que utilizou (não usamos cookies nem armazenamento no dispositivo para este efeito) |
 | Dados da conta de convidado | Identificador de utilizador anónimo e o conteúdo que cria como convidado | Gerados automaticamente |
 | Dados de perfil | Fotografia de perfil, objetivos nutricionais, língua e região | O utilizador / definições do dispositivo |
@@ -58,6 +59,8 @@ O Riov é uma aplicação de planeamento de refeições e de compras. As suas pr
 | Dados do sítio | Correio eletrónico da lista de espera, estatísticas anónimas de utilização (Vercel Analytics), sinais do reCAPTCHA | O utilizador / automático |
 
 Não tratamos dados de cartões de pagamento. Não são atualmente oferecidas funcionalidades pagas (ver secção 6).
+
+Conservamos um registo da versão dos Termos que o utilizador aceitou, da data e do idioma da Aplicação.
 
 ## 4. Dados de saúde e de alimentação (artigo 9.º do RGPD)
 
@@ -82,6 +85,7 @@ Pode dar, retirar ou apagar o seu consentimento para dados de saúde a qualquer 
 | Finalidade | Fundamento jurídico (RGPD) |
 |---|---|
 | Criar e gerir a sua conta (incluindo convidado e início de sessão com o Google) e prestar as funcionalidades essenciais: catálogo, modo de confeção, planeador, Cesto, exportação para PDF, favoritos | Execução de um contrato, art. 6.º, n.º 1, al. b) |
+| Verificar que os utilizadores têm pelo menos 16 anos e bloquear o acesso a utilizadores com menos de 16 anos | Interesse legítimo em manter os Serviços para utilizadores com 16 anos ou mais e em proteger as crianças, art. 6.º, n.º 1, al. f) |
 | Filtragem por alergias, ingredientes de que não gosta e dieta; diário nutricional; registo no modo de confeção; guardar resultados do digitalizador ou da adição rápida | Consentimento explícito, art. 6.º, n.º 1, al. a) + art. 9.º, n.º 2, al. a) |
 | Digitalizador de alimentos com IA (a fotografia, e qualquer indicação do nome do alimento que escreva, enviadas à OpenAI para análise) | Consentimento, art. 6.º, n.º 1, al. a), pedido antes da primeira utilização. Guardar os resultados no diário exige também o consentimento para dados de saúde da secção 4 |
 | Tradução por IA de receitas e anúncios | Interesse legítimo em oferecer conteúdo em várias línguas, art. 6.º, n.º 1, al. f). Isto envolve apenas o texto das receitas, não dados pessoais |
@@ -143,6 +147,8 @@ Pode pedir uma cópia das garantias pertinentes em [info@riov.app](mailto:info@r
 | Dados | Conservação |
 |---|---|
 | Conta, perfil, planos, Cesto, favoritos | Até eliminar a sua conta, ou até esta ser eliminada por inatividade (abaixo) |
+| Resultado da verificação da idade | Conservado com a sua conta e eliminado com ela. Se a verificação bloquear uma conta, eliminamos os dados da conta 30 dias após o bloqueio, salvo se nos pedir que os eliminemos mais cedo. Depois conservamos apenas os seus dados de início de sessão, o registo de "bloqueado" e a respetiva data, para que o bloqueio continue a aplicar-se, durante um máximo de 3 anos ou até nos pedir que os eliminemos |
+| Resultado da verificação da idade guardado no seu dispositivo (apenas enquanto não tiver sessão iniciada) | Até limpar o armazenamento da Aplicação ou desinstalar a Aplicação |
 | Origem do registo | 12 meses a contar do registo e, depois, apagada (as contagens globais podem ser conservadas) |
 | Dados de saúde e de alimentação | Até retirar o consentimento e escolher o apagamento, ou até eliminar a conta. Os dados em pausa são apagados ao abrigo das mesmas regras da conta |
 | Registos de que apagámos os seus dados de saúde (identificador da conta, data, o que foi apagado; sem dados de saúde) | 3 anos a contar do apagamento, para demonstrar que demos cumprimento ao seu pedido |
@@ -192,14 +198,18 @@ Para exercer um direito, envie uma mensagem para **[info@riov.app](mailto:info@r
 
 ## 12. Idade mínima
 
-A idade mínima legal para utilizar o Riov é de **14** anos (art. 7.º da LOPDGDD). Se residir fora de Espanha e o seu país fixar uma idade mais elevada de consentimento digital (por exemplo, 15 em França ou 16 na Roménia), aplica-se essa idade. Abaixo dessa idade, só tratamos os seus dados com o consentimento de um progenitor ou tutor. Para aplicar em todo o lado uma única regra, no registo pedimos a cada utilizador que confirme que tem **pelo menos 16 anos, ou o consentimento de um progenitor ou tutor**. Não recolhemos conscientemente dados de crianças abaixo da idade aplicável sem esse consentimento. Se soubermos que o fizemos, apagá-los-emos. Os progenitores ou tutores podem contactar [info@riov.app](mailto:info@riov.app). Ninguém com menos de 13 anos pode utilizar o Riov, mesmo com o consentimento de um progenitor ou tutor (ver secção 17). Não recolhemos conscientemente dados pessoais de crianças com menos de 13 anos. Se soubermos que o fizemos, apagá-los-emos.
+Tem de ter pelo menos **16 anos** para utilizar o Riov. Esta regra aplica-se em todos os países, incluindo às contas de convidado. Ninguém com menos de 16 anos pode utilizar o Riov, mesmo com o consentimento de um progenitor ou tutor.
+
+**Verificação da idade.** As versões atuais da Aplicação verificam que o utilizador tem pelo menos 16 anos. Quando a lei exige que a loja de aplicações ou o sistema operativo partilhe um intervalo de idade com as aplicações, a Aplicação pede esse intervalo à loja (por exemplo, Google Play Age Signals ou Apple Declared Age Range). Pedimos o intervalo apenas quando a loja indica que a partilha é obrigatória. Nos restantes casos, ou se não houver nenhum intervalo disponível, a Aplicação pede o seu mês e ano de nascimento. O mês e o ano de nascimento são usados apenas para esta verificação e não são conservados. Não conservamos o intervalo de idade nem outras informações enviadas pela loja, e não enviamos nenhuma delas para a analítica, para o nosso fornecedor de IA nem para o nosso fornecedor de subscrições. Conservamos apenas o resultado, permitido ou bloqueado, e a data da verificação, na sua conta. Enquanto não tiver sessão iniciada, o resultado é guardado no seu dispositivo. O resultado é usado apenas para aplicar a idade mínima.
+
+**Se o acesso for bloqueado.** Se o resultado indicar que o utilizador tem menos de 16 anos, a Aplicação bloqueia o acesso. O bloqueio não expira por si só. Eliminamos os dados de uma conta bloqueada 30 dias após o bloqueio e conservamos apenas um registo limitado do bloqueio (secção 9). Se considerar que um bloqueio é um erro, se já tiver 16 anos ou mais, ou se quiser que uma conta bloqueada seja eliminada, escreva para [info@riov.app](mailto:info@riov.app). Os progenitores ou tutores também podem contactar-nos nesse endereço. Não conservamos conscientemente dados pessoais de crianças com menos de 16 anos para além do que esta secção descreve. Se soubermos que um utilizador tem menos de 16 anos, bloqueamos o acesso.
 
 ## 13. Sítio, cookies e tecnologias semelhantes
 
 - **Vercel Analytics:** regista visitas agregadas a páginas sem cookies e sem armazenar identificadores pessoais.
 - **Google reCAPTCHA** (formulário de contacto): pode colocar cookies e recolher dados do dispositivo e da interação para detetar bots. Aplicam-se a [Política de privacidade](https://policies.google.com/privacy) e os [Termos](https://policies.google.com/terms) da Google.
 - **Armazenamento estritamente necessário:** utilizado apenas para fazer funcionar o sítio ou a Aplicação, por exemplo para o manter com sessão iniciada.
-- **Aplicação:** utiliza o armazenamento local do dispositivo para o início de sessão, as definições e os dados offline. Não utiliza identificadores de publicidade nem rastreadores publicitários de terceiros, e não o rastreia entre aplicações ou sítios de outras empresas.
+- **Aplicação:** utiliza o armazenamento local do dispositivo para o início de sessão, as definições e os dados offline. Não utiliza identificadores de publicidade nem rastreadores publicitários de terceiros, e não o rastreia entre aplicações ou sítios de outras empresas. Também guarda o resultado da verificação da idade enquanto não tiver sessão iniciada (secção 12).
 - **Analítica de utilização (apenas na Aplicação para iOS e Android, facultativa):** se ativar **Share usage analytics** em **Menu › Health data & privacy**, ou responder **Yes** à pergunta única sobre o assunto no ecrã inicial, a Aplicação utiliza o Google Analytics for Firebase. Armazena um identificador de instância da aplicação no dispositivo e envia à Google informação sobre a forma como utiliza a Aplicação (ver secção 3). Está desligada por predefinição e nada é recolhido até a ativar. É separada do seu consentimento para dados de saúde e nunca é utilizada para publicidade. Pode desligá-la a qualquer momento no mesmo lugar: a recolha cessa, o identificador no dispositivo é reposto e os dados já recolhidos são apagados automaticamente no prazo de 2 meses (secção 9). A retirada não afeta o tratamento ocorrido anteriormente. A definição acompanha a sua conta, pelo que, se utilizar o Riov em vários dispositivos, outro dispositivo deixa de recolher da próxima vez que carregar o seu perfil.
 
 Não utilizamos cookies de publicidade. Se acrescentarmos cookies não essenciais, pediremos primeiro o seu consentimento através de um aviso de cookies e atualizaremos esta secção.
@@ -242,6 +252,6 @@ Para exercer estes direitos, utilize **Menu › Health data & privacy** ou «Del
 
 **17.6 Do Not Track e outro rastreio.** O Riov não o rastreia ao longo do tempo nem entre sítios ou aplicações de terceiros, e a Aplicação não utiliza identificadores de publicidade (secção 13). Por isso, não alteramos a forma como recolhemos dados quando o seu navegador ou dispositivo envia um sinal «Do Not Track» («não rastrear») ou semelhante. Nenhuma outra empresa recolhe, através da Aplicação, dados pessoais sobre a sua atividade ao longo do tempo e entre diferentes sítios ou aplicações. No Sítio, o Google reCAPTCHA no formulário de contacto recolhe dados do dispositivo e da interação para detetar bots, ao abrigo da política de privacidade da própria Google (secção 13). O Google Analytics for Firebase só é utilizado se o ativar, atua como nosso subcontratante e tem desativadas a partilha de dados com a Google, o Google Signals e as funcionalidades de publicidade (secção 7).
 
-**17.7 Crianças.** O Riov não se dirige a crianças com menos de 13 anos, e ninguém com menos de 13 anos pode utilizá-lo, mesmo com o consentimento de um progenitor ou tutor. Não recolhemos conscientemente dados pessoais de crianças com menos de 13 anos. Se soubermos que o fizemos, apagá-los-emos. Os progenitores ou tutores podem contactar [info@riov.app](mailto:info@riov.app).
+**17.7 Crianças.** O Riov não se dirige a crianças com menos de 16 anos, e ninguém com menos de 16 anos pode utilizá-lo, mesmo com o consentimento de um progenitor ou tutor. Não recolhemos conscientemente dados pessoais de crianças com menos de 16 anos. Se soubermos que um utilizador tem menos de 16 anos, bloqueamos o acesso à conta. Em seguida, eliminamos os dados da conta 30 dias depois, salvo se nos pedir que a eliminemos mais cedo, e conservamos apenas um registo limitado do bloqueio (secção 9). Os progenitores ou tutores podem contactar [info@riov.app](mailto:info@riov.app).
 
 **17.8 Alterações e contacto.** Informamo-lo de alterações substanciais na Aplicação ou por correio eletrónico antes de produzirem efeitos (secção 15), e voltamos a pedir o seu consentimento quando a lei o exige. A data no topo da presente Política indica quando foi atualizada pela última vez. Pode contactar-nos em [info@riov.app](mailto:info@riov.app) (secção 16).

@@ -1,6 +1,6 @@
 # Algemene voorwaarden van Riov
 
-**Laatst bijgewerkt: 7 december 2026** · Versie 2.3
+**Laatst bijgewerkt: {{LAST_UPDATED}}** · **Van kracht: {{EFFECTIVE}}** · Versie 2.4
 
 ## 1. Wie wij zijn
 
@@ -21,7 +21,9 @@ Uw persoonsgegevens worden verwerkt volgens onze afzonderlijke **Privacyverklari
 
 ## 3. Leeftijd en toegang
 
-De wettelijke minimumleeftijd om Riov te gebruiken is **14** jaar, of de hogere leeftijd voor digitale toestemming in uw land als u buiten Spanje woont (bijvoorbeeld 15 in Frankrijk of 16 in Roemenië). Onder die leeftijd mag u de Diensten alleen gebruiken met toestemming van een ouder of voogd. Om overal één eenvoudige regel toe te passen, hanteert Riov **16** jaar als uniforme drempel: bij de registratie bevestigt u dat u minstens 16 jaar oud bent, of dat uw ouder of voogd heeft toegestemd in uw gebruik van de Diensten. Als u jonger bent dan 18 jaar, bevestigt u dat een ouder of voogd instemt met uw gebruik van de Diensten. De Diensten zijn bestemd voor persoonlijk, niet-commercieel gebruik. Niemand jonger dan **13** jaar mag de Diensten gebruiken, ook niet met toestemming van een ouder of voogd.
+U moet minstens **16 jaar** oud zijn om Riov te gebruiken. Dit geldt in elk land, ook voor gastaccounts. Niemand onder de 16 jaar mag de Diensten gebruiken, ook niet met toestemming van een ouder of voogd. Bij de registratie bevestigt u dat u minstens 16 jaar oud bent. Als u 16 of 17 jaar oud bent, bevestigt u ook dat een ouder of voogd ermee instemt dat u de Diensten gebruikt. De Diensten zijn bedoeld voor persoonlijk, niet-commercieel gebruik.
+
+**Hoe wij de leeftijd controleren.** In de huidige versies van de App controleren wij dat de gebruiker minstens 16 jaar oud is. Waar de wet vereist dat de appwinkel of het besturingssysteem een leeftijdscategorie met apps deelt, vraagt de App die categorie aan de winkel (bijvoorbeeld Google Play Age Signals of Apple Declared Age Range). Anders, of als er geen categorie beschikbaar is, vraagt de App naar uw geboortemaand en geboortejaar. Wij bewaren uw geboortemaand en geboortejaar niet, en ook niet de categorie die de winkel stuurt. Wij bewaren alleen of de toegang is toegestaan of geblokkeerd, en wanneer dit is gecontroleerd (zie de Privacyverklaring, sectie 12). Als het resultaat laat zien dat de gebruiker jonger is dan 16 jaar, wordt de toegang tot de App geblokkeerd. Waar de wet vereist dat een ouder of voogd via de appwinkel het gebruik door een 16- of 17-jarige goedkeurt, kan de toegang in de wacht blijven tot die goedkeuring is gegeven. Als u denkt dat een blokkering een vergissing is, of als u een geblokkeerd account wilt laten verwijderen, mail dan naar [info@riov.app](mailto:info@riov.app).
 
 ## 4. Accounts en gasttoegang
 
@@ -131,8 +133,11 @@ Wij verlenen u een persoonlijke, niet-overdraagbare, herroepbare licentie om de 
   - onrechtmatige activiteit
   - risico voor andere gebruikers of voor de Diensten
   - lange inactiviteit, zoals beschreven in de Privacyverklaring
+  - het account voldoet niet aan de minimumleeftijd in sectie 3
 
   Waar mogelijk waarschuwen wij u vooraf en geven wij de reden.
+
+  **Accounts die vanwege leeftijd zijn geblokkeerd:** als de leeftijdscontrole laat zien dat de gebruiker jonger is dan 16 jaar, blokkeren wij de toegang tot het account in plaats van het meteen te sluiten. Wij bewaren een geblokkeerd account 30 dagen, zodat een vergissing kan worden gemeld en de gegevens kunnen worden opgevraagd, en verwijderen daarna de gegevens van het account. Daarna bewaren wij alleen uw inloggegevens en de registratie dat het account is geblokkeerd, gedurende maximaal 3 jaar, zodat de blokkering blijft gelden. U kunt ons op elk moment vragen een geblokkeerd account, inclusief die registratie, te verwijderen door te mailen naar [info@riov.app](mailto:info@riov.app).
 - **Beëindiging van de Diensten:** als wij stoppen met het aanbieden ervan, geven wij minstens 30 dagen van tevoren kennis en laten wij u, waar dat haalbaar is, uw gegevens exporteren.
 
 ## 14. Beschikbaarheid

@@ -1,6 +1,6 @@
 # Riov privātuma politika
 
-**Pēdējo reizi atjaunināts: 2026. gada 7. decembrī** · Versija 2.6
+**Pēdējo reizi atjaunināts: {{LAST_UPDATED}}** · **Spēkā no: {{EFFECTIVE}}** · Versija 2.8
 
 Šajā privātuma politikā ir izskaidrots, kā tiek apstrādāti jūsu personas dati, kad izmantojat mobilo lietotni Riov (“Lietotne”) un tīmekļa vietni www.riov.app (“Tīmekļa vietne”), kopā “Pakalpojumi”. Tā ir sagatavota saskaņā ar ES Vispārīgo datu aizsardzības regulu (Regula (ES) 2016/679, “GDPR”) un Spānijas Organisko likumu 3/2018 par personas datu aizsardzību un digitālo tiesību garantēšanu (“LOPDGDD”).
 
@@ -43,6 +43,7 @@ Riov ir lietotne maltīšu plānošanai un pārtikas preču iepirkšanai. Tās g
 | Kategorija | Piemēri | Avots |
 |---|---|---|
 | Konta dati | E-pasts, parādāmais vārds, lietotāja ID, pierakstīšanās veids, parole (Google Firebase to glabā tikai jaucējvērtības veidā), valoda, reģions | Jūs / pierakstīšanās ar Google |
+| Vecuma pārbaudes rezultāts | Vai vecuma pārbaude atļāva vai bloķēja piekļuvi un kad tā tika veikta. Mēs neglabājam jūsu dzimšanas mēnesi un gadu, ne arī lietotņu veikala nosūtīto vecuma diapazonu | Vecuma pārbaude Lietotnē (12. sadaļa) |
 | Reģistrācijas avots | Kampaņas apzīmējums saitē, ar kuru nonācāt Riov (piemēram, 'tiktok' vai 'youtube'), un reģistrācijas laiks | Saite, ko izmantojāt (šim nolūkam mēs neizmantojam sīkdatnes vai ierīces krātuvi) |
 | Viesa konta dati | Anonīms lietotāja ID un saturs, ko izveidojat kā viesis | Tiek izveidoti automātiski |
 | Profila dati | Profila fotoattēls, uztura mērķi, valoda un reģions | Jūs / jūsu ierīces iestatījumi |
@@ -56,6 +57,8 @@ Riov ir lietotne maltīšu plānošanai un pārtikas preču iepirkšanai. Tās g
 | Tīmekļa vietnes dati | Gaidīšanas saraksta e-pasts, anonīma lietojuma statistika (Vercel Analytics), reCAPTCHA signāli | Jūs / automātiski |
 
 Mēs neapstrādājam maksājumu karšu datus. Maksas funkcijas pašlaik netiek piedāvātas (skatiet 6. sadaļu).
+
+Mēs glabājam ierakstu par to, kuru Noteikumu versiju lietotājs pieņēma, datumu un Lietotnes valodu.
 
 ## 4. Veselības un uztura dati (GDPR 9. pants)
 
@@ -79,6 +82,7 @@ Veselības datu piekrišanu varat jebkurā laikā sniegt, atsaukt vai dzēst sad
 | Nolūks | Juridiskais pamats (GDPR) |
 |---|---|
 | Jūsu konta izveide un pārvaldība (tostarp viesa konts un pierakstīšanās ar Google) un pamatfunkciju nodrošināšana: katalogs, gatavošanas režīms, plānotājs, Grozs, PDF eksports, izlase | Līguma izpilde, 6. panta 1. punkta b) apakšpunkts |
+| Pārbaude, ka lietotāji ir vismaz 16 gadus veci, un piekļuves bloķēšana lietotājiem, kas jaunāki par 16 gadiem | Leģitīmas intereses saglabāt Pakalpojumus lietotājiem no 16 gadu vecuma un aizsargāt bērnus, 6. panta 1. punkta f) apakšpunkts |
 | Filtrēšana pēc alerģijām, nevēlamajām sastāvdaļām un uztura veida; uztura dienasgrāmata; reģistrēšana gatavošanas režīmā; skenera vai ātrās pievienošanas rezultātu saglabāšana | Nepārprotama piekrišana, 6. panta 1. punkta a) apakšpunkts + 9. panta 2. punkta a) apakšpunkts |
 | MI pārtikas skeneris (fotoattēls un jūsu ievadīta iespējamā norāde par ēdiena nosaukumu tiek nosūtīti analīzei uz OpenAI) | Piekrišana, 6. panta 1. punkta a) apakšpunkts, ko lūdzam pirms pirmās lietošanas reizes. Lai rezultātus saglabātu dienasgrāmatā, nepieciešama arī 4. sadaļā aprakstītā veselības datu piekrišana |
 | Recepšu un paziņojumu tulkošana ar MI | Leģitīmās intereses nodrošināt saturu vairākās valodās, 6. panta 1. punkta f) apakšpunkts. Attiecas tikai uz recepšu tekstu, nevis uz personas datiem |
@@ -140,6 +144,8 @@ Attiecīgo aizsardzības pasākumu kopiju varat pieprasīt, rakstot uz [info@rio
 | Dati | Glabāšana |
 |---|---|
 | Konts, profils, ēdienkartes, Grozs, izlase | Līdz brīdim, kad dzēšat savu kontu vai tas tiek dzēsts neaktivitātes dēļ (skatiet tālāk) |
+| Vecuma pārbaudes rezultāts | Tiek glabāts kopā ar jūsu kontu un dzēsts kopā ar to. Ja pārbaude bloķē kontu, mēs dzēšam konta datus 30 dienas pēc bloķēšanas, ja vien jūs nelūdzat tos dzēst agrāk. Pēc tam mēs glabājam tikai jūsu pierakstīšanās datus, ierakstu "bloķēts" un tā datumu, lai bloķēšana joprojām būtu spēkā, ne ilgāk kā 3 gadus vai līdz brīdim, kad lūdzat mūs tos dzēst |
+| Vecuma pārbaudes rezultāts, kas saglabāts jūsu ierīcē (tikai kamēr neesat pierakstījies) | Līdz brīdim, kad iztīrāt Lietotnes krātuvi vai atinstalējat Lietotni |
 | Reģistrācijas avots | 12 mēneši no reģistrācijas, pēc tam tiek dzēsts (apkopotie skaitļi var tikt saglabāti) |
 | Veselības un uztura dati | Līdz brīdim, kad atsaucat piekrišanu un izvēlaties dzēšanu vai dzēšat savu kontu. Apturētie dati tiek dzēsti saskaņā ar tiem pašiem kontu noteikumiem |
 | Ieraksti par to, ka esam dzēsuši jūsu veselības datus (konta ID, datums, kas tika dzēsts; bez veselības datiem) | 3 gadi no dzēšanas, lai pierādītu, ka jūsu pieprasījums ir izpildīts |
@@ -189,14 +195,18 @@ Lai izmantotu kādu no šīm tiesībām, rakstiet uz **[info@riov.app](mailto:in
 
 ## 12. Minimālais vecums
 
-Minimālais likumā noteiktais vecums Riov lietošanai ir **14** gadi (LOPDGDD 7. pants). Ja dzīvojat ārpus Spānijas un jūsu valstī ir noteikts augstāks digitālās piekrišanas vecums (piemēram, 15 gadi Francijā vai 16 gadi Rumānijā), piemēro šo vecumu. Par jaunākām personām mēs datus apstrādājam tikai ar vecāka vai aizbildņa piekrišanu. Lai visur būtu viens noteikums, reģistrējoties mēs lūdzam katru lietotāju apstiprināt, ka viņam ir **vismaz 16 gadi vai ir vecāka vai aizbildņa piekrišana**. Mēs apzināti nevācam datus par bērniem, kas ir jaunāki par piemērojamo vecumu, bez šādas piekrišanas. Ja uzzināsim, ka esam to darījuši, mēs tos dzēsīsim. Vecāki vai aizbildņi var rakstīt uz [info@riov.app](mailto:info@riov.app). Neviens, kas jaunāks par 13 gadiem, nedrīkst izmantot Riov, pat ar vecāka vai aizbildņa piekrišanu. Mēs apzināti nevācam personas datus par bērniem, kas jaunāki par 13 gadiem. Ja uzzināsim, ka esam to darījuši, mēs tos dzēsīsim.
+Lai izmantotu Riov, jums jābūt vismaz **16 gadus** vecam. Tas attiecas uz katru valsti, tostarp viesu kontiem. Neviens, kas jaunāks par 16 gadiem, nedrīkst izmantot Riov, pat ar vecāka vai aizbildņa piekrišanu.
+
+**Vecuma pārbaude.** Pašreizējās Lietotnes versijas pārbauda, ka lietotājs ir vismaz 16 gadus vecs. Ja likums prasa, lai lietotņu veikals vai operētājsistēma kopīgotu vecuma diapazonu ar lietotnēm, Lietotne pieprasa šo diapazonu no veikala (piemēram, Google Play Age Signals vai Apple Declared Age Range). Mēs pieprasām diapazonu tikai tur, kur veikals norāda, ka kopīgošana ir obligāta. Citādi, vai ja diapazons nav pieejams, Lietotne lūdz jūsu dzimšanas mēnesi un gadu. Dzimšanas mēnesis un gads tiek izmantoti tikai šai pārbaudei un netiek glabāti. Mēs neglabājam vecuma diapazonu vai citu informāciju, ko sūta veikals, un neko no tā nesūtām analītikai, mūsu MI pakalpojumu sniedzējam vai mūsu abonementu pakalpojumu sniedzējam. Mēs glabājam tikai rezultātu, atļauts vai bloķēts, un pārbaudes datumu jūsu kontā. Kamēr neesat pierakstījies, rezultāts tā vietā tiek glabāts jūsu ierīcē. Rezultāts tiek izmantots tikai minimālā vecuma piemērošanai.
+
+**Ja piekļuve ir bloķēta.** Ja rezultāts rāda, ka lietotājs ir jaunāks par 16 gadiem, Lietotne bloķē piekļuvi. Bloķēšana nebeidzas pati. Mēs dzēšam bloķēta konta datus 30 dienas pēc bloķēšanas un glabājam tikai ierobežotu ierakstu par bloķēšanu (9. sadaļa). Ja uzskatāt, ka bloķēšana ir kļūda, ja jums tagad ir 16 vai vairāk gadu, vai ja vēlaties, lai bloķēts konts tiktu dzēsts, rakstiet uz [info@riov.app](mailto:info@riov.app). Vecāki vai aizbildņi arī var sazināties ar mums šajā adresē. Mēs apzināti neglabājam bērnu, kas jaunāki par 16 gadiem, personas datus ārpus tā, ko apraksta šī sadaļa. Ja uzzinām, ka lietotājs ir jaunāks par 16 gadiem, mēs bloķējam piekļuvi.
 
 ## 13. Tīmekļa vietne, sīkdatnes un līdzīgas tehnoloģijas
 
 - **Vercel Analytics:** reģistrē apkopotus lapu apmeklējumus bez sīkdatnēm un neglabājot personiskus identifikatorus.
 - **Google reCAPTCHA** (saziņas veidlapa): var iestatīt sīkdatnes un vākt ierīces un mijiedarbības datus, lai atpazītu robotus. Piemēro Google [privātuma politiku](https://policies.google.com/privacy) un [noteikumus](https://policies.google.com/terms).
 - **Absolūti nepieciešamā glabāšana:** tiek izmantota tikai tam, lai vietne vai Lietotne darbotos, piemēram, lai jūs paliktu pierakstījies.
-- **Lietotne:** izmanto ierīces lokālo krātuvi pierakstīšanās, iestatījumu un bezsaistes datu vajadzībām. Tā neizmanto reklāmas identifikatorus vai trešo pušu reklāmas izsekotājus un neizseko jūs citu uzņēmumu lietotnēs vai tīmekļa vietnēs.
+- **Lietotne:** izmanto ierīces lokālo krātuvi pierakstīšanās, iestatījumu un bezsaistes datu vajadzībām. Tā neizmanto reklāmas identifikatorus vai trešo pušu reklāmas izsekotājus un neizseko jūs citu uzņēmumu lietotnēs vai tīmekļa vietnēs. Tā arī saglabā vecuma pārbaudes rezultātu, kamēr neesat pierakstījies (12. sadaļa).
 - **Lietojuma analītika (tikai iOS un Android Lietotne, pēc izvēles):** ja ieslēdzat iespēju **Share usage analytics** sadaļā **Menu › Health data & privacy** vai sākuma ekrānā vienreizējam jautājumam atbildat **Yes**, Lietotne izmanto Google Analytics for Firebase. Tā jūsu ierīcē saglabā lietotnes instances identifikatoru un sūta Google informāciju par to, kā izmantojat Lietotni (skatiet 3. sadaļu). Pēc noklusējuma tā ir izslēgta, un nekas netiek vākts, līdz jūs to ieslēdzat. Tā ir atsevišķa no jūsu veselības datu piekrišanas un nekad netiek izmantota reklāmai. To varat jebkurā laikā izslēgt tajā pašā vietā: vākšana tiek pārtraukta, identifikators jūsu ierīcē tiek atiestatīts, un jau savāktie dati tiek automātiski dzēsti 2 mēnešu laikā (9. sadaļa). Atsaukšana neietekmē apstrādi, kas notikusi iepriekš. Iestatījums ir saistīts ar jūsu kontu, tādēļ, ja izmantojat Riov vairākās ierīcēs, otra ierīce pārtrauc vākšanu nākamajā reizē, kad tā ielādē jūsu profilu.
 
 Mēs neizmantojam reklāmas sīkdatnes. Ja pievienosim nebūtiskas sīkdatnes, mēs vispirms lūgsim jūsu piekrišanu ar sīkdatņu paziņojuma joslu un atjaunināsim šo sadaļu.

@@ -1,6 +1,6 @@
 # Riovs privatlivspolitik
 
-**Senest opdateret: 7. december 2026** · Version 2.6
+**Senest opdateret: {{LAST_UPDATED}}** · **Gældende fra: {{EFFECTIVE}}** · Version 2.8
 
 Denne privatlivspolitik forklarer, hvordan dine personoplysninger behandles, når du bruger Riov-mobilappen ("Appen") og webstedet www.riov.app ("Webstedet"), tilsammen "Tjenesterne". Den er udformet, så den opfylder EU's generelle forordning om databeskyttelse (forordning (EU) 2016/679, "GDPR") og Spaniens organiske lov 3/2018 om beskyttelse af personoplysninger og garanti for digitale rettigheder ("LOPDGDD").
 
@@ -43,6 +43,7 @@ Riov er en app til madplanlægning og indkøb. De vigtigste funktioner er:
 | Kategori | Eksempler | Kilde |
 |---|---|---|
 | Kontooplysninger | E-mail, vist navn, bruger-id, loginmetode, adgangskode (gemmes kun som hash af Google Firebase), sprog, region | Dig / log ind med Google |
+| Resultat af alderskontrol | Om alderskontrollen tillod eller blokerede adgangen, og hvornår den blev tjekket. Vi gemmer ikke din fødselsmåned og dit fødselsår eller det aldersinterval, appbutikken sender | Alderskontrollen i Appen (afsnit 12) |
 | Tilmeldingskilde | Kampagnemærket i det link, du brugte til at komme til Riov (for eksempel 'tiktok' eller 'youtube'), og hvornår du tilmeldte dig | Det link, du brugte (vi bruger ikke cookies eller lagring på din enhed til dette) |
 | Gæstekontooplysninger | Anonymt bruger-id og det indhold, du opretter som gæst | Genereres automatisk |
 | Profiloplysninger | Profilbillede, ernæringsmål, sprog og region | Dig / din enheds indstillinger |
@@ -56,6 +57,8 @@ Riov er en app til madplanlægning og indkøb. De vigtigste funktioner er:
 | Webstedsoplysninger | E-mail til ventelisten, anonyme brugsstatistikker (Vercel Analytics), reCAPTCHA-signaler | Dig / automatisk |
 
 Vi behandler ikke betalingskortoplysninger. Der tilbydes i øjeblikket ingen betalingsfunktioner (se afsnit 6).
+
+Vi gemmer en registrering af, hvilken version af Vilkårene brugeren accepterede, datoen og Appens sprog.
 
 ## 4. Helbreds- og kostoplysninger (GDPR artikel 9)
 
@@ -79,6 +82,7 @@ Du kan give, trække tilbage eller slette dit samtykke til helbredsoplysninger n
 | Formål | Retsgrundlag (GDPR) |
 |---|---|
 | Oprettelse og drift af din konto (herunder gæstekonto og log ind med Google) og levering af kernefunktionerne: katalog, tilberedningstilstand, madplan, Kurv, PDF-eksport, favoritter | Opfyldelse af en kontrakt, artikel 6, stk. 1, litra b |
+| At kontrollere, at brugerne er mindst 16 år, og at blokere adgangen for brugere under 16 år | Legitim interesse i at forbeholde Tjenesterne brugere på 16 år og derover og i at beskytte børn, artikel 6, stk. 1, litra f |
 | Filtrering efter allergi, ingredienser, du ikke kan lide, og kost; ernæringsdagbog; registrering fra tilberedningstilstand; gemning af resultater fra scanneren eller hurtig tilføjelse | Udtrykkeligt samtykke, artikel 6, stk. 1, litra a + artikel 9, stk. 2, litra a |
 | AI-madscanner (fotoet og et eventuelt tip med fødevarens navn, som du skriver, sendes til OpenAI til analyse) | Samtykke, artikel 6, stk. 1, litra a, indhentet før første brug. Gemning af resultaterne i din dagbog kræver desuden samtykket til helbredsoplysninger i afsnit 4 |
 | AI-oversættelse af opskrifter og meddelelser | Legitim interesse i at tilbyde indhold på flere sprog, artikel 6, stk. 1, litra f. Det vedrører kun opskriftstekst, ikke personoplysninger |
@@ -140,6 +144,8 @@ Du kan bede om en kopi af de relevante garantier på [info@riov.app](mailto:info
 | Oplysninger | Opbevaring |
 |---|---|
 | Konto, profil, planer, Kurv, favoritter | Indtil du sletter din konto, eller indtil den slettes på grund af inaktivitet (se nedenfor) |
+| Resultat af alderskontrol | Gemmes sammen med din konto og slettes sammen med den. Hvis kontrollen blokerer en konto, sletter vi kontoens data 30 dage efter blokeringen, medmindre du beder os om at slette dem før. Derefter beholder vi kun dine loginoplysninger, registreringen "blokeret" og dens dato, så blokeringen stadig gælder, i op til 3 år eller indtil du beder os om at slette dem |
+| Resultat af alderskontrol gemt på din enhed (kun mens du ikke er logget ind) | Indtil du rydder Appens lagring eller afinstallerer Appen |
 | Tilmeldingskilde | 12 måneder fra tilmelding, derefter slettet (samlede tal kan blive gemt) |
 | Helbreds- og kostoplysninger | Indtil du trækker samtykket tilbage og vælger sletning, eller sletter din konto. Oplysninger på pause slettes efter de samme kontoregler |
 | Registreringer af, at vi har slettet dine helbredsoplysninger (konto-id, dato, hvad der blev slettet; ingen helbredsoplysninger) | 3 år fra sletningen, for at dokumentere, at vi har efterkommet din anmodning |
@@ -189,14 +195,18 @@ For at udøve en rettighed skal du skrive til **[info@riov.app](mailto:info@riov
 
 ## 12. Minimumsalder
 
-Den lovbestemte minimumsalder for at bruge Riov er **14 år** (art. 7 i LOPDGDD). Hvis du bor uden for Spanien, og dit land fastsætter en højere alder for digitalt samtykke (for eksempel 15 år i Frankrig eller 16 år i Rumænien), gælder den alder. Under denne alder behandler vi kun dine oplysninger med samtykke fra en forælder eller værge. For at anvende én regel overalt beder vi ved oprettelsen alle brugere bekræfte, at de er **mindst 16 år eller har samtykke fra deres forælder eller værge**. Vi indsamler ikke bevidst oplysninger om børn under den gældende alder uden et sådant samtykke. Hvis vi opdager, at vi har gjort det, sletter vi dem. Forældre eller værger kan skrive til [info@riov.app](mailto:info@riov.app). Ingen under 13 år må bruge Riov, heller ikke med samtykke fra en forælder eller værge. Vi indsamler ikke bevidst personoplysninger om børn under 13 år. Hvis vi opdager, at vi har gjort det, sletter vi dem.
+Du skal være mindst **16 år** for at bruge Riov. Det gælder i alle lande, også for gæstekonti. Ingen under 16 år må bruge Riov, heller ikke med samtykke fra en forælder eller værge.
+
+**Alderskontrol.** De aktuelle versioner af Appen tjekker, at brugeren er mindst 16 år. Hvor loven kræver, at appbutikken eller styresystemet deler et aldersinterval med apps, beder Appen butikken om det interval (for eksempel Google Play Age Signals eller Apple Declared Age Range). Vi beder kun om intervallet, hvor butikken angiver, at deling er påkrævet. Ellers, eller hvis der ikke er noget interval, beder Appen om din fødselsmåned og dit fødselsår. Fødselsmåned og fødselsår bruges kun til denne kontrol og gemmes ikke. Vi gemmer ikke aldersintervallet eller andre oplysninger, som butikken sender, og vi sender intet af det til analyse, vores AI-udbyder eller vores abonnementsudbyder. Vi gemmer kun resultatet, tilladt eller blokeret, og datoen for kontrollen på din konto. Mens du ikke er logget ind, gemmes resultatet i stedet på din enhed. Resultatet bruges kun til at håndhæve minimumsalderen.
+
+**Hvis adgangen blokeres.** Hvis resultatet viser, at brugeren er under 16 år, blokerer Appen adgangen. Blokeringen udløber ikke af sig selv. Vi sletter dataene for en blokeret konto 30 dage efter blokeringen og beholder kun en begrænset registrering af blokeringen (afsnit 9). Hvis du mener, at en blokering er en fejl, hvis du nu er 16 år eller ældre, eller hvis du vil have en blokeret konto slettet, så skriv til [info@riov.app](mailto:info@riov.app). Forældre eller værger kan også kontakte os på den adresse. Vi opbevarer ikke bevidst personoplysninger om børn under 16 år ud over det, dette afsnit beskriver. Hvis vi får at vide, at en bruger er under 16 år, blokerer vi adgangen.
 
 ## 13. Websted, cookies og lignende teknologier
 
 - **Vercel Analytics:** registrerer sidebesøg i samlet form, uden cookies og uden at gemme personlige identifikatorer.
 - **Google reCAPTCHA** (kontaktformular): kan sætte cookies og indsamle oplysninger om enhed og interaktion for at opdage bots. Googles [privatlivspolitik](https://policies.google.com/privacy) og [vilkår](https://policies.google.com/terms) gælder.
 - **Strengt nødvendig lagring:** bruges kun til at drive webstedet eller Appen, for eksempel til at holde dig logget ind.
-- **Appen:** bruger enhedens lokale lagring til login, indstillinger og offlineoplysninger. Den bruger ikke reklameidentifikatorer eller tredjeparts reklamesporing og sporer dig ikke på tværs af andre virksomheders apps eller websteder.
+- **Appen:** bruger enhedens lokale lagring til login, indstillinger og offlineoplysninger. Den bruger ikke reklameidentifikatorer eller tredjeparts reklamesporing og sporer dig ikke på tværs af andre virksomheders apps eller websteder. Den gemmer også resultatet af alderskontrollen, mens du ikke er logget ind (afsnit 12).
 - **Brugsstatistik (kun i Appen til iOS og Android, valgfrit):** hvis du slår **Del brugsstatistik** til under **Menu › Helbredsdata og privatliv** eller svarer **Ja**, når du én gang bliver spurgt om det på Hjem-skærmen, bruger Appen Google Analytics for Firebase. Den gemmer et app-instans-id på din enhed og sender Google oplysninger om, hvordan du bruger Appen (se afsnit 3). Det er slået fra som standard, og intet indsamles, før du slår det til. Det er adskilt fra dit samtykke til helbredsoplysninger og bruges aldrig til reklame. Du kan til enhver tid slå det fra samme sted: indsamlingen stopper, id'et på din enhed nulstilles, og allerede indsamlede oplysninger slettes automatisk inden for 2 måneder (afsnit 9). Tilbagetrækning af samtykket påvirker ikke behandling, der fandt sted før. Indstillingen følger din konto, så hvis du bruger Riov på flere enheder, stopper de andre med at indsamle, næste gang de indlæser din profil.
 
 Vi bruger ikke reklamecookies. Hvis vi tilføjer ikke-nødvendige cookies, beder vi først om dit samtykke via et cookiebanner og opdaterer dette afsnit.

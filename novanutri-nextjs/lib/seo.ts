@@ -173,7 +173,9 @@ export function publicPagePaths(): { path: string; priority: number }[] {
     { path: "/collaborations", priority: 0.7 },
     { path: "/license", priority: 0.3 },
     { path: "/privacy", priority: 0.4 },
+    { path: "/privacy/2.7", priority: 0.2 },
     { path: "/terms", priority: 0.4 },
+    { path: "/terms/2.3", priority: 0.2 },
     { path: "/consumer-health-data", priority: 0.4 },
     { path: "/consumer-health-data/es", priority: 0.3 },
     { path: "/consumer-health-data/es-us", priority: 0.3 },
@@ -183,10 +185,13 @@ export function publicPagePaths(): { path: string; priority: number }[] {
   for (const lang of PRIVACY_LANGS) {
     if (lang === "en") continue;
     pages.push({ path: `/privacy/${lang}`, priority: 0.3 });
+    const previousPrivacy = ["es", "es-us", "pt", "ru", "zh"].includes(lang) ? "2.7" : "2.6";
+    pages.push({ path: `/privacy/${previousPrivacy}/${lang}`, priority: 0.2 });
   }
   for (const lang of LEGAL_LANGS) {
     if (lang === "en") continue;
     pages.push({ path: `/terms/${lang}`, priority: 0.3 });
+    pages.push({ path: `/terms/2.3/${lang}`, priority: 0.2 });
   }
   return pages;
 }

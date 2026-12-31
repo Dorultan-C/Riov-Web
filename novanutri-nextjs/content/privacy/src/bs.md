@@ -1,6 +1,6 @@
 # Politika privatnosti Riova
 
-**Posljednje ažuriranje: 7. decembra 2026.** · Verzija 2.6
+**Posljednje ažuriranje: {{LAST_UPDATED}}** · **Na snazi od: {{EFFECTIVE}}** · Verzija 2.8
 
 Ova Politika privatnosti objašnjava kako se obrađuju vaši lični podaci kada koristite mobilnu aplikaciju Riov („Aplikacija”) i web-stranicu www.riov.app („Web-stranica”), zajedno „Usluge”. Sastavljena je kako bi bila u skladu s Općom uredbom EU-a o zaštiti podataka (Uredba (EU) 2016/679, „GDPR”) i španskim Organskim zakonom 3/2018 o zaštiti ličnih podataka i garanciju digitalnih prava („LOPDGDD”).
 
@@ -43,6 +43,7 @@ Riov je aplikacija za planiranje obroka i kupovinu namirnica. Njene su glavne fu
 | Kategorija | Primjeri | Izvor |
 |---|---|---|
 | Podaci o nalogu | E-mail, prikazano ime, korisnički ID, način prijave, lozinka (Google Firebase pohranjuje je samo kao hash), jezik, regija | Vi / prijava putem Googlea |
+| Rezultat provjere dobi | Da li je provjera dobi dozvolila ili blokirala pristup i kada je provjereno. Ne čuvamo vaš mjesec i godinu rođenja niti raspon dobi koji šalje prodavnica aplikacija | Provjera dobi u Aplikaciji (odjeljak 12) |
 | Izvor registracije | Oznaka kampanje u linku putem koje ste došli do Riova (na primjer 'tiktok' ili 'youtube') i vrijeme registracije | Link koju ste koristili (za to ne koristimo kolačiće ni pohranu na uređaju) |
 | Podaci gostinskog naloga | Anonimni korisnički ID i sadržaj koji napravite kao gost | Generira se automatski |
 | Podaci profila | Profilna fotografija, nutritivni ciljevi, jezik i regija | Vi / postavke vašeg uređaja |
@@ -56,6 +57,8 @@ Riov je aplikacija za planiranje obroka i kupovinu namirnica. Njene su glavne fu
 | Podaci s Web-stranice | E-mail za listu čekanja, anonimna statistika upotrebe (Vercel Analytics), signali reCAPTCHA-e | Vi / automatski |
 
 Ne obrađujemo podatke o platnim karticama. Plaćene funkcije trenutno se ne nude (vidjeti odjeljak 6).
+
+Čuvamo zapis o tome koju je verziju Uslova korisnik prihvatio, datum i jezik Aplikacije.
 
 ## 4. Podaci o zdravlju i prehrani (članak 9. GDPR-a)
 
@@ -79,6 +82,7 @@ Saglasnost za podatke o zdravlju možete dati, povući ili izbrisati u bilo koje
 | Svrha | Pravna osnova (GDPR) |
 |---|---|
 | Izrada i vođenje vašeg naloga (uključujući gostinski nalog i prijavu putem Googlea) i pružanje osnovnih funkcija: katalog, način kuhanja, planer, Korpa, izvoz u PDF, favoriti | Izvršavanje ugovora, čl. 6. st. 1. tačka (b) |
+| Provjera da korisnici imaju najmanje 16 godina i blokiranje pristupa korisnicima mlađim od 16 godina | Legitimni interes da Usluge ostanu za korisnike od 16 godina i starije te da se zaštite djeca, čl. 6. st. 1. tačka (f) |
 | Filtriranje prema alergijama, sastojcima koje ne volite i prehrani; prehrambeni dnevnik; bilježenje iz načina kuhanja; spremanje rezultata skenera ili brzog dodavanja | Izričita saglasnost, čl. 6. st. 1. tačka (a) + čl. 9. st. 2. tačka (a) |
 | AI skener hrane (fotografija i eventualna napomena s nazivom hrane koju upišete šalju se OpenAI-ju na analizu) | Saglasnost, čl. 6. st. 1. tačka (a), koja se traži prije prve upotrebe. Za spremanje rezultata u dnevnik potrebna je i saglasnost za podatke o zdravlju iz odjeljka 4 |
 | Prevod recepata i obavještenja pomoću AI-ja | Legitimni interes za nuđenje sadržaja na više jezika, čl. 6. st. 1. tačka (f). Obuhvaća samo tekst recepata, ne lične podatke |
@@ -140,6 +144,8 @@ Kopiju relevantnih zaštitnih mjera možete zatražiti na [info@riov.app](mailto
 | Podaci | Period čuvanja |
 |---|---|
 | Nalog, profil, planovi, Korpa, favoriti | Dok ne izbrišete nalog ili dok se ne izbriše zbog neaktivnosti (vidjeti niže) |
+| Rezultat provjere dobi | Čuva se uz vaš nalog i briše se s njim. Ako provjera blokira nalog, brišemo podatke naloga 30 dana nakon blokade, osim ako nas zamolite da ih izbrišemo ranije. Nakon toga čuvamo samo vaše podatke za prijavu, zapis "blokirano" i njegov datum, kako bi blokada i dalje važila, najviše 3 godine ili dok nas ne zamolite da ih izbrišemo |
+| Rezultat provjere dobi pohranjen na vašem uređaju (samo dok niste prijavljeni) | Dok ne izbrišete pohranu Aplikacije ili ne deinstalirate Aplikaciju |
 | Izvor registracije | 12 mjeseci od registracije, zatim se briše (ukupni brojevi mogu se zadržati) |
 | Podaci o zdravlju i prehrani | Dok ne povučete saglasnost i ne odaberete brisanje ili ne izbrišete nalog. Pauzirani podaci brišu se prema istim pravilima kao i nalog |
 | Zapisi o tome da smo izbrisali vaše podatke o zdravlju (ID naloga, datum, šta je izbrisano; bez podataka o zdravlju) | 3 godine od brisanja, kako bismo dokazali da smo ispunili vaš zahtjev |
@@ -189,14 +195,18 @@ Kako biste ostvarili neko pravo, pošaljite e-poruku na **[info@riov.app](mailto
 
 ## 12. Minimalna dob
 
-Zakonska minimalna dob za korištenje Riova je **14** godina (čl. 7. LOPDGDD-a). Ako živite izvan Španije, a vaša zemlja propisuje višu dob digitalne saglasnosti (na primjer 15 u Francuskoj ili 16 u Rumuniji), primjenjuje se ta dob. Ispod te dobi vaše podatke obrađujemo samo uz saglasnost roditelja ili staratelja. Kako bi se svuda primjenjivalo jedno pravilo, pri registraciji tražimo od svakog korisnika da potvrdi da ima **najmanje 16 godina ili saglasnost roditelja ili staratelja**. Ne prikupljamo svjesno podatke djece mlađe od primjenjive dobi bez te saglasnosti. Ako saznamo da smo to učinili, izbrisat ćemo ih. Roditelji ili staratelji mogu se obratiti na [info@riov.app](mailto:info@riov.app). Niko mlađi od 13 godina ne smije koristiti Riov, čak ni uz saglasnost roditelja ili staratelja. Ne prikupljamo svjesno lične podatke djece mlađe od 13 godina. Ako saznamo da smo to učinili, izbrisat ćemo ih.
+Morate imati najmanje **16 godina** da biste koristili Riov. To važi u svakoj zemlji, uključujući naloge gostiju. Niko mlađi od 16 godina ne smije koristiti Riov, čak ni uz saglasnost roditelja ili staratelja.
+
+**Provjera dobi.** Trenutne verzije Aplikacije provjeravaju da korisnik ima najmanje 16 godina. Gdje zakon zahtijeva da prodavnica aplikacija ili operativni sistem dijeli raspon dobi s aplikacijama, Aplikacija od prodavnice traži taj raspon (na primjer Google Play Age Signals ili Apple Declared Age Range). Raspon tražimo samo ondje gdje prodavnica naznači da je dijeljenje obavezno. Inače, ili ako raspon nije dostupan, Aplikacija traži vaš mjesec i godinu rođenja. Mjesec i godina rođenja koriste se samo za ovu provjeru i ne pohranjuju se. Ne pohranjujemo raspon dobi niti druge podatke koje prodavnica šalje i ništa od toga ne šaljemo analitici, našem pružaocu UI-ja niti našem pružaocu pretplate. Čuvamo samo rezultat, dozvoljeno ili blokirano, i datum provjere, na vašem nalogu. Dok niste prijavljeni, rezultat se umjesto toga čuva na vašem uređaju. Rezultat se koristi samo za primjenu minimalne dobi.
+
+**Ako je pristup blokiran.** Ako rezultat pokaže da je korisnik mlađi od 16 godina, Aplikacija blokira pristup. Blokada ne ističe sama od sebe. Podatke blokiranog naloga brišemo 30 dana nakon blokade i čuvamo samo ograničeni zapis o blokadi (odjeljak 9). Ako smatrate da je blokada greška, ako sada imate 16 ili više godina, ili ako želite da se blokirani nalog izbriše, pišite na [info@riov.app](mailto:info@riov.app). Roditelji ili staratelji također nas mogu kontaktirati na toj adresi. Svjesno ne čuvamo lične podatke djece mlađe od 16 godina izvan onoga što ovaj odjeljak opisuje. Ako saznamo da je korisnik mlađi od 16 godina, blokiramo pristup.
 
 ## 13. Web-stranica, kolačići i slične tehnologije
 
 - **Vercel Analytics:** bilježi zbirne posjete stranicama bez kolačića i bez pohrane ličnih identifikatora.
 - **Google reCAPTCHA** (kontaktni obrazac): može postavljati kolačiće i prikupljati podatke o uređaju i interakciji radi otkrivanja botova. Primjenjuju se Googleova [Pravila o privatnosti](https://policies.google.com/privacy) i [Uslovi](https://policies.google.com/terms).
 - **Strogo nužna pohrana:** koristi se samo za rad stranice ili Aplikacije, na primjer kako biste ostali prijavljeni.
-- **Aplikacija:** koristi lokalnu pohranu na uređaju za prijavu, postavke i izvanmrežne podatke. Ne koristi oglašivačke identifikatore ni oglašivačke alate za praćenje trećih strana i ne prati vas u aplikacijama ili na web-stranicama drugih kompanija.
+- **Aplikacija:** koristi lokalnu pohranu na uređaju za prijavu, postavke i izvanmrežne podatke. Ne koristi oglašivačke identifikatore ni oglašivačke alate za praćenje trećih strana i ne prati vas u aplikacijama ili na web-stranicama drugih kompanija. Također pohranjuje rezultat provjere dobi dok niste prijavljeni (odjeljak 12).
 - **Analitika upotrebe (samo Aplikacija za iOS i Android, neobavezno):** ako uključite **Share usage analytics** u **Menu › Health data & privacy** ili odgovorite **Yes** na jednokratno pitanje o tome na početnom ekranu, Aplikacija koristi Google Analytics for Firebase. Na vašem uređaju pohranjuje identifikator instance aplikacije i Googleu šalje informacije o tome kako koristite Aplikaciju (vidjeti odjeljak 3). Prema podrazumijevanim postavkama isključena je i ništa se ne prikuplja dok je ne uključite. Odvojena je od vaše saglasnosti za podatke o zdravlju i nikada se ne koristi za oglašavanje. Na istom je mjestu možete isključiti u bilo kojem trenutku: prikupljanje prestaje, identifikator na vašem uređaju se poništava, a već prikupljeni podaci automatski se brišu u roku od 2 mjeseca (odjeljak 9). Povlačenje ne utiče na obradu provedenu prije toga. Postavka je vezana uz vaš nalog, pa ako Riov koristite na više uređaja, drugi uređaj prestaje prikupljati podatke kada sljedeći put učita vaš profil.
 
 Ne koristimo oglašivačke kolačiće. Ako dodamo kolačiće koji nisu nužni, prvo ćemo zatražiti vašu saglasnost putem obavještenja o kolačićima i ažurirati ovaj odjeljak.

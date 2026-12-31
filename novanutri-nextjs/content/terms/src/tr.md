@@ -1,6 +1,6 @@
 # Riov Şartlar ve Koşulları
 
-**Son güncelleme: 7 Aralık 2026** · Sürüm 2.3
+**Son güncelleme: {{LAST_UPDATED}}** · **Yürürlük: {{EFFECTIVE}}** · Sürüm 2.4
 
 ## 1. Biz kimiz
 
@@ -21,7 +21,9 @@ Kişisel verileriniz, ayrı **Gizlilik Politikamız** uyarınca işlenir. Bu Şa
 
 ## 3. Uygunluk
 
-Riov’u kullanmak için yasal asgari yaş **14**’tür; İspanya dışında yaşıyorsanız ülkenizdeki dijital rıza için daha yüksek yaş geçerlidir (örneğin Fransa’da 15 veya Romanya’da 16). Bu yaşın altında Hizmetleri yalnızca ebeveyn veya vasi onayıyla kullanabilirsiniz. Her yerde tek bir basit kural uygulamak için Riov ortak bir eşik olarak **16** yaşını kullanır: kayıt sırasında en az 16 yaşında olduğunuzu ya da ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını doğrularsınız. 18 yaşın altındaysanız ebeveyninizin veya vasinizin Hizmetleri kullanmanızı onayladığını teyit edersiniz. Hizmetler kişisel kullanım içindir, ticari amaçlı değildir. **13** yaşın altındaki hiç kimse, ebeveyn veya vasi onayıyla bile Hizmetleri kullanamaz.
+Riov’u kullanmak için en az **16 yaşında** olmalısınız. Bu kural her ülkede, misafir hesapları için de geçerlidir. 16 yaşından küçük hiç kimse, ebeveyn veya vasi onayı olsa bile Hizmetleri kullanamaz. Kayıt olurken en az 16 yaşında olduğunuzu onaylarsınız. 16 veya 17 yaşındaysanız, bir ebeveyn veya vasinin Hizmetleri kullanmanıza onay verdiğini de onaylarsınız. Hizmetler kişisel, ticari olmayan kullanım içindir.
+
+**Yaşı nasıl kontrol ediyoruz.** Uygulamanın güncel sürümlerinde kullanıcının en az 16 yaşında olduğunu kontrol ederiz. Yasanın uygulama mağazasının veya işletim sisteminin uygulamalarla bir yaş aralığı paylaşmasını zorunlu kıldığı yerlerde Uygulama bu aralığı mağazadan ister (örneğin Google Play Age Signals veya Apple Declared Age Range). Aksi halde veya bir aralık yoksa Uygulama doğum ayınızı ve yılınızı sorar. Doğum ayınızı ve yılınızı veya mağazanın gönderdiği aralığı saklamayız. Yalnızca erişimin izin verilip verilmediğini veya engellenip engellenmediğini ve kontrolün ne zaman yapıldığını saklarız (bkz. Gizlilik Politikası, bölüm 12). Sonuç kullanıcının 16 yaşından küçük olduğunu gösterirse Uygulamaya erişim engellenir. Yasanın bir ebeveyn veya vasinin 16 veya 17 yaşındaki bir kişinin kullanımını uygulama mağazası üzerinden onaylamasını zorunlu kıldığı yerlerde, bu onay verilene kadar erişim bekletilebilir. Bir engelin hata olduğunu düşünüyorsanız veya engellenmiş bir hesabın silinmesini istiyorsanız [info@riov.app](mailto:info@riov.app) adresine yazın.
 
 ## 4. Hesaplar ve misafir erişimi
 
@@ -131,8 +133,11 @@ Size, Uygulamayı amaçlanan şekilde kullanmanız için kişisel, devredilemez,
   - hukuka aykırı faaliyet
   - diğer kullanıcılar veya Hizmetler için risk
   - Gizlilik Politikasında açıklandığı şekilde uzun süreli hareketsizlik
+  - hesap, bölüm 3’teki asgari yaşı karşılamıyor
 
   Mümkün olduğunda sizi önceden uyarır ve nedeni belirtiriz.
+
+  **Yaş nedeniyle engellenen hesaplar:** yaş kontrolü kullanıcının 16 yaşından küçük olduğunu gösterirse, hesabı hemen kapatmak yerine hesaba erişimi engelleriz. Bir hatanın bildirilebilmesi ve verilerin istenebilmesi için engellenmiş bir hesabı 30 gün saklarız, ardından hesabın verilerini sileriz. Bundan sonra yalnızca oturum açma bilgilerinizi ve hesabın engellendiğine dair kaydı, engelin geçerli kalması için en fazla 3 yıl saklarız. Engellenmiş bir hesabın, bu kayıt dahil, silinmesini istediğiniz zaman [info@riov.app](mailto:info@riov.app) adresine yazarak isteyebilirsiniz.
 - **Hizmetin sona ermesi:** Hizmeti sunmayı bırakırsak en az 30 gün önceden haber verir ve mümkün olan yerde verilerinizi dışa aktarmanıza izin veririz.
 
 ## 14. Erişilebilirlik

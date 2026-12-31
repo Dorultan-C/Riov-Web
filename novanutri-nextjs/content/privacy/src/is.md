@@ -1,6 +1,6 @@
 # Persónuverndarstefna Riov
 
-**Síðast uppfært: 7. desember 2026** · Útgáfa 2.6
+**Síðast uppfært: {{LAST_UPDATED}}** · **Gildir frá: {{EFFECTIVE}}** · Útgáfa 2.8
 
 Þessi persónuverndarstefna útskýrir hvernig persónuupplýsingar þínar eru unnar þegar þú notar farsímaappið Riov („appið“) og vefsíðuna www.riov.app („vefsíðan“), saman nefnd „þjónustan“. Hún er samin til að uppfylla almennu persónuverndarreglugerð ESB (reglugerð (ESB) 2016/679, „GDPR“) og spænsku lífrænu lögin 3/2018 um vernd persónuupplýsinga og tryggingu stafrænna réttinda („LOPDGDD“).
 
@@ -43,6 +43,7 @@ Riov er app fyrir matseðlaskipulag og matvörur. Helstu eiginleikar þess eru:
 | Flokkur | Dæmi | Uppruni |
 |---|---|---|
 | Aðgangsgögn | Netfang, birtingarnafn, notandanúmer, innskráningaraðferð, lykilorð (vistað eingöngu sem tætigildi (hash) hjá Google Firebase), tungumál, svæði | Þú / innskráning með Google |
+| Niðurstaða aldursathugunar | Hvort aldursathugunin leyfði eða lokaði aðgangi, og hvenær hún var gerð. Við geymum hvorki fæðingarmánuð þinn og fæðingarár né það aldursbil sem appverslunin sendir | Aldursathugunin í appinu (kafli 12) |
 | Skráningaruppruni | Herferðarmerkið í tenglinum sem þú notaðir til að komast til Riov (til dæmis „tiktok“ eða „youtube“) og hvenær þú skráðir þig | Tengillinn sem þú notaðir (við notum hvorki vafrakökur né geymslu í tæki til þessa) |
 | Gögn gestaaðgangs | Nafnlaust notandanúmer og efnið sem þú býrð til sem gestur | Búið til sjálfkrafa |
 | Prófílgögn | Prófílmynd, næringarmarkmið, tungumál og svæði | Þú / stillingar tækisins |
@@ -56,6 +57,8 @@ Riov er app fyrir matseðlaskipulag og matvörur. Helstu eiginleikar þess eru:
 | Vefsíðugögn | Netfang á biðlista, nafnlaus notkunartölfræði (Vercel Analytics), reCAPTCHA-merki | Þú / sjálfvirkt |
 
 Við vinnum ekki með greiðslukortaupplýsingar. Greiddir eiginleikar eru ekki í boði eins og er (sjá kafla 6).
+
+Við geymum skráningu um hvaða útgáfu Skilmálanna notandinn samþykkti, dagsetninguna og tungumál appsins.
 
 ## 4. Heilsufars- og mataræðisgögn (9. gr. GDPR)
 
@@ -79,6 +82,7 @@ Gögn um ofnæmi þitt, óþol, hráefni sem þér líkar illa við, **tegund ma
 | Tilgangur | Lagagrundvöllur (GDPR) |
 |---|---|
 | Stofnun og rekstur aðgangs þíns (þ.m.t. gesta og innskráning með Google) og veiting kjarnaeiginleika: safn, eldunarhamur, skipuleggjari, karfa, PDF-útflutningur, eftirlæti | Efndir samnings, b-liður 1. mgr. 6. gr. |
+| Að athuga að notendur séu að minnsta kosti 16 ára og loka aðgangi fyrir notendur undir 16 ára aldri | Lögmætir hagsmunir af því að halda Þjónustunni fyrir notendur 16 ára og eldri og af því að vernda börn, f-liður 1. mgr. 6. gr. |
 | Síun eftir ofnæmi, því sem þér líkar illa við og mataræði; næringardagbók; skráning úr eldunarham; vistun niðurstaðna úr skannanum eða hraðskráningu | Afdráttarlaust samþykki, a-liður 1. mgr. 6. gr. + a-liður 2. mgr. 9. gr. |
 | Gervigreindarmatarskanni (myndin og hugsanleg ábending um nafn matarins sem þú skrifar eru sendar til OpenAI til greiningar) | Samþykki, a-liður 1. mgr. 6. gr., beðið um fyrir fyrstu notkun. Vistun niðurstaðna í dagbókina þína krefst einnig samþykkis fyrir heilsufarsgögnum í kafla 4 |
 | Gervigreindarþýðing uppskrifta og tilkynninga | Lögmætir hagsmunir af því að bjóða efni á nokkrum tungumálum, f-liður 1. mgr. 6. gr. Þetta varðar aðeins uppskriftatexta, ekki persónuupplýsingar |
@@ -140,6 +144,8 @@ Sumir veitendur eru staðsettir í, eða hafa aðgang að gögnum frá, Bandarí
 | Gögn | Varðveisla |
 |---|---|
 | Aðgangur, prófíll, áætlanir, karfa, eftirlæti | Þar til þú eyðir aðgangi þínum eða þar til honum er eytt vegna óvirkni (sjá hér að neðan) |
+| Niðurstaða aldursathugunar | Geymd með reikningnum þínum og eytt með honum. Ef athugunin lokar reikningi eyðum við gögnum reikningsins 30 dögum eftir lokunina, nema þú biðjir okkur um að eyða þeim fyrr. Eftir það geymum við aðeins innskráningarupplýsingar þínar, skráninguna "lokað" og dagsetningu hennar, svo lokunin gildi áfram, í allt að 3 ár eða þar til þú biður okkur um að eyða þeim |
+| Niðurstaða aldursathugunar sem geymd er í tækinu þínu (aðeins á meðan þú ert ekki innskráð/ur) | Þar til þú hreinsar geymslu appsins eða fjarlægir appið |
 | Skráningaruppruni | 12 mánuði frá skráningu, síðan eytt (heildartölur kunna að vera geymdar) |
 | Heilsufars- og mataræðisgögn | Þar til þú afturkallar samþykki og velur eyðingu, eða eyðir aðgangi þínum. Gögnum í bið er eytt samkvæmt sömu reglum um aðganga |
 | Skráningar um að við höfum eytt heilsufarsgögnum þínum (auðkenni aðgangs, dagsetning, hverju var eytt; engin heilsufarsgögn) | 3 ár frá eyðingu, til að sýna að við urðum við beiðni þinni |
@@ -189,14 +195,18 @@ Til að nýta rétt sendu tölvupóst á **[info@riov.app](mailto:info@riov.app)
 
 ## 12. Lágmarksaldur
 
-Lagalegur lágmarksaldur til að nota Riov er **14** (7. gr. LOPDGDD). Ef þú býrð utan Spánar og land þitt setur hærri aldur fyrir stafrænt samþykki (til dæmis 15 í Frakklandi eða 16 í Rúmeníu) gildir sá aldur. Undir þeim aldri vinnum við gögn þín aðeins með samþykki foreldris eða forráðamanns. Til að beita einni reglu alls staðar biðjum við alla notendur við skráningu að staðfesta að þeir séu **að minnsta kosti 16 ára, eða hafi samþykki foreldris eða forráðamanns**. Við söfnum ekki vísvitandi gögnum frá börnum undir viðeigandi aldri án slíks samþykkis. Ef við komumst að því að við höfum gert það eyðum við þeim. Foreldrar eða forráðamenn geta haft samband á [info@riov.app](mailto:info@riov.app). Enginn yngri en 13 ára má nota Riov, jafnvel ekki með samþykki foreldris eða forráðamanns. Við söfnum ekki vísvitandi persónuupplýsingum frá börnum yngri en 13 ára. Ef við komumst að því að við höfum gert það eyðum við þeim.
+Þú þarft að vera að minnsta kosti **16 ára** til að nota Riov. Þetta gildir í öllum löndum, einnig fyrir gestareikninga. Enginn undir 16 ára aldri má nota Riov, ekki einu sinni með samþykki foreldris eða forráðamanns.
+
+**Aldursathugun.** Núverandi útgáfur appsins athuga að notandinn sé að minnsta kosti 16 ára. Þar sem lög krefjast þess að appverslunin eða stýrikerfið deili aldursbili með öppum biður appið verslunina um það bil (til dæmis Google Play Age Signals eða Apple Declared Age Range). Við biðjum aðeins um bilið þar sem verslunin gefur til kynna að deiling sé nauðsynleg. Annars, eða ef ekkert bil er tiltækt, biður appið um fæðingarmánuð og fæðingarár. Fæðingarmánuður og fæðingarár eru aðeins notuð í þessa athugun og eru ekki geymd. Við geymum hvorki aldursbilið né aðrar upplýsingar sem verslunin sendir, og við sendum ekkert af því í greiningu, til gervigreindarveitu okkar eða áskriftarveitu okkar. Við geymum aðeins niðurstöðuna, leyft eða lokað, og dagsetningu athugunarinnar, á reikningnum þínum. Á meðan þú ert ekki innskráð/ur er niðurstaðan þess í stað geymd í tækinu þínu. Niðurstaðan er aðeins notuð til að framfylgja lágmarksaldri.
+
+**Ef aðgangi er lokað.** Ef niðurstaðan sýnir að notandinn er undir 16 ára aldri lokar appið aðgangi. Lokunin rennur ekki út af sjálfu sér. Við eyðum gögnum lokaðs reiknings 30 dögum eftir lokunina og geymum aðeins takmarkaða skráningu um lokunina (kafli 9). Ef þú telur að lokun sé mistök, ef þú ert nú 16 ára eða eldri, eða ef þú vilt að lokuðum reikningi sé eytt, sendu tölvupóst á [info@riov.app](mailto:info@riov.app). Foreldrar eða forráðamenn geta einnig haft samband við okkur á því netfangi. Við geymum ekki vísvitandi persónuupplýsingar barna undir 16 ára aldri umfram það sem þessi kafli lýsir. Ef við komumst að því að notandi sé undir 16 ára aldri lokum við aðgangi.
 
 ## 13. Vefsíða, vafrakökur og áþekk tækni
 
 - **Vercel Analytics:** skráir samanteknar vefsíðuheimsóknir án vafrakaka og án þess að geyma persónuauðkenni.
 - **Google reCAPTCHA** (samskiptaform): getur sett vafrakökur og safnað gögnum um tæki og samskipti til að greina vélmenni. [Persónuverndarstefna](https://policies.google.com/privacy) og [skilmálar](https://policies.google.com/terms) Google gilda.
 - **Nauðsynleg geymsla:** notuð aðeins til að reka vefsíðuna eða appið, til dæmis til að halda þér innskráðum.
-- **Appið:** notar staðbundna geymslu í tæki fyrir innskráningu, stillingar og gögn án nettengingar. Það notar ekki auglýsingaauðkenni eða auglýsingarekjara þriðja aðila og rekur þig ekki í öppum eða á vefsíðum annarra fyrirtækja.
+- **Appið:** notar staðbundna geymslu í tæki fyrir innskráningu, stillingar og gögn án nettengingar. Það notar ekki auglýsingaauðkenni eða auglýsingarekjara þriðja aðila og rekur þig ekki í öppum eða á vefsíðum annarra fyrirtækja. Það geymir einnig niðurstöðu aldursathugunarinnar á meðan þú ert ekki innskráð/ur (kafli 12).
 - **Notkunargreining (aðeins iOS- og Android-appið, valfrjálst):** ef þú kveikir á **Share usage analytics** í **Menu › Health data & privacy**, eða svarar **Yes** við spurningunni um hana sem birtist einu sinni á heimaskjánum, notar appið Google Analytics for Firebase. Það vistar auðkenni appeintaks í tækinu þínu og sendir Google upplýsingar um hvernig þú notar appið (sjá kafla 3). Slökkt er á henni sjálfgefið og engu er safnað fyrr en þú kveikir á henni. Hún er aðskilin frá samþykki þínu fyrir heilsufarsgögnum og er aldrei notuð í auglýsingaskyni. Þú getur slökkt á henni hvenær sem er á sama stað: söfnun hættir, auðkennið í tækinu þínu er endurstillt og gögnum sem þegar hefur verið safnað er eytt sjálfkrafa innan 2 mánaða (kafli 9). Afturköllun hefur ekki áhrif á vinnslu sem átti sér stað áður. Stillingin fylgir aðgangi þínum, svo ef þú notar Riov í fleiri en einu tæki hættir annað tæki að safna næst þegar það hleður prófílinn þinn.
 
 Við notum ekki auglýsingavafrakökur. Ef við bætum við vafrakökum sem eru ekki nauðsynlegar biðjum við fyrst um samþykki þitt með vafrakökuborða og uppfærum þennan kafla.

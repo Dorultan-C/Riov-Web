@@ -1,6 +1,6 @@
 # A Riov általános szerződési feltételei
 
-**Utolsó frissítés: 2026. december 7.** · Verzió: 2.3
+**Utolsó frissítés: {{LAST_UPDATED}}** · **Hatályos: {{EFFECTIVE}}** · Verzió: 2.4
 
 ## 1. Kik vagyunk
 
@@ -21,7 +21,9 @@ Személyes adatait külön **Adatvédelmi tájékoztatónk** szerint kezeljük. 
 
 ## 3. Jogosultság
 
-A Riov használatának törvényes alsó korhatára **14** év, vagy ha Ön Spanyolországon kívül él, az Ön országában érvényes magasabb digitális beleegyezési korhatár (például Franciaországban 15, Romániában 16 év). E korhatár alatt a Szolgáltatásokat csak szülő vagy gondviselő hozzájárulásával használhatja. Hogy mindenhol egyetlen egyszerű szabályt alkalmazzon, a Riov egységesen **16** éves korhatárt használ: a regisztrációkor Ön megerősíti, hogy legalább 16 éves, vagy hogy szülője vagy gondviselője hozzájárult ahhoz, hogy a Szolgáltatásokat használja. Ha Ön 18 évesnél fiatalabb, megerősíti, hogy szülője vagy gondviselője egyetért azzal, hogy a Szolgáltatásokat használja. A Szolgáltatások személyes, nem kereskedelmi használatra szolgálnak. **13** éves kor alatt senki sem használhatja a Szolgáltatásokat, még szülő vagy gondviselő hozzájárulásával sem.
+A Riov használatához legalább **16 évesnek** kell lennie. Ez minden országban érvényes, a vendégfiókokra is. Senki sem használhatja a Szolgáltatásokat 16 éves kora alatt, még szülő vagy gondviselő hozzájárulásával sem. A regisztrációkor megerősíti, hogy legalább 16 éves. Ha 16 vagy 17 éves, azt is megerősíti, hogy egy szülő vagy gondviselő egyetért azzal, hogy Ön a Szolgáltatásokat használja. A Szolgáltatások személyes, nem kereskedelmi használatra szolgálnak.
+
+**Hogyan ellenőrizzük az életkort.** Az Alkalmazás jelenlegi verzióiban ellenőrizzük, hogy a felhasználó legalább 16 éves. Ahol a törvény előírja, hogy az alkalmazásbolt vagy az operációs rendszer életkori tartományt osszon meg az alkalmazásokkal, az Alkalmazás ezt a tartományt kéri az áruháztól (például Google Play Age Signals vagy Apple Declared Age Range). Egyébként, vagy ha nincs elérhető tartomány, az Alkalmazás a születési hónapját és évét kéri. Nem őrizzük meg a születési hónapját és évét, sem az áruház által küldött tartományt. Csak azt őrizzük meg, hogy a hozzáférést engedélyeztük vagy letiltottuk, és hogy mikor történt az ellenőrzés (lásd az Adatvédelmi tájékoztatót, 12. szakasz). Ha az eredmény azt mutatja, hogy a felhasználó 16 évesnél fiatalabb, az Alkalmazáshoz való hozzáférés letiltásra kerül. Ahol a törvény előírja, hogy egy szülő vagy gondviselő az áruházon keresztül jóváhagyja egy 16 vagy 17 éves személy használatát, a hozzáférés függőben maradhat, amíg ez a jóváhagyás meg nem történik. Ha úgy véli, hogy a letiltás tévedés, vagy töröltetni szeretne egy letiltott fiókot, írjon az [info@riov.app](mailto:info@riov.app) címre.
 
 ## 4. Fiókok és vendéghozzáférés
 
@@ -131,8 +133,11 @@ Személyes, át nem ruházható, visszavonható felhasználási engedélyt adunk
   - jogellenes tevékenység
   - más felhasználókat vagy a Szolgáltatásokat érintő kockázat
   - hosszú inaktivitás, az Adatvédelmi tájékoztatóban leírtak szerint
+  - a fiók nem felel meg a 3. szakaszban meghatározott alsó korhatárnak
 
   Ha lehetséges, előre figyelmeztetjük, és közöljük az okát.
+
+  **Életkor miatt letiltott fiókok:** ha az életkor-ellenőrzés azt mutatja, hogy a felhasználó 16 évesnél fiatalabb, a fiókhoz való hozzáférést letiltjuk ahelyett, hogy azonnal lezárnánk. A letiltott fiókot 30 napig megőrizzük, hogy a tévedést be lehessen jelenteni és az adatokat kérni lehessen, majd töröljük a fiók adatait. Ezt követően csak a bejelentkezési adatait és azt a nyilvántartást őrizzük meg, hogy a fiók le van tiltva, legfeljebb 3 évig, hogy a letiltás továbbra is érvényes legyen. Bármikor kérheti, hogy töröljünk egy letiltott fiókot, beleértve ezt a nyilvántartást is, ha ír az [info@riov.app](mailto:info@riov.app) címre.
 - **A Szolgáltatások megszüntetése:** ha abbahagyjuk a nyújtásukat, legalább 30 nappal előre értesítjük Önt, és ahol megvalósítható, lehetővé tesszük adatai exportálását.
 
 ## 14. Elérhetőség

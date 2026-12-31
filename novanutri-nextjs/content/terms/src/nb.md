@@ -1,6 +1,6 @@
 # Riovs vilkår og betingelser
 
-**Sist oppdatert: 7. desember 2026** · Versjon 2.3
+**Sist oppdatert: {{LAST_UPDATED}}** · **Gjelder fra: {{EFFECTIVE}}** · Versjon 2.4
 
 ## 1. Hvem vi er
 
@@ -21,7 +21,9 @@ Personopplysningene dine behandles i henhold til vår atskilte **personvernerkl�
 
 ## 3. Hvem kan bruke tjenestene
 
-Den lovlige minstealderen for å bruke Riov er **14**, eller den høyere aldersgrensen for digitalt samtykke i landet ditt hvis du bor utenfor Spania (for eksempel 15 i Frankrike eller 16 i Romania). Under den alderen kan du bare bruke tjenestene med samtykke fra en forelder eller verge. For å bruke én enkel regel overalt bruker Riov **16** som en felles grense: ved registrering bekrefter du at du er minst 16 år gammel, eller at en forelder eller verge har samtykket til at du bruker tjenestene. Hvis du er under 18, bekrefter du at en forelder eller verge samtykker til at du bruker tjenestene. Tjenestene er til personlig, ikke-kommersiell bruk. Ingen under **13** år kan bruke tjenestene, heller ikke med samtykke fra en forelder eller verge.
+Du må være minst **16 år** for å bruke Riov. Dette gjelder i alle land, også for gjestekontoer. Ingen under 16 år kan bruke tjenestene, heller ikke med samtykke fra en forelder eller verge. Når du registrerer deg, bekrefter du at du er minst 16 år. Hvis du er 16 eller 17 år, bekrefter du også at en forelder eller verge samtykker til at du bruker tjenestene. Tjenestene er til personlig, ikke-kommersiell bruk.
+
+**Slik sjekker vi alder.** I gjeldende versjoner av appen sjekker vi at brukeren er minst 16 år. Der loven krever at appbutikken eller operativsystemet deler et aldersintervall med apper, ber appen butikken om det intervallet (for eksempel Google Play Age Signals eller Apple Declared Age Range). Ellers, eller hvis det ikke finnes noe intervall, ber appen om fødselsmåned og fødselsår. Vi lagrer ikke fødselsmåneden og fødselsåret ditt eller intervallet butikken sender. Vi lagrer bare om tilgangen ble tillatt eller blokkert, og når det ble sjekket (se personvernerklæringen, punkt 12). Hvis resultatet viser at brukeren er under 16 år, blir tilgangen til appen blokkert. Der loven krever at en forelder eller verge godkjenner bruk av en 16- eller 17-åring via appbutikken, kan tilgangen stå på vent til godkjenningen er gitt. Hvis du mener at en blokkering er en feil, eller hvis du vil at en blokkert konto skal slettes, send e-post til [info@riov.app](mailto:info@riov.app).
 
 ## 4. Kontoer og gjestetilgang
 
@@ -131,8 +133,11 @@ Vi gir deg en personlig, ikke-overførbar, tilbakekallelig lisens til å bruke a
   - ulovlig aktivitet
   - risiko for andre brukere eller for tjenestene
   - lang inaktivitet, som beskrevet i personvernerklæringen
+  - kontoen oppfyller ikke minstealderen i punkt 3
 
   Der det er mulig, advarer vi deg på forhånd og oppgir årsaken.
+
+  **Kontoer blokkert på grunn av alder:** hvis alderssjekken viser at brukeren er under 16 år, blokkerer vi tilgangen til kontoen i stedet for å stenge den med en gang. Vi beholder en blokkert konto i 30 dager slik at en feil kan meldes og dataene kan bes om, og deretter sletter vi kontoens data. Etter det beholder vi bare påloggingsopplysningene dine og registreringen av at kontoen er blokkert, i opptil 3 år, slik at blokkeringen fortsatt gjelder. Du kan be oss slette en blokkert konto, inkludert den registreringen, når som helst ved å sende e-post til [info@riov.app](mailto:info@riov.app).
 - **Nedleggelse av tjenestene:** hvis vi slutter å tilby dem, gir vi minst 30 dagers varsel og lar deg eksportere dataene dine der det er mulig.
 
 ## 14. Tilgjengelighet
