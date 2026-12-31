@@ -4,8 +4,8 @@
  * so the same strings work in every language, for example 2027-01-15.
  * The same two strings are shown on every language version of those pages.
  */
-export const LEGAL_LAST_UPDATED = "[LAST UPDATED DATE]";
-export const LEGAL_EFFECTIVE_DATE = "[EFFECTIVE DATE]";
+export const LEGAL_LAST_UPDATED = "2026-12-31";
+export const LEGAL_EFFECTIVE_DATE = "2027-01-16";
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
